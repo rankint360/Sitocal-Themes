@@ -11,23 +11,26 @@ for (const card of document.querySelectorAll('[data-preview]')) {
   let frame, active = false, animation = 0, sections = [], started;
 
   function resize() {
-    if (frame) frame.style.transform = `scale(${viewport.clientWidth / 1100})`;
+    if (!frame || !viewport.clientWidth) return;
+    const scale = viewport.clientWidth / 1100;
+    frame.style.height = `${Math.ceil(viewport.clientHeight / scale)}px`;
+    frame.style.transform = `scale(${scale})`;
   }
 
   function scroll(time) {
     if (!active || !frame.contentDocument) return;
     const page = frame.contentWindow;
-    const max = Math.max(0, frame.contentDocument.documentElement.scrollHeight - 700);
+    const max = Math.max(0, frame.contentDocument.documentElement.scrollHeight - frame.clientHeight);
     started ??= time;
     const offset = motion.matches ? 0 : Math.min(max, Math.max(0, time - started - 350) * .17);
     page.scrollTo({top: offset, behavior: 'instant'});
-    const index = Math.max(0, sections.findLastIndex(item => item.top <= offset + 220));
+    const index = Math.max(0, sections.findLastIndex(item => item.top <= offset + frame.clientHeight * .35));
     number.textContent = String(index + 1).padStart(2, '0');
     sectionName.textContent = sections[index]?.name || 'Homepage';
     if (!motion.matches && offset < max) animation = requestAnimationFrame(scroll);
   }
 
-  function play() {
+  async function play() {
     if (!active || !frame.contentDocument) return;
     cancelAnimationFrame(animation);
     started = undefined;

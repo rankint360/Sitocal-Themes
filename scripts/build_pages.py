@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 import json
 import re
 from pathlib import Path, PurePosixPath
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urlsplit, urljoin
 from zipfile import ZipFile
 
 RELEASE = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*)-netlify-deploy-v(\d+(?:\.\d+)+)\.zip")
@@ -71,6 +71,17 @@ def validate_assets(output):
                 missing.add(value)
     if missing:
         raise ValueError("Missing paths: " + ", ".join(sorted(missing)[:25]))
+    css_urls = re.compile(r"""url\(\s*(?:"([^"]*)"|'([^']*)'|([^\s)]+))\s*\)""", re.I)
+    for file in output.rglob("*.css"):
+        for match in css_urls.finditer(file.read_text(encoding="utf-8")):
+            value = next(part for part in match.groups() if part is not None)
+            if value.startswith(("data:", "#", "http:", "https:", "//")):
+                continue
+            path = unquote(urlsplit(urljoin("/" + file.relative_to(output).as_posix(), value)).path).lstrip("/")
+            if not (output / path).is_file():
+                missing.add(value + " in " + file.relative_to(output).as_posix())
+    if missing:
+        raise ValueError("Missing CSS assets: " + ", ".join(sorted(missing)[:25]))
     count = sum(path.is_file() for path in output.rglob("*"))
     if count > 20_000:
         raise ValueError(f"{count} files exceed the configured Pages deployment limit")
