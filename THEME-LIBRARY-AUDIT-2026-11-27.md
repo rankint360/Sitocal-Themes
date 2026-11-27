@@ -18,7 +18,7 @@ Audited all 35 live themes, plus both Site Builder galleries. Kept the existing 
 - Browser-rendered all 34 HTML-library exports at desktop/mobile widths; ClearFlow uses its separate portable-document import/export test. Saved H1 edits were checked on each homepage and an inner page where present.
 - Both Site Builder galleries: all 47 Design & Branding cards and 35 Customize a Theme cards loaded, scrolled, reset and retained stable card heights.
 - All 35 repaired public scrolling cards loaded, moved and matched the scaled iframe height to their preview viewport.
-- npm run check and all 114 Node tests passed. Two Python CSS-asset validation tests passed.
+- npm run check and all 116 Node tests passed. Two Python CSS-asset validation tests passed.
 - Complete shared Pages build: 35 themes and 2,260 files, including all referenced local CSS background/font/image assets.
 
 ## Release details
@@ -26,3 +26,7 @@ Audited all 35 live themes, plus both Site Builder galleries. Kept the existing 
 14 affected themes receive v1.4.0 deployment and complete editable-source ZIPs. Unaffected release archives remain unchanged. The platform bundles the identical deployment bytes and updates catalog versions. Refreshed the three corrected layout screenshots and section metadata.
 
 Authenticated builder checks used disposable local fixture accounts, not customer accounts. Live checks cover the public theme library and platform assets. Deployment verification is recorded in the platform status and build register after publishing.
+
+## Deployment verification
+
+Both code changes were pushed to the designated main branches. The Cloudflare workflow completed successfully. All 14 updated theme fixes were confirmed on their live URLs, the library still has 35 cards, and all 35 deployed scrolling cards became ready and moved. Corrected platform caption CSS and all three replacement mockup images were confirmed live, byte-for-byte for the images. The newer platform crawl and marketing changes were preserved and included in the final 116-test run.
