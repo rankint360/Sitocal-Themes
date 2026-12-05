@@ -1,0 +1,69 @@
+{
+  "id": "emberwell-water-heating",
+  "name": "Emberwell Water Heating",
+  "version": "1.0.0",
+  "category": "Water heater repair & installation",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/blog/",
+      "file": "blog/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/locations/",
+      "file": "locations/index.html"
+    },
+    {
+      "route": "/plumbing-water-heater-downtown-boise/",
+      "file": "plumbing-water-heater-downtown-boise/index.html"
+    },
+    {
+      "route": "/plumbing-water-heater-north-end-boise/",
+      "file": "plumbing-water-heater-north-end-boise/index.html"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html"
+    },
+    {
+      "route": "/tankless-water-heater-installation/",
+      "file": "tankless-water-heater-installation/index.html"
+    },
+    {
+      "route": "/tankless-water-heater-repair/",
+      "file": "tankless-water-heater-repair/index.html"
+    },
+    {
+      "route": "/water-heater-installation/",
+      "file": "water-heater-installation/index.html"
+    },
+    {
+      "route": "/water-heater-leak-repair/",
+      "file": "water-heater-leak-repair/index.html"
+    },
+    {
+      "route": "/water-heater-repair/",
+      "file": "water-heater-repair/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/",
+      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html"
+    }
+  ]
+}

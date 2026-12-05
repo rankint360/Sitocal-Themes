@@ -1,0 +1,1 @@
+Layout, fonts and illustrative photography adapted from the reference template supplied by the user. Original asset paths are recorded in PHOTO-SOURCES.json. Photos are illustrative and do not evidence completed projects. All assets are bundled for portable previews and exports.
