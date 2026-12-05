@@ -1,0 +1,221 @@
+{
+  "id": "cedarspan-plumbing",
+  "name": "Cedarspan Plumbing",
+  "version": "1.0.0",
+  "category": "Plumbing & emergency repairs",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/reviews/",
+      "file": "reviews/index.html"
+    },
+    {
+      "route": "/financing/",
+      "file": "financing/index.html"
+    },
+    {
+      "route": "/plumbing-services-hickory-nc/",
+      "file": "plumbing-services-hickory-nc/index.html"
+    },
+    {
+      "route": "/plumbing-service-areas-hickory-nc/",
+      "file": "plumbing-service-areas-hickory-nc/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/burst-pipe-repair-hickory-nc/",
+      "file": "burst-pipe-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/frozen-pipe-repair-hickory-nc/",
+      "file": "frozen-pipe-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/emergency-plumber-hickory-nc/",
+      "file": "emergency-plumber-hickory-nc/index.html"
+    },
+    {
+      "route": "/drain-cleaning-hickory-nc/",
+      "file": "drain-cleaning-hickory-nc/index.html"
+    },
+    {
+      "route": "/hydro-jetting-hickory-nc/",
+      "file": "hydro-jetting-hickory-nc/index.html"
+    },
+    {
+      "route": "/sewer-camera-inspection-hickory-nc/",
+      "file": "sewer-camera-inspection-hickory-nc/index.html"
+    },
+    {
+      "route": "/sewer-line-repair-hickory-nc/",
+      "file": "sewer-line-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/septic-to-sewer-conversion-hickory-nc/",
+      "file": "septic-to-sewer-conversion-hickory-nc/index.html"
+    },
+    {
+      "route": "/water-heater-repair-hickory-nc/",
+      "file": "water-heater-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/water-heater-installation-hickory-nc/",
+      "file": "water-heater-installation-hickory-nc/index.html"
+    },
+    {
+      "route": "/tankless-water-heater-hickory-nc/",
+      "file": "tankless-water-heater-hickory-nc/index.html"
+    },
+    {
+      "route": "/leak-detection-hickory-nc/",
+      "file": "leak-detection-hickory-nc/index.html"
+    },
+    {
+      "route": "/slab-leak-repair-hickory-nc/",
+      "file": "slab-leak-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/pipe-repair-hickory-nc/",
+      "file": "pipe-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/water-line-repair-hickory-nc/",
+      "file": "water-line-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/repiping-hickory-nc/",
+      "file": "repiping-hickory-nc/index.html"
+    },
+    {
+      "route": "/faucet-repair-hickory-nc/",
+      "file": "faucet-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/toilet-repair-hickory-nc/",
+      "file": "toilet-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/garbage-disposal-hickory-nc/",
+      "file": "garbage-disposal-hickory-nc/index.html"
+    },
+    {
+      "route": "/sump-pump-hickory-nc/",
+      "file": "sump-pump-hickory-nc/index.html"
+    },
+    {
+      "route": "/bathroom-plumbing-hickory-nc/",
+      "file": "bathroom-plumbing-hickory-nc/index.html"
+    },
+    {
+      "route": "/kitchen-plumbing-hickory-nc/",
+      "file": "kitchen-plumbing-hickory-nc/index.html"
+    },
+    {
+      "route": "/gas-line-hickory-nc/",
+      "file": "gas-line-hickory-nc/index.html"
+    },
+    {
+      "route": "/water-treatment-hickory-nc/",
+      "file": "water-treatment-hickory-nc/index.html"
+    },
+    {
+      "route": "/water-softener-hickory-nc/",
+      "file": "water-softener-hickory-nc/index.html"
+    },
+    {
+      "route": "/backflow-prevention-hickory-nc/",
+      "file": "backflow-prevention-hickory-nc/index.html"
+    },
+    {
+      "route": "/well-pump-repair-hickory-nc/",
+      "file": "well-pump-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/residential-plumbing-hickory-nc/",
+      "file": "residential-plumbing-hickory-nc/index.html"
+    },
+    {
+      "route": "/commercial-plumbing-hickory-nc/",
+      "file": "commercial-plumbing-hickory-nc/index.html"
+    },
+    {
+      "route": "/property-manager-plumbing-hickory-nc/",
+      "file": "property-manager-plumbing-hickory-nc/index.html"
+    },
+    {
+      "route": "/downtown-hickory-plumber/",
+      "file": "downtown-hickory-plumber/index.html"
+    },
+    {
+      "route": "/viewmont-plumber/",
+      "file": "viewmont-plumber/index.html"
+    },
+    {
+      "route": "/oakwood-hickory-plumber/",
+      "file": "oakwood-hickory-plumber/index.html"
+    },
+    {
+      "route": "/kenworth-hickory-plumber/",
+      "file": "kenworth-hickory-plumber/index.html"
+    },
+    {
+      "route": "/st-stephens-hickory-plumber/",
+      "file": "st-stephens-hickory-plumber/index.html"
+    },
+    {
+      "route": "/mountain-view-plumber/",
+      "file": "mountain-view-plumber/index.html"
+    },
+    {
+      "route": "/disclaimer/",
+      "file": "disclaimer/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html"
+    },
+    {
+      "route": "/lake-hickory-plumber/",
+      "file": "lake-hickory-plumber/index.html"
+    },
+    {
+      "route": "/clogged-drain-repair-hickory-nc/",
+      "file": "clogged-drain-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/sewer-root-removal-hickory-nc/",
+      "file": "sewer-root-removal-hickory-nc/index.html"
+    },
+    {
+      "route": "/trenchless-sewer-repair-hickory-nc/",
+      "file": "trenchless-sewer-repair-hickory-nc/index.html"
+    },
+    {
+      "route": "/sewer-line-replacement-hickory-nc/",
+      "file": "sewer-line-replacement-hickory-nc/index.html"
+    },
+    {
+      "route": "/gas-leak-detection-hickory-nc/",
+      "file": "gas-leak-detection-hickory-nc/index.html"
+    },
+    {
+      "route": "/new-construction-plumbing-hickory-nc/",
+      "file": "new-construction-plumbing-hickory-nc/index.html"
+    }
+  ]
+}
