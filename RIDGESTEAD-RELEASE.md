@@ -1,0 +1,5 @@
+# Ridgestead roofing collection — 2026-12-04
+
+Added Ridgestead Roofing, a renamed static adaptation of the user-supplied roofing reference, and Ridgestead Atelier, an editorial slate-and-brass variation with split photography hero and reordered content. Each includes 16 editable pages, nine local roofing photographs, local compiled CSS, desktop/mobile previews, deployment and editable-source ZIPs, setup notes and two variation prompts. Forms and contact links are disconnected.
+
+Validation: all 32 page links and assets resolve locally; both desktop/mobile homepage checks have no horizontal overflow or broken images; seven scrolling-preview sections per theme. Two-theme Pages assembly passed (58 files). Current platform check and all 177 tests passed, including saved homepage/inner-page edits in draft previews and exported ZIPs. Both galleries passed scrolling/card checks (49 scratch, 37 customize). The older browser harness then timed out entering Drainora after upstream generation-flow changes; the gallery assertions and API edit/export tests passed. Live deployment remains pending this commit's workflow.
