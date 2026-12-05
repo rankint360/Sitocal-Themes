@@ -1,0 +1,1 @@
+Reference layout and local SVG system illustrations adapted from the user-supplied minisplitrepairkyletx.com website. The name, wordmark and phone are replaced; all reference tracking and lead endpoints are removed. Sample claims and diagrams are illustrative. Original asset URLs are recorded in ASSET-SOURCES.json.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="t d">
+  <title id="t">Ductless mini-split system</title>
+  <desc id="d">Illustration of a wall-mounted indoor mini-split unit blowing cool air, connected through the exterior wall by a covered refrigerant line set and drain line to an outdoor condenser on a pad.</desc>
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#0B1B33" flood-opacity=".14"/></filter>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F8FD"/><stop offset="1" stop-color="#E9F0F8"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDF3FA"/><stop offset="1" stop-color="#F2FAFD"/></linearGradient>
+    <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22C3E6" stop-opacity=".95"/><stop offset="1" stop-color="#22C3E6" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect width="640" height="480" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <!-- interior -->
+    <rect width="410" height="480" fill="url(#room)"/>
+    <rect y="436" width="410" height="44" fill="#DCE5F0"/>
+    <!-- exterior -->
+    <rect x="410" width="230" height="480" fill="url(#sky)"/>
+    <rect x="410" y="432" width="230" height="48" fill="#D6E2D4"/>
+    <!-- wall section -->
+    <rect x="398" width="34" height="480" fill="#C9D5E3"/>
+    <rect x="398" width="6" height="480" fill="#B7C5D6"/>
+
+    <!-- indoor unit -->
+    <g filter="url(#sh)">
+      <rect x="54" y="84" width="312" height="92" rx="20" fill="#FFFFFF"/>
+    </g>
+    <rect x="54" y="84" width="312" height="92" rx="20" fill="none" stroke="#D5DFEA" stroke-width="2"/>
+    <path d="M76 148h268" stroke="#E6EDF5" stroke-width="2"/>
+    <rect x="86" y="156" width="248" height="10" rx="5" fill="#0E2A4F" opacity=".88"/>
+    <circle cx="336" cy="112" r="4.5" fill="#22C3E6"/>
+    <rect x="300" y="108" width="22" height="8" rx="4" fill="#E6EDF5"/>
+
+    <!-- airflow -->
+    <g fill="none" stroke="url(#air)" stroke-width="5" stroke-linecap="round">
+      <path d="M118 180c-8 34 18 58 8 96s-22 50-6 90"/>
+      <path d="M196 180c-6 30 20 60 10 98s-18 46-4 82"/>
+      <path d="M274 180c-4 28 22 56 12 92s-14 44 0 74"/>
+    </g>
+
+    <!-- comfort chip -->
+    <g filter="url(#sh)"><rect x="232" y="292" width="148" height="64" rx="16" fill="#FFFFFF"/></g>
+    <circle cx="264" cy="324" r="17" fill="#E7F7FB"/>
+    <g fill="none" stroke="#0A7894" stroke-width="2.2" stroke-linecap="round"><path d="M264 313v22M254.5 318.5l19 11M254.5 329.5l19-11"/></g>
+    <text x="290" y="323" font-family="'Segoe UI',system-ui,Arial,sans-serif" font-size="22" font-weight="800" fill="#0B1B33">72°F</text>
+    <text x="291" y="342" font-family="'Segoe UI',system-ui,Arial,sans-serif" font-size="12" font-weight="600" fill="#536479">Cooling · Quiet</text>
+
+    <!-- line set cover (line-hide) + drain -->
+    <path d="M366 124h64v24" fill="none" stroke="#DCE4EE" stroke-width="22" stroke-linejoin="round"/>
+    <path d="M430 124h16a10 10 0 0 1 10 10v186" fill="none" stroke="#E8EEF5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M430 124h16a10 10 0 0 1 10 10v186" fill="none" stroke="#C6D2E0" stroke-width="2" stroke-dasharray="1 36" stroke-linecap="round"/>
+    <path d="M446 170h-4a8 8 0 0 0-8 8v238" fill="none" stroke="#8C9BAE" stroke-width="4" stroke-linecap="round"/>
+    <path d="M434 426c0 5 3 8 3 11a3 3 0 0 1-6 0c0-3 3-6 3-11z" fill="#22C3E6"/>
+
+    <!-- outdoor unit -->
+    <rect x="452" y="424" width="170" height="12" rx="3" fill="#B6C3D2"/>
+    <g filter="url(#sh)"><rect x="466" y="300" width="148" height="124" rx="12" fill="#FFFFFF"/></g>
+    <rect x="466" y="300" width="148" height="124" rx="12" fill="none" stroke="#D1DBE7" stroke-width="2"/>
+    <circle cx="526" cy="362" r="44" fill="#F3F7FB" stroke="#AEBDCE" stroke-width="2.5"/>
+    <circle cx="526" cy="362" r="33" fill="none" stroke="#C9D5E3" stroke-width="2"/>
+    <circle cx="526" cy="362" r="22" fill="none" stroke="#C9D5E3" stroke-width="2"/>
+    <g fill="#8FA2B8">
+      <path d="M526 362c-4-14 2-26 12-28 5 8-1 22-12 28z"/>
+      <path d="M526 362c14-3 25 5 25 15-9 3-21-5-25-15z"/>
+      <path d="M526 362c-9 11-23 12-29 4 5-8 19-9 29-4z"/>
+    </g>
+    <circle cx="526" cy="362" r="5" fill="#0E2A4F"/>
+    <g stroke="#D1DBE7" stroke-width="3" stroke-linecap="round"><path d="M584 330h16M584 342h16M584 354h16M584 366h16M584 378h16M584 390h16"/></g>
+    <rect x="466" y="308" width="6" height="30" rx="2" fill="#E3EAF2"/>
+  </g>
+</svg>

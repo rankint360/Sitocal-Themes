@@ -4,6 +4,7 @@ Shared theme library for Sitocal. Each theme has its own folder, versioned Netli
 
 | Theme | Version | Design | Files |
 | --- | --- | --- | --- |
+| Ventmere Ductless | 1.0.0 | Navy/cyan mini-split reference layout, 28 editable pages | [Ventmere Ductless](VentmereDuctless/) |
 | Loftmark Insulation | 1.0.0 | Teal/cream insulation reference adaptation, 36 pages | [Loftmark Insulation](LoftmarkInsulation/) |
 | Loftmark Studio | 1.0.0 | Forest/stone split-photo editorial variation, 36 pages | [Loftmark Studio](LoftmarkStudio/) |
 | ClearFlow | 1.5.0 | Forest/ivory drain-service design | [ClearFlow](ClearFlow/) |

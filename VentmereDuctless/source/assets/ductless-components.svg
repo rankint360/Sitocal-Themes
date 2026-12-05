@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
+  <title id="t">Mini-split components diagram</title>
+  <desc id="d">Cutaway of a ductless mini-split. Indoor unit: 1 air filter, 2 evaporator coil, 3 drain pan, 4 blower wheel and indoor fan motor, 5 indoor control board and temperature sensors, 6 louver. Connections: 7 refrigerant line set, 8 power and communication cable, 9 condensate drain line. Outdoor unit: 10 service valves, 11 condenser coil, 12 outdoor fan and motor, 13 inverter board, 14 inverter compressor.</desc>
+  <defs>
+    <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0l6 6M6 0 0 6" stroke="#AEBDCE" stroke-width="1"/></pattern>
+    <pattern id="fins" width="7" height="10" patternUnits="userSpaceOnUse"><rect width="7" height="10" fill="#E7F7FB"/><path d="M3.5 0v10" stroke="#22C3E6" stroke-width="1.6"/></pattern>
+    <pattern id="finsH" width="10" height="7" patternUnits="userSpaceOnUse"><rect width="10" height="7" fill="#EEF2F7"/><path d="M0 3.5h10" stroke="#9FB0C4" stroke-width="1.6"/></pattern>
+    <pattern id="blades" width="9" height="10" patternUnits="userSpaceOnUse"><rect width="9" height="10" fill="#F3F7FB"/><path d="M2 0l5 10" stroke="#9FB0C4" stroke-width="1.6"/></pattern>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0B1B33" flood-opacity=".12"/></filter>
+    <g id="b"><circle r="14" fill="#0E2A4F"/></g>
+  </defs>
+  <rect width="960" height="540" rx="22" fill="#F5F8FC"/>
+  <text x="40" y="44" font-family="'Segoe UI',system-ui,Arial,sans-serif" font-size="15" font-weight="800" fill="#0A7894" letter-spacing="1.5">INDOOR UNIT (HEAD)</text>
+  <text x="600" y="262" font-family="'Segoe UI',system-ui,Arial,sans-serif" font-size="15" font-weight="800" fill="#0A7894" letter-spacing="1.5">OUTDOOR UNIT</text>
+
+  <!-- Indoor unit -->
+  <g filter="url(#sh)"><rect x="40" y="64" width="440" height="190" rx="24" fill="#FFFFFF"/></g>
+  <rect x="40" y="64" width="440" height="190" rx="24" fill="none" stroke="#CFD9E5" stroke-width="2"/>
+  <rect x="68" y="80" width="330" height="14" rx="4" fill="url(#mesh)" stroke="#9FB0C4" stroke-width="1.5"/>
+  <rect x="68" y="102" width="330" height="40" rx="6" fill="url(#fins)" stroke="#22C3E6" stroke-width="1.5"/>
+  <rect x="68" y="148" width="330" height="10" rx="3" fill="#BFE8F3" stroke="#0A7894" stroke-width="1.5"/>
+  <rect x="112" y="166" width="236" height="46" rx="23" fill="url(#blades)" stroke="#9FB0C4" stroke-width="1.5"/>
+  <rect x="352" y="174" width="28" height="30" rx="6" fill="#8FA2B8"/>
+  <rect x="408" y="92" width="52" height="64" rx="5" fill="#1E8A6A"/>
+  <rect x="416" y="102" width="14" height="10" rx="1.5" fill="#E8F3EE"/><rect x="436" y="102" width="16" height="16" rx="1.5" fill="#0B1B33"/>
+  <path d="M416 124h36M416 132h28M416 140h32" stroke="#9FD9C2" stroke-width="2"/>
+  <path d="M398 118h8" stroke="#536479" stroke-width="2"/><circle cx="394" cy="118" r="4" fill="#536479"/>
+  <rect x="96" y="226" width="300" height="12" rx="6" fill="#0E2A4F" opacity=".88"/>
+
+  <!-- Connections -->
+  <path d="M480 190h34a10 10 0 0 1 10 10v234a10 10 0 0 0 10 10h24" fill="none" stroke="#1B2A3E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 190h34a10 10 0 0 1 10 10v234a10 10 0 0 0 10 10h24" fill="none" stroke="#C77B3F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 172h52a10 10 0 0 1 10 10v228a10 10 0 0 0 10 10h16" fill="none" stroke="#D89A63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 214h20a10 10 0 0 1 10 10v200" fill="none" stroke="#536479" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <path d="M68 254v220a12 12 0 0 0 12 12h40" fill="none" stroke="#8C9BAE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M134 480c0 7 4 11 4 15a4 4 0 0 1-8 0c0-4 4-8 4-15z" fill="#22C3E6"/>
+
+  <!-- Outdoor unit -->
+  <g filter="url(#sh)"><rect x="580" y="280" width="340" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="580" y="280" width="340" height="220" rx="16" fill="none" stroke="#CFD9E5" stroke-width="2"/>
+  <rect x="566" y="410" width="18" height="16" rx="3" fill="#8FA2B8"/><rect x="566" y="434" width="18" height="18" rx="3" fill="#8FA2B8"/>
+  <rect x="596" y="294" width="20" height="192" rx="4" fill="url(#finsH)" stroke="#9FB0C4" stroke-width="1.5"/>
+  <circle cx="704" cy="390" r="74" fill="#F3F7FB" stroke="#9FB0C4" stroke-width="2.5"/>
+  <g fill="#8FA2B8">
+    <path d="M704 390c-6-24 4-44 20-47 8 14-2 37-20 47z"/>
+    <path d="M704 390c23-6 42 7 42 24-15 5-35-8-42-24z"/>
+    <path d="M704 390c-15 18-38 20-48 7 8-14 32-16 48-7z"/>
+  </g>
+  <circle cx="704" cy="390" r="9" fill="#0E2A4F"/>
+  <path d="M792 292v196" stroke="#DDE5EF" stroke-width="3"/>
+  <rect x="806" y="296" width="100" height="58" rx="6" fill="#1E8A6A"/>
+  <path d="M818 308h20v20h-20zM846 308h48M846 318h40M846 328h44" stroke="#9FD9C2" stroke-width="2" fill="none"/>
+  <path d="M812 344h88" stroke="#B9C6D4" stroke-width="6" stroke-dasharray="3 3"/>
+  <rect x="822" y="374" width="70" height="110" rx="32" fill="#5F738C"/>
+  <rect x="834" y="386" width="12" height="80" rx="6" fill="#8499B2"/>
+
+  <!-- Badges -->
+  <g font-family="'Segoe UI',system-ui,Arial,sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+    <use href="#b" x="232" y="87"/><text x="232" y="92">1</text>
+    <use href="#b" x="300" y="122"/><text x="300" y="127">2</text>
+    <use href="#b" x="160" y="153"/><text x="160" y="158">3</text>
+    <use href="#b" x="230" y="189"/><text x="230" y="194">4</text>
+    <use href="#b" x="434" y="170"/><text x="434" y="175">5</text>
+    <use href="#b" x="246" y="232"/><text x="246" y="237">6</text>
+    <use href="#b" x="524" y="300"/><text x="524" y="305">7</text>
+    <use href="#b" x="494" y="330"/><text x="494" y="335">8</text>
+    <use href="#b" x="68" y="360"/><text x="68" y="365">9</text>
+    <use href="#b" x="560" y="470"/><text x="560" y="475">10</text>
+    <use href="#b" x="606" y="336"/><text x="606" y="341">11</text>
+    <use href="#b" x="704" y="340"/><text x="704" y="345">12</text>
+    <use href="#b" x="856" y="326"/><text x="856" y="331">13</text>
+    <use href="#b" x="857" y="440"/><text x="857" y="445">14</text>
+  </g>
+</svg>

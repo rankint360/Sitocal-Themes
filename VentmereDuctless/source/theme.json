@@ -1,0 +1,121 @@
+{
+  "id": "ventmere-ductless",
+  "name": "Ventmere Ductless",
+  "version": "1.0.0",
+  "category": "Mini-split & ductless HVAC",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/mini-split-repair/",
+      "file": "mini-split-repair/index.html"
+    },
+    {
+      "route": "/mini-split-not-cooling/",
+      "file": "mini-split-not-cooling/index.html"
+    },
+    {
+      "route": "/mini-split-not-heating/",
+      "file": "mini-split-not-heating/index.html"
+    },
+    {
+      "route": "/mini-split-leaking-water/",
+      "file": "mini-split-leaking-water/index.html"
+    },
+    {
+      "route": "/mini-split-freezing-up/",
+      "file": "mini-split-freezing-up/index.html"
+    },
+    {
+      "route": "/mini-split-refrigerant-leak-repair/",
+      "file": "mini-split-refrigerant-leak-repair/index.html"
+    },
+    {
+      "route": "/mini-split-making-noise/",
+      "file": "mini-split-making-noise/index.html"
+    },
+    {
+      "route": "/mini-split-wont-turn-on/",
+      "file": "mini-split-wont-turn-on/index.html"
+    },
+    {
+      "route": "/mini-split-error-codes/",
+      "file": "mini-split-error-codes/index.html"
+    },
+    {
+      "route": "/mini-split-compressor-repair/",
+      "file": "mini-split-compressor-repair/index.html"
+    },
+    {
+      "route": "/mini-split-fan-motor-repair/",
+      "file": "mini-split-fan-motor-repair/index.html"
+    },
+    {
+      "route": "/mini-split-maintenance/",
+      "file": "mini-split-maintenance/index.html"
+    },
+    {
+      "route": "/mini-split-installation/",
+      "file": "mini-split-installation/index.html"
+    },
+    {
+      "route": "/mini-split-replacement/",
+      "file": "mini-split-replacement/index.html"
+    },
+    {
+      "route": "/service-areas/kyle-tx/",
+      "file": "service-areas/kyle-tx/index.html"
+    },
+    {
+      "route": "/faq/",
+      "file": "faq/index.html"
+    },
+    {
+      "route": "/blog/",
+      "file": "blog/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/blog/mini-split-repair-cost/",
+      "file": "blog/mini-split-repair-cost/index.html"
+    },
+    {
+      "route": "/blog/repair-or-replace-mini-split/",
+      "file": "blog/repair-or-replace-mini-split/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/service-areas/",
+      "file": "service-areas/index.html"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html"
+    },
+    {
+      "route": "/blog/kyle-humidity-mini-split-drain-lines/",
+      "file": "blog/kyle-humidity-mini-split-drain-lines/index.html"
+    },
+    {
+      "route": "/blog/how-long-do-mini-splits-last/",
+      "file": "blog/how-long-do-mini-splits-last/index.html"
+    },
+    {
+      "route": "/blog/mini-split-vs-central-ac/",
+      "file": "blog/mini-split-vs-central-ac/index.html"
+    }
+  ]
+}
