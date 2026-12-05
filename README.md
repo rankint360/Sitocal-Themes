@@ -4,6 +4,8 @@ Shared theme library for Sitocal. Each theme has its own folder, versioned Netli
 
 | Theme | Version | Design | Files |
 | --- | --- | --- | --- |
+| Loftmark Insulation | 1.0.0 | Teal/cream insulation reference adaptation, 36 pages | [Loftmark Insulation](LoftmarkInsulation/) |
+| Loftmark Studio | 1.0.0 | Forest/stone split-photo editorial variation, 36 pages | [Loftmark Studio](LoftmarkStudio/) |
 | ClearFlow | 1.5.0 | Forest/ivory drain-service design | [ClearFlow](ClearFlow/) |
 | Drainora | 1.3.0 | Faithful dark-purple clone of the original template | [Drainora](Drainora/) |
 | Copperline | 1.3.0 | Navy/copper, technician photography, inspection-first layout | [Copperline](Copperline/) |

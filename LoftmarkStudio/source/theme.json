@@ -1,0 +1,153 @@
+{
+  "id": "loftmark-studio",
+  "name": "Loftmark Studio",
+  "version": "1.0.0",
+  "category": "Insulation & air sealing",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html"
+    },
+    {
+      "route": "/services/loft-insulation/",
+      "file": "services/loft-insulation/index.html"
+    },
+    {
+      "route": "/services/spray-foam-insulation/",
+      "file": "services/spray-foam-insulation/index.html"
+    },
+    {
+      "route": "/services/solid-wall-insulation/",
+      "file": "services/solid-wall-insulation/index.html"
+    },
+    {
+      "route": "/services/roof-insulation/",
+      "file": "services/roof-insulation/index.html"
+    },
+    {
+      "route": "/services/insulation-removal/",
+      "file": "services/insulation-removal/index.html"
+    },
+    {
+      "route": "/services/radiant-barrier-installation/",
+      "file": "services/radiant-barrier-installation/index.html"
+    },
+    {
+      "route": "/services/dense-pack-cellulose-insulation/",
+      "file": "services/dense-pack-cellulose-insulation/index.html"
+    },
+    {
+      "route": "/services/fiberglass-batt-insulation/",
+      "file": "services/fiberglass-batt-insulation/index.html"
+    },
+    {
+      "route": "/locations/",
+      "file": "locations/index.html"
+    },
+    {
+      "route": "/locations/insulation-contractor-winter-park-fl/",
+      "file": "locations/insulation-contractor-winter-park-fl/index.html"
+    },
+    {
+      "route": "/locations/insulation-contractor-kissimmee-fl/",
+      "file": "locations/insulation-contractor-kissimmee-fl/index.html"
+    },
+    {
+      "route": "/locations/insulation-contractor-sanford-fl/",
+      "file": "locations/insulation-contractor-sanford-fl/index.html"
+    },
+    {
+      "route": "/locations/insulation-contractor-apopka-fl/",
+      "file": "locations/insulation-contractor-apopka-fl/index.html"
+    },
+    {
+      "route": "/locations/insulation-contractor-winter-garden-fl/",
+      "file": "locations/insulation-contractor-winter-garden-fl/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/reviews/",
+      "file": "reviews/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/blog/",
+      "file": "blog/index.html"
+    },
+    {
+      "route": "/tos/",
+      "file": "tos/index.html"
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html"
+    },
+    {
+      "route": "/services/garage-insulation/",
+      "file": "services/garage-insulation/index.html"
+    },
+    {
+      "route": "/services/garage-door-insulation/",
+      "file": "services/garage-door-insulation/index.html"
+    },
+    {
+      "route": "/services/rodent-damaged-insulation-cleanup/",
+      "file": "services/rodent-damaged-insulation-cleanup/index.html"
+    },
+    {
+      "route": "/services/water-damaged-insulation-replacement/",
+      "file": "services/water-damaged-insulation-replacement/index.html"
+    },
+    {
+      "route": "/services/storm-damaged-insulation-replacement/",
+      "file": "services/storm-damaged-insulation-replacement/index.html"
+    },
+    {
+      "route": "/services/home-energy-audit/",
+      "file": "services/home-energy-audit/index.html"
+    },
+    {
+      "route": "/services/thermal-imaging-inspection/",
+      "file": "services/thermal-imaging-inspection/index.html"
+    },
+    {
+      "route": "/services/whole-home-air-sealing/",
+      "file": "services/whole-home-air-sealing/index.html"
+    },
+    {
+      "route": "/services/energy-efficiency-upgrades/",
+      "file": "services/energy-efficiency-upgrades/index.html"
+    },
+    {
+      "route": "/services/insulation-rebates-and-utility-incentives/",
+      "file": "services/insulation-rebates-and-utility-incentives/index.html"
+    },
+    {
+      "route": "/services/new-construction-insulation/",
+      "file": "services/new-construction-insulation/index.html"
+    },
+    {
+      "route": "/services/commercial-insulation/",
+      "file": "services/commercial-insulation/index.html"
+    },
+    {
+      "route": "/services/metal-building-insulation/",
+      "file": "services/metal-building-insulation/index.html"
+    },
+    {
+      "route": "/services/warehouse-insulation/",
+      "file": "services/warehouse-insulation/index.html"
+    }
+  ]
+}
