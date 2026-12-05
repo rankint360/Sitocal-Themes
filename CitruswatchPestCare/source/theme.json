@@ -1,0 +1,137 @@
+{
+  "id": "citruswatch-pest-care",
+  "name": "Citruswatch Pest Care",
+  "version": "1.0.0",
+  "category": "Pest control & prevention",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html"
+    },
+    {
+      "route": "/locations/",
+      "file": "locations/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/faq/",
+      "file": "faq/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/services/general-pest-control/",
+      "file": "services/general-pest-control/index.html"
+    },
+    {
+      "route": "/services/bed-bug-treatment/",
+      "file": "services/bed-bug-treatment/index.html"
+    },
+    {
+      "route": "/services/rodent-control/",
+      "file": "services/rodent-control/index.html"
+    },
+    {
+      "route": "/services/mosquito-control/",
+      "file": "services/mosquito-control/index.html"
+    },
+    {
+      "route": "/services/wasp-and-stinging-insect-control/",
+      "file": "services/wasp-and-stinging-insect-control/index.html"
+    },
+    {
+      "route": "/services/flea-treatment/",
+      "file": "services/flea-treatment/index.html"
+    },
+    {
+      "route": "/services/fly-control/",
+      "file": "services/fly-control/index.html"
+    },
+    {
+      "route": "/locations/victoria-park/",
+      "file": "locations/victoria-park/index.html"
+    },
+    {
+      "route": "/locations/cresswind-deland/",
+      "file": "locations/cresswind-deland/index.html"
+    },
+    {
+      "route": "/locations/woodland-village/",
+      "file": "locations/woodland-village/index.html"
+    },
+    {
+      "route": "/locations/beresford-woods/",
+      "file": "locations/beresford-woods/index.html"
+    },
+    {
+      "route": "/locations/trinity-gardens/",
+      "file": "locations/trinity-gardens/index.html"
+    },
+    {
+      "route": "/locations/seasons-at-grandview-gardens/",
+      "file": "locations/seasons-at-grandview-gardens/index.html"
+    },
+    {
+      "route": "/locations/delaney-reserve/",
+      "file": "locations/delaney-reserve/index.html"
+    },
+    {
+      "route": "/locations/pelham-park/",
+      "file": "locations/pelham-park/index.html"
+    },
+    {
+      "route": "/locations/historic-downtown-stetson/",
+      "file": "locations/historic-downtown-stetson/index.html"
+    },
+    {
+      "route": "/locations/north-deland/",
+      "file": "locations/north-deland/index.html"
+    },
+    {
+      "route": "/locations/south-deland-lake-beresford/",
+      "file": "locations/south-deland-lake-beresford/index.html"
+    },
+    {
+      "route": "/blog/florida-pest-season-calendar-deland/",
+      "file": "blog/florida-pest-season-calendar-deland/index.html"
+    },
+    {
+      "route": "/blog/rodent-proofing-deland-homes/",
+      "file": "blog/rodent-proofing-deland-homes/index.html"
+    },
+    {
+      "route": "/blog/mosquito-prevention-deland-volusia/",
+      "file": "blog/mosquito-prevention-deland-volusia/index.html"
+    },
+    {
+      "route": "/blog/",
+      "file": "blog/index.html"
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html"
+    },
+    {
+      "route": "/blog/ants-and-cockroaches-florida-homes/",
+      "file": "blog/ants-and-cockroaches-florida-homes/index.html"
+    },
+    {
+      "route": "/blog/bed-bug-prevention-travel-used-furniture/",
+      "file": "blog/bed-bug-prevention-travel-used-furniture/index.html"
+    }
+  ]
+}
