@@ -1,0 +1,1 @@
+Reference layout and photographs adapted from the user-supplied waterdamageremovalprovo.online template. Original image URLs are recorded in PHOTO-SOURCES.json. All photography is bundled locally and illustrative. The original third-party lead iframe, embedded configuration, chat API and tracking are removed from deployable files.

@@ -1,0 +1,61 @@
+{
+  "id": "dryhaven-water-removal",
+  "name": "Dryhaven Water Removal",
+  "version": "1.0.0",
+  "category": "Water damage removal & restoration",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/services/basement-flooding-cleanup/",
+      "file": "services/basement-flooding-cleanup/index.html"
+    },
+    {
+      "route": "/services/burst-pipe-water-removal/",
+      "file": "services/burst-pipe-water-removal/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/services/emergency-water-extraction/",
+      "file": "services/emergency-water-extraction/index.html"
+    },
+    {
+      "route": "/services/mold-inspection-after-water-damage/",
+      "file": "services/mold-inspection-after-water-damage/index.html"
+    },
+    {
+      "route": "/alpine/",
+      "file": "alpine/index.html"
+    },
+    {
+      "route": "/eagle-mountain/",
+      "file": "eagle-mountain/index.html"
+    },
+    {
+      "route": "/lehi/",
+      "file": "lehi/index.html"
+    },
+    {
+      "route": "/lindon/",
+      "file": "lindon/index.html"
+    },
+    {
+      "route": "/orem/",
+      "file": "orem/index.html"
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html"
+    },
+    {
+      "route": "/water-damage-marketing-provo-ut/",
+      "file": "water-damage-marketing-provo-ut/index.html"
+    }
+  ]
+}
