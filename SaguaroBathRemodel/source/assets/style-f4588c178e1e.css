@@ -1,0 +1,143 @@
+
+    /* ===== CSS Variables (scoped to this widget) ===== */
+    #ib-estimator-root {
+        --ib-primary: #2B2420;
+        --ib-accent: #8B5E3C;
+        --ib-sage: #5A7D6B;
+        --ib-cream: #FAF9F6;
+        --ib-white: #FFFFFF;
+        --ib-border: #E5E1DA;
+        --ib-text-muted: #6B5E54;
+        --ib-shadow: 0 25px 50px -12px rgba(43, 36, 32, 0.15);
+        --ib-shadow-hover: 0 35px 70px -15px rgba(43, 36, 32, 0.2);
+        --ib-radius: 20px;
+        --ib-ease: cubic-bezier(0.22, 1, 0.36, 1);
+        --ib-transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        font-family: 'Inter', sans-serif;
+        background: var(--ib-cream);
+        color: var(--ib-primary);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+    }
+    #ib-estimator-root * { box-sizing: border-box; }
+    #ib-estimator-root h1, #ib-estimator-root h2, #ib-estimator-root h3, #ib-estimator-root h4 { font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.2; margin: 0; padding: 0; }
+    #ib-estimator-root p, #ib-estimator-root span, #ib-estimator-root ul { margin: 0; padding: 0; }
+    #ib-estimator-root .ib-mono { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--ib-accent); }
+    #ib-estimator-root .ib-container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    #ib-estimator-root .ib-tool-header { padding: 50px 0 30px; background: var(--ib-white); }
+    #ib-estimator-root .ib-header-grid { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+    #ib-estimator-root .ib-brand-info h1 { font-size: clamp(2rem, 4.5vw, 3.8rem); line-height: 1.1; margin: 12px 0; letter-spacing: -0.02em; }
+    #ib-estimator-root .ib-badge { display: inline-block; background: var(--ib-accent); color: white; padding: 3px 14px; border-radius: 100px; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+    #ib-estimator-root .ib-subtitle { font-size: 1.1rem; color: var(--ib-text-muted); max-width: 600px; display: block; margin-top: 8px; }
+    #ib-estimator-root .ib-trust-items { display: flex; gap: 30px; flex-shrink: 0; }
+    #ib-estimator-root .ib-trust-item { text-align: center; }
+    #ib-estimator-root .ib-trust-number { display: block; font-size: 1.6rem; font-weight: 700; color: var(--ib-accent); }
+    #ib-estimator-root .ib-trust-label { font-size: 0.7rem; color: #888; text-transform: uppercase; letter-spacing: 0.05em; }
+    #ib-estimator-root .ib-trust-divider { width: 1px; background: var(--ib-border); }
+    #ib-estimator-root .ib-estimator-section { padding: 40px 0 80px; }
+    #ib-estimator-root .ib-estimator-card { background: var(--ib-white); border-radius: var(--ib-radius); box-shadow: var(--ib-shadow); overflow: hidden; border: 1px solid rgba(43,36,32,0.06); opacity: 0; transform: translateY(30px); animation: ibSlideUp 0.8s var(--ib-ease) forwards; }
+    @keyframes ibSlideUp { to { opacity: 1; transform: translateY(0); } }
+    #ib-estimator-root .ib-progress-steps { display: flex; justify-content: space-between; padding: 28px 48px; background: #FDFCFA; border-bottom: 1px solid #F0EDEA; position: relative; }
+    #ib-estimator-root .ib-progress-steps::before { content: ''; position: absolute; top: 50%; left: 70px; right: 70px; height: 2px; background: #E5E1DA; transform: translateY(-50%); z-index: 1; }
+    #ib-estimator-root .ib-dot-wrap { display: flex; flex-direction: column; align-items: center; gap: 6px; position: relative; z-index: 2; cursor: default; opacity: 0.35; transition: var(--ib-transition); pointer-events: none; }
+    #ib-estimator-root .ib-dot-wrap.ib-active { opacity: 1; pointer-events: auto; }
+    #ib-estimator-root .ib-dot-wrap.ib-completed { opacity: 0.7; pointer-events: auto; }
+    #ib-estimator-root .ib-dot-circle { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ib-border); background: var(--ib-white); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; transition: var(--ib-transition); }
+    #ib-estimator-root .ib-dot-wrap.ib-active .ib-dot-circle { background: var(--ib-primary); border-color: var(--ib-primary); color: white; }
+    #ib-estimator-root .ib-dot-wrap.ib-completed .ib-dot-circle { background: var(--ib-sage); border-color: var(--ib-sage); color: white; }
+    #ib-estimator-root .ib-dot-label { font-size: 0.6rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #888; }
+    #ib-estimator-root .ib-step-panel { padding: 48px 52px; display: none; min-height: 420px; }
+    #ib-estimator-root .ib-step-panel.ib-active { display: block; animation: ibFadeStep 0.6s var(--ib-ease) forwards; }
+    @keyframes ibFadeStep { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+    #ib-estimator-root .ib-step-header { margin-bottom: 32px; }
+    #ib-estimator-root .ib-step-header h2 { font-size: 2rem; margin-top: 4px; }
+    #ib-estimator-root .ib-step-header p { color: var(--ib-text-muted); font-size: 1.05rem; margin-top: 8px; display: block; }
+    #ib-estimator-root .ib-grid-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    #ib-estimator-root .ib-option-card { border: 2px solid var(--ib-border); border-radius: 16px; padding: 28px 24px; cursor: pointer; transition: var(--ib-transition); position: relative; background: var(--ib-white); }
+    #ib-estimator-root .ib-option-card:hover { transform: translateY(-6px); border-color: var(--ib-accent); box-shadow: var(--ib-shadow-hover); }
+    #ib-estimator-root .ib-option-card.ib-selected { border-color: var(--ib-accent); background: #FDFBF9; box-shadow: 0 8px 30px rgba(139,94,60,0.08); }
+    #ib-estimator-root .ib-option-card.ib-selected::after { content: '✓'; position: absolute; top: 16px; right: 16px; width: 28px; height: 28px; background: var(--ib-accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; animation: ibPopCheck 0.4s var(--ib-ease); }
+    @keyframes ibPopCheck { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
+    #ib-estimator-root .ib-option-card h4 { font-size: 1.2rem; margin-bottom: 6px; }
+    #ib-estimator-root .ib-option-card p { font-size: 0.9rem; color: var(--ib-text-muted); margin-bottom: 12px; display: block; }
+    #ib-estimator-root .ib-option-card .ib-price-tag { display: inline-block; font-weight: 700; color: var(--ib-accent); font-size: 0.85rem; padding: 2px 12px; background: #F5F0EB; border-radius: 100px; }
+    #ib-estimator-root .ib-option-card .ib-meta-badge { display: inline-block; font-size: 0.7rem; background: var(--ib-sage); color: white; padding: 1px 10px; border-radius: 100px; margin-top: 6px; }
+    #ib-estimator-root .ib-form-stack { max-width: 560px; margin: 0 auto; }
+    #ib-estimator-root .ib-form-group { margin-bottom: 20px; }
+    #ib-estimator-root .ib-form-group label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ib-text-muted); margin-bottom: 6px; }
+    #ib-estimator-root .ib-form-group input { width: 100%; padding: 16px 18px; border: 2px solid var(--ib-border); border-radius: 12px; font-size: 1rem; font-family: 'Inter', sans-serif; transition: 0.3s; background: var(--ib-white); }
+    #ib-estimator-root .ib-form-group input:focus { outline: none; border-color: var(--ib-accent); box-shadow: 0 0 0 4px rgba(139,94,60,0.08); }
+    #ib-estimator-root .ib-form-group input.ib-error { border-color: #C0392B; }
+    #ib-estimator-root .ib-estimator-nav { padding: 24px 52px; border-top: 1px solid #F0EDEA; display: flex; justify-content: space-between; align-items: center; background: #FDFCFA; }
+    #ib-estimator-root .ib-btn { padding: 14px 36px; border-radius: 100px; font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: var(--ib-transition); border: none; font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.05em; }
+    #ib-estimator-root .ib-btn-ghost { background: transparent; color: #999; }
+    #ib-estimator-root .ib-btn-ghost:hover { color: var(--ib-primary); }
+    #ib-estimator-root .ib-btn-primary { background: var(--ib-primary); color: white; box-shadow: 0 8px 24px rgba(43,36,32,0.15); }
+    #ib-estimator-root .ib-btn-primary:hover { background: var(--ib-accent); transform: scale(1.02); }
+    #ib-estimator-root .ib-btn-primary:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+    #ib-estimator-root .ib-result-container { text-align: center; padding: 20px 0; }
+    #ib-estimator-root .ib-result-container .ib-roi-pill { display: inline-block; background: var(--ib-sage); color: white; padding: 8px 28px; border-radius: 100px; font-weight: 700; font-size: 0.85rem; margin-bottom: 16px; }
+    #ib-estimator-root .ib-result-container .ib-price-display { font-size: 4.5rem; font-family: 'Fraunces', serif; font-weight: 700; color: var(--ib-primary); letter-spacing: -2px; margin: 12px 0; display: block; }
+    #ib-estimator-root .ib-result-container .ib-detail-text { color: var(--ib-text-muted); max-width: 500px; margin: 0 auto 8px; display: block; }
+    #ib-estimator-root .ib-cta-box { margin-top: 40px; padding: 36px 44px; background: var(--ib-primary); border-radius: 16px; color: white; display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; }
+    #ib-estimator-root .ib-cta-box h3 { color: white; font-size: 1.4rem; margin-bottom: 4px; }
+    #ib-estimator-root .ib-cta-box p { opacity: 0.8; font-size: 0.95rem; display: block; }
+    #ib-estimator-root .ib-cta-phone { display: inline-flex; align-items: center; gap: 12px; background: var(--ib-accent); color: white; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 1.2rem; transition: var(--ib-transition); }
+    #ib-estimator-root .ib-cta-phone:hover { transform: scale(1.05); background: #A0704A; }
+    #ib-estimator-root .ib-disclaimer-box { margin-top: 24px; padding: 20px 28px; background: #F8F6F3; border-radius: 12px; border-left: 4px solid var(--ib-accent); text-align: left; }
+    #ib-estimator-root .ib-disclaimer-box p { font-size: 0.8rem; color: #888; line-height: 1.8; display: block; }
+    #ib-estimator-root .ib-disclaimer-box strong { color: var(--ib-text-muted); }
+    #ib-estimator-root .ib-disclaimer-box a { color: var(--ib-accent); font-weight: 600; }
+    #ib-estimator-root .ib-content-section { padding: 80px 0; background: var(--ib-white); border-top: 1px solid var(--ib-border); }
+    #ib-estimator-root .ib-content-section.ib-alt { background: var(--ib-cream); }
+    #ib-estimator-root .ib-section-heading { font-size: clamp(2rem, 3.5vw, 2.8rem); margin-bottom: 20px; }
+    #ib-estimator-root .ib-section-sub { color: var(--ib-text-muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 40px; display: block; }
+    #ib-estimator-root .ib-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    #ib-estimator-root .ib-info-card { background: var(--ib-white); padding: 32px 36px; border-radius: 16px; border: 1px solid var(--ib-border); transition: var(--ib-transition); }
+    #ib-estimator-root .ib-info-card:hover { box-shadow: var(--ib-shadow-hover); transform: translateY(-4px); }
+    #ib-estimator-root .ib-info-card h3 { font-size: 1.3rem; margin-bottom: 12px; color: var(--ib-accent); }
+    #ib-estimator-root .ib-info-card p { color: var(--ib-text-muted); display: block; }
+    #ib-estimator-root .ib-info-card a { color: var(--ib-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    #ib-estimator-root .ib-info-card ul { list-style: none; margin-top: 14px; }
+    #ib-estimator-root .ib-info-card ul li { padding-left: 28px; position: relative; margin-bottom: 8px; font-size: 0.95rem; color: var(--ib-text-muted); }
+    #ib-estimator-root .ib-info-card ul li::before { content: '→'; position: absolute; left: 0; color: var(--ib-accent); font-weight: 700; }
+    #ib-estimator-root .ib-faq-grid { display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto; }
+    #ib-estimator-root .ib-faq-item { background: var(--ib-white); border: 1px solid var(--ib-border); border-radius: 14px; overflow: hidden; transition: var(--ib-transition); }
+    #ib-estimator-root .ib-faq-item:hover { border-color: var(--ib-accent); }
+    #ib-estimator-root .ib-faq-question { padding: 20px 28px; font-weight: 700; font-size: 1.05rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: 0.3s; background: var(--ib-white); border: none; width: 100%; text-align: left; font-family: 'Inter', sans-serif; color: var(--ib-primary); }
+    #ib-estimator-root .ib-faq-question:hover { color: var(--ib-accent); }
+    #ib-estimator-root .ib-faq-question .ib-icon { font-size: 1.2rem; transition: 0.4s; }
+    #ib-estimator-root .ib-faq-question.ib-open .ib-icon { transform: rotate(180deg); }
+    #ib-estimator-root .ib-faq-answer { padding: 0 28px 20px; display: none; color: var(--ib-text-muted); line-height: 1.8; }
+    #ib-estimator-root .ib-faq-answer p { display: block; margin-bottom: 8px; }
+    #ib-estimator-root .ib-faq-answer a { color: var(--ib-accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    #ib-estimator-root .ib-faq-answer.ib-open { display: block; animation: ibFadeStep 0.4s var(--ib-ease); }
+    #ib-toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(100px); background: #2B2420; color: white; padding: 16px 32px; border-radius: 12px; font-weight: 600; box-shadow: 0 35px 70px -15px rgba(43, 36, 32, 0.2); z-index: 9999; opacity: 0; transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1); pointer-events: none; font-family: 'Inter', sans-serif; }
+    #ib-toast.ib-show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+    #ib-toast.ib-error { border-left: 4px solid #E74C3C; }
+    #ib-toast.ib-success { border-left: 4px solid #5A7D6B; }
+    @media (max-width: 992px) {
+        #ib-estimator-root .ib-grid-options { grid-template-columns: 1fr 1fr; }
+        #ib-estimator-root .ib-grid-2 { grid-template-columns: 1fr; }
+        #ib-estimator-root .ib-header-grid { flex-direction: column; align-items: flex-start; gap: 20px; }
+        #ib-estimator-root .ib-trust-items { align-self: flex-start; }
+        #ib-estimator-root .ib-step-panel { padding: 32px 28px; }
+        #ib-estimator-root .ib-estimator-nav { padding: 20px 28px; flex-wrap: wrap; gap: 12px; }
+        #ib-estimator-root .ib-progress-steps { padding: 20px 24px; overflow-x: auto; gap: 4px; }
+        #ib-estimator-root .ib-progress-steps::before { display: none; }
+        #ib-estimator-root .ib-dot-label { display: none; }
+        #ib-estimator-root .ib-cta-box { flex-direction: column; text-align: center; padding: 28px 24px; }
+    }
+    @media (max-width: 600px) {
+        #ib-estimator-root .ib-grid-options { grid-template-columns: 1fr; }
+        #ib-estimator-root .ib-result-container .ib-price-display { font-size: 3rem; }
+        #ib-estimator-root .ib-step-panel { padding: 24px 16px; min-height: 320px; }
+        #ib-estimator-root .ib-estimator-nav { flex-direction: column; align-items: stretch; }
+        #ib-estimator-root .ib-btn { text-align: center; justify-content: center; }
+        #ib-estimator-root .ib-trust-items { flex-wrap: wrap; gap: 16px; }
+        #ib-estimator-root .ib-trust-divider { display: none; }
+        #ib-estimator-root .ib-option-card { padding: 20px; }
+        #ib-estimator-root .ib-cta-phone { font-size: 1rem; padding: 14px 24px; }
+    }
+    #ib-estimator-root .ib-shake { animation: ibShake 0.5s ease; }
+    @keyframes ibShake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-12px); } 40% { transform: translateX(12px); } 60% { transform: translateX(-8px); } 80% { transform: translateX(8px); } }

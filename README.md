@@ -4,6 +4,7 @@ Shared theme library for Sitocal. Each theme has its own folder, versioned Netli
 
 | Theme | Version | Design | Files |
 | --- | --- | --- | --- |
+| Saguaro Bath & Remodel | 1.0.0 | Gilbert bathroom-remodeling reference layout, 48 pages | [Saguaro Bath & Remodel](SaguaroBathRemodel/) |
 | Citruswatch Pest Care | 1.0.0 | Navy/amber DeLand pest-care reference layout, 32 pages | [Citruswatch Pest Care](CitruswatchPestCare/) |
 | Cedarspan Plumbing | 1.0.0 | Complete 53-page Hickory plumbing reference layout | [Cedarspan Plumbing](CedarspanPlumbing/) |
 | Dryhaven Water Removal | 1.0.0 | Teal/cream photographic water-removal reference layout, 13 pages | [Dryhaven Water Removal](DryhavenWaterRemoval/) |

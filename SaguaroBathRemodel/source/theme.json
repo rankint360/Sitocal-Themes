@@ -1,0 +1,201 @@
+{
+  "id": "saguaro-bath-remodel",
+  "name": "Saguaro Bath & Remodel",
+  "version": "1.0.0",
+  "category": "Bathroom remodeling",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/portfolio/",
+      "file": "portfolio/index.html"
+    },
+    {
+      "route": "/category/services/",
+      "file": "category/services/index.html"
+    },
+    {
+      "route": "/full-bathroom-remodel-gilbert/",
+      "file": "full-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/small-bathroom-remodel-gilbert/",
+      "file": "small-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/master-bathroom-remodel-gilbert/",
+      "file": "master-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/luxury-bathroom-remodel-gilbert/",
+      "file": "luxury-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/guest-bathroom-remodel-gilbert/",
+      "file": "guest-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-design-planning-gilbert/",
+      "file": "bathroom-design-planning-gilbert/index.html"
+    },
+    {
+      "route": "/shower-remodeling-gilbert/",
+      "file": "shower-remodeling-gilbert/index.html"
+    },
+    {
+      "route": "/walk-in-shower-gilbert/",
+      "file": "walk-in-shower-gilbert/index.html"
+    },
+    {
+      "route": "/tub-to-shower-conversion-gilbert/",
+      "file": "tub-to-shower-conversion-gilbert/index.html"
+    },
+    {
+      "route": "/shower-replacement-gilbert/",
+      "file": "shower-replacement-gilbert/index.html"
+    },
+    {
+      "route": "/shower-tile-gilbert/",
+      "file": "shower-tile-gilbert/index.html"
+    },
+    {
+      "route": "/acrylic-shower-remodel-gilbert/",
+      "file": "acrylic-shower-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/bathtub-fixtures-gilbert/",
+      "file": "bathtub-fixtures-gilbert/index.html"
+    },
+    {
+      "route": "/bathtub-replacement-gilbert/",
+      "file": "bathtub-replacement-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-vanity-installation-gilbert/",
+      "file": "bathroom-vanity-installation-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-tile-gilbert/",
+      "file": "bathroom-tile-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-flooring-gilbert/",
+      "file": "bathroom-flooring-gilbert/index.html"
+    },
+    {
+      "route": "/accessible-bathroom-remodeling-gilbert/",
+      "file": "accessible-bathroom-remodeling-gilbert/index.html"
+    },
+    {
+      "route": "/accessible-walk-in-shower-gilbert/",
+      "file": "accessible-walk-in-shower-gilbert/index.html"
+    },
+    {
+      "route": "/grab-bar-installation-gilbert/",
+      "file": "grab-bar-installation-gilbert/index.html"
+    },
+    {
+      "route": "/aging-in-place-bathroom-remodel-gilbert/",
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/category/areas/",
+      "file": "category/areas/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-power-ranch-gilbert/",
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-val-vista-lakes-gilbert/",
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-seville-gilbert/",
+      "file": "bathroom-remodeling-seville-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-agritopia-gilbert/",
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-morrison-ranch-gilbert/",
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodeling-heritage-district-san-tan-village-gilbert/",
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodel-cost-gilbert-az/",
+      "file": "bathroom-remodel-cost-gilbert-az/index.html"
+    },
+    {
+      "route": "/bathroom-remodel-permits-gilbert-az/",
+      "file": "bathroom-remodel-permits-gilbert-az/index.html"
+    },
+    {
+      "route": "/gilbert-hard-water-bathroom-materials/",
+      "file": "gilbert-hard-water-bathroom-materials/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/faq/",
+      "file": "faq/index.html"
+    },
+    {
+      "route": "/cost-estimator/",
+      "file": "cost-estimator/index.html"
+    },
+    {
+      "route": "/testimonials/",
+      "file": "testimonials/index.html"
+    },
+    {
+      "route": "/category/blog/",
+      "file": "category/blog/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html"
+    },
+    {
+      "route": "/disclaimer/",
+      "file": "disclaimer/index.html"
+    },
+    {
+      "route": "/how-to-budget-bathroom-remodel-gilbert/",
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html"
+    },
+    {
+      "route": "/change-orders-explained-gilbert/",
+      "file": "change-orders-explained-gilbert/index.html"
+    },
+    {
+      "route": "/bathroom-remodel-timeline-gilbert/",
+      "file": "bathroom-remodel-timeline-gilbert/index.html"
+    },
+    {
+      "route": "/what-we-find-in-older-gilbert-bathrooms/",
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html"
+    },
+    {
+      "route": "/how-to-avoid-a-bad-contractor-gilbert/",
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html"
+    }
+  ]
+}

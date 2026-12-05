@@ -1,0 +1,270 @@
+
+    .comparison-wrapper {
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+        border: 1px solid #e9edf2;
+        overflow: hidden;
+        margin: 24px 0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .comparison-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+        min-width: 720px;
+    }
+
+    .comparison-table thead th {
+        background: #0b1c2e;
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        padding: 16px 18px;
+        text-align: left;
+        border-bottom: 3px solid #0077b6;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+    }
+
+    .comparison-table thead th:last-child {
+        background: #0077b6;
+        border-bottom-color: #005f8a;
+        color: #fff;
+    }
+
+    .comparison-table tbody td {
+        padding: 14px 18px;
+        border-bottom: 1px solid #f0f2f5;
+        vertical-align: middle;
+        line-height: 1.5;
+        color: #1e1e2a;
+        background: #ffffff;
+        transition: background 0.2s ease;
+    }
+
+    .comparison-table tbody tr:hover td {
+        background: #f8fafc;
+    }
+
+    .comparison-table tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    /* First column (labels) */
+    .comparison-table tbody td:first-child {
+        font-weight: 600;
+        color: #0b1c2e;
+        background: #f8fafc;
+        font-size: 0.88rem;
+        width: 20%;
+    }
+
+    .comparison-table tbody tr:hover td:first-child {
+        background: #eef3f8;
+    }
+
+    /* Ironwood column (last column) */
+    .comparison-table tbody td:last-child {
+        background: #f0f7fe;
+        font-weight: 600;
+        color: #005f8a;
+        border-left: 2px solid #0077b6;
+        width: 22%;
+    }
+
+    .comparison-table tbody tr:hover td:last-child {
+        background: #e3effa;
+    }
+
+    /* Status indicators */
+    .status-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 600;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .status-badge.yes {
+        background: #d4edda;
+        color: #0b6e3f;
+    }
+
+    .status-badge.no {
+        background: #f8d7da;
+        color: #9e2a2a;
+    }
+
+    .status-badge.sometimes {
+        background: #fff3cd;
+        color: #8a6d1f;
+    }
+
+    .status-badge.rarely {
+        background: #fce4d6;
+        color: #9e4a1a;
+    }
+
+    .status-badge.limited {
+        background: #fff0e6;
+        color: #b45a2a;
+    }
+
+    .status-badge.generic {
+        background: #e9ecef;
+        color: #495057;
+    }
+
+    .status-badge.varies {
+        background: #e9ecef;
+        color: #495057;
+    }
+
+    .status-badge.not-addressed {
+        background: #e9ecef;
+        color: #6c757d;
+    }
+
+    .status-badge.often-skipped {
+        background: #f8d7da;
+        color: #9e2a2a;
+    }
+
+    .status-badge.always {
+        background: #d4edda;
+        color: #0b6e3f;
+    }
+
+    .status-badge.every-job {
+        background: #d4edda;
+        color: #0b6e3f;
+    }
+
+    .status-badge.materials-chosen {
+        background: #d4edda;
+        color: #0b6e3f;
+        white-space: normal;
+    }
+
+    .status-badge.yes-star {
+        background: #0077b6;
+        color: #ffffff;
+        font-weight: 700;
+    }
+
+    .status-badge.n-a {
+        background: #e9ecef;
+        color: #6c757d;
+        font-weight: 400;
+    }
+
+    /* Icon styles */
+    .comparison-table .icon-check {
+        color: #0b6e3f;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    .comparison-table .icon-x {
+        color: #9e2a2a;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    .comparison-table .icon-star {
+        color: #f59e0b;
+        margin-right: 4px;
+    }
+
+    /* Responsive scroll hint */
+    .comparison-scroll-hint {
+        display: none;
+        text-align: center;
+        font-size: 0.8rem;
+        color: #6c757d;
+        padding: 8px 0 4px;
+        background: #f8fafc;
+        border-radius: 16px 16px 0 0;
+        border-bottom: 1px solid #e9edf2;
+    }
+
+    .comparison-scroll-hint i {
+        margin-right: 6px;
+    }
+
+    @media (max-width: 768px) {
+        .comparison-scroll-hint {
+            display: block;
+        }
+
+        .comparison-table {
+            font-size: 0.78rem;
+            min-width: 600px;
+        }
+
+        .comparison-table thead th,
+        .comparison-table tbody td {
+            padding: 10px 12px;
+        }
+
+        .comparison-table tbody td:first-child {
+            font-size: 0.78rem;
+            width: 18%;
+        }
+
+        .status-badge {
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            white-space: nowrap;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .comparison-table {
+            font-size: 0.7rem;
+            min-width: 480px;
+        }
+
+        .comparison-table thead th,
+        .comparison-table tbody td {
+            padding: 8px 8px;
+        }
+
+        .comparison-table tbody td:first-child {
+            font-size: 0.7rem;
+            width: 16%;
+        }
+
+        .status-badge {
+            font-size: 0.6rem;
+            padding: 2px 6px;
+        }
+    }
+
+    /* Caption / footer note */
+    .comparison-note {
+        background: #f8fafc;
+        padding: 16px 20px;
+        border-top: 1px solid #e9edf2;
+        font-size: 0.85rem;
+        color: #3d4f5f;
+        line-height: 1.6;
+        border-radius: 0 0 16px 16px;
+    }
+
+    .comparison-note strong {
+        color: #0b1c2e;
+    }
+
+    .comparison-note i {
+        color: #0077b6;
+        margin-right: 6px;
+    }
