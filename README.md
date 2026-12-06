@@ -1,3 +1,7 @@
+# SiteLocal platform identity — 2026-12-05
+
+The shared gallery now uses the approved SiteLocal pin mark and Cobalt District design system. Customer theme packages, demo business identities, hostname and selection links are preserved. The Pages build copies the gallery stylesheet and two SVG assets; the existing workflow deploys changes in `pages/**`.
+
 # Sitocal Themes
 
 Shared theme library for Sitocal. Each theme has its own folder, versioned Netlify deployment and editable source ZIPs, setup guide, variation prompts, and SHA-256 checksums. Source code and artwork are bundled in the editable source ZIPs.

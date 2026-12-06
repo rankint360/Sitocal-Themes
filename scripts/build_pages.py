@@ -139,6 +139,8 @@ def build(repo, output, minimum):
     index = template.read_text(encoding="utf-8-sig").replace("<!-- THEME_CARDS -->", cards)
     (output / "index.html").write_text(index, encoding="utf-8")
     (output / "theme-preview.js").write_bytes(template.with_name("theme-preview.js").read_bytes())
+    for name in ("sitelocal-gallery.css", "sitelocal-logo.svg", "sitelocal-icon.svg"):
+        (output / name).write_bytes(template.with_name(name).read_bytes())
     (output / "_headers").write_text(
         "/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
     (output / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")

@@ -1,0 +1,26 @@
+/* SiteLocal gallery chrome; isolated previews retain each theme's design. */
+:root{--paper:#f3f6ff;--ink:#122044;--muted:#53627c;--line:#d9e1f2;--accent:#eaf0ff;--cobalt:#2454e6;--citrus:#caef64;color-scheme:light}
+body{font-family:Arial,Helvetica,system-ui,sans-serif}
+header{background:#fff}
+.brand img{display:block;width:164px;height:auto}
+.platform{font-weight:700;color:var(--cobalt);min-height:44px;display:flex;align-items:center}
+.eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--cobalt);margin-bottom:24px}
+.intro{padding:clamp(48px,7vw,88px) 0 40px;border-bottom:0}
+h1{font:800 clamp(3.2rem,7.5vw,6.6rem)/.98 Arial,Helvetica,sans-serif;letter-spacing:-.065em}
+h1 em{font-style:normal;color:var(--cobalt)}
+.intro p{font-size:17px;max-width:58ch;line-height:1.7}
+h2{font:800 clamp(1.3rem,3vw,1.7rem)/1.15 Arial,Helvetica,sans-serif;letter-spacing:-.035em}
+.card{background:#fff;border-radius:14px;box-shadow:0 8px 30px #12204406;transform-origin:center}
+.card.previewing{transform:translateY(-3px);box-shadow:0 12px 32px #12204422}
+.image{background:linear-gradient(120deg,#2454e6,#23d7f5)}
+.section-number{background:var(--ink)}
+.actions{gap:8px}
+.actions a,.actions button,.preview-dialog button{font-size:13px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;background:#fff}
+.actions .select{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.actions :is(a,button):hover{border-color:var(--cobalt)}
+:is(a,button):focus-visible{outline:3px solid #1677ff;outline-offset:3px}
+.preview-dialog{border-radius:20px;background:#fff}
+.preview-dialog::backdrop{background:#122044bb}
+footer{font-weight:600;padding-bottom:32px}
+@media(max-width:420px){header .wrap{gap:12px}.brand img{width:145px}.platform{font-size:12px}.intro p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.card.previewing{transform:none}}
