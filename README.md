@@ -1,5 +1,7 @@
 # SiteLocal platform identity — 2026-12-05
 
+Published from main commit d79034b61d4341d3bf6f1f654db3c531d6a066d9. Cloudflare workflow 47613370188 passed full theme validation and production deployment. Live gallery assets match release SHA-256 digests and all 45 themes remain listed. Visual QA remains pending after Computer Use was stopped.
+
 The shared gallery now uses the approved SiteLocal pin mark and Cobalt District design system. Customer theme packages, demo business identities, hostname and selection links are preserved. The Pages build copies the gallery stylesheet and two SVG assets; the existing workflow deploys changes in `pages/**`.
 
 # Sitocal Themes
