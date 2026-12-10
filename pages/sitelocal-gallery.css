@@ -24,3 +24,7 @@ h2{font:800 clamp(1.3rem,3vw,1.7rem)/1.15 Arial,Helvetica,sans-serif;letter-spac
 footer{font-weight:600;padding-bottom:32px}
 @media(max-width:420px){header .wrap{gap:12px}.brand img{width:145px}.platform{font-size:12px}.intro p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.card.previewing{transform:none}}
+
+/* Match the platform's title/sentence casing without styling preview iframes. */
+html body :is(h1,h2,h3,h4,h5,h6,button,[role="button"],[role="tab"],summary,.actions a,.platform,.category,.section-name){text-transform:capitalize}
+html body :is(p,small,.description,footer,code,pre,input,textarea,q,blockquote,mark,svg,[contenteditable="true"],[data-preserve-case],[data-preserve-case] *){text-transform:none}
