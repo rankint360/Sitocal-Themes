@@ -1,0 +1,9 @@
+
+/* Hero Overlay Fix — All Pages — Image Replace Safe */
+.page-id-1509 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1512 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1640 .wp-block-cover:first-child .wp-block-cover__background,
+.home .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-584 .wp-block-cover:first-child .wp-block-cover__background {
+  background-color: #0A1F16 !important;
+}

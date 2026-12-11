@@ -1,0 +1,9 @@
+
+/* Location Pages Hero Fix */
+.page-id-1665 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1661 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1663 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1657 .wp-block-cover:first-child .wp-block-cover__background,
+.page-id-1659 .wp-block-cover:first-child .wp-block-cover__background {
+  background-color: #0A1F16 !important;
+}

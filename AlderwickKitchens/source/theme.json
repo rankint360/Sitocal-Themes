@@ -1,0 +1,257 @@
+{
+  "id": "alderwick-kitchens",
+  "name": "Alderwick Kitchens",
+  "category": "Kitchen remodeling",
+  "version": "1.0.0",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/",
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-timeline-order-of-work-grand-rapids-mi/",
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/how-to-design-kitchen-layout-grand-rapids-mi/",
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-cabinet-colors-2026-grand-rapids-mi/",
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/small-kitchen-renovation-grand-rapids-mi/",
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/how-to-finance-kitchen-renovation-grand-rapids-mi/",
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-trends-2026-grand-rapids-mi/",
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/benefits-of-kitchen-remodeling-grand-rapids-mi/",
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/cabinet-refacing-vs-replacement-grand-rapids-mi/",
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/",
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-cost-grand-rapids-mi/",
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-cabinet-painting-refinishing-grand-rapids-mi/",
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/plan-kitchen-remodel-grand-rapids-mi/",
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/",
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/big-box-vs-local-remodeler-kitchen-grand-rapids-mi/",
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-contractor-problems-grand-rapids-mi/",
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/walk-in-pantry-kitchen-remodel-grand-rapids-mi/",
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/old-house-kitchen-remodel-grand-rapids-mi/",
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/open-concept-kitchen-remodel-grand-rapids-mi/",
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/update-kitchen-without-full-remodel-grand-rapids-mi/",
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/living-in-your-house-during-kitchen-remodel-grand-rapids-mi/",
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-regrets-mistakes-grand-rapids-mi/",
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-flooring-tile-vs-lvp-grand-rapids-mi/",
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-cabinet-quality-guide-grand-rapids-mi/",
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/",
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/hidden-costs-kitchen-remodel-grand-rapids-mi/",
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/quartz-vs-granite-countertops-grand-rapids-mi/",
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/",
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/",
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/kitchen-window-door-grand-rapids-mi/",
+      "file": "kitchen-window-door-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-appliance-services-grand-rapids-mi/",
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-demolition-services-grand-rapids-mi/",
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-flooring-grand-rapids-mi/",
+      "file": "kitchen-flooring-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-design-grand-rapids-mi/",
+      "file": "kitchen-design-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-countertops-grand-rapids-mi/",
+      "file": "kitchen-countertops-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-cabinets-grand-rapids-mi/",
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/gallery/",
+      "file": "gallery/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-heritage-hill-grand-rapids-mi/",
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-creston-grand-rapids-mi/",
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-roosevelt-park-grand-rapids-mi/",
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-west-grand-grand-rapids-mi/",
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-neca-grand-rapids-mi/",
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-garfield-park-grand-rapids-mi/",
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-cascade-mi/",
+      "file": "kitchen-remodel-cascade-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-grandville-mi/",
+      "file": "kitchen-remodel-grandville-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-kentwood-mi/",
+      "file": "kitchen-remodel-kentwood-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-walker-mi/",
+      "file": "kitchen-remodel-walker-mi/index.html"
+    },
+    {
+      "route": "/kitchen-remodel-wyoming-mi/",
+      "file": "kitchen-remodel-wyoming-mi/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/terms-conditions/",
+      "file": "terms-conditions/index.html"
+    },
+    {
+      "route": "/category/costs-budgeting/",
+      "file": "category/costs-budgeting/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/page/2/",
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html"
+    },
+    {
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/page/3/",
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html"
+    },
+    {
+      "route": "/category/kitchen-remodeling-guides/",
+      "file": "category/kitchen-remodeling-guides/index.html"
+    },
+    {
+      "route": "/category/kitchen-design-trends/",
+      "file": "category/kitchen-design-trends/index.html"
+    },
+    {
+      "route": "/category/contractor-tips/",
+      "file": "category/contractor-tips/index.html"
+    },
+    {
+      "route": "/tag/grand-rapids-mi/",
+      "file": "tag/grand-rapids-mi/index.html"
+    },
+    {
+      "route": "/tag/kitchen-remodeling-cost/",
+      "file": "tag/kitchen-remodeling-cost/index.html"
+    },
+    {
+      "route": "/category/costs-budgeting/page/2/",
+      "file": "category/costs-budgeting/page/2/index.html"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+
+.post-archive-hero-section,
+.post-archive-hero-section .entry-hero-container-inner {
+  background-color: #1B4332 !important;
+  background-image: none !important;
+}
+.post-archive-hero-section .hero-section-overlay {
+  background-color: #1B4332 !important;
+  opacity: 0.95 !important;
+}
+.post-archive-hero-section .page-title,
+.post-archive-hero-section h1 {
+  color: #ffffff !important;
+}

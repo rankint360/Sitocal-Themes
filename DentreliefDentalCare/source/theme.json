@@ -1,0 +1,712 @@
+{
+  "id": "dentrelief-dental-care",
+  "name": "Dentrelief Dental Care",
+  "category": "Emergency dental care",
+  "version": "1.0.0",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/24-hour-dentist/",
+      "file": "24-hour-dentist/index.html"
+    },
+    {
+      "route": "/about-us/",
+      "file": "about-us/index.html"
+    },
+    {
+      "route": "/contact-us/",
+      "file": "contact-us/index.html"
+    },
+    {
+      "route": "/dental-cost-guide/",
+      "file": "dental-cost-guide/index.html"
+    },
+    {
+      "route": "/dental-emergencies/",
+      "file": "dental-emergencies/index.html"
+    },
+    {
+      "route": "/dental-emergencies/broken-braces/",
+      "file": "dental-emergencies/broken-braces/index.html"
+    },
+    {
+      "route": "/dental-emergencies/cracked-tooth/",
+      "file": "dental-emergencies/cracked-tooth/index.html"
+    },
+    {
+      "route": "/dental-emergencies/knocked-out-tooth/",
+      "file": "dental-emergencies/knocked-out-tooth/index.html"
+    },
+    {
+      "route": "/dental-emergencies/lost-crown/",
+      "file": "dental-emergencies/lost-crown/index.html"
+    },
+    {
+      "route": "/dental-emergencies/oral-bleeding/",
+      "file": "dental-emergencies/oral-bleeding/index.html"
+    },
+    {
+      "route": "/dental-emergencies/severe-toothache/",
+      "file": "dental-emergencies/severe-toothache/index.html"
+    },
+    {
+      "route": "/dental-emergencies/tooth-abscess/",
+      "file": "dental-emergencies/tooth-abscess/index.html"
+    },
+    {
+      "route": "/dental-emergencies/wisdom-tooth-pain/",
+      "file": "dental-emergencies/wisdom-tooth-pain/index.html"
+    },
+    {
+      "route": "/disclaimer/",
+      "file": "disclaimer/index.html"
+    },
+    {
+      "route": "/editorial-policy/",
+      "file": "editorial-policy/index.html"
+    },
+    {
+      "route": "/emergency-dentist/",
+      "file": "emergency-dentist/index.html"
+    },
+    {
+      "route": "/emergency-dentist/alabama/",
+      "file": "emergency-dentist/alabama/index.html"
+    },
+    {
+      "route": "/emergency-dentist/alabama/albertville/",
+      "file": "emergency-dentist/alabama/albertville/index.html"
+    },
+    {
+      "route": "/emergency-dentist/alaska/",
+      "file": "emergency-dentist/alaska/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arizona/",
+      "file": "emergency-dentist/arizona/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arizona/apache-junction/",
+      "file": "emergency-dentist/arizona/apache-junction/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arizona/phoenix/",
+      "file": "emergency-dentist/arizona/phoenix/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arizona/phoenix/85003/",
+      "file": "emergency-dentist/arizona/phoenix/85003/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arkansas/",
+      "file": "emergency-dentist/arkansas/index.html"
+    },
+    {
+      "route": "/emergency-dentist/arkansas/bella-vista/",
+      "file": "emergency-dentist/arkansas/bella-vista/index.html"
+    },
+    {
+      "route": "/emergency-dentist/california/",
+      "file": "emergency-dentist/california/index.html"
+    },
+    {
+      "route": "/emergency-dentist/california/alameda/",
+      "file": "emergency-dentist/california/alameda/index.html"
+    },
+    {
+      "route": "/emergency-dentist/california/los-angeles/",
+      "file": "emergency-dentist/california/los-angeles/index.html"
+    },
+    {
+      "route": "/emergency-dentist/california/los-angeles/90001/",
+      "file": "emergency-dentist/california/los-angeles/90001/index.html"
+    },
+    {
+      "route": "/emergency-dentist/california/san-diego/",
+      "file": "emergency-dentist/california/san-diego/index.html"
+    },
+    {
+      "route": "/emergency-dentist/colorado/",
+      "file": "emergency-dentist/colorado/index.html"
+    },
+    {
+      "route": "/emergency-dentist/colorado/arvada/",
+      "file": "emergency-dentist/colorado/arvada/index.html"
+    },
+    {
+      "route": "/emergency-dentist/colorado/colorado-springs/",
+      "file": "emergency-dentist/colorado/colorado-springs/index.html"
+    },
+    {
+      "route": "/emergency-dentist/colorado/denver/",
+      "file": "emergency-dentist/colorado/denver/index.html"
+    },
+    {
+      "route": "/emergency-dentist/connecticut/",
+      "file": "emergency-dentist/connecticut/index.html"
+    },
+    {
+      "route": "/emergency-dentist/connecticut/bridgeport/",
+      "file": "emergency-dentist/connecticut/bridgeport/index.html"
+    },
+    {
+      "route": "/emergency-dentist/delaware/",
+      "file": "emergency-dentist/delaware/index.html"
+    },
+    {
+      "route": "/emergency-dentist/delaware/newark/",
+      "file": "emergency-dentist/delaware/newark/index.html"
+    },
+    {
+      "route": "/emergency-dentist/district-of-columbia/",
+      "file": "emergency-dentist/district-of-columbia/index.html"
+    },
+    {
+      "route": "/emergency-dentist/district-of-columbia/washington-navy-yard/",
+      "file": "emergency-dentist/district-of-columbia/washington-navy-yard/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/",
+      "file": "emergency-dentist/florida/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/altamonte-springs/",
+      "file": "emergency-dentist/florida/altamonte-springs/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/jacksonville/",
+      "file": "emergency-dentist/florida/jacksonville/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/miami/",
+      "file": "emergency-dentist/florida/miami/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/miami/33122/",
+      "file": "emergency-dentist/florida/miami/33122/index.html"
+    },
+    {
+      "route": "/emergency-dentist/florida/orlando/",
+      "file": "emergency-dentist/florida/orlando/index.html"
+    },
+    {
+      "route": "/emergency-dentist/georgia/",
+      "file": "emergency-dentist/georgia/index.html"
+    },
+    {
+      "route": "/emergency-dentist/georgia/acworth/",
+      "file": "emergency-dentist/georgia/acworth/index.html"
+    },
+    {
+      "route": "/emergency-dentist/georgia/atlanta/",
+      "file": "emergency-dentist/georgia/atlanta/index.html"
+    },
+    {
+      "route": "/emergency-dentist/hawaii/",
+      "file": "emergency-dentist/hawaii/index.html"
+    },
+    {
+      "route": "/emergency-dentist/hawaii/honolulu/",
+      "file": "emergency-dentist/hawaii/honolulu/index.html"
+    },
+    {
+      "route": "/emergency-dentist/idaho/",
+      "file": "emergency-dentist/idaho/index.html"
+    },
+    {
+      "route": "/emergency-dentist/idaho/boise/",
+      "file": "emergency-dentist/idaho/boise/index.html"
+    },
+    {
+      "route": "/emergency-dentist/illinois/",
+      "file": "emergency-dentist/illinois/index.html"
+    },
+    {
+      "route": "/emergency-dentist/illinois/arlington-heights/",
+      "file": "emergency-dentist/illinois/arlington-heights/index.html"
+    },
+    {
+      "route": "/emergency-dentist/illinois/chicago/",
+      "file": "emergency-dentist/illinois/chicago/index.html"
+    },
+    {
+      "route": "/emergency-dentist/illinois/chicago/60601/",
+      "file": "emergency-dentist/illinois/chicago/60601/index.html"
+    },
+    {
+      "route": "/emergency-dentist/indiana/",
+      "file": "emergency-dentist/indiana/index.html"
+    },
+    {
+      "route": "/emergency-dentist/indiana/anderson/",
+      "file": "emergency-dentist/indiana/anderson/index.html"
+    },
+    {
+      "route": "/emergency-dentist/indiana/indianapolis/",
+      "file": "emergency-dentist/indiana/indianapolis/index.html"
+    },
+    {
+      "route": "/emergency-dentist/iowa/",
+      "file": "emergency-dentist/iowa/index.html"
+    },
+    {
+      "route": "/emergency-dentist/iowa/ames/",
+      "file": "emergency-dentist/iowa/ames/index.html"
+    },
+    {
+      "route": "/emergency-dentist/kansas/",
+      "file": "emergency-dentist/kansas/index.html"
+    },
+    {
+      "route": "/emergency-dentist/kansas/hutchinson/",
+      "file": "emergency-dentist/kansas/hutchinson/index.html"
+    },
+    {
+      "route": "/emergency-dentist/kentucky/",
+      "file": "emergency-dentist/kentucky/index.html"
+    },
+    {
+      "route": "/emergency-dentist/kentucky/bowling-green/",
+      "file": "emergency-dentist/kentucky/bowling-green/index.html"
+    },
+    {
+      "route": "/emergency-dentist/louisiana/",
+      "file": "emergency-dentist/louisiana/index.html"
+    },
+    {
+      "route": "/emergency-dentist/louisiana/alexandria/",
+      "file": "emergency-dentist/louisiana/alexandria/index.html"
+    },
+    {
+      "route": "/emergency-dentist/maine/",
+      "file": "emergency-dentist/maine/index.html"
+    },
+    {
+      "route": "/emergency-dentist/maine/portland/",
+      "file": "emergency-dentist/maine/portland/index.html"
+    },
+    {
+      "route": "/emergency-dentist/maryland/",
+      "file": "emergency-dentist/maryland/index.html"
+    },
+    {
+      "route": "/emergency-dentist/maryland/baltimore/",
+      "file": "emergency-dentist/maryland/baltimore/index.html"
+    },
+    {
+      "route": "/emergency-dentist/massachusetts/",
+      "file": "emergency-dentist/massachusetts/index.html"
+    },
+    {
+      "route": "/emergency-dentist/massachusetts/acton/",
+      "file": "emergency-dentist/massachusetts/acton/index.html"
+    },
+    {
+      "route": "/emergency-dentist/michigan/",
+      "file": "emergency-dentist/michigan/index.html"
+    },
+    {
+      "route": "/emergency-dentist/michigan/ann-arbor/",
+      "file": "emergency-dentist/michigan/ann-arbor/index.html"
+    },
+    {
+      "route": "/emergency-dentist/minnesota/",
+      "file": "emergency-dentist/minnesota/index.html"
+    },
+    {
+      "route": "/emergency-dentist/minnesota/burnsville/",
+      "file": "emergency-dentist/minnesota/burnsville/index.html"
+    },
+    {
+      "route": "/emergency-dentist/minnesota/minneapolis/",
+      "file": "emergency-dentist/minnesota/minneapolis/index.html"
+    },
+    {
+      "route": "/emergency-dentist/minnesota/minneapolis/55401/",
+      "file": "emergency-dentist/minnesota/minneapolis/55401/index.html"
+    },
+    {
+      "route": "/emergency-dentist/mississippi/",
+      "file": "emergency-dentist/mississippi/index.html"
+    },
+    {
+      "route": "/emergency-dentist/mississippi/biloxi/",
+      "file": "emergency-dentist/mississippi/biloxi/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/",
+      "file": "emergency-dentist/missouri/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/ballwin/",
+      "file": "emergency-dentist/missouri/ballwin/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/kansas-city/",
+      "file": "emergency-dentist/missouri/kansas-city/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/kansas-city/64101/",
+      "file": "emergency-dentist/missouri/kansas-city/64101/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/saint-louis/",
+      "file": "emergency-dentist/missouri/saint-louis/index.html"
+    },
+    {
+      "route": "/emergency-dentist/missouri/saint-louis/63101/",
+      "file": "emergency-dentist/missouri/saint-louis/63101/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nebraska/",
+      "file": "emergency-dentist/nebraska/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nebraska/bellevue/",
+      "file": "emergency-dentist/nebraska/bellevue/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nebraska/omaha/",
+      "file": "emergency-dentist/nebraska/omaha/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nevada/",
+      "file": "emergency-dentist/nevada/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nevada/henderson/",
+      "file": "emergency-dentist/nevada/henderson/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nevada/las-vegas/",
+      "file": "emergency-dentist/nevada/las-vegas/index.html"
+    },
+    {
+      "route": "/emergency-dentist/nevada/las-vegas/89101/",
+      "file": "emergency-dentist/nevada/las-vegas/89101/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-hampshire/",
+      "file": "emergency-dentist/new-hampshire/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-hampshire/concord/",
+      "file": "emergency-dentist/new-hampshire/concord/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-jersey/",
+      "file": "emergency-dentist/new-jersey/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-jersey/absecon/",
+      "file": "emergency-dentist/new-jersey/absecon/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-york/",
+      "file": "emergency-dentist/new-york/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-york/albany/",
+      "file": "emergency-dentist/new-york/albany/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-york/brooklyn/",
+      "file": "emergency-dentist/new-york/brooklyn/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-york/new-york/",
+      "file": "emergency-dentist/new-york/new-york/index.html"
+    },
+    {
+      "route": "/emergency-dentist/new-york/new-york/10001/",
+      "file": "emergency-dentist/new-york/new-york/10001/index.html"
+    },
+    {
+      "route": "/emergency-dentist/north-carolina/",
+      "file": "emergency-dentist/north-carolina/index.html"
+    },
+    {
+      "route": "/emergency-dentist/north-carolina/apex/",
+      "file": "emergency-dentist/north-carolina/apex/index.html"
+    },
+    {
+      "route": "/emergency-dentist/north-carolina/charlotte/",
+      "file": "emergency-dentist/north-carolina/charlotte/index.html"
+    },
+    {
+      "route": "/emergency-dentist/ohio/",
+      "file": "emergency-dentist/ohio/index.html"
+    },
+    {
+      "route": "/emergency-dentist/ohio/akron/",
+      "file": "emergency-dentist/ohio/akron/index.html"
+    },
+    {
+      "route": "/emergency-dentist/ohio/cincinnati/",
+      "file": "emergency-dentist/ohio/cincinnati/index.html"
+    },
+    {
+      "route": "/emergency-dentist/ohio/cincinnati/45202/",
+      "file": "emergency-dentist/ohio/cincinnati/45202/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oklahoma/",
+      "file": "emergency-dentist/oklahoma/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oklahoma/bartlesville/",
+      "file": "emergency-dentist/oklahoma/bartlesville/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oklahoma/oklahoma-city/",
+      "file": "emergency-dentist/oklahoma/oklahoma-city/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oklahoma/oklahoma-city/73102/",
+      "file": "emergency-dentist/oklahoma/oklahoma-city/73102/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oregon/",
+      "file": "emergency-dentist/oregon/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oregon/albany/",
+      "file": "emergency-dentist/oregon/albany/index.html"
+    },
+    {
+      "route": "/emergency-dentist/oregon/portland/",
+      "file": "emergency-dentist/oregon/portland/index.html"
+    },
+    {
+      "route": "/emergency-dentist/pennsylvania/",
+      "file": "emergency-dentist/pennsylvania/index.html"
+    },
+    {
+      "route": "/emergency-dentist/pennsylvania/allentown/",
+      "file": "emergency-dentist/pennsylvania/allentown/index.html"
+    },
+    {
+      "route": "/emergency-dentist/pennsylvania/philadelphia/",
+      "file": "emergency-dentist/pennsylvania/philadelphia/index.html"
+    },
+    {
+      "route": "/emergency-dentist/pennsylvania/philadelphia/19102/",
+      "file": "emergency-dentist/pennsylvania/philadelphia/19102/index.html"
+    },
+    {
+      "route": "/emergency-dentist/pennsylvania/pittsburgh/",
+      "file": "emergency-dentist/pennsylvania/pittsburgh/index.html"
+    },
+    {
+      "route": "/emergency-dentist/rhode-island/",
+      "file": "emergency-dentist/rhode-island/index.html"
+    },
+    {
+      "route": "/emergency-dentist/rhode-island/cranston/",
+      "file": "emergency-dentist/rhode-island/cranston/index.html"
+    },
+    {
+      "route": "/emergency-dentist/south-carolina/",
+      "file": "emergency-dentist/south-carolina/index.html"
+    },
+    {
+      "route": "/emergency-dentist/south-carolina/anderson/",
+      "file": "emergency-dentist/south-carolina/anderson/index.html"
+    },
+    {
+      "route": "/emergency-dentist/tennessee/",
+      "file": "emergency-dentist/tennessee/index.html"
+    },
+    {
+      "route": "/emergency-dentist/tennessee/chattanooga/",
+      "file": "emergency-dentist/tennessee/chattanooga/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/",
+      "file": "emergency-dentist/texas/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/abilene/",
+      "file": "emergency-dentist/texas/abilene/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/austin/",
+      "file": "emergency-dentist/texas/austin/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/austin/78701/",
+      "file": "emergency-dentist/texas/austin/78701/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/dallas/",
+      "file": "emergency-dentist/texas/dallas/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/dallas/75201/",
+      "file": "emergency-dentist/texas/dallas/75201/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/fort-worth/",
+      "file": "emergency-dentist/texas/fort-worth/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/houston/",
+      "file": "emergency-dentist/texas/houston/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/houston/77002/",
+      "file": "emergency-dentist/texas/houston/77002/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/san-antonio/",
+      "file": "emergency-dentist/texas/san-antonio/index.html"
+    },
+    {
+      "route": "/emergency-dentist/texas/san-antonio/78201/",
+      "file": "emergency-dentist/texas/san-antonio/78201/index.html"
+    },
+    {
+      "route": "/emergency-dentist/utah/",
+      "file": "emergency-dentist/utah/index.html"
+    },
+    {
+      "route": "/emergency-dentist/utah/layton/",
+      "file": "emergency-dentist/utah/layton/index.html"
+    },
+    {
+      "route": "/emergency-dentist/vermont/",
+      "file": "emergency-dentist/vermont/index.html"
+    },
+    {
+      "route": "/emergency-dentist/virginia/",
+      "file": "emergency-dentist/virginia/index.html"
+    },
+    {
+      "route": "/emergency-dentist/virginia/abingdon/",
+      "file": "emergency-dentist/virginia/abingdon/index.html"
+    },
+    {
+      "route": "/emergency-dentist/washington/",
+      "file": "emergency-dentist/washington/index.html"
+    },
+    {
+      "route": "/emergency-dentist/washington/auburn/",
+      "file": "emergency-dentist/washington/auburn/index.html"
+    },
+    {
+      "route": "/emergency-dentist/washington/seattle/",
+      "file": "emergency-dentist/washington/seattle/index.html"
+    },
+    {
+      "route": "/emergency-dentist/west-virginia/",
+      "file": "emergency-dentist/west-virginia/index.html"
+    },
+    {
+      "route": "/emergency-dentist/west-virginia/martinsburg/",
+      "file": "emergency-dentist/west-virginia/martinsburg/index.html"
+    },
+    {
+      "route": "/emergency-dentist/wisconsin/",
+      "file": "emergency-dentist/wisconsin/index.html"
+    },
+    {
+      "route": "/emergency-dentist/wisconsin/appleton/",
+      "file": "emergency-dentist/wisconsin/appleton/index.html"
+    },
+    {
+      "route": "/emergency-dentist/wyoming/",
+      "file": "emergency-dentist/wyoming/index.html"
+    },
+    {
+      "route": "/emergency-dentist/wyoming/casper/",
+      "file": "emergency-dentist/wyoming/casper/index.html"
+    },
+    {
+      "route": "/for-dentists/",
+      "file": "for-dentists/index.html"
+    },
+    {
+      "route": "/no-insurance/",
+      "file": "no-insurance/index.html"
+    },
+    {
+      "route": "/our-dental-team/",
+      "file": "our-dental-team/index.html"
+    },
+    {
+      "route": "/privacy-policy/",
+      "file": "privacy-policy/index.html"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html"
+    },
+    {
+      "route": "/services/abscess-treatment/",
+      "file": "services/abscess-treatment/index.html"
+    },
+    {
+      "route": "/services/broken-tooth-repair/",
+      "file": "services/broken-tooth-repair/index.html"
+    },
+    {
+      "route": "/services/emergency-denture-repair/",
+      "file": "services/emergency-denture-repair/index.html"
+    },
+    {
+      "route": "/services/emergency-oral-surgery/",
+      "file": "services/emergency-oral-surgery/index.html"
+    },
+    {
+      "route": "/services/emergency-root-canal/",
+      "file": "services/emergency-root-canal/index.html"
+    },
+    {
+      "route": "/services/emergency-tooth-extraction/",
+      "file": "services/emergency-tooth-extraction/index.html"
+    },
+    {
+      "route": "/services/lost-crown-filling-replacement/",
+      "file": "services/lost-crown-filling-replacement/index.html"
+    },
+    {
+      "route": "/services/pediatric-emergency-dentist/",
+      "file": "services/pediatric-emergency-dentist/index.html"
+    },
+    {
+      "route": "/services/sedation-emergency-dentistry/",
+      "file": "services/sedation-emergency-dentistry/index.html"
+    },
+    {
+      "route": "/services/wisdom-tooth-removal/",
+      "file": "services/wisdom-tooth-removal/index.html"
+    },
+    {
+      "route": "/sitemap/",
+      "file": "sitemap/index.html"
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "file": "terms-and-conditions/index.html"
+    },
+    {
+      "route": "/walk-in-dentist/",
+      "file": "walk-in-dentist/index.html"
+    },
+    {
+      "route": "/weekend-dentist/",
+      "file": "weekend-dentist/index.html"
+    }
+  ],
+  "directoryScope": {
+    "type": "representative-template",
+    "states": 47,
+    "cities": 75,
+    "zipExamples": 16,
+    "capturedReferenceRoutes": 2071
+  }
+}

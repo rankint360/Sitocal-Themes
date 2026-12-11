@@ -1,0 +1,53 @@
+{
+  "id": "overcrest-garage-doors",
+  "name": "Overcrest Garage Doors",
+  "category": "Garage doors",
+  "version": "1.0.0",
+  "demo": true,
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/residential-garage-door-fishers-island-ny/",
+      "file": "residential-garage-door-fishers-island-ny/index.html"
+    },
+    {
+      "route": "/garage-doors-with-windows-7-things-to-know/",
+      "file": "garage-doors-with-windows-7-things-to-know/index.html"
+    },
+    {
+      "route": "/how-to-fix-garage-door-sensor/",
+      "file": "how-to-fix-garage-door-sensor/index.html"
+    },
+    {
+      "route": "/blog/",
+      "file": "blog/index.html"
+    },
+    {
+      "route": "/contact-us/",
+      "file": "contact-us/index.html"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html"
+    },
+    {
+      "route": "/about-us/",
+      "file": "about-us/index.html"
+    },
+    {
+      "route": "/category/garage-door-repair/",
+      "file": "category/garage-door-repair/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    }
+  ]
+}

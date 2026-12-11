@@ -1,0 +1,359 @@
+
+/* ==================================================================
+   TOKENS — matched to the homepage, header and footer builds
+   ================================================================== */
+#pgusa-about{
+  --pg-ink:#0d1014;
+  --pg-charcoal:#181d24;
+  --pg-steel:#5c6673;
+  --pg-body:#414a55;
+  --pg-line:#dfe4ea;
+  --pg-mist:#f2f4f7;
+  --pg-white:#ffffff;
+  --pg-red:#d81f26;
+  --pg-red-dark:#a9141a;
+
+  --pg-shadow-sm:0 1px 2px rgba(13,16,20,.06), 0 4px 12px rgba(13,16,20,.06);
+  --pg-shadow-md:0 2px 4px rgba(13,16,20,.06), 0 12px 28px rgba(13,16,20,.10);
+  --pg-shadow-lg:0 8px 20px rgba(13,16,20,.12), 0 28px 60px rgba(13,16,20,.16);
+
+  --pg-r:14px;
+  --pg-r-lg:20px;
+  --pg-pad:clamp(56px, 7vw, 104px);
+  --pg-gap:clamp(20px, 2.4vw, 34px);
+
+  --pg-font:-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+
+  font-family:var(--pg-font);
+  color:var(--pg-ink);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+#pgusa-about *,#pgusa-about *::before,#pgusa-about *::after{box-sizing:border-box;}
+#pgusa-about img,#pgusa-about svg{max-width:100%;}
+#pgusa-about img{height:auto;display:block;}
+#pgusa-about ul,#pgusa-about ol{list-style:none;margin:0;padding:0;}
+
+/* ---- OPTIONAL FULL-BLEED — uncomment only if Elementor constrains width
+#pgusa-about{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);}
+---------------------------------------------------------------- */
+
+/* ---- Type ------------------------------------------------------- */
+#pgusa-about h1,#pgusa-about h2,#pgusa-about h3{
+  margin:0 0 .55em;font-weight:800;line-height:1.14;letter-spacing:-.02em;color:inherit;
+}
+#pgusa-about h1{font-size:clamp(2.1rem,4.6vw,3.5rem);}
+#pgusa-about h2{font-size:clamp(1.55rem,2.9vw,2.4rem);}
+#pgusa-about h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.01em;}
+#pgusa-about p{margin:0 0 1.05rem;max-width:68ch;}
+#pgusa-about p:last-child{margin-bottom:0;}
+
+/* ---- Layout ----------------------------------------------------- */
+#pgusa-about .pg-wrap{width:min(1240px,100% - 2.5rem);margin-inline:auto;}
+#pgusa-about .pg-sec{padding-block:var(--pg-pad);position:relative;}
+#pgusa-about .pg-sec--mist{background:var(--pg-mist);}
+#pgusa-about .pg-sec--dark{background:var(--pg-charcoal);color:var(--pg-white);}
+#pgusa-about .pg-sec--dark p{color:#c8cfd8;}
+#pgusa-about .pg-head{max-width:62ch;margin-bottom:clamp(28px,3.2vw,48px);}
+
+/* Signature motif: sectional garage-door panel rule */
+#pgusa-about .pg-panelrule{
+  height:10px;width:74px;border-radius:2px;margin-bottom:20px;
+  background:repeating-linear-gradient(180deg,var(--pg-red) 0 3px,transparent 3px 5px);
+}
+#pgusa-about .pg-final .pg-panelrule{background:repeating-linear-gradient(180deg,#fff 0 3px,transparent 3px 5px);}
+
+/* Emphasis line */
+#pgusa-about .pg-focus{
+  display:inline-block;font-weight:800;font-size:1.18rem;
+  padding:.3rem 0 .45rem;border-bottom:4px solid var(--pg-red);
+  background:linear-gradient(transparent 62%, rgba(216,31,38,.14) 62%);
+}
+#pgusa-about .pg-kicker{
+  color:var(--pg-body);font-weight:700;font-size:1.14rem;
+  border-left:4px solid var(--pg-red);padding:.15rem 0 .15rem 1.1rem;
+}
+#pgusa-about .pg-sec--dark .pg-kicker{color:#fff !important;}
+
+/* ---- Buttons ---------------------------------------------------- */
+#pgusa-about .pg-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:52px;padding:.85rem 1.6rem;border-radius:10px;
+  font-size:1rem;font-weight:700;text-decoration:none;border:2px solid transparent;
+  cursor:pointer;transition:background-color .18s ease,color .18s ease,
+             border-color .18s ease,transform .18s ease;
+}
+#pgusa-about .pg-btn--primary{background:var(--pg-red);color:#fff;box-shadow:0 6px 18px rgba(216,31,38,.28);}
+#pgusa-about .pg-btn--primary:hover{background:var(--pg-red-dark);transform:translateY(-2px);}
+#pgusa-about .pg-btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+#pgusa-about .pg-btn--ghost:hover{background:#fff;color:var(--pg-ink);border-color:#fff;transform:translateY(-2px);}
+#pgusa-about .pg-btn--dark{background:var(--pg-ink);color:#fff;}
+#pgusa-about .pg-btn--dark:hover{background:var(--pg-charcoal);transform:translateY(-2px);}
+#pgusa-about .pg-btn--line{background:transparent;color:var(--pg-ink);border-color:var(--pg-line);}
+#pgusa-about .pg-btn--line:hover{border-color:var(--pg-ink);transform:translateY(-2px);}
+
+#pgusa-about a:focus-visible,#pgusa-about button:focus-visible{
+  outline:3px solid var(--pg-red);outline-offset:3px;border-radius:6px;
+}
+#pgusa-about .pg-sec--dark a:focus-visible,
+#pgusa-about .pg-hero a:focus-visible,
+#pgusa-about .pg-final a:focus-visible{outline-color:#fff;}
+
+/* ==================================================================
+   1 — HERO
+   ================================================================== */
+#pgusa-about .pg-hero{
+  position:relative;background:var(--pg-ink);color:#fff;overflow:hidden;
+  padding-block:clamp(48px,6vw,88px);
+}
+#pgusa-about .pg-hero__art{position:absolute;inset:0;z-index:0;}
+#pgusa-about .pg-hero__art svg{width:100%;height:100%;object-fit:cover;display:block;}
+#pgusa-about .pg-hero__scrim{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(100deg,rgba(13,16,20,.95) 0%,rgba(13,16,20,.88) 46%,rgba(13,16,20,.66) 100%);
+}
+#pgusa-about .pg-hero__inner{position:relative;z-index:2;}
+#pgusa-about .pg-hero__grid{
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
+  gap:clamp(28px,4vw,64px);align-items:center;min-height:440px;
+}
+#pgusa-about .pg-hero h1{max-width:16ch;}
+#pgusa-about .pg-hero h2{
+  font-size:clamp(1.15rem,1.9vw,1.55rem);font-weight:700;
+  color:#fff;line-height:1.35;max-width:34ch;margin-bottom:1.4rem;
+}
+#pgusa-about .pg-hero p{color:#d5dbe3;max-width:54ch;}
+#pgusa-about .pg-hero__ctas{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.8rem;}
+
+/* Breadcrumb */
+#pgusa-about .pg-crumbs{
+  display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;
+  font-size:.88rem;color:#98a3b0;margin-bottom:1.4rem;
+}
+#pgusa-about .pg-crumbs a{color:#c8cfd8;text-decoration:none;transition:color .16s ease;}
+#pgusa-about .pg-crumbs a:hover{color:#fff;}
+#pgusa-about .pg-crumbs svg{opacity:.6;flex:0 0 auto;}
+#pgusa-about .pg-crumbs [aria-current="page"]{color:#fff;font-weight:600;}
+
+/* Hero side stat-free fact card (facts drawn from supplied copy only) */
+#pgusa-about .pg-herocard{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--pg-r-lg);padding:clamp(22px,2.2vw,30px);
+  backdrop-filter:blur(2px);
+}
+#pgusa-about .pg-herocard__h{
+  font-weight:800;color:#fff;font-size:1.02rem;margin:0 0 1.1rem;
+  padding-bottom:.7rem;border-bottom:1px solid rgba(255,255,255,.16);
+}
+#pgusa-about .pg-herocard li{
+  display:flex;align-items:flex-start;gap:.7rem;
+  padding:.55rem 0;color:#d5dbe3;font-size:.96rem;line-height:1.45;
+}
+#pgusa-about .pg-herocard li svg{color:var(--pg-red);flex:0 0 auto;margin-top:.22rem;}
+
+/* ==================================================================
+   2 — WHO WE ARE
+   ================================================================== */
+#pgusa-about .pg-split{
+  display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  gap:clamp(28px,4vw,66px);align-items:center;
+}
+#pgusa-about .pg-split--flip .pg-visual{order:2;}
+#pgusa-about .pg-visual{
+  border-radius:var(--pg-r-lg);overflow:hidden;background:var(--pg-charcoal);
+  box-shadow:var(--pg-shadow-md);
+}
+#pgusa-about .pg-visual svg,#pgusa-about .pg-visual img{width:100%;height:auto;display:block;}
+#pgusa-about .pg-sec p{color:var(--pg-body);}
+#pgusa-about .pg-sec--dark p{color:#c8cfd8;}
+#pgusa-about .pg-cta-row{margin-top:1.9rem;display:flex;gap:.85rem;flex-wrap:wrap;}
+
+/* ==================================================================
+   3 — WHAT WE BELIEVE
+   ================================================================== */
+#pgusa-about .pg-beliefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--pg-gap);}
+#pgusa-about .pg-belief{
+  background:var(--pg-white);border:1px solid var(--pg-line);border-radius:var(--pg-r-lg);
+  padding:clamp(26px,2.4vw,36px);box-shadow:var(--pg-shadow-sm);
+  border-top:5px solid var(--pg-red);
+  display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+#pgusa-about .pg-belief:nth-child(2){border-top-color:var(--pg-charcoal);}
+#pgusa-about .pg-belief:nth-child(3){border-top-color:var(--pg-steel);}
+#pgusa-about .pg-belief:hover{transform:translateY(-4px);box-shadow:var(--pg-shadow-md);}
+#pgusa-about .pg-belief__icon{
+  width:54px;height:54px;border-radius:14px;display:grid;place-items:center;
+  background:var(--pg-mist);color:var(--pg-red);margin-bottom:1.2rem;
+}
+#pgusa-about .pg-belief:nth-child(2) .pg-belief__icon{color:var(--pg-charcoal);}
+#pgusa-about .pg-belief:nth-child(3) .pg-belief__icon{color:var(--pg-steel);}
+#pgusa-about .pg-belief p{font-size:.98rem;}
+
+/* ==================================================================
+   4 — THE DOOR IS A SYSTEM  (signature section)
+   ================================================================== */
+#pgusa-about .pg-system{position:relative;background:var(--pg-white);overflow:hidden;}
+#pgusa-about .pg-system::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background:
+    repeating-linear-gradient(180deg, rgba(13,16,20,.055) 0 1px, transparent 1px 58px),
+    repeating-linear-gradient(90deg, rgba(13,16,20,.035) 0 1px, transparent 1px 58px);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 82%);
+          mask-image:linear-gradient(180deg,#000 0%,transparent 82%);
+}
+#pgusa-about .pg-system > .pg-wrap{position:relative;z-index:1;}
+#pgusa-about .pg-system__grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(30px,4vw,64px);align-items:center;
+}
+#pgusa-about .pg-diagram{
+  background:var(--pg-charcoal);border-radius:var(--pg-r-lg);
+  padding:clamp(18px,1.8vw,26px);box-shadow:var(--pg-shadow-md);
+}
+#pgusa-about .pg-diagram svg{width:100%;height:auto;display:block;}
+#pgusa-about .pg-parts li{
+  display:flex;align-items:center;gap:1rem;
+  padding:.95rem .2rem;border-bottom:1px solid var(--pg-line);
+}
+#pgusa-about .pg-parts li:last-child{border-bottom:0;}
+#pgusa-about .pg-parts__num{
+  width:36px;height:36px;flex:0 0 auto;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--pg-red);color:#fff;font-weight:800;font-size:.9rem;
+}
+#pgusa-about .pg-parts__txt{font-size:1.04rem;font-weight:600;color:var(--pg-body);}
+#pgusa-about .pg-parts__txt strong{color:var(--pg-ink);font-weight:800;}
+#pgusa-about .pg-system__after{margin-top:clamp(30px,3.4vw,46px);max-width:78ch;}
+
+/* ==================================================================
+   5 — HOMES / BUSINESSES
+   ================================================================== */
+#pgusa-about .pg-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--pg-gap);}
+#pgusa-about .pg-two__col{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--pg-r-lg);padding:clamp(26px,2.6vw,42px);
+}
+#pgusa-about .pg-two__icon{
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+  background:var(--pg-red);color:#fff;margin-bottom:1.2rem;
+}
+#pgusa-about .pg-two__col--b .pg-two__icon{background:#fff;color:var(--pg-ink);}
+
+/* ==================================================================
+   6 — SERVICE AREA
+   ================================================================== */
+#pgusa-about .pg-area__grid{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:clamp(28px,4vw,60px);align-items:center;
+}
+#pgusa-about .pg-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+#pgusa-about .pg-tag{
+  display:flex;align-items:center;gap:.7rem;padding:1rem 1.15rem;
+  background:var(--pg-white);border:1px solid var(--pg-line);border-radius:12px;
+  font-weight:700;font-size:1rem;box-shadow:var(--pg-shadow-sm);
+}
+#pgusa-about .pg-tag svg{color:var(--pg-red);flex:0 0 auto;}
+
+/* ==================================================================
+   7 — WHY US
+   ================================================================== */
+#pgusa-about .pg-why{display:grid;gap:0;border-top:1px solid var(--pg-line);}
+#pgusa-about .pg-why__row{
+  display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.5fr);
+  gap:clamp(16px,2.4vw,40px);align-items:start;
+  padding-block:clamp(24px,2.4vw,34px);border-bottom:1px solid var(--pg-line);
+}
+#pgusa-about .pg-why__icon{
+  width:56px;height:56px;border-radius:14px;display:grid;place-items:center;
+  background:var(--pg-white);border:1px solid var(--pg-line);color:var(--pg-red);
+}
+#pgusa-about .pg-why__row h3{margin:.4rem 0 0;}
+#pgusa-about .pg-why__row p{margin:.4rem 0 0;}
+
+/* ==================================================================
+   8 — PROMISE
+   ================================================================== */
+#pgusa-about .pg-promise__grid{
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  gap:clamp(28px,4vw,60px);align-items:center;
+}
+#pgusa-about .pg-pillars{display:grid;gap:14px;}
+#pgusa-about .pg-pillar{
+  display:flex;align-items:center;gap:1rem;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:1.15rem 1.35rem;
+}
+#pgusa-about .pg-pillar span{font-weight:800;color:#fff;font-size:1.06rem;}
+#pgusa-about .pg-pillar svg{color:var(--pg-red);flex:0 0 auto;}
+
+/* ==================================================================
+   9 — FINAL CTA
+   ================================================================== */
+#pgusa-about .pg-final{position:relative;background:var(--pg-red);color:#fff;overflow:hidden;}
+#pgusa-about .pg-final::before{
+  content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+  background:repeating-linear-gradient(180deg,#000 0 2px,transparent 2px 46px);
+}
+#pgusa-about .pg-final > .pg-wrap{position:relative;z-index:1;}
+#pgusa-about .pg-final__grid{
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
+  gap:clamp(26px,4vw,60px);align-items:center;
+}
+#pgusa-about .pg-final p{color:rgba(255,255,255,.94);}
+#pgusa-about .pg-final .pg-lede{font-size:1.22rem;font-weight:700;color:#fff;}
+#pgusa-about .pg-final__ctas{display:flex;flex-direction:column;gap:.9rem;}
+#pgusa-about .pg-final .pg-btn--primary{background:#fff;color:var(--pg-red);box-shadow:0 8px 22px rgba(0,0,0,.2);}
+#pgusa-about .pg-final .pg-btn--primary:hover{background:var(--pg-ink);color:#fff;}
+#pgusa-about .pg-final .pg-btn--ghost:hover{background:#fff;color:var(--pg-red);}
+#pgusa-about .pg-tel{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  color:#fff;text-decoration:none;font-weight:800;font-size:1.28rem;
+  padding:.35rem 0;min-height:44px;border-bottom:2px solid transparent;
+  transition:border-color .18s ease;
+}
+#pgusa-about .pg-tel:hover{border-bottom-color:rgba(255,255,255,.8);}
+
+/* ==================================================================
+   REVEAL
+   ================================================================== */
+#pgusa-about .pg-reveal{opacity:0;transform:translateY(14px);}
+#pgusa-about .pg-reveal.is-in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease;}
+
+/* ==================================================================
+   RESPONSIVE
+   ================================================================== */
+@media (max-width:1023px){
+  #pgusa-about{font-size:16px;}
+  #pgusa-about .pg-hero__grid{grid-template-columns:1fr;min-height:0;gap:30px;}
+  #pgusa-about .pg-hero h1,#pgusa-about .pg-hero h2{max-width:none;}
+  #pgusa-about .pg-hero__scrim{background:linear-gradient(180deg,rgba(13,16,20,.9) 0%,rgba(13,16,20,.95) 100%);}
+  #pgusa-about .pg-split{grid-template-columns:1fr;}
+  #pgusa-about .pg-split--flip .pg-visual{order:0;}
+  #pgusa-about .pg-beliefs{grid-template-columns:1fr;}
+  #pgusa-about .pg-system__grid{grid-template-columns:1fr;}
+  #pgusa-about .pg-two{grid-template-columns:1fr;}
+  #pgusa-about .pg-area__grid{grid-template-columns:1fr;}
+  #pgusa-about .pg-promise__grid{grid-template-columns:1fr;}
+  #pgusa-about .pg-final__grid{grid-template-columns:1fr;}
+}
+@media (max-width:767px){
+  #pgusa-about .pg-wrap{width:min(1240px,100% - 2rem);}
+  #pgusa-about .pg-hero__ctas .pg-btn{flex:1 1 100%;}
+  #pgusa-about .pg-why__row{grid-template-columns:1fr;gap:.4rem;}
+  #pgusa-about .pg-why__icon{margin-bottom:.4rem;}
+  #pgusa-about .pg-tags{grid-template-columns:1fr;}
+  #pgusa-about .pg-final__ctas .pg-btn{width:100%;}
+  #pgusa-about .pg-parts li{gap:.8rem;padding:.85rem .1rem;}
+  #pgusa-about .pg-parts__txt{font-size:.99rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  #pgusa-about *,#pgusa-about *::before,#pgusa-about *::after{
+    animation-duration:.001ms !important;transition-duration:.001ms !important;
+  }
+  #pgusa-about .pg-reveal{opacity:1;transform:none;}
+  #pgusa-about .pg-btn:hover,#pgusa-about .pg-belief:hover{transform:none;}
+}

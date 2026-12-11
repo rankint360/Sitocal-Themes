@@ -10,6 +10,9 @@ Shared theme library for Sitocal. Each theme has its own folder, versioned Netli
 
 | Theme | Version | Design | Files |
 | --- | --- | --- | --- |
+| Dentrelief Dental Care | 1.0.0 | 174-page dental template library with sample city/ZIP directory | [Dentrelief Dental Care](DentreliefDentalCare/) |
+| Overcrest Garage Doors | 1.0.0 | 11-page red/charcoal garage-door reference layout | [Overcrest Garage Doors](OvercrestGarageDoors/) |
+| Alderwick Kitchens | 1.0.0 | 62-page Grand Rapids kitchen-remodeling reference layout | [Alderwick Kitchens](AlderwickKitchens/) |
 | Saguaro Bath & Remodel | 1.0.0 | Gilbert bathroom-remodeling reference layout, 48 pages | [Saguaro Bath & Remodel](SaguaroBathRemodel/) |
 | Citruswatch Pest Care | 1.0.0 | Navy/amber DeLand pest-care reference layout, 32 pages | [Citruswatch Pest Care](CitruswatchPestCare/) |
 | Cedarspan Plumbing | 1.0.0 | Complete 53-page Hickory plumbing reference layout | [Cedarspan Plumbing](CedarspanPlumbing/) |

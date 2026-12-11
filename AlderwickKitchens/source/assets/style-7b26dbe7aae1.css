@@ -1,0 +1,7 @@
+
+.kgr-nh{background:#F8FAFB;padding:72px 24px}
+.kgr-nh-inner{max-width:1100px;margin:0 auto}
+.kgr-nh-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+.kgr-nc{background:#fff;border:1px solid #E5EBE8;border-radius:12px;padding:20px 18px;text-decoration:none;display:block}
+.kgr-nc strong{color:#111;font-size:14px;font-weight:700;display:block;margin-bottom:5px}
+.kgr-nc span{color:#666;font-size:12.5px;line-height:1.65;display:block}
