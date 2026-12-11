@@ -1,3 +1,7 @@
+# Three new reference themes live — 2026-12-10
+
+Alderwick Kitchens, Overcrest Garage Doors and Dentrelief Dental Care are live in the [48-theme library](https://themes.sitelocal.cc/) and both Builder previews. Source/deployment ZIPs, setup guides, two variation prompts per theme and exact scope records are in their folders. See [verified release record](docs/THREE-REFERENCE-THEMES-RELEASE.md).
+
 # SiteLocal platform identity — 2026-12-05
 
 Published from main commit d79034b61d4341d3bf6f1f654db3c531d6a066d9. Cloudflare workflow 47613370188 passed full theme validation and production deployment. Live gallery assets match release SHA-256 digests and all 45 themes remain listed. Visual QA remains pending after Computer Use was stopped.

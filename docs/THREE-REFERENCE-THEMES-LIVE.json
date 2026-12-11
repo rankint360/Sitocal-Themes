@@ -1,0 +1,96 @@
+{
+  "checkedOn": "2026-12-10",
+  "library": "https://themes.sitelocal.cc/",
+  "themeCommit": "43ee614e97a3527727fd5ba99510249ca09e415e",
+  "platformCommit": "28b00d402f94541ca6f1fcfb74ad1d7955655480",
+  "domainThemeCommit": "ade2f6497397efe9b7ed9349deb4a991d7ca480f",
+  "domainPlatformCommit": "8b14613f4898df2ee58466871021c14f6ec6e972",
+  "successfulCloudflareRuns": [
+    48709793655,
+    48710611244
+  ],
+  "testsPassed": 231,
+  "desktopMobilePageChecks": 494,
+  "builderCards": {
+    "scratch": 60,
+    "customize": 48
+  },
+  "liveHttp": {
+    "alderwick-kitchens": {
+      "pages": 62,
+      "assets": 293
+    },
+    "overcrest-garage-doors": {
+      "pages": 11,
+      "assets": 81
+    },
+    "dentrelief-dental-care": {
+      "pages": 174,
+      "assets": 99
+    }
+  },
+  "liveCards": [
+    {
+      "id": "alderwick-kitchens",
+      "cards": 48,
+      "headings": 16,
+      "ready": true,
+      "scroll": 122,
+      "missingImages": 0,
+      "invisible": 0,
+      "section": "Kitchen Remodeling Grand Rapids MI \u2014 Local Design-Build Experts",
+      "viewport": 159,
+      "scaledHeight": 159.14727272727274
+    },
+    {
+      "id": "overcrest-garage-doors",
+      "cards": 48,
+      "headings": 12,
+      "ready": true,
+      "scroll": 94,
+      "missingImages": 0,
+      "invisible": 0,
+      "section": "When your garage door stops working, everything feels a little more complicated.",
+      "viewport": 159,
+      "scaledHeight": 159.14727272727274
+    },
+    {
+      "id": "dentrelief-dental-care",
+      "cards": 48,
+      "headings": 9,
+      "ready": true,
+      "scroll": 113,
+      "missingImages": 0,
+      "invisible": 0,
+      "section": "Tooth pain can't wait. Neither should you.",
+      "viewport": 159,
+      "scaledHeight": 159.14727272727274
+    }
+  ],
+  "liveDomains": {
+    "gallery": {
+      "cards": 48,
+      "selectLinks": 48,
+      "oldHostReferences": 0
+    },
+    "platform": {
+      "frameOrigin": "https://themes.sitelocal.cc",
+      "retiredThemeOrigin": false
+    }
+  },
+  "dentalScope": {
+    "type": "representative-template",
+    "pages": 174,
+    "states": 47,
+    "cities": 75,
+    "zipExamples": 16
+  },
+  "zipChecksums": {
+    "alderwick-kitchens-editable-source-v1.0.0.zip": "9d3c802b0450eb97ea8579aa6d76bf86a7099dbccab6b77fbd052f526f8b2715",
+    "alderwick-kitchens-netlify-deploy-v1.0.0.zip": "06c77ac9830a70038cf5350f32524482d0f204af2a1de5f8fa83b9e3c1a2f66c",
+    "overcrest-garage-doors-editable-source-v1.0.0.zip": "11dd8374155582731085c4612180220ab259fa0a6ca97599aae11b37049c10a8",
+    "overcrest-garage-doors-netlify-deploy-v1.0.0.zip": "93ce6a16226db0ab112f58f9a1abcea84dd62d24497d67c453ab4bed5e9d9a27",
+    "dentrelief-dental-care-editable-source-v1.0.0.zip": "c665580561d4b5d855f552c355d6e1aa8496abaf249586c109dd25e754d7d7d8",
+    "dentrelief-dental-care-netlify-deploy-v1.0.0.zip": "73fbb4fa87ca3efc2901211a4a3f146f8ac4b5088036bc4519d6c957a5a77345"
+  }
+}

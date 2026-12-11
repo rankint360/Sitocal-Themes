@@ -1,3 +1,3 @@
-# Earlier network block resolved — 2026-12-10
+# Completed — 2026-12-10
 
-The three queued references are now built, tested and registered. See [current release record](THREE-REFERENCE-THEMES-RELEASE.md) for exact included pages, dental sample-directory scope, checks and publication status. Historical blocked notes are retained in the platform build register.
+All three queued references are built, tested, registered and live. See [completion record](THREE-REFERENCE-THEMES-RELEASE.md) and [verification evidence](THREE-REFERENCE-THEMES-LIVE.json). Dentrelief uses the documented representative directory scope. No outstanding publishing work remains.
