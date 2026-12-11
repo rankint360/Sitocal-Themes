@@ -1,3 +1,5 @@
+> Dentrelief upgrade: version 1.1.0 replaces the sample scope below with all 4,406 published pages. See [full directory record](DENTRELIEF-FULL-DIRECTORY.md). The original release entry below is historical.
+
 # Three reference themes complete and live — 2026-12-10
 
 Alderwick Kitchens (62 pages), Overcrest Garage Doors (11 pages) and Dentrelief Dental Care (174 representative theme pages) are complete and live at https://themes.sitelocal.cc/. The shared library lists 48 themes. All 247 new page URLs and 473 bundled assets return HTTP 200; all six deployment/source ZIP checksums match. All three live gallery cards load, scroll with named sections, have zero broken images/invisible copy and correct frame scaling. Both Builder previews passed all-card checks at 60 scratch / 48 customize. Saved homepage and inner-page edits appear in draft previews and actual exported ZIPs, whose desktop/mobile layouts and native controls passed browser checks. Syntax checks and all 231 tests passed again after current-domain fixes. All 494 desktop/mobile page checks passed.

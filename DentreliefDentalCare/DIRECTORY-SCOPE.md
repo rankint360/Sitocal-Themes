@@ -1,1 +1,3 @@
-This reusable theme includes all distinct source page designs, the complete source state directory and representative city/ZIP pages, rather than the full nationwide directory. Included directory levels: {"states": 47, "cities": 75, "ZIP examples": 16}. Other directory destinations are disconnected demo links and are recorded in SOURCE-LINK-REPAIRS.json. Directory search, referral calls and appointment booking are not connected.
+# Complete published source directory — 1.1.0
+
+Includes all 4,406 pages in the source sitemap: 47 states, 1,099 cities, 3,217 ZIP pages, the national directory and 42 main/service/guide/company pages. All internal routes are retained and every page is editable. The source website does not publish every US city or ZIP; this package includes its complete published inventory without inventing additional locations. Calls, forms and bookings remain disconnected.

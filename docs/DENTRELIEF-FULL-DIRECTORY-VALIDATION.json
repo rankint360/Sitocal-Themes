@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "pages": 4406,
+  "states": 47,
+  "cities": 1099,
+  "zipPages": 3217,
+  "fields": 196924,
+  "platformTests": 236,
+  "desktop": 4406,
+  "mobile": 4406,
+  "builderGalleries": {
+    "scratch": 60,
+    "customize": 48
+  },
+  "editorBrowser": "passed",
+  "allPagesSavedEditPreviewExport": "passed",
+  "apiOwnershipRestoreVariations": "passed",
+  "sourceZipCRC": "passed",
+  "cloudflareAssemblyFiles": 4517
+}
