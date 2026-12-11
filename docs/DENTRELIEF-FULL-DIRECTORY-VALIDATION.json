@@ -16,5 +16,56 @@
   "allPagesSavedEditPreviewExport": "passed",
   "apiOwnershipRestoreVariations": "passed",
   "sourceZipCRC": "passed",
-  "cloudflareAssemblyFiles": 4517
+  "cloudflareAssemblyFiles": 4517,
+  "exportedZipBrowser": "8 desktop/mobile checks: home, state, city and ZIP",
+  "sourceZipEntries": 4519,
+  "liveGallery": {
+    "cards": 48,
+    "scrolling": true,
+    "brokenImages": 0,
+    "invisibleCopy": 0
+  },
+  "livePlatform": [
+    {
+      "path": "/assets/portable-editor.js",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/assets/theme-mockups/index.json",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/api/theme-assets/dentrelief-dental-care/assets/theme.css",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "/api/theme-assets/dentrelief-dental-care/assets/photo-03582a75a9c05b.webp",
+      "status": 200,
+      "match": true
+    }
+  ],
+  "publication": {
+    "themeCommit": "089c38c089473457233c31b59659ca81ecba7f76",
+    "themeParent": "d19a7bf6bd8cca27958bdfed7751c0dc1b6ed267",
+    "platformCommit": "3effbec82fbd1fe8984472198bd43512fe9a5a93",
+    "themeWorkflow": 48721300650,
+    "platformCorrected": "b57f0d0f2aa1e3b9d89a6db63e1d32dc338e3a5d"
+  },
+  "githubIntegrity": {
+    "themeFilesVerified": 4523,
+    "allGitBlobSHAsMatch": true,
+    "tree": "1db033708ff3f7fcf24b9a763747ec55120076b6"
+  },
+  "verificationScope": "Disposable local accounts for editor/API/Builder tests; public live gallery and asset rollout verified without customer credentials. Full live-route sweep uses a version query to bypass stale responses and normalizes only Cloudflare email-obfuscation, its injected scripts and injection newline.",
+  "liveHTTP": {
+    "pages": 4406,
+    "assets": 104,
+    "allResponses200": true,
+    "contentSHA256MatchAfterCloudflareEmailAndBeaconNormalization": true,
+    "origin": "https://themes.sitelocal.cc/dentrelief-dental-care/"
+  },
+  "complete": true
 }
