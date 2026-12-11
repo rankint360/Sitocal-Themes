@@ -122,7 +122,7 @@ def theme_card(slug, archive, output):
             f'<h2>{html.escape(name)}</h2></div></div><div class="actions">'
             '<button type="button" data-full>Full screen</button>'
             f'<a href="/{slug}/" target="_blank" rel="noopener">Live demo</a>'
-            f'<a class="select" href="https://app.sitocal.com/create-website?theme={slug}">Select</a>'
+            f'<a class="select" href="https://app.sitelocal.cc/create-website?theme={slug}">Select</a>'
             '</div></li>')
 
 
