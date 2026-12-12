@@ -3,9 +3,14 @@
 body{font-family:Arial,Helvetica,system-ui,sans-serif}
 header{background:#fff}
 .brand img{display:block;width:164px;height:auto}
-.platform{font-weight:700;color:var(--cobalt);min-height:44px;display:flex;align-items:center}
+.platform{font-weight:700;color:#fff;background:var(--cobalt);min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 5px 18px #2454e626;transition:background .2s,box-shadow .2s}
+.platform:hover{background:#183cbb;box-shadow:0 7px 22px #2454e640}
+.platform span{font-size:20px}
 .eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--cobalt);margin-bottom:24px}
-.intro{padding:clamp(48px,7vw,88px) 0 40px;border-bottom:0}
+.intro{padding:clamp(48px,7vw,88px) 0 40px;border-bottom:0;text-align:center}
+.intro .eyebrow{display:inline-flex;padding:8px 16px;border:1px solid #c9d7ff;border-radius:999px;background:#eaf0ff}
+.intro p{margin-inline:auto}
+@media(max-width:620px){header .wrap{align-items:center;flex-wrap:wrap}.platform{margin-left:auto;font-size:12px;padding:10px 14px;max-width:100%}}
 h1{font:800 clamp(3.2rem,7.5vw,6.6rem)/.98 Arial,Helvetica,sans-serif;letter-spacing:-.065em}
 h1 em{font-style:normal;color:var(--cobalt)}
 .intro p{font-size:17px;max-width:58ch;line-height:1.7}
