@@ -103,7 +103,7 @@ def validate_assets(output):
     for file in output.rglob("*.html"):
         content = file.read_text(encoding="utf-8")
         parser = InlineStyles()
-        if CSS_URL.search(content):
+        if CSS_URL.search(html.unescape(content)):
             parser.feed(content)
         for style in parser.styles:
             for match in CSS_URL.finditer(style):
@@ -168,7 +168,9 @@ def theme_card(slug, archive, output):
     photo = f"/{slug}/assets/preview.jpg" if (output / slug / "assets/preview.jpg").is_file() else next((path for path in parser.paths if path.startswith(f"/{slug}/")
                   and (output / unquote(urlsplit(path).path).lstrip("/")).is_file()), "")
     rendered_preview = output / "previews" / f"{slug}.jpg"
-    if rendered_preview.is_file():
+    preview_manifest = output / "previews" / "index.json"
+    preview_record = json.loads(preview_manifest.read_text(encoding="utf-8")).get(slug, {}) if preview_manifest.is_file() else {}
+    if rendered_preview.is_file() and preview_record.get("version") == version:
         photo = f"/previews/{slug}.jpg"
         version = hashlib.sha256(rendered_preview.read_bytes()).hexdigest()[:16]
     photo_url = photo + ("?v=" + str(version) if photo and version else "")
@@ -193,6 +195,10 @@ def build(repo, output, minimum):
     for preview in sorted(template.with_name("previews").glob("*.jpg")):
         (output / "previews").mkdir(exist_ok=True)
         shutil.copyfile(preview, output / "previews" / preview.name)
+    preview_manifest = template.with_name("previews") / "index.json"
+    if preview_manifest.is_file():
+        (output / "previews").mkdir(exist_ok=True)
+        shutil.copyfile(preview_manifest, output / "previews" / "index.json")
     for slug, (_, archive) in sorted(releases.items()):
         unpack_theme(archive, slug, output)
     cards = "\n".join(theme_card(slug, archive, output)

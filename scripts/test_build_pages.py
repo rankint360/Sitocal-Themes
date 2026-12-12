@@ -1,8 +1,21 @@
-import importlib.util,tempfile,unittest
+import importlib.util,tempfile,unittest,json
+from zipfile import ZipFile
 from pathlib import Path
 spec=importlib.util.spec_from_file_location('build_pages',Path(__file__).with_name('build_pages.py'))
 builder=importlib.util.module_from_spec(spec);spec.loader.exec_module(builder)
 class AssetValidation(unittest.TestCase):
+ def test_painted_snapshot_cannot_override_a_newer_theme_release(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);(root/'fixture/assets').mkdir(parents=True);(root/'previews').mkdir()
+   (root/'fixture/index.html').write_text('<h1>Fixture</h1>')
+   (root/'fixture/assets/preview.jpg').write_bytes(b'current release snapshot')
+   (root/'previews/fixture.jpg').write_bytes(b'previous release painted snapshot')
+   manifest=root/'previews/index.json';manifest.write_text(json.dumps({'fixture':{'version':'1.0.0'}}))
+   archive=root/'fixture.zip'
+   with ZipFile(archive,'w') as z:z.writestr('theme.json',json.dumps({'name':'Fixture','version':'1.1.0'}))
+   self.assertIn('/fixture/assets/preview.jpg?v=1.1.0',builder.theme_card('fixture',archive,root))
+   manifest.write_text(json.dumps({'fixture':{'version':'1.1.0'}}))
+   self.assertIn('/previews/fixture.jpg?v=',builder.theme_card('fixture',archive,root))
  def test_cached_inventory_preserves_normalized_directory_and_query_links(self):
   with tempfile.TemporaryDirectory() as directory:
    root=Path(directory);(root/'assets').mkdir();(root/'nested').mkdir()
@@ -27,6 +40,8 @@ class AssetValidation(unittest.TestCase):
    with self.assertRaisesRegex(ValueError,'Missing paths'):builder.validate_assets(root)
    (root/'fixture/assets/photo.webp').write_bytes(b'fixture')
    self.assertEqual(builder.validate_assets(root),2)
+   (root/'fixture/index.html').write_text('<div style="background-image:u&#114;l&#40;/fixture/assets/missing.webp&#41;"></div>')
+   with self.assertRaisesRegex(ValueError,'Missing paths'):builder.validate_assets(root)
  def test_missing_css_background_is_rejected(self):
   with tempfile.TemporaryDirectory() as directory:
    root=Path(directory);(root/'assets').mkdir();(root/'assets/style.css').write_text('body{background:url("missing.jpg")}')
