@@ -78,5 +78,6 @@
       "url": "https://images.pexels.com/photos/12329328/pexels-photo-12329328.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp",
       "verified": "Visually inspected: under-sink water filtration and drain connections; not a garbage disposal or a drain-cleaning machine."
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

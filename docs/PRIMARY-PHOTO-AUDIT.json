@@ -1,0 +1,856 @@
+{
+  "themes": 48,
+  "scope": "First three distinct homepage photo assets: images over 18KB or explicitly curated in assets/photo-refresh.json. Byte-identical comparison; archived and supporting images excluded.",
+  "duplicateGroups": 0,
+  "duplicates": [],
+  "results": [
+    {
+      "theme": "alderwick-kitchens",
+      "release": "alderwick-kitchens-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/photo-abdf4fe7610867.webp",
+          "sha256": "380802f99fab4cff46608be6ee76ecf2d1045484da671c157f426e68a17dab76"
+        },
+        {
+          "path": "assets/photo-6f8127c6ef1d1d.webp",
+          "sha256": "181b7faae143fe6152dde6eb97265731cb916beb1013ae65afea62997647f274"
+        },
+        {
+          "path": "assets/photo-8a5b1602539e72.webp",
+          "sha256": "22542ea3b55b0023db9c14fda740f74e18278e13e9fd9b40adf549f9903c7429"
+        }
+      ]
+    },
+    {
+      "theme": "bayforge-commercial",
+      "release": "bayforge-commercial-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/commercial-hero.webp",
+          "sha256": "5c2266d7b77ddbb1562cb5979fcd084c569ce3f7ba47ed3c1b1592b58b4a25be"
+        },
+        {
+          "path": "assets/commercial-sunrise.webp",
+          "sha256": "362ff9298ba1c290711f343c586948c0cf672b949abfd0c19fb38315dba357c2"
+        }
+      ]
+    },
+    {
+      "theme": "canopy-harbor",
+      "release": "canopy-harbor-netlify-deploy-v1.5.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/39743618.webp",
+          "sha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3"
+        },
+        {
+          "path": "assets/pexels/36583708.webp",
+          "sha256": "44a8f81e1210095c17a410c35e9f2cce373828dd12bb87ea27f992b2504e2268"
+        },
+        {
+          "path": "assets/pexels/36302077.webp",
+          "sha256": "fdcc6460d24cffe17fe179b094244f6ca8edc8a652d9ae679909222ebce1054e"
+        }
+      ]
+    },
+    {
+      "theme": "canopy-harbor-habitat",
+      "release": "canopy-harbor-habitat-netlify-deploy-v1.5.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705"
+        },
+        {
+          "path": "assets/pexels/32803122.webp",
+          "sha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c"
+        },
+        {
+          "path": "assets/pexels/8146198.webp",
+          "sha256": "449e84851fd4304a8b3e04a16914a4ebfa8377a3042dcbf31e99cee50b1565af"
+        }
+      ]
+    },
+    {
+      "theme": "carrygrove-moving",
+      "release": "carrygrove-moving-netlify-deploy-v1.5.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/vendor/a794a90e7e.jpeg",
+          "sha256": "d78657bd085c010daa6aedaee0a4ddf2d212aece35ada73b775b212ae9179aad"
+        },
+        {
+          "path": "assets/vendor/5c58cd0de7.jpeg",
+          "sha256": "f4294c7a0ff3a21c1e079d94d2b77de0a01d4b092c5de34d8b6cec59e7d4127d"
+        },
+        {
+          "path": "assets/pexels/4247824.webp",
+          "sha256": "588fa05a0d63215a91a4660b61b3fb1f80d75973cb924c1c953b5e31db1e35cf"
+        }
+      ]
+    },
+    {
+      "theme": "carrygrove-roomplan",
+      "release": "carrygrove-roomplan-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/vendor/5c58cd0de7.jpeg",
+          "sha256": "ceb8ae33a057f9c778d1055b8a45c862712708e9766bd9be8e74e50c25dbba95"
+        },
+        {
+          "path": "assets/pexels/7464367.webp",
+          "sha256": "6856d09bca2c9abf85bebab9cc7af3b000866ba8a662ff1f257297406402af7b"
+        },
+        {
+          "path": "assets/pexels/32803122.webp",
+          "sha256": "84b72c57edccd241212f27abe76853072cce9ac4361b35d943d0435a1d2ef7c3"
+        }
+      ]
+    },
+    {
+      "theme": "cascade-junction-fixture-desk",
+      "release": "cascade-junction-fixture-desk-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/pool/copper-tee-dark-1200.webp",
+          "sha256": "d430e379c79e978ea7561c2f093e412b872a15fc9438f9b7bd5ce2ff4792616c"
+        },
+        {
+          "path": "assets/pexels/12880833.webp",
+          "sha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d"
+        },
+        {
+          "path": "assets/pexels/8146198.webp",
+          "sha256": "b6a691b604a4ec88a2b7219cea7f32d41cf4dfbf697ceb10d358ff63465da5f1"
+        }
+      ]
+    },
+    {
+      "theme": "cascade-junction-plumbing",
+      "release": "cascade-junction-plumbing-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/pool/copper-couplings-1200.webp",
+          "sha256": "c06d75539d5a288691e4fa61bd3bd21215c30f6c636de8a8053288809a482280"
+        },
+        {
+          "path": "assets/images/pool/copper-tee-dark-1200.webp",
+          "sha256": "2c9061d75f6010ee457edef4a6b49f46126125594ec0477733d99b6b94184148"
+        },
+        {
+          "path": "assets/pexels/34295403.webp",
+          "sha256": "a828f7eb2c30c39cf012a30b5846fb22e685e9cf1bfa88538cc2d981d45b5cb6"
+        }
+      ]
+    },
+    {
+      "theme": "cedarspan-plumbing",
+      "release": "cedarspan-plumbing-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/cedarspan-team-v1.webp",
+          "sha256": "47b609b9659aff46d1c6538b06aa7865f63bf54847a5e79e15da16d34668e372"
+        },
+        {
+          "path": "assets/photo-327abb904bb792.webp",
+          "sha256": "0f84bf97ddbb0c80900cf58b09550d359722a1494ecdf9721b91a584c387934b"
+        },
+        {
+          "path": "assets/photo-943838f9d3bf73.webp",
+          "sha256": "f71fcc8adeb66e1c9c91ca15f1826fd6678a0f8a8cb910f09e075f659d06358f"
+        }
+      ]
+    },
+    {
+      "theme": "citruswatch-pest-care",
+      "release": "citruswatch-pest-care-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "9c75edad4b9467251c71778a79de52f1a56b4d1aabc0edef50948a9da47edec4"
+        },
+        {
+          "path": "assets/pexels/36583708.webp",
+          "sha256": "8d4bb521e6dcd5ed731e2d6feafc69aa88bada50cbb0abd9e28d7e731b200305"
+        }
+      ]
+    },
+    {
+      "theme": "civicbastion",
+      "release": "civicbastion-netlify-deploy-v1.4.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/civicbastion-technician-at-work-505ab2bf.webp",
+          "sha256": "29ceef35ec6ed82e1429509967390b74d43b0a1ab3c384dc433e20b5b6e5c09d"
+        },
+        {
+          "path": "assets/images/gen/civicbastion-technician-on-site-d90af8e7.webp",
+          "sha256": "22b4d0f43acd216acae40cfb563932bb0516fa7eb985929f0127e311e7af929a"
+        },
+        {
+          "path": "assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+          "sha256": "abafb9ea9cd15a2433512b4794db3486f698c898681e739cf5ab6c02d4fd0e10"
+        }
+      ]
+    },
+    {
+      "theme": "civicbastion-routebook",
+      "release": "civicbastion-routebook-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+          "sha256": "95e3cbae375d151cd6a33bbdd1a37f2e6dd14ba58d8048fa43c9bfa3b13fb648"
+        },
+        {
+          "path": "assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+          "sha256": "259f32065f7bafb7623a1c6a847fbaea49fdcff1748ad7a32dd5624b524ecf52"
+        },
+        {
+          "path": "assets/pexels/39743618.webp",
+          "sha256": "67d2e45256967d09406c2a44a9de222d267fad752a4e2941428695596bd910f3"
+        }
+      ]
+    },
+    {
+      "theme": "clearflow",
+      "release": "clearflow-netlify-deploy-v1.6.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f"
+        },
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a"
+        },
+        {
+          "path": "assets/pexels/12329328.webp",
+          "sha256": "9261260656d4584fd2ee99454cf45df89951c26ed00b88f099e9a35622c762a9"
+        }
+      ]
+    },
+    {
+      "theme": "copperline",
+      "release": "copperline-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/technician.jpg",
+          "sha256": "58afa50d4866ec6662aaad7fb80f8f89a3eb1a5e5745a66cb172295a30abaf52"
+        },
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "11f1735cc89b474b83881330e30d884730c0d98fe1bc963fcec1e999ad825c12"
+        },
+        {
+          "path": "assets/pexels/32803122.webp",
+          "sha256": "98c78b2405e9b4658a856bda95f4bdb2200262ba93dc4028f2af8c0320441dc7"
+        }
+      ]
+    },
+    {
+      "theme": "dentrelief-dental-care",
+      "release": "dentrelief-dental-care-netlify-deploy-v1.2.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/photo-0c60ec1c3aa62d.webp",
+          "sha256": "22538254c7bbeea8fa8049c83426d244d43789b512aa9255bf5710afa36bf817"
+        },
+        {
+          "path": "assets/photo-f502bb48d13ad2.webp",
+          "sha256": "8d96eb0243328c80b57d363e288380d16b14390b8c83a7a6f9908eec45800bc8"
+        },
+        {
+          "path": "assets/photo-cd6ffd90d5b175.webp",
+          "sha256": "ba58b7b8364a41d7070d0ebe7e49d7ccb0e97f1c3b16de05c38f8490d375c8a6"
+        }
+      ]
+    },
+    {
+      "theme": "drainora",
+      "release": "drainora-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "84a3dc05ca3908e3f269da9a1db73e21770b6cfabeff8dfce4a2a39a0c374bd1"
+        },
+        {
+          "path": "assets/pexels/34295403.webp",
+          "sha256": "ee36f66915af19cf94d019590034623debb242d617a2465f0a67953cc73aa392"
+        },
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "46fe4f05228a956f9f38316f976ec634d1817a40e911660463f2061bad6f7fbc"
+        }
+      ]
+    },
+    {
+      "theme": "dryhaven-water-removal",
+      "release": "dryhaven-water-removal-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/water-damage-6ba9696f9c7d.jpg",
+          "sha256": "bf3b8087ae72613f06685a30a02c62328a48c7f6fcc59089194c638e3dbe977d"
+        },
+        {
+          "path": "assets/water-damage-db114c53958c.jpg",
+          "sha256": "7cbd5f403ca0b94b697f891e3fe889f74ea18205b671bd20d504f6c0acf25d0a"
+        },
+        {
+          "path": "assets/water-damage-b5c5d27b6656.jpg",
+          "sha256": "dfc286152409fab82bfff4b9e226e99ec22f389a077fb72193c2fe4c547608af"
+        }
+      ]
+    },
+    {
+      "theme": "duneshield",
+      "release": "duneshield-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/duneshield-technicians-c0d4cddb.webp",
+          "sha256": "3d5127f51b5d8a2d69db4e3ad4b7e5fb0b43f57d68cc2d182bc01981f404d1c7"
+        },
+        {
+          "path": "assets/pexels/36302077.webp",
+          "sha256": "0369d8264399ce280ff03440319973f2b60088d05393cacccdbd60155411ff7b"
+        },
+        {
+          "path": "assets/pexels/8146198.webp",
+          "sha256": "b2755324b5d9ec8441b7d1ae364dd22afcee29d718ebc655c508bda937a23dc4"
+        }
+      ]
+    },
+    {
+      "theme": "duneshield-courtyard",
+      "release": "duneshield-courtyard-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "afa84264f57caa6764993698e4f20f242d3c11a59e7a80cc9d9ca0894b577b98"
+        },
+        {
+          "path": "assets/images/gen/duneshield-courtyard-technicians-c0d4cddb.webp",
+          "sha256": "51763a7f75318055daef75ec28a993803d6f39a7c4d1106b0e4646fc996a1494"
+        },
+        {
+          "path": "assets/pexels/32803122.webp",
+          "sha256": "eb08fc2c7877e033c5366edcaf6015a49c80e383c3661015f3a7beb80db7b686"
+        }
+      ]
+    },
+    {
+      "theme": "emberwell-water-heating",
+      "release": "emberwell-water-heating-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/heater-6b654594b1.webp",
+          "sha256": "6dfc912dc298211abc0b9ae8ad71331cb1e79bb1b1142d7bf5770982d6469a24"
+        },
+        {
+          "path": "assets/images/heater-cf742cab42.webp",
+          "sha256": "e7424cd003c66b781ab1be49ae74bfa9b45dac2bd0c8f58c508f542eed87ef14"
+        },
+        {
+          "path": "assets/images/heater-8dcf8c08fb.webp",
+          "sha256": "0ee68606c2b2963835e9f1261b695b8e9669acf5f3fde0fc9f1b4d111a4c1905"
+        }
+      ]
+    },
+    {
+      "theme": "havenlift-residential",
+      "release": "havenlift-residential-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/residential-hero.webp",
+          "sha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c"
+        },
+        {
+          "path": "assets/residential-brick.webp",
+          "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3"
+        },
+        {
+          "path": "assets/residential-driveway.webp",
+          "sha256": "303b438429f87d5c97352fabbfc4976e3893a024205946a46bdcd0d27777931a"
+        }
+      ]
+    },
+    {
+      "theme": "jetbrook",
+      "release": "jetbrook-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/index-1bb5d7f3.webp",
+          "sha256": "7572486180d4beffeb1ad2cac7ef9802d29211fcbf9ba991c71aebee6fc16e4c"
+        },
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "e54a4413b2a09a5f771d383191cf84af9b12b2cd6c35fdeba1cb08a689b5594d"
+        },
+        {
+          "path": "assets/pexels/5237888.webp",
+          "sha256": "c2ca338a6eba58154959f4da4b1a8d48d51887ec04a2394db178eeafff05dae3"
+        }
+      ]
+    },
+    {
+      "theme": "jetbrook-linecheck",
+      "release": "jetbrook-linecheck-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "435a2a5727e036ca04dd50b8aa29c4cfcb15343b907b3823862539672758c2ca"
+        },
+        {
+          "path": "assets/pexels/10099103.webp",
+          "sha256": "6fffbfb3c618835244e590f435e014ddb587f0591902bac0b45de43a7209a9b5"
+        },
+        {
+          "path": "assets/pexels/5237888.webp",
+          "sha256": "207c61cf86f44d679c42f05d2941fd2093ac66e687ed2e515d8a6d7503552543"
+        }
+      ]
+    },
+    {
+      "theme": "liftstone-doors",
+      "release": "liftstone-doors-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/b92abd54bf8047.webp",
+          "sha256": "0fc7713bb6b1729251707f118fe223c56fc8384346993c06784363cb447e7929"
+        },
+        {
+          "path": "assets/9e4ea45b679c16.webp",
+          "sha256": "7736450556f43f194cebde19fedf7f90118bbfbcdddfe15d7efad51596d2e79d"
+        },
+        {
+          "path": "assets/pexels/residential-brick.webp",
+          "sha256": "12996c9a31d9c61d904b472be70bfe144fd0667c82908b60e672e2c450d94475"
+        }
+      ]
+    },
+    {
+      "theme": "liftstone-workshop",
+      "release": "liftstone-workshop-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/residential-hero.webp",
+          "sha256": "55d5c8b3c9ada5643f5afdef8da55001049313886b0b7e221b50add07a0a00e7"
+        },
+        {
+          "path": "assets/pexels/residential-brick.webp",
+          "sha256": "0db2ee45e1bd97196ebafc5657b2de779b04d1cd661d95b57de215c2850397ea"
+        },
+        {
+          "path": "assets/pexels/residential-suburban.webp",
+          "sha256": "d2dd49d9971178144f0bf6f28446c70e614b09d2e4a5d61e07b02af4afc68040"
+        }
+      ]
+    },
+    {
+      "theme": "loftmark-insulation",
+      "release": "loftmark-insulation-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/6124239.jpg",
+          "sha256": "d853e792f83fa39214677465d906af1f37bda4f32ff3bca211c67f89ad552082"
+        },
+        {
+          "path": "assets/spray-foam.jpg",
+          "sha256": "77cfc89c2e26cef17016fa77db888b2b2771ec2adb2213737d666f5feca604c9"
+        },
+        {
+          "path": "assets/pexels/38749884.jpg",
+          "sha256": "d2427b543084d22c099f953b19e87406138305cc1b9ed2035be27f5805bd2180"
+        }
+      ]
+    },
+    {
+      "theme": "loftmark-studio",
+      "release": "loftmark-studio-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/insulation-technician.png",
+          "sha256": "c212936692bd810c654f0db0f2f13b06c1f228e296f0e23c9f07e2fd18cb53b1"
+        },
+        {
+          "path": "assets/spray-foam.jpg",
+          "sha256": "725690f4e0a5344fd2ea70444084416be96e40380880b97cc1dabff8547f05a0"
+        },
+        {
+          "path": "assets/pexels/6124239.jpg",
+          "sha256": "1b77addac16d82b1702dbf4befceea09f573cb517cad53a8da71499c58ef4ab0"
+        }
+      ]
+    },
+    {
+      "theme": "overcrest-garage-doors",
+      "release": "overcrest-garage-doors-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/residential-hero.webp",
+          "sha256": "aa474b99d01b0098d80a8e7d56b832cf75816e14fd8783f135e804e37fb84571"
+        },
+        {
+          "path": "assets/pexels/residential-brick.webp",
+          "sha256": "2431dbbf48a46e9490a8f05a7228925d14eebaad5fa649a94bd36c8fdd9093e9"
+        },
+        {
+          "path": "assets/pexels/residential-suburban.webp",
+          "sha256": "cb017fddc87ee3e1665ff92abd3cf14338f80c7759f38b3ebce775e960910dab"
+        }
+      ]
+    },
+    {
+      "theme": "palmetto-ledger",
+      "release": "palmetto-ledger-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/index-6e86d7cc.webp",
+          "sha256": "5991d000645ed9807e3b22a268ec6bbea1d07161e790ad8563c27778e3989208"
+        },
+        {
+          "path": "assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+          "sha256": "be9821984c893bd2862e111594c0e1d8b004a75327522fb5400423cd8aa79480"
+        },
+        {
+          "path": "assets/pexels/36583708.webp",
+          "sha256": "c789eecea57541ef00a696b0956ae955d220d72f38fb2e04d63a479a15f758c9"
+        }
+      ]
+    },
+    {
+      "theme": "palmetto-ledger-steward",
+      "release": "palmetto-ledger-steward-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+          "sha256": "6cfd488e8de49ba3fcf0a95f98d9383494d1eeadc2eaa40c052cbb5d254d61d9"
+        },
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "8b2be6593fd32991a4a25b473692c56fcbae12cbf01c6f83f0da9aed006b09d3"
+        },
+        {
+          "path": "assets/pexels/36302077.webp",
+          "sha256": "8c2e84c5d6cc4fa9a4e3394a8e8bc7d7043b9de7a0637681c9817351690d002e"
+        }
+      ]
+    },
+    {
+      "theme": "pestward",
+      "release": "pestward-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/19029037.webp",
+          "sha256": "f872c0307af739086c2f1415b97dc14d67ebedf0eef421800c521ffc3fcef901"
+        },
+        {
+          "path": "assets/pexels/37116606.webp",
+          "sha256": "7d1341c1a10d23c610542219bdc265a58bbc11d9993ba59bce218ae1a28b88b5"
+        },
+        {
+          "path": "assets/pexels/39743618.webp",
+          "sha256": "0588aee30d95c3c751c6a255b44b84d7eef5860b3cfeee88909336df122ed04a"
+        }
+      ]
+    },
+    {
+      "theme": "pestward-fieldworks",
+      "release": "pestward-fieldworks-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/37116606.webp",
+          "sha256": "b7bd822e8794595bd0c9f4eaedd4b14c09cc442806f347a9cbb76f7b957698da"
+        },
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "e0bffc7693758572c16c8535fbbca6c8ca1a628223ea8b1b65d53b69edb7c78b"
+        },
+        {
+          "path": "assets/pexels/39743618.webp",
+          "sha256": "1f5f8dc4a9aa8449ffb8671d090dd436a1836eed88c7a59a56e82eabb702dc0a"
+        }
+      ]
+    },
+    {
+      "theme": "redbank-incident-desk",
+      "release": "redbank-incident-desk-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/redbank-incident-desk-team-at-work-ba55e640.webp",
+          "sha256": "739c34228d91a5d721908bd3ecf115fd3fff0cc491d0fb55c2215d50bbecb95d"
+        },
+        {
+          "path": "assets/images/gen/careful-professional-work-6f70de03.webp",
+          "sha256": "c19b044538a7acb0d80cc60bb7ffab9c18aad0c2a19a0815d54fa1c4caef5597"
+        },
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "ac23ba52b29bc8ec3815c0b08eb3532175645596e42d9ac6b2d0cf7669ac6b7d"
+        }
+      ]
+    },
+    {
+      "theme": "redbank-recovery",
+      "release": "redbank-recovery-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/water-damage-restoration-in-austin-7db5640d.webp",
+          "sha256": "ca182a934731df00f1b03b0f5e20dd8be38b82588eb18bf532f2b5b8dfe59e67"
+        },
+        {
+          "path": "assets/images/gen/redbank-recovery-team-at-work-ba55e640.webp",
+          "sha256": "e01dcf958062a6966fbf87dfb2a8f09e2343be7304b021ca8471aca57cbec79f"
+        },
+        {
+          "path": "assets/images/gen/careful-professional-work-6f70de03.webp",
+          "sha256": "77e6e0d74325eae1d9baa924be0dbc4a1e6484d0ee1a336d31a2ade0ccef0871"
+        }
+      ]
+    },
+    {
+      "theme": "ridgestead-atelier",
+      "release": "ridgestead-atelier-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/roof-c0268a7a428a.webp",
+          "sha256": "782ebcb4f53649102ecd2eecbbf3c792c649883745acae4e8c6440ec2258b12b"
+        },
+        {
+          "path": "assets/roof-4a72e8a36578.webp",
+          "sha256": "5a3dac6859bac3d47f8cb224f26407e19d3ad9d9f893d92c2336f254704e8bb9"
+        },
+        {
+          "path": "assets/roof-09777703dc01.webp",
+          "sha256": "5fe24e614fac926955dada7f8c9387d20912addb9358736225f37046e901d25b"
+        }
+      ]
+    },
+    {
+      "theme": "ridgestead-roofing",
+      "release": "ridgestead-roofing-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/roof-4a72e8a36578.webp",
+          "sha256": "41ce953c5bcf75872a9f7d1e1195ef7a96c6c4841041c1620162e3c2fd1ad27d"
+        },
+        {
+          "path": "assets/roof-c0268a7a428a.webp",
+          "sha256": "658a2d06b0b848718a3cb4a08b411246bead830ffdf0a262800b09ae176cbd37"
+        },
+        {
+          "path": "assets/roof-09777703dc01.webp",
+          "sha256": "240d8ec32d9a7ac8bdbb9cd9426ed95c7d5b378d2523535cca1e1c8437dd1f1f"
+        }
+      ]
+    },
+    {
+      "theme": "rillstead-drybook",
+      "release": "rillstead-drybook-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/demo/crew-extraction-1600.webp",
+          "sha256": "6289d2bcabd6776b485f393af71329284d8921407fe609ab8abb755b25978986"
+        },
+        {
+          "path": "assets/images/demo/dry-carpet-room-1600.webp",
+          "sha256": "3747966c5a6a62e5802c5cc9c401360ee3ff5535f76b778a6bad2f675dfe24bf"
+        },
+        {
+          "path": "assets/pexels/8146198.webp",
+          "sha256": "733e63e32d0666b1022e81678c6b1b7215ccb36ea5a16b282050dcfb35870048"
+        }
+      ]
+    },
+    {
+      "theme": "rillstead-restoration",
+      "release": "rillstead-restoration-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/demo/crawlspace-1600.webp",
+          "sha256": "45d95aac943779fd0fe55898f9f6e0024136bd5e1018c8f0d8dc3156f9ff0775"
+        },
+        {
+          "path": "assets/images/demo/crew-extraction-1600.webp",
+          "sha256": "24e2137eb33061ae47ea69080362a8fcd57a6c96076b1a48a46ece25c99cdde8"
+        },
+        {
+          "path": "assets/images/demo/dry-carpet-room-1600.webp",
+          "sha256": "3297a7e74700821e3eccb39cb8273984664b0a06a7eaec4a62f041148162f068"
+        }
+      ]
+    },
+    {
+      "theme": "saguaro-bath-remodel",
+      "release": "saguaro-bath-remodel-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/photo-5fccd553e98f92.webp",
+          "sha256": "09ac8c2baaab48ee2904800d94548d2395ba80b4a0c6b85cab5abd0ff930a17c"
+        }
+      ]
+    },
+    {
+      "theme": "slabtrace",
+      "release": "slabtrace-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "15faa64b04065cc310ee858e6bb009ddab8b2c864a61e54037876a17494dff27"
+        },
+        {
+          "path": "assets/vendor/ec3f0a13c2.jpeg",
+          "sha256": "ba1e3bfe6e69077251adfb117b6c69fa21291aa843288c365b6e3ffd7a7b0ff7"
+        },
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "539de19c82bc27d80941455b8fa3cb02431130605976a28ebfe441edb190cb9e"
+        }
+      ]
+    },
+    {
+      "theme": "slabtrace-survey",
+      "release": "slabtrace-survey-netlify-deploy-v1.4.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/vendor/ec3f0a13c2.jpeg",
+          "sha256": "bcaf4061438366f91e5174650d5a566aabb20f8c7a7a36190034f33c29a0e23f"
+        },
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "757c1a22a0a52e4c917e2a34e3f65a25f610d6adc9888383ea86743624f82c91"
+        },
+        {
+          "path": "assets/pexels/39743618.webp",
+          "sha256": "aeca245847a892b8f7bcda02c84b02d8e87871f8d59203ee4e7301603c85f905"
+        }
+      ]
+    },
+    {
+      "theme": "terraline-fieldworks",
+      "release": "terraline-fieldworks-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/12880833.webp",
+          "sha256": "9a37734b1c5dd34de39570b18482b315429d34f21b14cded78c4abf8d04d48ef"
+        },
+        {
+          "path": "assets/pexels/10099103.webp",
+          "sha256": "0d49af5e3a6f8265c9f0d62ee7bb0edacd61d78bc6b2fd2ae97b375fa430f522"
+        },
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "1959eed70d931f45b147d8043b075ce5aa6613dcc0091a8594b6c8e387bfa04c"
+        }
+      ]
+    },
+    {
+      "theme": "terraline-sewer",
+      "release": "terraline-sewer-netlify-deploy-v1.1.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/12880833.webp",
+          "sha256": "23e04893ea917002593f1196dd357d2663dc0d59e641b7bd1ef1f87e65ec4170"
+        },
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "cc1513af3f6f2b8cd4a9a6dc7aab11524dbd946bef616c4a3cd58273d4500049"
+        },
+        {
+          "path": "assets/pexels/32803122.webp",
+          "sha256": "353499ea0513487ca4edfc5327c8d2b24fa9e248f8c3ac9fb662d5382a584e3e"
+        }
+      ]
+    },
+    {
+      "theme": "tidewell-plumbing",
+      "release": "tidewell-plumbing-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/images/gen/engineer-with-safety-gear-inspecting-red-industr-4d7130c7.webp",
+          "sha256": "948c9c8dc2b4f0c3aa678470375bb3b3b612257aa3891228402e479a630c5425"
+        },
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "e16c23fee6512e669123b1160fe8c41539b8162fe614eb7274e9daab90c8e3cd"
+        },
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "9482fad7684f6055a74733c519cacfda9c2ba02a6aeebb4ad9975820af4aa282"
+        }
+      ]
+    },
+    {
+      "theme": "tidewell-service-desk",
+      "release": "tidewell-service-desk-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/16509869.webp",
+          "sha256": "08972820ba04185a471576c87db1dd991040be091970b124f873d60a2cee99de"
+        },
+        {
+          "path": "assets/pexels/12880833.webp",
+          "sha256": "548759bb54be686d515388ec8e008f9fb02beeef981add810fe726923f9269c3"
+        },
+        {
+          "path": "assets/pexels/32588548.webp",
+          "sha256": "ddf81f504d81c0e4c0ff166b6b60cc9426ec39df7611efa8f774d371ee12a33b"
+        }
+      ]
+    },
+    {
+      "theme": "trackstead",
+      "release": "trackstead-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/residential-hero.webp",
+          "sha256": "5d97cf2d173d725c022d889c93de8fb841773029dc4aeaaf78f088206c52264f"
+        },
+        {
+          "path": "assets/pexels/residential-brick.webp",
+          "sha256": "83adda0dfeffde62d9aaa18d943202f0339862d4dd9bc6509f29ab97854b4c96"
+        },
+        {
+          "path": "assets/pexels/20548104.webp",
+          "sha256": "fc5450ce88f5921118c21b53e64771c9d9a7d0ab11f46694474b845025a19e4d"
+        }
+      ]
+    },
+    {
+      "theme": "trackstead-forge",
+      "release": "trackstead-forge-netlify-deploy-v1.5.1.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/residential-brick.webp",
+          "sha256": "5c4e18fc1bc21e8e48c799cfb5a6d176dced4235750ab92f065e6afe13053d7a"
+        },
+        {
+          "path": "assets/pexels/37341629.webp",
+          "sha256": "7003fbc1fc162557b3bca8f186f397d63d52d5d3b0007748927b23aa9847d66e"
+        },
+        {
+          "path": "assets/pexels/8031873.webp",
+          "sha256": "c5316b334e203d06d1c07ead4d61307e2bf2616a7ac0a99c4a2e557a401d3785"
+        }
+      ]
+    },
+    {
+      "theme": "ventmere-ductless",
+      "release": "ventmere-ductless-netlify-deploy-v1.1.0.zip",
+      "primaryPhotos": [
+        {
+          "path": "assets/pexels/38788452.jpg",
+          "sha256": "1f8a218639d51432c698ce79a7001f786ae2b9250097ac674afcac07aae6c29c"
+        },
+        {
+          "path": "assets/pexels/5463580.jpg",
+          "sha256": "1e7ff916aa6f4802b8f19ae42223d2271e05ee282629ab4db4fb844d0d675b42"
+        },
+        {
+          "path": "assets/pexels/41253532.jpg",
+          "sha256": "42499f8deeaea6d9422810dd8fb024a0da284d43a8d8bbbdf6b951596ba71cbb"
+        }
+      ]
+    }
+  ]
+}

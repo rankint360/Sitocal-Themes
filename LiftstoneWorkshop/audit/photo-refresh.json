@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\residential-hero.webp",
+      "sha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c",
+      "folder": "LiftstoneWorkshop",
+      "id": "liftstone-workshop",
+      "replacement": {
+        "id": "9794375",
+        "source": "https://www.pexels.com/photo/red-shutter-on-concrete-wall-building-9794375/",
+        "category": "garage",
+        "description": "",
+        "bytes": 179218,
+        "sha256": "ee2316047abb5e315f6554638af158a804895108521b33cfd7d6b8407b1ad93f",
+        "download": "https://images.pexels.com/photos/9794375/pexels-photo-9794375.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1201
+      ],
+      "download": "https://images.pexels.com/photos/9794375/pexels-photo-9794375.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1201&fit=crop&q=84&fm=webp",
+      "replacementSha256": "55d5c8b3c9ada5643f5afdef8da55001049313886b0b7e221b50add07a0a00e7",
+      "replacementBytes": 228436,
+      "alt": "Red shutter on concrete wall building",
+      "pages": [
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\residential-brick.webp",
+      "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "folder": "LiftstoneWorkshop",
+      "id": "liftstone-workshop",
+      "replacement": {
+        "id": "7475555",
+        "source": "https://www.pexels.com/photo/exterior-of-old-building-with-gray-doors-7475555/",
+        "category": "garage",
+        "description": "",
+        "bytes": 190061,
+        "sha256": "42d7e8483122ffd9fefca137f31d265e88131ad4add25870c29fe7dae15671cd",
+        "download": "https://images.pexels.com/photos/7475555/pexels-photo-7475555.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "download": "https://images.pexels.com/photos/7475555/pexels-photo-7475555.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "replacementSha256": "0db2ee45e1bd97196ebafc5657b2de779b04d1cd661d95b57de215c2850397ea",
+      "replacementBytes": 252410,
+      "alt": "Exterior of old building with gray doors",
+      "pages": [
+        "index.html"
+      ]
+    }
+  ]
+}

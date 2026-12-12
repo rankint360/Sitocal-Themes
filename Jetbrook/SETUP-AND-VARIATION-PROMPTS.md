@@ -1,10 +1,10 @@
-# Jetbrook 1.5.0
+# Jetbrook 1.5.1
 
 Marine-blue and warm-sand drain-service notebook: documentary drain photographs, straight service rules, numbered inspection steps and wide inset image frames.
 
 ## Deployment
 
-Extract `jetbrook-netlify-deploy-v1.5.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+Extract `jetbrook-netlify-deploy-v1.5.1.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
 The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
 

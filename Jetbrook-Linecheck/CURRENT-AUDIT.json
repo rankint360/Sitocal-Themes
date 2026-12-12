@@ -1,7 +1,7 @@
 {
   "id": "jetbrook-linecheck",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 20,
   "currentPages": 21,
   "responsiveChecks": 63,
@@ -47,6 +47,13 @@
       ]
     }
   },
-  "deployBytes": 2570049,
-  "sourceBytes": 4360659
+  "deployBytes": 2548443,
+  "sourceBytes": 4418946,
+  "photoRefresh": {
+    "id": "jetbrook-linecheck",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 2
+  }
 }

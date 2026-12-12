@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\32803122.webp",
+      "sha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "folder": "Copperline",
+      "id": "copperline",
+      "replacement": {
+        "id": "140963",
+        "source": "https://www.pexels.com/photo/white-painted-house-near-green-leafed-trees-140963/",
+        "category": "property",
+        "description": "",
+        "bytes": 311900,
+        "sha256": "a2d059553af20cafa88297a779d89a864ec1454f8300a6d39ddb5173e9db9a9a",
+        "download": "https://images.pexels.com/photos/140963/pexels-photo-140963.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1620
+      ],
+      "download": "https://images.pexels.com/photos/140963/pexels-photo-140963.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "replacementSha256": "98c78b2405e9b4658a856bda95f4bdb2200262ba93dc4028f2af8c0320441dc7",
+      "replacementBytes": 411080,
+      "alt": "White painted house near green leafed trees",
+      "pages": [
+        "index.html",
+        "contact/index.html",
+        "privacy/index.html",
+        "locations/belle-glade/index.html",
+        "locations/boca-raton/index.html",
+        "services/hydro-jetting/index.html",
+        "services/toilet-drain-cleaning/index.html",
+        "services/video-camera-drain-inspection/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\16509869.webp",
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "folder": "Copperline",
+      "id": "copperline",
+      "replacement": {
+        "id": "29226620",
+        "source": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/",
+        "category": "plumbing",
+        "description": "Professional Plumber Installing a Radiator Pipe",
+        "bytes": 106405,
+        "sha256": "a869210fb0503ad2b4bb8a70dd9fc3e40ccef4c0f6316961ab04bf12579bcd9d",
+        "download": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        715
+      ],
+      "download": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "replacementSha256": "11f1735cc89b474b83881330e30d884730c0d98fe1bc963fcec1e999ad825c12",
+      "replacementBytes": 43902,
+      "alt": "Professional Plumber Installing a Radiator Pipe",
+      "pages": [
+        "index.html",
+        "locations/index.html",
+        "locations/cloud-lake/index.html",
+        "services/drain-snaking/index.html",
+        "services/sewer-line-cleaning/index.html",
+        "services/tub-and-shower-drain-cleaning/index.html"
+      ]
+    }
+  ]
+}

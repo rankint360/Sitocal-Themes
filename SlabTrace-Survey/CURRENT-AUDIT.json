@@ -1,7 +1,7 @@
 {
   "id": "slabtrace-survey",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 19,
   "currentPages": 20,
   "responsiveChecks": 60,
@@ -53,6 +53,13 @@
       }
     ]
   },
-  "deployBytes": 2440199,
-  "sourceBytes": 4539625
+  "deployBytes": 2304278,
+  "sourceBytes": 4490883,
+  "photoRefresh": {
+    "id": "slabtrace-survey",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 3
+  }
 }

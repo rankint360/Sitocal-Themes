@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "Redbank-Incident-Desk",
+      "id": "redbank-incident-desk",
+      "replacement": {
+        "id": "9459185",
+        "source": "https://www.pexels.com/photo/photo-of-a-car-in-front-of-a-house-9459185/",
+        "category": "property",
+        "description": "",
+        "bytes": 402900,
+        "sha256": "fa900f2bed9887c6242544b96cd0320654df2b41e68a46190320aac0ba4c8e2d",
+        "download": "https://images.pexels.com/photos/9459185/pexels-photo-9459185.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/9459185/pexels-photo-9459185.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "ac23ba52b29bc8ec3815c0b08eb3532175645596e42d9ac6b2d0cf7669ac6b7d",
+      "replacementBytes": 114530,
+      "alt": "Photo of a car in front of a house",
+      "pages": [
+        "index.html",
+        "flood-cleanup/index.html",
+        "leak-and-burst-pipe-cleanup/index.html",
+        "locations/index.html",
+        "water-damage-restoration-cedar-park/index.html",
+        "water-damage-restoration-georgetown/index.html",
+        "water-damage-restoration-leander/index.html"
+      ]
+    }
+  ]
+}

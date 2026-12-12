@@ -5,6 +5,9 @@ import html
 from html.parser import HTMLParser
 import json
 import re
+import posixpath
+import hashlib
+import shutil
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit, urljoin
 from zipfile import ZipFile
@@ -78,6 +81,10 @@ def unpack_theme(archive, slug, output):
 
 def validate_assets(output):
     missing = set()
+    # Resolve repeated navigation and image references against one file inventory.
+    # Large directories otherwise repeat millions of filesystem probes.
+    files = {path.relative_to(output).as_posix() for path in output.rglob("*") if path.is_file()}
+    checked_links = set()
     class InlineStyles(HTMLParser):
         def __init__(self):
             super().__init__()
@@ -96,19 +103,22 @@ def validate_assets(output):
     for file in output.rglob("*.html"):
         content = file.read_text(encoding="utf-8")
         parser = InlineStyles()
-        parser.feed(content)
+        if CSS_URL.search(content):
+            parser.feed(content)
         for style in parser.styles:
             for match in CSS_URL.finditer(style):
                 value = match[1].strip().strip('"\'')
                 if value.startswith(('data:', '#', 'http:', 'https:', '//')):
                     continue
-                path = unquote(urlsplit(urljoin('/' + file.relative_to(output).as_posix(), value)).path).lstrip('/')
-                if not (output / path).is_file():
+                path = posixpath.normpath('/' + unquote(urlsplit(urljoin('/' + file.relative_to(output).as_posix(), value)).path)).lstrip('/')
+                if path not in files:
                     missing.add(value + ' in ' + file.relative_to(output).as_posix())
         for value in STATIC_LINK.findall(content):
-            path = unquote(urlsplit(html.unescape(value)).path).lstrip("/")
-            target = output / path
-            if not any(item.is_file() for item in (target, target / "index.html", output / (path + ".html"))):
+            if value in checked_links:
+                continue
+            checked_links.add(value)
+            path = posixpath.normpath('/' + unquote(urlsplit(html.unescape(value)).path)).lstrip("/")
+            if not any(item in files for item in (path, (path.rstrip('/') + "/index.html").lstrip('/'), path + ".html")):
                 missing.add(value)
     if missing:
         raise ValueError("Missing paths: " + ", ".join(sorted(missing)[:25]))
@@ -118,12 +128,12 @@ def validate_assets(output):
             value = next(part for part in match.groups() if part is not None)
             if value.startswith(("data:", "#", "http:", "https:", "//")):
                 continue
-            path = unquote(urlsplit(urljoin("/" + file.relative_to(output).as_posix(), value)).path).lstrip("/")
-            if not (output / path).is_file():
+            path = posixpath.normpath('/' + unquote(urlsplit(urljoin("/" + file.relative_to(output).as_posix(), value)).path)).lstrip("/")
+            if path not in files:
                 missing.add(value + " in " + file.relative_to(output).as_posix())
     if missing:
         raise ValueError("Missing CSS assets: " + ", ".join(sorted(missing)[:25]))
-    count = sum(path.is_file() for path in output.rglob("*"))
+    count = len(files)
     if count > 20_000:
         raise ValueError(f"{count} files exceed the configured Pages deployment limit")
     return count
@@ -144,6 +154,7 @@ class ThemePhotos(HTMLParser):
 def theme_card(slug, archive, output):
     name = slug.replace("-", " ").title()
     category = ""
+    version = ""
     with ZipFile(archive) as package:
         metadata_path = next((entry for entry in package.namelist()
                               if PurePosixPath(entry) == PurePosixPath("theme.json")), None)
@@ -151,11 +162,17 @@ def theme_card(slug, archive, output):
             metadata = json.loads(package.read(metadata_path))
             name = metadata.get("name") or name
             category = metadata.get("category") or ""
+            version = metadata.get("version") or ""
     parser = ThemePhotos()
     parser.feed((output / slug / "index.html").read_text(encoding="utf-8"))
     photo = f"/{slug}/assets/preview.jpg" if (output / slug / "assets/preview.jpg").is_file() else next((path for path in parser.paths if path.startswith(f"/{slug}/")
                   and (output / unquote(urlsplit(path).path).lstrip("/")).is_file()), "")
-    image = f'<img src="{html.escape(photo)}" alt="" loading="lazy" decoding="async">' if photo else ""
+    rendered_preview = output / "previews" / f"{slug}.jpg"
+    if rendered_preview.is_file():
+        photo = f"/previews/{slug}.jpg"
+        version = hashlib.sha256(rendered_preview.read_bytes()).hexdigest()[:16]
+    photo_url = photo + ("?v=" + str(version) if photo and version else "")
+    image = f'<img src="{html.escape(photo_url)}" alt="" loading="lazy" decoding="async">' if photo else ""
     label = f'<span class="category">{html.escape(category)}</span>' if category else ""
     return (f'<li class="card" data-preview="/{slug}/"><div class="image">{image}'
             '<div class="preview-window"></div><span class="section-number" hidden>01</span></div>'
@@ -172,11 +189,14 @@ def build(repo, output, minimum):
     if len(releases) < minimum:
         raise ValueError(f"Found {len(releases)} themes, expected at least {minimum}")
     output.mkdir(parents=True)
+    template = Path(__file__).resolve().parents[1] / "pages" / "index.html"
+    for preview in sorted(template.with_name("previews").glob("*.jpg")):
+        (output / "previews").mkdir(exist_ok=True)
+        shutil.copyfile(preview, output / "previews" / preview.name)
     for slug, (_, archive) in sorted(releases.items()):
         unpack_theme(archive, slug, output)
     cards = "\n".join(theme_card(slug, archive, output)
                       for slug, (_, archive) in sorted(releases.items()))
-    template = Path(__file__).resolve().parents[1] / "pages" / "index.html"
     index = template.read_text(encoding="utf-8-sig").replace("<!-- THEME_CARDS -->", cards)
     (output / "index.html").write_text(index, encoding="utf-8")
     (output / "theme-preview.js").write_bytes(template.with_name("theme-preview.js").read_bytes())

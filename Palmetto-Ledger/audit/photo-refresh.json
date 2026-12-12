@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\36583708.webp",
+      "sha256": "44a8f81e1210095c17a410c35e9f2cce373828dd12bb87ea27f992b2504e2268",
+      "folder": "Palmetto-Ledger",
+      "id": "palmetto-ledger",
+      "replacement": {
+        "id": "35988567",
+        "source": "https://www.pexels.com/photo/close-up-of-red-ants-on-a-pink-surface-35988567/",
+        "category": "insect",
+        "description": "Close-up of Red Ants on a Pink Surface",
+        "bytes": 51819,
+        "sha256": "2d1446507714515887b3170d4d7fe956aacea50bf1810b97cfb33b251dfaffde",
+        "download": "https://images.pexels.com/photos/35988567/pexels-photo-35988567.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/35988567/pexels-photo-35988567.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "c789eecea57541ef00a696b0956ae955d220d72f38fb2e04d63a479a15f758c9",
+      "replacementBytes": 18528,
+      "alt": "Close-up of Red Ants on a Pink Surface",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "contact/index.html",
+        "pest-control-golden-gate/index.html",
+        "pest-control-old-naples/index.html",
+        "residential-pest-control/index.html",
+        "services/index.html"
+      ]
+    }
+  ]
+}

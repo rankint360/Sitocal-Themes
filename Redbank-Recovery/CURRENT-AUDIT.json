@@ -1,7 +1,7 @@
 {
   "id": "redbank-recovery",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 20,
   "currentPages": 21,
   "responsiveChecks": 63,
@@ -47,6 +47,13 @@
       "Create a charcoal-and-sand water recovery theme with documentary photo plates, numbered response stages and native keyboard-accessible FAQs."
     ]
   },
-  "deployBytes": 2813669,
-  "sourceBytes": 7583757
+  "deployBytes": 3261762,
+  "sourceBytes": 7901721,
+  "photoRefresh": {
+    "id": "redbank-recovery",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 2
+  }
 }

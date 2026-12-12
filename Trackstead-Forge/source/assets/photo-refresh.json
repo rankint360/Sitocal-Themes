@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "8186510",
+      "source": "https://www.pexels.com/photo/driveway-to-a-garage-by-a-house-8186510/",
+      "download": "https://images.pexels.com/photos/8186510/pexels-photo-8186510.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Driveway to a garage by a house",
+      "sha256": "c5316b334e203d06d1c07ead4d61307e2bf2616a7ac0a99c4a2e557a401d3785",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/residential-brick.webp",
+      "photoId": "39909213",
+      "source": "https://www.pexels.com/photo/modern-residential-house-with-garden-39909213/",
+      "download": "https://images.pexels.com/photos/39909213/pexels-photo-39909213.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "alt": "Modern residential house with garden",
+      "sha256": "5c4e18fc1bc21e8e48c799cfb5a6d176dced4235750ab92f065e6afe13053d7a",
+      "supersedesSha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

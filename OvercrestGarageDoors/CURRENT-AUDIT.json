@@ -1,7 +1,7 @@
 {
   "id": "overcrest-garage-doors",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 11,
   "currentPages": 13,
   "responsiveChecks": 39,
@@ -57,6 +57,13 @@
       "Create a blue-steel and warm-white overhead-door variation for residential and small commercial properties, with maintenance notes, an architectural gallery and native review navigation. Retain disconnected demo enquiries."
     ]
   },
-  "deployBytes": 2883200,
-  "sourceBytes": 6295161
+  "deployBytes": 2874354,
+  "sourceBytes": 6349435,
+  "photoRefresh": {
+    "id": "overcrest-garage-doors",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 3
+  }
 }

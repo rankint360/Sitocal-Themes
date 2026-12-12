@@ -33,3 +33,4 @@ footer{font-weight:600;padding-bottom:32px}
 /* Match the platform's title/sentence casing without styling preview iframes. */
 html body :is(h1,h2,h3,h4,h5,h6,button,[role="button"],[role="tab"],summary,.actions a,.platform,.category,.section-name){text-transform:capitalize}
 html body :is(p,small,.description,footer,code,pre,input,textarea,q,blockquote,mark,svg,[contenteditable="true"],[data-preserve-case],[data-preserve-case] *){text-transform:none}
+html body .platform{text-transform:none}

@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/39743618.webp",
+      "photoId": "10628465",
+      "source": "https://www.pexels.com/photo/a-white-house-with-a-driveway-10628465/",
+      "download": "https://images.pexels.com/photos/10628465/pexels-photo-10628465.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1440&fit=crop&q=84&fm=webp",
+      "alt": "A white house with a driveway",
+      "sha256": "1f5f8dc4a9aa8449ffb8671d090dd436a1836eed88c7a59a56e82eabb702dc0a",
+      "supersedesSha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "36777840",
+      "source": "https://www.pexels.com/photo/modern-suburban-home-surrounded-by-tall-trees-36777840/",
+      "download": "https://images.pexels.com/photos/36777840/pexels-photo-36777840.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Modern suburban home surrounded by tall trees",
+      "sha256": "e0bffc7693758572c16c8535fbbca6c8ca1a628223ea8b1b65d53b69edb7c78b",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/37116606.webp",
+      "photoId": "30060504",
+      "source": "https://www.pexels.com/photo/macro-shot-of-ant-and-insect-on-leaf-30060504/",
+      "download": "https://images.pexels.com/photos/30060504/pexels-photo-30060504.jpeg?auto=compress&cs=tinysrgb&w=1080&h=864&fit=crop&q=84&fm=webp",
+      "alt": "Macro Shot of Ant and Insect on Leaf",
+      "sha256": "b7bd822e8794595bd0c9f4eaedd4b14c09cc442806f347a9cbb76f7b957698da",
+      "supersedesSha256": "7d1341c1a10d23c610542219bdc265a58bbc11d9993ba59bce218ae1a28b88b5",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/images/demo/crew-extraction-1600.webp",
+      "photoId": "10981670",
+      "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-house-10981670/",
+      "download": "https://images.pexels.com/photos/10981670/pexels-photo-10981670.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1067&fit=crop&q=84&fm=webp",
+      "alt": "Empty interior of a modern house",
+      "sha256": "24e2137eb33061ae47ea69080362a8fcd57a6c96076b1a48a46ece25c99cdde8",
+      "supersedesSha256": "6289d2bcabd6776b485f393af71329284d8921407fe609ab8abb755b25978986",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/demo/dry-carpet-room-1600.webp",
+      "photoId": "4933251",
+      "source": "https://www.pexels.com/photo/an-empty-living-room-4933251/",
+      "download": "https://images.pexels.com/photos/4933251/pexels-photo-4933251.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1067&fit=crop&q=84&fm=webp",
+      "alt": "An empty living room",
+      "sha256": "3297a7e74700821e3eccb39cb8273984664b0a06a7eaec4a62f041148162f068",
+      "supersedesSha256": "3747966c5a6a62e5802c5cc9c401360ee3ff5535f76b778a6bad2f675dfe24bf",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

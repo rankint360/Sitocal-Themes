@@ -27,5 +27,6 @@
       "photo": "https://www.pexels.com/photo/10099103/",
       "description": "Kitchen sink and faucet detail"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

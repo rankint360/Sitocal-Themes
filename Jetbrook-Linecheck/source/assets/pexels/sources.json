@@ -78,5 +78,6 @@
       "photo": "https://www.pexels.com/photo/worker-using-plumber-s-tool-in-workshop-37340086/",
       "url": "https://images.pexels.com/photos/37340086/pexels-photo-37340086.jpeg?auto=compress&cs=tinysrgb&w=1080&fm=webp"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

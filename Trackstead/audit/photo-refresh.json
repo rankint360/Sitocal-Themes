@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\residential-hero.webp",
+      "sha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c",
+      "folder": "Trackstead",
+      "id": "trackstead",
+      "replacement": {
+        "id": "14193874",
+        "source": "https://www.pexels.com/photo/garage-doors-in-building-14193874/",
+        "category": "garage",
+        "description": "",
+        "bytes": 140254,
+        "sha256": "69e0c2fe605f6c7785661fa200cc00eb3937f85032299e07278f6c39bc0a707b",
+        "download": "https://images.pexels.com/photos/14193874/pexels-photo-14193874.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1201
+      ],
+      "download": "https://images.pexels.com/photos/14193874/pexels-photo-14193874.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1201&fit=crop&q=84&fm=webp",
+      "replacementSha256": "5d97cf2d173d725c022d889c93de8fb841773029dc4aeaaf78f088206c52264f",
+      "replacementBytes": 157506,
+      "alt": "Garage doors in building",
+      "pages": [
+        "index.html",
+        "locations/downtown-pueblo/index.html",
+        "locations/pueblo-west/index.html",
+        "services/cable-replacement/index.html",
+        "services/garage-door-opener-installation/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\residential-brick.webp",
+      "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "folder": "Trackstead",
+      "id": "trackstead",
+      "replacement": {
+        "id": "4946621",
+        "source": "https://www.pexels.com/photo/exterior-of-residential-house-with-green-plants-4946621/",
+        "category": "property",
+        "description": "",
+        "bytes": 288403,
+        "sha256": "a8a21a83d5e6a9440e6bd80184fc53e131bb6dd64b22a92a2d89d06432b1dd2d",
+        "download": "https://images.pexels.com/photos/4946621/pexels-photo-4946621.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "download": "https://images.pexels.com/photos/4946621/pexels-photo-4946621.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "replacementSha256": "83adda0dfeffde62d9aaa18d943202f0339862d4dd9bc6509f29ab97854b4c96",
+      "replacementBytes": 447974,
+      "alt": "Exterior of residential house with green plants",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "contact/index.html",
+        "locations/bessemer/index.html",
+        "locations/boone/index.html",
+        "locations/pueblo-west/index.html",
+        "locations/university-park/index.html",
+        "services/cable-replacement/index.html",
+        "services/commercial-garage-door-services/index.html",
+        "services/garage-door-installation/index.html",
+        "services/garage-door-insulation/index.html",
+        "services/garage-door-opener-installation/index.html",
+        "services/garage-door-opener-repair/index.html",
+        "services/garage-door-repair/index.html",
+        "services/panel-replacement/index.html",
+        "services/tilt-up-garage-doors/index.html"
+      ]
+    }
+  ]
+}

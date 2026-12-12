@@ -1,7 +1,7 @@
 {
   "id": "duneshield",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -27,6 +27,13 @@
       "Create a dark olive-and-cream pest-management variation focused on building managers, observation logs and follow-up visits. Use a distinct split-photo layout and restrained motion; retain complete page editing and portable ZIP exports."
     ]
   },
-  "deployBytes": 2368030,
-  "sourceBytes": 6793325
+  "deployBytes": 2467283,
+  "sourceBytes": 6927333,
+  "photoRefresh": {
+    "id": "duneshield",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 2
+  }
 }

@@ -25,3 +25,6 @@ body{background:#fbf7ef;background-attachment:scroll}
 
 /* Reviewed editable wordmark wrapping */
 [data-site-brand]{min-width:0;flex-shrink:1}[data-site-brand-name]{white-space:normal!important;overflow-wrap:anywhere;max-width:240px;min-width:0;line-height:1.2}
+
+/* Keep portrait inspection photographs within the editorial column. */
+.image-stack{height:clamp(360px,48vw,580px);min-height:0}.image-stack>img.premium-photo{height:100%;width:100%;object-fit:cover}@media(max-width:640px){.image-stack{height:380px}}

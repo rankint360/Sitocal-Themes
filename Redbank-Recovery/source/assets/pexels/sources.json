@@ -50,5 +50,6 @@
       "photo": "https://www.pexels.com/photo/charming-suburban-house-with-garden-gate-39743618/",
       "url": "https://images.pexels.com/photos/39743618/pexels-photo-39743618.jpeg?auto=compress&cs=tinysrgb&w=1080&fm=webp"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

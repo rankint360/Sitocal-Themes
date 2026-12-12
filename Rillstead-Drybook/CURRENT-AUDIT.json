@@ -1,7 +1,7 @@
 {
   "id": "rillstead-drybook",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 22,
   "currentPages": 23,
   "responsiveChecks": 69,
@@ -47,6 +47,13 @@
       "Create an olive-and-stone restoration journal with moisture assessment plates, native FAQs and a simple service-area directory."
     ]
   },
-  "deployBytes": 5912907,
-  "sourceBytes": 8590969
+  "deployBytes": 6122735,
+  "sourceBytes": 9028689,
+  "photoRefresh": {
+    "id": "rillstead-drybook",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 1
+  }
 }

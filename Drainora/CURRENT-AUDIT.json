@@ -1,7 +1,7 @@
 {
   "id": "drainora",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 20,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -27,6 +27,13 @@
       "Create a soft-grey and copper drain-care studio with numbered cleaning methods, property photographs and a compact service directory. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
     ]
   },
-  "deployBytes": 2887764,
-  "sourceBytes": 6125544
+  "deployBytes": 2827179,
+  "sourceBytes": 6368081,
+  "photoRefresh": {
+    "id": "drainora",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 3
+  }
 }

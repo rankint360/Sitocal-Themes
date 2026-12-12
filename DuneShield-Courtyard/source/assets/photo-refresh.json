@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "4529496",
+      "source": "https://www.pexels.com/photo/a-house-with-a-lawn-4529496/",
+      "download": "https://images.pexels.com/photos/4529496/pexels-photo-4529496.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "A house with a lawn",
+      "sha256": "afa84264f57caa6764993698e4f20f242d3c11a59e7a80cc9d9ca0894b577b98",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/32803122.webp",
+      "photoId": "38852707",
+      "source": "https://www.pexels.com/photo/sunny-backyard-with-garden-and-house-exterior-38852707/",
+      "download": "https://images.pexels.com/photos/38852707/pexels-photo-38852707.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Sunny backyard with garden and house exterior",
+      "sha256": "eb08fc2c7877e033c5366edcaf6015a49c80e383c3661015f3a7beb80db7b686",
+      "supersedesSha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/gen/duneshield-courtyard-technicians-c0d4cddb.webp",
+      "photoId": "8155518",
+      "source": "https://www.pexels.com/photo/close-up-of-insect-on-surface-8155518/",
+      "download": "https://images.pexels.com/photos/8155518/pexels-photo-8155518.jpeg?auto=compress&cs=tinysrgb&w=867&h=650&fit=crop&q=84&fm=webp",
+      "alt": "Close-up of Insect on Surface",
+      "sha256": "51763a7f75318055daef75ec28a993803d6f39a7c4d1106b0e4646fc996a1494",
+      "supersedesSha256": "3d5127f51b5d8a2d69db4e3ad4b7e5fb0b43f57d68cc2d182bc01981f404d1c7",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

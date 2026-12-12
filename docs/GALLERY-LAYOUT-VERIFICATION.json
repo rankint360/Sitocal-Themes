@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1366,
+      "cards": 48,
+      "firstRow": [
+        582,
+        582,
+        582
+      ],
+      "pillCentered": true,
+      "introCentered": true,
+      "cta": "Build Dream Website with SiteLocal \u2197",
+      "url": "https://sitelocal.cc/",
+      "overflow": false,
+      "images": true
+    },
+    {
+      "width": 390,
+      "cards": 48,
+      "firstRow": [
+        552,
+        895,
+        1238
+      ],
+      "pillCentered": true,
+      "introCentered": true,
+      "cta": "Build Dream Website with SiteLocal \u2197",
+      "url": "https://sitelocal.cc/",
+      "overflow": false,
+      "images": true
+    }
+  ]
+}

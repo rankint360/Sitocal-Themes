@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "DuneShield-Courtyard",
+      "id": "duneshield-courtyard",
+      "replacement": {
+        "id": "4529496",
+        "source": "https://www.pexels.com/photo/a-house-with-a-lawn-4529496/",
+        "category": "property",
+        "description": "",
+        "bytes": 206240,
+        "sha256": "c495356439b02e169411b76bf02a9500f3d839979fffba72495e5eeb00a49ade",
+        "download": "https://images.pexels.com/photos/4529496/pexels-photo-4529496.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/4529496/pexels-photo-4529496.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "afa84264f57caa6764993698e4f20f242d3c11a59e7a80cc9d9ca0894b577b98",
+      "replacementBytes": 103928,
+      "alt": "A house with a lawn",
+      "pages": [
+        "index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "blog/how-to-get-rid-of-bed-bugs-in-naples/index.html",
+        "locations/pest-control-in-old-naples/index.html",
+        "locations/pest-control-in-pelican-bay/index.html",
+        "services/bed-bug-extermination/index.html",
+        "services/flea-and-tick-control/index.html",
+        "services/mosquito-control/index.html",
+        "services/spider-control/index.html",
+        "services/termite-control/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\32803122.webp",
+      "sha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "folder": "DuneShield-Courtyard",
+      "id": "duneshield-courtyard",
+      "replacement": {
+        "id": "38852707",
+        "source": "https://www.pexels.com/photo/sunny-backyard-with-garden-and-house-exterior-38852707/",
+        "category": "property",
+        "description": "",
+        "bytes": 458979,
+        "sha256": "ad283a5f019c9c086acd2d90970ceaa313fb4cfdd28271a792920f1e5c1fafa0",
+        "download": "https://images.pexels.com/photos/38852707/pexels-photo-38852707.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1620
+      ],
+      "download": "https://images.pexels.com/photos/38852707/pexels-photo-38852707.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "replacementSha256": "eb08fc2c7877e033c5366edcaf6015a49c80e383c3661015f3a7beb80db7b686",
+      "replacementBytes": 261452,
+      "alt": "Sunny backyard with garden and house exterior",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "contact/index.html",
+        "blog/why-are-there-ants-in-my-naples-home/index.html",
+        "locations/pest-control-in-old-naples/index.html",
+        "locations/pest-control-in-pelican-bay/index.html",
+        "services/bed-bug-extermination/index.html",
+        "services/flea-and-tick-control/index.html",
+        "services/mosquito-control/index.html",
+        "services/rodent-control/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\gen\\duneshield-courtyard-technicians-c0d4cddb.webp",
+      "sha256": "3d5127f51b5d8a2d69db4e3ad4b7e5fb0b43f57d68cc2d182bc01981f404d1c7",
+      "folder": "DuneShield-Courtyard",
+      "id": "duneshield-courtyard",
+      "replacement": {
+        "id": "8155518",
+        "source": "https://www.pexels.com/photo/close-up-of-insect-on-surface-8155518/",
+        "category": "insect",
+        "description": "Close-up of Insect on Surface",
+        "bytes": 177465,
+        "sha256": "7d67023583e078c80e5c08d03ddcf2ab6d11c6400f4ebec3075d5b4db7709dd6",
+        "download": "https://images.pexels.com/photos/8155518/pexels-photo-8155518.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        867,
+        650
+      ],
+      "download": "https://images.pexels.com/photos/8155518/pexels-photo-8155518.jpeg?auto=compress&cs=tinysrgb&w=867&h=650&fit=crop&q=84&fm=webp",
+      "replacementSha256": "51763a7f75318055daef75ec28a993803d6f39a7c4d1106b0e4646fc996a1494",
+      "replacementBytes": 65932,
+      "alt": "Close-up of Insect on Surface",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "services/index.html",
+        "locations/pest-control-in-pelican-bay/index.html",
+        "services/ant-control/index.html",
+        "services/cockroach-control/index.html"
+      ]
+    }
+  ]
+}

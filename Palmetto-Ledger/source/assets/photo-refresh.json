@@ -1,0 +1,17 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/36583708.webp",
+      "photoId": "35988567",
+      "source": "https://www.pexels.com/photo/close-up-of-red-ants-on-a-pink-surface-35988567/",
+      "download": "https://images.pexels.com/photos/35988567/pexels-photo-35988567.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Close-up of Red Ants on a Pink Surface",
+      "sha256": "c789eecea57541ef00a696b0956ae955d220d72f38fb2e04d63a479a15f758c9",
+      "supersedesSha256": "44a8f81e1210095c17a410c35e9f2cce373828dd12bb87ea27f992b2504e2268",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

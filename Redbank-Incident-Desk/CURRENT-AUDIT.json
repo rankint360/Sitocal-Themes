@@ -1,7 +1,7 @@
 {
   "id": "redbank-incident-desk",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 20,
   "currentPages": 21,
   "responsiveChecks": 63,
@@ -47,6 +47,13 @@
       "Create a slate-and-ivory restoration fieldbook with moisture-reading photo plates, numbered recovery stages and a practical service directory. Keep accessible native navigation and offline demonstration forms."
     ]
   },
-  "deployBytes": 2925919,
-  "sourceBytes": 5253738
+  "deployBytes": 3170504,
+  "sourceBytes": 5790028,
+  "photoRefresh": {
+    "id": "redbank-incident-desk",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 1
+  }
 }

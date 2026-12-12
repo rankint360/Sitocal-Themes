@@ -1,7 +1,7 @@
 {
   "id": "copperline",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 23,
   "currentPages": 24,
   "responsiveChecks": 72,
@@ -27,6 +27,13 @@
       "Create a charcoal-and-parchment drain-cleaning fieldbook with a repair timeline, restrained serif headings and preparation details. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
     ]
   },
-  "deployBytes": 2590867,
-  "sourceBytes": 6082650
+  "deployBytes": 2641736,
+  "sourceBytes": 6172031,
+  "photoRefresh": {
+    "id": "copperline",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 2
+  }
 }

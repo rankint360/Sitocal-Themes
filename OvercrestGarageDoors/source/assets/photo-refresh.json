@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/residential-hero.webp",
+      "photoId": "12463975",
+      "source": "https://www.pexels.com/photo/exterior-of-garage-doors-12463975/",
+      "download": "https://images.pexels.com/photos/12463975/pexels-photo-12463975.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1201&fit=crop&q=84&fm=webp",
+      "alt": "Exterior of garage doors",
+      "sha256": "aa474b99d01b0098d80a8e7d56b832cf75816e14fd8783f135e804e37fb84571",
+      "supersedesSha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/residential-brick.webp",
+      "photoId": "35996694",
+      "source": "https://www.pexels.com/photo/charming-residential-house-with-garden-pathway-35996694/",
+      "download": "https://images.pexels.com/photos/35996694/pexels-photo-35996694.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "alt": "Charming residential house with garden pathway",
+      "sha256": "2431dbbf48a46e9490a8f05a7228925d14eebaad5fa649a94bd36c8fdd9093e9",
+      "supersedesSha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/residential-suburban.webp",
+      "photoId": "33752181",
+      "source": "https://www.pexels.com/photo/modern-minimalist-house-with-greenery-33752181/",
+      "download": "https://images.pexels.com/photos/33752181/pexels-photo-33752181.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1200&fit=crop&q=84&fm=webp",
+      "alt": "Modern minimalist house with greenery",
+      "sha256": "cb017fddc87ee3e1665ff92abd3cf14338f80c7759f38b3ebce775e960910dab",
+      "supersedesSha256": "d2dd49d9971178144f0bf6f28446c70e614b09d2e4a5d61e07b02af4afc68040",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

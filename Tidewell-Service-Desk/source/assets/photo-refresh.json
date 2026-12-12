@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/12880833.webp",
+      "photoId": "40786140",
+      "source": "https://www.pexels.com/photo/industrial-red-valves-and-pipes-close-up-40786140/",
+      "download": "https://images.pexels.com/photos/40786140/pexels-photo-40786140.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Industrial Red Valves and Pipes Close-up",
+      "sha256": "548759bb54be686d515388ec8e008f9fb02beeef981add810fe726923f9269c3",
+      "supersedesSha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "6899349",
+      "source": "https://www.pexels.com/photo/bathroom-interior-with-bidet-near-sink-and-bath-with-shower-6899349/",
+      "download": "https://images.pexels.com/photos/6899349/pexels-photo-6899349.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "Bathroom interior with bidet near sink and bath with shower",
+      "sha256": "08972820ba04185a471576c87db1dd991040be091970b124f873d60a2cee99de",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/32588548.webp",
+      "photoId": "6654114",
+      "source": "https://www.pexels.com/photo/a-bronze-faucet-on-a-kitchen-sink-6654114/",
+      "download": "https://images.pexels.com/photos/6654114/pexels-photo-6654114.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "alt": "A Bronze Faucet on a Kitchen Sink",
+      "sha256": "ddf81f504d81c0e4c0ff166b6b60cc9426ec39df7611efa8f774d371ee12a33b",
+      "supersedesSha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

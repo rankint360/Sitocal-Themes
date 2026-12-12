@@ -1,7 +1,7 @@
 {
   "id": "tidewell-plumbing",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 32,
   "currentPages": 33,
   "responsiveChecks": 99,
@@ -61,6 +61,13 @@
       }
     ]
   },
-  "deployBytes": 3412184,
-  "sourceBytes": 7712342
+  "deployBytes": 3267827,
+  "sourceBytes": 7616220,
+  "photoRefresh": {
+    "id": "tidewell-plumbing",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 2
+  }
 }

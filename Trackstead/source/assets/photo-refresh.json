@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/residential-hero.webp",
+      "photoId": "14193874",
+      "source": "https://www.pexels.com/photo/garage-doors-in-building-14193874/",
+      "download": "https://images.pexels.com/photos/14193874/pexels-photo-14193874.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1201&fit=crop&q=84&fm=webp",
+      "alt": "Garage doors in building",
+      "sha256": "5d97cf2d173d725c022d889c93de8fb841773029dc4aeaaf78f088206c52264f",
+      "supersedesSha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/residential-brick.webp",
+      "photoId": "4946621",
+      "source": "https://www.pexels.com/photo/exterior-of-residential-house-with-green-plants-4946621/",
+      "download": "https://images.pexels.com/photos/4946621/pexels-photo-4946621.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "alt": "Exterior of residential house with green plants",
+      "sha256": "83adda0dfeffde62d9aaa18d943202f0339862d4dd9bc6509f29ab97854b4c96",
+      "supersedesSha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

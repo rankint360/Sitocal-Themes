@@ -1,7 +1,7 @@
 {
   "id": "trackstead-forge",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create a graphite-and-linen overhead-door maintenance theme with operator and track details, native preparation FAQs and clear repair comparisons. Keep complete SEO exports."
     ]
   },
-  "deployBytes": 3609138,
-  "sourceBytes": 5390663
+  "deployBytes": 3455975,
+  "sourceBytes": 5313513,
+  "photoRefresh": {
+    "id": "trackstead-forge",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 2
+  }
 }

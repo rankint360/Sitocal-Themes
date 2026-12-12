@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "Tidewell-Plumbing",
+      "id": "tidewell-plumbing",
+      "replacement": {
+        "id": "31376756",
+        "source": "https://www.pexels.com/photo/charming-suburban-home-with-green-lawn-and-driveway-31376756/",
+        "category": "property",
+        "description": "",
+        "bytes": 245191,
+        "sha256": "835ba4a32b15647b1e7536046f813af27f88ee52a57a3e8b68e48377a93fe98d",
+        "download": "https://images.pexels.com/photos/31376756/pexels-photo-31376756.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/31376756/pexels-photo-31376756.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "9482fad7684f6055a74733c519cacfda9c2ba02a6aeebb4ad9975820af4aa282",
+      "replacementBytes": 135886,
+      "alt": "Charming suburban home with green lawn and driveway",
+      "pages": [
+        "index.html",
+        "blog/index.html",
+        "privacy-policy/index.html",
+        "locations/plumbing-services-in-aqualane-shores/index.html",
+        "locations/plumbing-services-in-east-naples/index.html",
+        "locations/plumbing-services-in-golden-gate/index.html",
+        "locations/plumbing-services-in-naples-park/index.html",
+        "locations/plumbing-services-in-pelican-bay/index.html",
+        "services/residential-plumbing/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\32588548.webp",
+      "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "folder": "Tidewell-Plumbing",
+      "id": "tidewell-plumbing",
+      "replacement": {
+        "id": "6920608",
+        "source": "https://www.pexels.com/photo/photo-of-a-bathroom-sink-6920608/",
+        "category": "fixture",
+        "description": "Photo of a Bathroom Sink",
+        "bytes": 80146,
+        "sha256": "ee63c101bf350bd914a24b54602de05039c8922baca8dadd53710d94b240c8d2",
+        "download": "https://images.pexels.com/photos/6920608/pexels-photo-6920608.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "download": "https://images.pexels.com/photos/6920608/pexels-photo-6920608.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "replacementSha256": "e16c23fee6512e669123b1160fe8c41539b8162fe614eb7274e9daab90c8e3cd",
+      "replacementBytes": 30700,
+      "alt": "Photo of a Bathroom Sink",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/5-tips-for-finding-reliable-commercial-plumbing-services-in-naples/index.html",
+        "blog/common-plumbing-issues-in-aqualane-shores-and-solutions/index.html",
+        "locations/plumbing-services-in-golden-gate/index.html",
+        "locations/plumbing-services-in-naples-park/index.html",
+        "locations/plumbing-services-in-north-naples/index.html",
+        "services/commercial-plumbing/index.html",
+        "services/drain-cleaning/index.html",
+        "services/water-heater-installation-and-repair/index.html"
+      ]
+    }
+  ]
+}

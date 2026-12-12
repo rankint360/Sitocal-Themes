@@ -1,0 +1,17 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/residential-brick.webp",
+      "photoId": "12870089",
+      "source": "https://www.pexels.com/photo/brown-brick-house-and-concrete-driveway-under-blue-sky-12870089/",
+      "download": "https://images.pexels.com/photos/12870089/pexels-photo-12870089.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "alt": "Brown brick house and concrete driveway under blue sky",
+      "sha256": "12996c9a31d9c61d904b472be70bfe144fd0667c82908b60e672e2c450d94475",
+      "supersedesSha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/36302077.webp",
+      "photoId": "16851355",
+      "source": "https://www.pexels.com/photo/man-in-protective-clothing-for-pesticide-disinfection-16851355/",
+      "download": "https://images.pexels.com/photos/16851355/pexels-photo-16851355.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1801&fit=crop&q=84&fm=webp",
+      "alt": "Man in Protective Clothing for Pesticide Disinfection",
+      "sha256": "8c2e84c5d6cc4fa9a4e3394a8e8bc7d7043b9de7a0637681c9817351690d002e",
+      "supersedesSha256": "fdcc6460d24cffe17fe179b094244f6ca8edc8a652d9ae679909222ebce1054e",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "8583907",
+      "source": "https://www.pexels.com/photo/white-and-blue-house-exterior-8583907/",
+      "download": "https://images.pexels.com/photos/8583907/pexels-photo-8583907.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "White and blue house exterior",
+      "sha256": "8b2be6593fd32991a4a25b473692c56fcbae12cbf01c6f83f0da9aed006b09d3",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+      "photoId": "11749476",
+      "source": "https://www.pexels.com/photo/an-ant-on-a-twig-11749476/",
+      "download": "https://images.pexels.com/photos/11749476/pexels-photo-11749476.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop&q=84&fm=webp",
+      "alt": "An Ant on a Twig",
+      "sha256": "6cfd488e8de49ba3fcf0a95f98d9383494d1eeadc2eaa40c052cbb5d254d61d9",
+      "supersedesSha256": "be9821984c893bd2862e111594c0e1d8b004a75327522fb5400423cd8aa79480",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

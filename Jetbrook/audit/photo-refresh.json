@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\32588548.webp",
+      "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "folder": "Jetbrook",
+      "id": "jetbrook",
+      "replacement": {
+        "id": "5789049",
+        "source": "https://www.pexels.com/photo/a-white-ceramic-sink-in-the-bathroom-5789049/",
+        "category": "fixture",
+        "description": "A White Ceramic Sink in the Bathroom",
+        "bytes": 86822,
+        "sha256": "5a7311a3bffe69c893376959bc3e035e80cb4074dba5b24a9af66e801577273a",
+        "download": "https://images.pexels.com/photos/5789049/pexels-photo-5789049.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "download": "https://images.pexels.com/photos/5789049/pexels-photo-5789049.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "replacementSha256": "e54a4413b2a09a5f771d383191cf84af9b12b2cd6c35fdeba1cb08a689b5594d",
+      "replacementBytes": 209156,
+      "alt": "A White Ceramic Sink in the Bathroom",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/how-to-clean-a-clogged-kitchen-drain-effectively/index.html",
+        "blog/why-is-my-drain-backing-up-in-jupiter/index.html",
+        "locations/drain-cleaning-in-abacoa/index.html",
+        "locations/drain-cleaning-in-jonathans-landing/index.html",
+        "locations/drain-cleaning-in-jupiter-farms/index.html",
+        "services/drain-snaking-services/index.html",
+        "services/grease-trap-cleaning/index.html",
+        "services/hydro-jetting-services/index.html",
+        "services/rooter-services/index.html",
+        "services/sewer-line-cleaning/index.html",
+        "services/video-camera-inspection/index.html"
+      ]
+    }
+  ]
+}

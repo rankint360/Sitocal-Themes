@@ -1,7 +1,7 @@
 {
   "id": "civicbastion-routebook",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 18,
   "currentPages": 19,
   "responsiveChecks": 57,
@@ -27,6 +27,13 @@
       "Create a terracotta-and-charcoal urban pest workbook with perimeter diagrams, property photographs and native prevention FAQs. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
     ]
   },
-  "deployBytes": 2380263,
-  "sourceBytes": 3433053
+  "deployBytes": 2415998,
+  "sourceBytes": 3653400,
+  "photoRefresh": {
+    "id": "civicbastion-routebook",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 3
+  }
 }

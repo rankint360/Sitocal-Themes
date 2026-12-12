@@ -1,7 +1,7 @@
 {
   "id": "liftstone-workshop",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 1,
   "currentPages": 3,
   "responsiveChecks": 9,
@@ -27,6 +27,13 @@
       "Create a graphite-and-sand overhead-door workshop variation with a warm project gallery, numbered service preparation notes and a compact quote panel. Preserve accessible navigation and disconnected demonstration forms."
     ]
   },
-  "deployBytes": 2588544,
-  "sourceBytes": 6505545
+  "deployBytes": 2432835,
+  "sourceBytes": 5840731,
+  "photoRefresh": {
+    "id": "liftstone-workshop",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 2
+  }
 }

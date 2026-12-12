@@ -1,7 +1,7 @@
 {
   "id": "terraline-fieldworks",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 194,
   "currentPages": 196,
   "responsiveChecks": 588,
@@ -47,6 +47,13 @@
       "Create a warm-grey and rust sewer maintenance theme with numbered preparation notes, pipework photo plates and a searchable service directory. Preserve SEO packs and portable exports."
     ]
   },
-  "deployBytes": 3730764,
-  "sourceBytes": 8500725
+  "deployBytes": 3759249,
+  "sourceBytes": 8477654,
+  "photoRefresh": {
+    "id": "terraline-fieldworks",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 3
+  }
 }

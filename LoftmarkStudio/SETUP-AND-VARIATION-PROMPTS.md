@@ -1,10 +1,10 @@
-# Loftmark Studio 1.1.0
+# Loftmark Studio 1.1.1
 
 Aubergine-and-porcelain home-comfort atelier: full-height material photographs, serif editorial headings, fine copper rules and clear preparation cards.
 
 ## Deployment
 
-Extract `loftmark-studio-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+Extract `loftmark-studio-netlify-deploy-v1.1.1.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
 The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
 

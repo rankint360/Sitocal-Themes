@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\39743618.webp",
+      "sha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3",
+      "folder": "Pestward",
+      "id": "pestward",
+      "replacement": {
+        "id": "33356576",
+        "source": "https://www.pexels.com/photo/charming-suburban-house-with-white-suv-parked-in-driveway-33356576/",
+        "category": "property",
+        "description": "",
+        "bytes": 530620,
+        "sha256": "4883140c019fd22373996e0285d8e78a7a1352d274b0021eb61d07718a94b68b",
+        "download": "https://images.pexels.com/photos/33356576/pexels-photo-33356576.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "download": "https://images.pexels.com/photos/33356576/pexels-photo-33356576.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1440&fit=crop&q=84&fm=webp",
+      "replacementSha256": "0588aee30d95c3c751c6a255b44b84d7eef5860b3cfeee88909336df122ed04a",
+      "replacementBytes": 301878,
+      "alt": "Charming suburban house with white suv parked in driveway",
+      "pages": [
+        "index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "services/index.html",
+        "locations/manhattan/index.html",
+        "locations/queens/index.html",
+        "locations/staten-island/index.html",
+        "services/commercial-rodent-control/index.html",
+        "services/emergency-rodent-control/index.html",
+        "services/mice-control/index.html",
+        "services/odor-control-and-removal/index.html",
+        "services/rodent-inspection/index.html"
+      ]
+    }
+  ]
+}

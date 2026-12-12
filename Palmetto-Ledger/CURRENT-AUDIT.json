@@ -1,7 +1,7 @@
 {
   "id": "palmetto-ledger",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create a porcelain-and-brass property pest-care variation for managers, with observation logs, restrained commercial treatment photography and an accessible preparation guide. Keep all demo enquiries offline."
     ]
   },
-  "deployBytes": 2773424,
-  "sourceBytes": 9136600
+  "deployBytes": 2882227,
+  "sourceBytes": 9375730,
+  "photoRefresh": {
+    "id": "palmetto-ledger",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 1
+  }
 }

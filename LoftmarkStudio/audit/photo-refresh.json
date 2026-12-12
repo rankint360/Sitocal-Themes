@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\6124239.jpg",
+      "sha256": "d853e792f83fa39214677465d906af1f37bda4f32ff3bca211c67f89ad552082",
+      "folder": "LoftmarkStudio",
+      "id": "loftmark-studio",
+      "replacement": {
+        "id": "38749891",
+        "source": "https://www.pexels.com/photo/construction-worker-installing-roof-insulation-38749891/",
+        "category": "insulation",
+        "description": "Construction Worker Installing Roof Insulation",
+        "bytes": 452980,
+        "sha256": "2a046c79c0319dc74a0140a9b83e445a8157082b2d1622883ea0ef20c047b963",
+        "download": "https://images.pexels.com/photos/38749891/pexels-photo-38749891.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1400,
+        935
+      ],
+      "download": "https://images.pexels.com/photos/38749891/pexels-photo-38749891.jpeg?auto=compress&cs=tinysrgb&w=1400&h=935&fit=crop&q=84&fm=jpg",
+      "replacementSha256": "1b77addac16d82b1702dbf4befceea09f573cb517cad53a8da71499c58ef4ab0",
+      "replacementBytes": 192416,
+      "alt": "Construction Worker Installing Roof Insulation",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "blog/index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "privacy/index.html",
+        "reviews/index.html",
+        "services/index.html",
+        "tos/index.html",
+        "locations/insulation-contractor-apopka-fl/index.html",
+        "locations/insulation-contractor-kissimmee-fl/index.html",
+        "locations/insulation-contractor-sanford-fl/index.html",
+        "locations/insulation-contractor-winter-garden-fl/index.html",
+        "locations/insulation-contractor-winter-park-fl/index.html",
+        "services/commercial-insulation/index.html",
+        "services/dense-pack-cellulose-insulation/index.html",
+        "services/energy-efficiency-upgrades/index.html",
+        "services/fiberglass-batt-insulation/index.html",
+        "services/garage-door-insulation/index.html",
+        "services/garage-insulation/index.html",
+        "services/home-energy-audit/index.html",
+        "services/insulation-rebates-and-utility-incentives/index.html",
+        "services/insulation-removal/index.html",
+        "services/loft-insulation/index.html",
+        "services/metal-building-insulation/index.html",
+        "services/new-construction-insulation/index.html",
+        "services/radiant-barrier-installation/index.html",
+        "services/rodent-damaged-insulation-cleanup/index.html",
+        "services/roof-insulation/index.html",
+        "services/solid-wall-insulation/index.html",
+        "services/spray-foam-insulation/index.html",
+        "services/storm-damaged-insulation-replacement/index.html",
+        "services/thermal-imaging-inspection/index.html",
+        "services/warehouse-insulation/index.html",
+        "services/water-damaged-insulation-replacement/index.html",
+        "services/whole-home-air-sealing/index.html"
+      ]
+    },
+    {
+      "path": "assets\\spray-foam.jpg",
+      "sha256": "77cfc89c2e26cef17016fa77db888b2b2771ec2adb2213737d666f5feca604c9",
+      "folder": "LoftmarkStudio",
+      "id": "loftmark-studio",
+      "replacement": {
+        "id": "38749883",
+        "source": "https://www.pexels.com/photo/construction-worker-cutting-roof-insulation-board-38749883/",
+        "category": "insulation",
+        "description": "Construction Worker Cutting Roof Insulation Board",
+        "bytes": 391580,
+        "sha256": "0fedc73013d4845f2d06aed230285e97edb2e521d1c87471d286c92870b428cf",
+        "download": "https://images.pexels.com/photos/38749883/pexels-photo-38749883.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        600,
+        425
+      ],
+      "download": "https://images.pexels.com/photos/38749883/pexels-photo-38749883.jpeg?auto=compress&cs=tinysrgb&w=600&h=425&fit=crop&q=84&fm=jpg",
+      "replacementSha256": "725690f4e0a5344fd2ea70444084416be96e40380880b97cc1dabff8547f05a0",
+      "replacementBytes": 51894,
+      "alt": "Construction Worker Cutting Roof Insulation Board",
+      "pages": [
+        "index.html"
+      ]
+    }
+  ]
+}

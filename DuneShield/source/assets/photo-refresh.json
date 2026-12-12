@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/36302077.webp",
+      "photoId": "19789837",
+      "source": "https://www.pexels.com/photo/pest-exterminator-fogging-the-yard-19789837/",
+      "download": "https://images.pexels.com/photos/19789837/pexels-photo-19789837.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1801&fit=crop&q=84&fm=webp",
+      "alt": "Pest Exterminator Fogging the Yard",
+      "sha256": "0369d8264399ce280ff03440319973f2b60088d05393cacccdbd60155411ff7b",
+      "supersedesSha256": "fdcc6460d24cffe17fe179b094244f6ca8edc8a652d9ae679909222ebce1054e",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/8146198.webp",
+      "photoId": "20773072",
+      "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-living-room-with-a-fireplace-20773072/",
+      "download": "https://images.pexels.com/photos/20773072/pexels-photo-20773072.jpeg?auto=compress&cs=tinysrgb&w=1080&h=721&fit=crop&q=84&fm=webp",
+      "alt": "Empty interior of a modern living room with a fireplace",
+      "sha256": "b2755324b5d9ec8441b7d1ae364dd22afcee29d718ebc655c508bda937a23dc4",
+      "supersedesSha256": "449e84851fd4304a8b3e04a16914a4ebfa8377a3042dcbf31e99cee50b1565af",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

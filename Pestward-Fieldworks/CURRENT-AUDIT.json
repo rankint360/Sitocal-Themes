@@ -1,7 +1,7 @@
 {
   "id": "pestward-fieldworks",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create a pale-stone and dark-olive pest-exclusion variation with entry-point checklists, a practical photo directory and compact inspection request panels. Keep native keyboard controls and offline demo forms."
     ]
   },
-  "deployBytes": 2069135,
-  "sourceBytes": 3573740
+  "deployBytes": 1852817,
+  "sourceBytes": 3425108,
+  "photoRefresh": {
+    "id": "pestward-fieldworks",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 3
+  }
 }

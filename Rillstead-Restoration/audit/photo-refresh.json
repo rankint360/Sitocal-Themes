@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\images\\demo\\crew-extraction-1600.webp",
+      "sha256": "6289d2bcabd6776b485f393af71329284d8921407fe609ab8abb755b25978986",
+      "folder": "Rillstead-Restoration",
+      "id": "rillstead-restoration",
+      "replacement": {
+        "id": "10981670",
+        "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-house-10981670/",
+        "category": "interior",
+        "description": "",
+        "bytes": 171537,
+        "sha256": "da56c167113e638d7bbfc53659cf500090f301ee133b1b0ff8d979a9ab084601",
+        "download": "https://images.pexels.com/photos/10981670/pexels-photo-10981670.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "download": "https://images.pexels.com/photos/10981670/pexels-photo-10981670.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1067&fit=crop&q=84&fm=webp",
+      "replacementSha256": "24e2137eb33061ae47ea69080362a8fcd57a6c96076b1a48a46ece25c99cdde8",
+      "replacementBytes": 169904,
+      "alt": "Empty interior of a modern house",
+      "pages": [
+        "index.html",
+        "flood-cleanup/index.html",
+        "leak-and-burst-pipe-cleanup/index.html",
+        "repairs-and-rebuild/index.html",
+        "structural-drying/index.html",
+        "water-damage-restoration-auburn/index.html",
+        "water-damage-restoration-chatham/index.html",
+        "water-damage-restoration-riverton/index.html",
+        "water-damage-restoration-sherman/index.html",
+        "water-damage-restoration-springfield/index.html",
+        "water-extraction/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\demo\\dry-carpet-room-1600.webp",
+      "sha256": "3747966c5a6a62e5802c5cc9c401360ee3ff5535f76b778a6bad2f675dfe24bf",
+      "folder": "Rillstead-Restoration",
+      "id": "rillstead-restoration",
+      "replacement": {
+        "id": "4933251",
+        "source": "https://www.pexels.com/photo/an-empty-living-room-4933251/",
+        "category": "interior",
+        "description": "",
+        "bytes": 113550,
+        "sha256": "d54c14b2abf1f9814dc64cb759e477b2fbf41270d56e41b7cf5000f587aedcf8",
+        "download": "https://images.pexels.com/photos/4933251/pexels-photo-4933251.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "download": "https://images.pexels.com/photos/4933251/pexels-photo-4933251.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1067&fit=crop&q=84&fm=webp",
+      "replacementSha256": "3297a7e74700821e3eccb39cb8273984664b0a06a7eaec4a62f041148162f068",
+      "replacementBytes": 106848,
+      "alt": "An empty living room",
+      "pages": [
+        "index.html",
+        "leak-and-burst-pipe-cleanup/index.html",
+        "repairs-and-rebuild/index.html",
+        "structural-drying/index.html",
+        "water-damage-restoration-auburn/index.html",
+        "water-damage-restoration-chatham/index.html",
+        "water-damage-restoration-riverton/index.html",
+        "water-damage-restoration-sherman/index.html",
+        "water-damage-restoration-springfield/index.html",
+        "water-extraction/index.html"
+      ]
+    }
+  ]
+}

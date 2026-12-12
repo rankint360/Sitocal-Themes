@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "SlabTrace",
+      "id": "slabtrace",
+      "replacement": {
+        "id": "6835133",
+        "source": "https://www.pexels.com/photo/american-house-in-suburb-6835133/",
+        "category": "property",
+        "description": "",
+        "bytes": 254611,
+        "sha256": "742f8498c4eaf0024805fc33623f8d9070db531c17e2e04f8084a5c069a322ef",
+        "download": "https://images.pexels.com/photos/6835133/pexels-photo-6835133.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/6835133/pexels-photo-6835133.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "15faa64b04065cc310ee858e6bb009ddab8b2c864a61e54037876a17494dff27",
+      "replacementBytes": 161266,
+      "alt": "American house in suburb",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "blog/slab-leak-diy/index.html",
+        "locations/slab-leak-detection-in-canton/index.html",
+        "locations/slab-leak-detection-in-fells-point/index.html",
+        "locations/slab-leak-detection-in-mount-vernon/index.html",
+        "services/leak-location-services/index.html",
+        "services/slab-leak-detection/index.html",
+        "services/slab-leak-repair/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\16509869.webp",
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "folder": "SlabTrace",
+      "id": "slabtrace",
+      "replacement": {
+        "id": "8135115",
+        "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-bathroom-lavatory-8135115/",
+        "category": "fixture",
+        "description": "A Close-Up Shot of a Bathroom Lavatory",
+        "bytes": 161342,
+        "sha256": "70c4eaa4650546d192d6fa28701af5ff1040613bb6fc41234516860887428f4b",
+        "download": "https://images.pexels.com/photos/8135115/pexels-photo-8135115.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        715
+      ],
+      "download": "https://images.pexels.com/photos/8135115/pexels-photo-8135115.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "replacementSha256": "539de19c82bc27d80941455b8fa3cb02431130605976a28ebfe441edb190cb9e",
+      "replacementBytes": 62358,
+      "alt": "A Close-Up Shot of a Bathroom Lavatory",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "blog/index.html",
+        "contact/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/price-of-slab-leak-detection-in-baltimore/index.html",
+        "blog/slab-leak-diy/index.html",
+        "locations/slab-leak-detection-in-canton/index.html",
+        "locations/slab-leak-detection-in-fells-point/index.html",
+        "locations/slab-leak-detection-in-inner-harbor/index.html",
+        "locations/slab-leak-detection-in-mount-vernon/index.html",
+        "services/slab-leak-detection/index.html",
+        "services/water-line-inspection/index.html"
+      ]
+    }
+  ]
+}

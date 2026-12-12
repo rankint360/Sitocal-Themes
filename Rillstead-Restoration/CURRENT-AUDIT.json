@@ -1,7 +1,7 @@
 {
   "id": "rillstead-restoration",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 22,
   "currentPages": 23,
   "responsiveChecks": 69,
@@ -47,6 +47,13 @@
       "Create a slate-and-warm-white water recovery theme with measured drying stages, a preparation checklist and a searchable service directory."
     ]
   },
-  "deployBytes": 5928227,
-  "sourceBytes": 12189865
+  "deployBytes": 6233774,
+  "sourceBytes": 12733313,
+  "photoRefresh": {
+    "id": "rillstead-restoration",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 2
+  }
 }

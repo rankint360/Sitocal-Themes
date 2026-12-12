@@ -1,0 +1,17 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "9459185",
+      "source": "https://www.pexels.com/photo/photo-of-a-car-in-front-of-a-house-9459185/",
+      "download": "https://images.pexels.com/photos/9459185/pexels-photo-9459185.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Photo of a car in front of a house",
+      "sha256": "ac23ba52b29bc8ec3815c0b08eb3532175645596e42d9ac6b2d0cf7669ac6b7d",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

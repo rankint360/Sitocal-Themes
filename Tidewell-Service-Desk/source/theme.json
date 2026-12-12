@@ -1,7 +1,7 @@
 {
   "name": "Tidewell Service Desk",
   "id": "tidewell-service-desk",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "category": "General plumbing",
   "variant": "companion",
   "demo": true,
@@ -15,7 +15,7 @@
       "indexable": true,
       "breadcrumbs": [],
       "image": "/assets/pexels/16509869.webp",
-      "imageAlt": "Worker using a spanner on pipework",
+      "imageAlt": "Bathroom interior with bidet near sink and bath with shower",
       "fieldCount": 109
     },
     {
@@ -36,7 +36,7 @@
         }
       ],
       "image": "/assets/pexels/32588548.webp",
-      "imageAlt": "Plumber working on a pipe fitting",
+      "imageAlt": "A Bronze Faucet on a Kitchen Sink",
       "fieldCount": 49
     },
     {
@@ -107,7 +107,7 @@
         }
       ],
       "image": "/assets/pexels/16509869.webp",
-      "imageAlt": "Worker using a spanner on pipework",
+      "imageAlt": "Bathroom interior with bidet near sink and bath with shower",
       "fieldCount": 48
     },
     {
@@ -253,7 +253,7 @@
         }
       ],
       "image": "/assets/pexels/32588548.webp",
-      "imageAlt": "Plumber working on a pipe fitting",
+      "imageAlt": "A Bronze Faucet on a Kitchen Sink",
       "fieldCount": 46
     },
     {
@@ -566,7 +566,7 @@
         }
       ],
       "image": "/assets/pexels/12880833.webp",
-      "imageAlt": "Workers examining an exposed water pipe",
+      "imageAlt": "Industrial Red Valves and Pipes Close-up",
       "fieldCount": 37
     },
     {

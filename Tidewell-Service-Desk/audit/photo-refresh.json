@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\12880833.webp",
+      "sha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d",
+      "folder": "Tidewell-Service-Desk",
+      "id": "tidewell-service-desk",
+      "replacement": {
+        "id": "40786140",
+        "source": "https://www.pexels.com/photo/industrial-red-valves-and-pipes-close-up-40786140/",
+        "category": "plumbing",
+        "description": "Industrial Red Valves and Pipes Close-up",
+        "bytes": 235304,
+        "sha256": "9d41da93c5f02c073b9db1134abb2a8af985ec3f566d877805cfed62da911d98",
+        "download": "https://images.pexels.com/photos/40786140/pexels-photo-40786140.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1620
+      ],
+      "download": "https://images.pexels.com/photos/40786140/pexels-photo-40786140.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "replacementSha256": "548759bb54be686d515388ec8e008f9fb02beeef981add810fe726923f9269c3",
+      "replacementBytes": 89696,
+      "alt": "Industrial Red Valves and Pipes Close-up",
+      "pages": [
+        "index.html",
+        "blog/index.html",
+        "services/index.html",
+        "locations/plumbing-services-in-coquina-sands/index.html",
+        "services/drain-cleaning/index.html",
+        "services/residential-plumbing/index.html",
+        "services/sewer-line-services/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\16509869.webp",
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "folder": "Tidewell-Service-Desk",
+      "id": "tidewell-service-desk",
+      "replacement": {
+        "id": "6899349",
+        "source": "https://www.pexels.com/photo/bathroom-interior-with-bidet-near-sink-and-bath-with-shower-6899349/",
+        "category": "fixture",
+        "description": "Bathroom interior with bidet near sink and bath with shower",
+        "bytes": 170311,
+        "sha256": "1f3a03fc3ed7c16b537b5d9e3e9bb44b637ed1b8c8869d331bc5a4f7f481f31c",
+        "download": "https://images.pexels.com/photos/6899349/pexels-photo-6899349.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        715
+      ],
+      "download": "https://images.pexels.com/photos/6899349/pexels-photo-6899349.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "replacementSha256": "08972820ba04185a471576c87db1dd991040be091970b124f873d60a2cee99de",
+      "replacementBytes": 81344,
+      "alt": "Bathroom interior with bidet near sink and bath with shower",
+      "pages": [
+        "index.html",
+        "blog/index.html",
+        "blog/common-plumbing-issues-in-aqualane-shores-and-solutions/index.html",
+        "locations/plumbing-services-in-aqualane-shores/index.html",
+        "locations/plumbing-services-in-east-naples/index.html",
+        "locations/plumbing-services-in-moorings/index.html",
+        "locations/plumbing-services-in-old-naples/index.html",
+        "services/commercial-plumbing/index.html",
+        "services/emergency-plumbing-services/index.html",
+        "services/water-heater-installation-and-repair/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\32588548.webp",
+      "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "folder": "Tidewell-Service-Desk",
+      "id": "tidewell-service-desk",
+      "replacement": {
+        "id": "6654114",
+        "source": "https://www.pexels.com/photo/a-bronze-faucet-on-a-kitchen-sink-6654114/",
+        "category": "fixture",
+        "description": "A Bronze Faucet on a Kitchen Sink",
+        "bytes": 242898,
+        "sha256": "700addadf3208371329b1c54ab084f036c025e5aa82981400a34ab297fc0a7e0",
+        "download": "https://images.pexels.com/photos/6654114/pexels-photo-6654114.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "download": "https://images.pexels.com/photos/6654114/pexels-photo-6654114.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "replacementSha256": "ddf81f504d81c0e4c0ff166b6b60cc9426ec39df7611efa8f774d371ee12a33b",
+      "replacementBytes": 105296,
+      "alt": "A Bronze Faucet on a Kitchen Sink",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "blog/index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/the-top-3-signs-you-need-sewer-line-services-in-naples/index.html",
+        "blog/why-regular-drain-cleaning-is-important-for-your-home/index.html",
+        "locations/plumbing-services-in-naples-park/index.html",
+        "locations/plumbing-services-in-pelican-bay/index.html",
+        "services/drain-cleaning/index.html",
+        "services/emergency-plumbing-services/index.html",
+        "services/residential-plumbing/index.html"
+      ]
+    }
+  ]
+}

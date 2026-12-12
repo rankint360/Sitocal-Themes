@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/32803122.webp",
+      "photoId": "140963",
+      "source": "https://www.pexels.com/photo/white-painted-house-near-green-leafed-trees-140963/",
+      "download": "https://images.pexels.com/photos/140963/pexels-photo-140963.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "White painted house near green leafed trees",
+      "sha256": "98c78b2405e9b4658a856bda95f4bdb2200262ba93dc4028f2af8c0320441dc7",
+      "supersedesSha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "29226620",
+      "source": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/",
+      "download": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "Professional Plumber Installing a Radiator Pipe",
+      "sha256": "11f1735cc89b474b83881330e30d884730c0d98fe1bc963fcec1e999ad825c12",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

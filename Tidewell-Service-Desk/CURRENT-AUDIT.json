@@ -1,7 +1,7 @@
 {
   "id": "tidewell-service-desk",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 32,
   "currentPages": 33,
   "responsiveChecks": 99,
@@ -61,6 +61,13 @@
       }
     ]
   },
-  "deployBytes": 3395258,
-  "sourceBytes": 5714548
+  "deployBytes": 3194208,
+  "sourceBytes": 5560935,
+  "photoRefresh": {
+    "id": "tidewell-service-desk",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 3
+  }
 }

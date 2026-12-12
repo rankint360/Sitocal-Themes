@@ -59,5 +59,6 @@
       "description": "Water damage and standing water in an empty room",
       "origin": "Copied byte-identically from reviewed Redbank photo pool"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

@@ -1,7 +1,7 @@
 {
   "id": "pestward",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create an ivory-and-charcoal urban pest-prevention variation with architectural photographs, shared-space preparation cards and a practical inspection checklist. Keep native accessible controls and offline demo enquiries."
     ]
   },
-  "deployBytes": 2124940,
-  "sourceBytes": 5471514
+  "deployBytes": 2088352,
+  "sourceBytes": 5481759,
+  "photoRefresh": {
+    "id": "pestward",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 1
+  }
 }

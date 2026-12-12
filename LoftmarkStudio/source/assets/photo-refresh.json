@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/6124239.jpg",
+      "photoId": "38749891",
+      "source": "https://www.pexels.com/photo/construction-worker-installing-roof-insulation-38749891/",
+      "download": "https://images.pexels.com/photos/38749891/pexels-photo-38749891.jpeg?auto=compress&cs=tinysrgb&w=1400&h=935&fit=crop&q=84&fm=jpg",
+      "alt": "Construction Worker Installing Roof Insulation",
+      "sha256": "1b77addac16d82b1702dbf4befceea09f573cb517cad53a8da71499c58ef4ab0",
+      "supersedesSha256": "d853e792f83fa39214677465d906af1f37bda4f32ff3bca211c67f89ad552082",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/spray-foam.jpg",
+      "photoId": "38749883",
+      "source": "https://www.pexels.com/photo/construction-worker-cutting-roof-insulation-board-38749883/",
+      "download": "https://images.pexels.com/photos/38749883/pexels-photo-38749883.jpeg?auto=compress&cs=tinysrgb&w=600&h=425&fit=crop&q=84&fm=jpg",
+      "alt": "Construction Worker Cutting Roof Insulation Board",
+      "sha256": "725690f4e0a5344fd2ea70444084416be96e40380880b97cc1dabff8547f05a0",
+      "supersedesSha256": "77cfc89c2e26cef17016fa77db888b2b2771ec2adb2213737d666f5feca604c9",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

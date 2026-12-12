@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "31376756",
+      "source": "https://www.pexels.com/photo/charming-suburban-home-with-green-lawn-and-driveway-31376756/",
+      "download": "https://images.pexels.com/photos/31376756/pexels-photo-31376756.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Charming suburban home with green lawn and driveway",
+      "sha256": "9482fad7684f6055a74733c519cacfda9c2ba02a6aeebb4ad9975820af4aa282",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/32588548.webp",
+      "photoId": "6920608",
+      "source": "https://www.pexels.com/photo/photo-of-a-bathroom-sink-6920608/",
+      "download": "https://images.pexels.com/photos/6920608/pexels-photo-6920608.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "alt": "Photo of a Bathroom Sink",
+      "sha256": "e16c23fee6512e669123b1160fe8c41539b8162fe614eb7274e9daab90c8e3cd",
+      "supersedesSha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

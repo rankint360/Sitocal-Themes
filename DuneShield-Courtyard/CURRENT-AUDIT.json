@@ -1,7 +1,7 @@
 {
   "id": "duneshield-courtyard",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -27,6 +27,13 @@
       "Create a terracotta-and-ink household pest journal with large pest-detail photographs, seasonal observation cards and an inspection-first service directory. Preserve all editable pages, accessible navigation and disconnected demo forms."
     ]
   },
-  "deployBytes": 2355144,
-  "sourceBytes": 6370968
+  "deployBytes": 2198216,
+  "sourceBytes": 5903523,
+  "photoRefresh": {
+    "id": "duneshield-courtyard",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 3
+  }
 }

@@ -46,7 +46,7 @@
     {
       "file": "about/index.html",
       "width": 1366,
-      "sourceSha256": "4b60a7743125c39a69e0e40dd6e2253ca5186f78cfcce183378a2791931d3f03",
+      "sourceSha256": "310d758a5a657b54aca79fec6ad80837446066d1650ac5ca26b9deb67b0d9c27",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -59,7 +59,7 @@
     {
       "file": "about/index.html",
       "width": 390,
-      "sourceSha256": "4b60a7743125c39a69e0e40dd6e2253ca5186f78cfcce183378a2791931d3f03",
+      "sourceSha256": "310d758a5a657b54aca79fec6ad80837446066d1650ac5ca26b9deb67b0d9c27",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -72,7 +72,7 @@
     {
       "file": "about/index.html",
       "width": 320,
-      "sourceSha256": "4b60a7743125c39a69e0e40dd6e2253ca5186f78cfcce183378a2791931d3f03",
+      "sourceSha256": "310d758a5a657b54aca79fec6ad80837446066d1650ac5ca26b9deb67b0d9c27",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -124,7 +124,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 1366,
-      "sourceSha256": "7aeb273cdbd50e9376d0497ca88eeb7ae7d6b33beb6dd529a21656a6d774cb24",
+      "sourceSha256": "cae670f570a001577ac859125bdf388665166f82a5e6ba16caa4c7f7c40ed8e4",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -137,7 +137,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 390,
-      "sourceSha256": "7aeb273cdbd50e9376d0497ca88eeb7ae7d6b33beb6dd529a21656a6d774cb24",
+      "sourceSha256": "cae670f570a001577ac859125bdf388665166f82a5e6ba16caa4c7f7c40ed8e4",
       "overflow": false,
       "offenders": [
         {
@@ -199,7 +199,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 320,
-      "sourceSha256": "7aeb273cdbd50e9376d0497ca88eeb7ae7d6b33beb6dd529a21656a6d774cb24",
+      "sourceSha256": "cae670f570a001577ac859125bdf388665166f82a5e6ba16caa4c7f7c40ed8e4",
       "overflow": false,
       "offenders": [
         {
@@ -261,7 +261,7 @@
     {
       "file": "index.html",
       "width": 1366,
-      "sourceSha256": "beca83b1129c51e896c793e6a859991bcc060ada73e1bcb8706ac1017a375b0b",
+      "sourceSha256": "2f58c639154c0b7338e72dc94863875dfcc4d9b67e0b658c944913a309027602",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -274,7 +274,7 @@
     {
       "file": "index.html",
       "width": 390,
-      "sourceSha256": "beca83b1129c51e896c793e6a859991bcc060ada73e1bcb8706ac1017a375b0b",
+      "sourceSha256": "2f58c639154c0b7338e72dc94863875dfcc4d9b67e0b658c944913a309027602",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -287,7 +287,7 @@
     {
       "file": "index.html",
       "width": 320,
-      "sourceSha256": "beca83b1129c51e896c793e6a859991bcc060ada73e1bcb8706ac1017a375b0b",
+      "sourceSha256": "2f58c639154c0b7338e72dc94863875dfcc4d9b67e0b658c944913a309027602",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -300,7 +300,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 1366,
-      "sourceSha256": "f75e4ca2f071c48789c961cb162d76038308faa87c2f189286ba27896348d737",
+      "sourceSha256": "21d985b784d55428e3ca0d6669bc7bfd87aa327c798a395b9bff519e4158e243",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -313,7 +313,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 390,
-      "sourceSha256": "f75e4ca2f071c48789c961cb162d76038308faa87c2f189286ba27896348d737",
+      "sourceSha256": "21d985b784d55428e3ca0d6669bc7bfd87aa327c798a395b9bff519e4158e243",
       "overflow": false,
       "offenders": [
         {
@@ -375,7 +375,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 320,
-      "sourceSha256": "f75e4ca2f071c48789c961cb162d76038308faa87c2f189286ba27896348d737",
+      "sourceSha256": "21d985b784d55428e3ca0d6669bc7bfd87aa327c798a395b9bff519e4158e243",
       "overflow": false,
       "offenders": [
         {
@@ -476,7 +476,7 @@
     {
       "file": "mold-remediation/index.html",
       "width": 1366,
-      "sourceSha256": "e7999402db5d075bba7c33ba3416675252d73eddd1a75a207990879e39233b8e",
+      "sourceSha256": "67233034d952837d2172e68583b1a286f5cfdef7ead897a3502684a4eb162181",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -489,56 +489,56 @@
     {
       "file": "mold-remediation/index.html",
       "width": 390,
-      "sourceSha256": "e7999402db5d075bba7c33ba3416675252d73eddd1a75a207990879e39233b8e",
+      "sourceSha256": "67233034d952837d2172e68583b1a286f5cfdef7ead897a3502684a4eb162181",
       "overflow": false,
       "offenders": [
         {
           "tag": "ARTICLE",
           "class": "s-rev__card s-rev__card--paper",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 697
-        },
-        {
-          "tag": "SPAN",
-          "class": "s-rev__mark",
-          "text": "",
-          "right": 434
+          "right": 794
         },
         {
           "tag": "BLOCKQUOTE",
           "class": "",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 673
+          "right": 756
         },
         {
           "tag": "P",
           "class": "",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 673
+          "right": 756
         },
         {
           "tag": "FOOTER",
           "class": "s-rev__cite",
           "text": "JJohn D.Property Manager, Downtown Austin",
-          "right": 673
-        },
-        {
-          "tag": "SPAN",
-          "class": "avatar avatar--soft",
-          "text": "J",
-          "right": 434
+          "right": 756
         },
         {
           "tag": "SPAN",
           "class": "",
           "text": "John D.Property Manager, Downtown Austin",
-          "right": 643
+          "right": 705
         },
         {
-          "tag": "STRONG",
-          "class": "",
-          "text": "John D.",
-          "right": 444
+          "tag": "SPAN",
+          "class": "t-small",
+          "text": "Property Manager, Downtown Austin",
+          "right": 705
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "s-rev__card s-rev__card--lilac",
+          "text": "The team was thorough and knowledgeable. They removed the mo",
+          "right": 1190
+        },
+        {
+          "tag": "SPAN",
+          "class": "s-rev__mark",
+          "text": "",
+          "right": 892
         }
       ],
       "brokenImages": [],
@@ -551,7 +551,7 @@
     {
       "file": "mold-remediation/index.html",
       "width": 320,
-      "sourceSha256": "e7999402db5d075bba7c33ba3416675252d73eddd1a75a207990879e39233b8e",
+      "sourceSha256": "67233034d952837d2172e68583b1a286f5cfdef7ead897a3502684a4eb162181",
       "overflow": false,
       "offenders": [
         {
@@ -652,7 +652,7 @@
     {
       "file": "repairs-and-rebuild/index.html",
       "width": 1366,
-      "sourceSha256": "5310de61118cab864f608eda6ba62a789e802ffbc2f209baa0ec845bcec2b676",
+      "sourceSha256": "734540ecf5adcf703887a3617d49ad5d6bce52e169ecaa4925405e7fc8533833",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -665,7 +665,7 @@
     {
       "file": "repairs-and-rebuild/index.html",
       "width": 390,
-      "sourceSha256": "5310de61118cab864f608eda6ba62a789e802ffbc2f209baa0ec845bcec2b676",
+      "sourceSha256": "734540ecf5adcf703887a3617d49ad5d6bce52e169ecaa4925405e7fc8533833",
       "overflow": false,
       "offenders": [
         {
@@ -727,7 +727,7 @@
     {
       "file": "repairs-and-rebuild/index.html",
       "width": 320,
-      "sourceSha256": "5310de61118cab864f608eda6ba62a789e802ffbc2f209baa0ec845bcec2b676",
+      "sourceSha256": "734540ecf5adcf703887a3617d49ad5d6bce52e169ecaa4925405e7fc8533833",
       "overflow": false,
       "offenders": [
         {
@@ -789,7 +789,7 @@
     {
       "file": "services/index.html",
       "width": 1366,
-      "sourceSha256": "fbc4b206447894780178474745b762313ba01dd6d5adbb1b721e41d041c1efed",
+      "sourceSha256": "56b0601001daba572fd54cc48bc99748ecf17a88637cfb4656d3656471d0d329",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -802,7 +802,7 @@
     {
       "file": "services/index.html",
       "width": 390,
-      "sourceSha256": "fbc4b206447894780178474745b762313ba01dd6d5adbb1b721e41d041c1efed",
+      "sourceSha256": "56b0601001daba572fd54cc48bc99748ecf17a88637cfb4656d3656471d0d329",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -815,7 +815,7 @@
     {
       "file": "services/index.html",
       "width": 320,
-      "sourceSha256": "fbc4b206447894780178474745b762313ba01dd6d5adbb1b721e41d041c1efed",
+      "sourceSha256": "56b0601001daba572fd54cc48bc99748ecf17a88637cfb4656d3656471d0d329",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -906,7 +906,7 @@
     {
       "file": "structural-drying/index.html",
       "width": 1366,
-      "sourceSha256": "d220562bc0cf0da2a0ad5245bac03e92957829803dcee2738f65b3f111f44472",
+      "sourceSha256": "2c70ce0012dbfc4b3a41a05b67b293c143b07959aec5a845f273f99acb97b640",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -919,7 +919,7 @@
     {
       "file": "structural-drying/index.html",
       "width": 390,
-      "sourceSha256": "d220562bc0cf0da2a0ad5245bac03e92957829803dcee2738f65b3f111f44472",
+      "sourceSha256": "2c70ce0012dbfc4b3a41a05b67b293c143b07959aec5a845f273f99acb97b640",
       "overflow": false,
       "offenders": [
         {
@@ -981,7 +981,7 @@
     {
       "file": "structural-drying/index.html",
       "width": 320,
-      "sourceSha256": "d220562bc0cf0da2a0ad5245bac03e92957829803dcee2738f65b3f111f44472",
+      "sourceSha256": "2c70ce0012dbfc4b3a41a05b67b293c143b07959aec5a845f273f99acb97b640",
       "overflow": false,
       "offenders": [
         {
@@ -1043,7 +1043,7 @@
     {
       "file": "water-damage-restoration-austin/index.html",
       "width": 1366,
-      "sourceSha256": "b4ef04e6fb25c677f22d8ccc06bc09d04f935e679ce2ee76066f63b814b57224",
+      "sourceSha256": "fd70855f0be338c2791e0b71cd98dff21f8f1a75ac5dec4ef5cfbcde0acc3820",
       "overflow": false,
       "offenders": [
         {
@@ -1105,7 +1105,7 @@
     {
       "file": "water-damage-restoration-austin/index.html",
       "width": 390,
-      "sourceSha256": "b4ef04e6fb25c677f22d8ccc06bc09d04f935e679ce2ee76066f63b814b57224",
+      "sourceSha256": "fd70855f0be338c2791e0b71cd98dff21f8f1a75ac5dec4ef5cfbcde0acc3820",
       "overflow": false,
       "offenders": [
         {
@@ -1167,7 +1167,7 @@
     {
       "file": "water-damage-restoration-austin/index.html",
       "width": 320,
-      "sourceSha256": "b4ef04e6fb25c677f22d8ccc06bc09d04f935e679ce2ee76066f63b814b57224",
+      "sourceSha256": "fd70855f0be338c2791e0b71cd98dff21f8f1a75ac5dec4ef5cfbcde0acc3820",
       "overflow": false,
       "offenders": [
         {
@@ -1229,7 +1229,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 1366,
-      "sourceSha256": "0c980b23ef130c65d54a40db113d1ed5dd3c7079a21bb3622b18008ae5f752aa",
+      "sourceSha256": "5131417a30303fdb8c78314380369f14b132f1ce0774b37dcb950383711ef8c9",
       "overflow": false,
       "offenders": [
         {
@@ -1255,7 +1255,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 390,
-      "sourceSha256": "0c980b23ef130c65d54a40db113d1ed5dd3c7079a21bb3622b18008ae5f752aa",
+      "sourceSha256": "5131417a30303fdb8c78314380369f14b132f1ce0774b37dcb950383711ef8c9",
       "overflow": false,
       "offenders": [
         {
@@ -1317,7 +1317,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 320,
-      "sourceSha256": "0c980b23ef130c65d54a40db113d1ed5dd3c7079a21bb3622b18008ae5f752aa",
+      "sourceSha256": "5131417a30303fdb8c78314380369f14b132f1ce0774b37dcb950383711ef8c9",
       "overflow": false,
       "offenders": [
         {
@@ -1379,7 +1379,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 1366,
-      "sourceSha256": "b131d708d90e53c0583bdcd10a80a1b31b5491c4a594c45e36ddbd73b51e70b3",
+      "sourceSha256": "784aa2698027f500d26aec2d225f7374c9a4b25ef0c5d0bbc8dacd132369eab2",
       "overflow": false,
       "offenders": [
         {
@@ -1441,7 +1441,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 390,
-      "sourceSha256": "b131d708d90e53c0583bdcd10a80a1b31b5491c4a594c45e36ddbd73b51e70b3",
+      "sourceSha256": "784aa2698027f500d26aec2d225f7374c9a4b25ef0c5d0bbc8dacd132369eab2",
       "overflow": false,
       "offenders": [
         {
@@ -1503,7 +1503,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 320,
-      "sourceSha256": "b131d708d90e53c0583bdcd10a80a1b31b5491c4a594c45e36ddbd73b51e70b3",
+      "sourceSha256": "784aa2698027f500d26aec2d225f7374c9a4b25ef0c5d0bbc8dacd132369eab2",
       "overflow": false,
       "offenders": [
         {
@@ -1565,7 +1565,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 1366,
-      "sourceSha256": "409e00f9009a0a2daa569f1bd234e24c83f26dda82403d8d5e48eb187954fd0d",
+      "sourceSha256": "edca44b193f4fa8fbe50746e7d7220c7fa139259f2a3cba41555630c900cfc5d",
       "overflow": false,
       "offenders": [
         {
@@ -1627,7 +1627,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 390,
-      "sourceSha256": "409e00f9009a0a2daa569f1bd234e24c83f26dda82403d8d5e48eb187954fd0d",
+      "sourceSha256": "edca44b193f4fa8fbe50746e7d7220c7fa139259f2a3cba41555630c900cfc5d",
       "overflow": false,
       "offenders": [
         {
@@ -1689,7 +1689,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 320,
-      "sourceSha256": "409e00f9009a0a2daa569f1bd234e24c83f26dda82403d8d5e48eb187954fd0d",
+      "sourceSha256": "edca44b193f4fa8fbe50746e7d7220c7fa139259f2a3cba41555630c900cfc5d",
       "overflow": false,
       "offenders": [
         {
@@ -1751,7 +1751,7 @@
     {
       "file": "water-damage-restoration-pflugerville/index.html",
       "width": 1366,
-      "sourceSha256": "a08d802a5f2d1b86eea8295e2c683ca9e410f35792ab984e8ba1d47e49b29b07",
+      "sourceSha256": "389d83131f00a28c1e463ff9afd9df5f5af35e30712d2bc3da9a2e42a987ebdf",
       "overflow": false,
       "offenders": [
         {
@@ -1783,7 +1783,7 @@
     {
       "file": "water-damage-restoration-pflugerville/index.html",
       "width": 390,
-      "sourceSha256": "a08d802a5f2d1b86eea8295e2c683ca9e410f35792ab984e8ba1d47e49b29b07",
+      "sourceSha256": "389d83131f00a28c1e463ff9afd9df5f5af35e30712d2bc3da9a2e42a987ebdf",
       "overflow": false,
       "offenders": [
         {
@@ -1845,7 +1845,7 @@
     {
       "file": "water-damage-restoration-pflugerville/index.html",
       "width": 320,
-      "sourceSha256": "a08d802a5f2d1b86eea8295e2c683ca9e410f35792ab984e8ba1d47e49b29b07",
+      "sourceSha256": "389d83131f00a28c1e463ff9afd9df5f5af35e30712d2bc3da9a2e42a987ebdf",
       "overflow": false,
       "offenders": [
         {
@@ -1907,7 +1907,7 @@
     {
       "file": "water-damage-restoration-round-rock/index.html",
       "width": 1366,
-      "sourceSha256": "ae9f4628382f9a00f991349a28e04836cc7f7d577c3d46b6b6f95c55a46fc412",
+      "sourceSha256": "674b2f2b279f2f5ee3aea788149bea8816c9ea79dd2b24ee3765f726d4de1771",
       "overflow": false,
       "offenders": [
         {
@@ -1969,7 +1969,7 @@
     {
       "file": "water-damage-restoration-round-rock/index.html",
       "width": 390,
-      "sourceSha256": "ae9f4628382f9a00f991349a28e04836cc7f7d577c3d46b6b6f95c55a46fc412",
+      "sourceSha256": "674b2f2b279f2f5ee3aea788149bea8816c9ea79dd2b24ee3765f726d4de1771",
       "overflow": false,
       "offenders": [
         {
@@ -2031,7 +2031,7 @@
     {
       "file": "water-damage-restoration-round-rock/index.html",
       "width": 320,
-      "sourceSha256": "ae9f4628382f9a00f991349a28e04836cc7f7d577c3d46b6b6f95c55a46fc412",
+      "sourceSha256": "674b2f2b279f2f5ee3aea788149bea8816c9ea79dd2b24ee3765f726d4de1771",
       "overflow": false,
       "offenders": [
         {
@@ -2093,7 +2093,7 @@
     {
       "file": "water-extraction/index.html",
       "width": 1366,
-      "sourceSha256": "d9f2f071069f2092ed447ed306963967c92310a714d9e0e59ddfe391932ef3fc",
+      "sourceSha256": "3046763772e5386836b56d21f0860024127abc7414b2624a208bb7dba4f08737",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -2106,56 +2106,56 @@
     {
       "file": "water-extraction/index.html",
       "width": 390,
-      "sourceSha256": "d9f2f071069f2092ed447ed306963967c92310a714d9e0e59ddfe391932ef3fc",
+      "sourceSha256": "3046763772e5386836b56d21f0860024127abc7414b2624a208bb7dba4f08737",
       "overflow": false,
       "offenders": [
         {
           "tag": "ARTICLE",
           "class": "s-rev__card s-rev__card--paper",
           "text": "We had a burst pipe in one of our rental properties. Their t",
-          "right": 794
-        },
-        {
-          "tag": "BLOCKQUOTE",
-          "class": "",
-          "text": "We had a burst pipe in one of our rental properties. Their t",
-          "right": 756
-        },
-        {
-          "tag": "P",
-          "class": "",
-          "text": "We had a burst pipe in one of our rental properties. Their t",
-          "right": 756
-        },
-        {
-          "tag": "FOOTER",
-          "class": "s-rev__cite",
-          "text": "MMike R.Property Manager, Round Rock",
-          "right": 756
-        },
-        {
-          "tag": "SPAN",
-          "class": "",
-          "text": "Mike R.Property Manager, Round Rock",
-          "right": 721
-        },
-        {
-          "tag": "SPAN",
-          "class": "t-small",
-          "text": "Property Manager, Round Rock",
-          "right": 721
-        },
-        {
-          "tag": "ARTICLE",
-          "class": "s-rev__card s-rev__card--lilac",
-          "text": "I was impressed with how quickly they responded to my call. ",
-          "right": 1190
+          "right": 697
         },
         {
           "tag": "SPAN",
           "class": "s-rev__mark",
           "text": "",
-          "right": 892
+          "right": 434
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "",
+          "text": "We had a burst pipe in one of our rental properties. Their t",
+          "right": 673
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "We had a burst pipe in one of our rental properties. Their t",
+          "right": 673
+        },
+        {
+          "tag": "FOOTER",
+          "class": "s-rev__cite",
+          "text": "MMike R.Property Manager, Round Rock",
+          "right": 673
+        },
+        {
+          "tag": "SPAN",
+          "class": "avatar avatar--soft",
+          "text": "M",
+          "right": 434
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Mike R.Property Manager, Round Rock",
+          "right": 659
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "text": "Mike R.",
+          "right": 499
         }
       ],
       "brokenImages": [],
@@ -2168,7 +2168,7 @@
     {
       "file": "water-extraction/index.html",
       "width": 320,
-      "sourceSha256": "d9f2f071069f2092ed447ed306963967c92310a714d9e0e59ddfe391932ef3fc",
+      "sourceSha256": "3046763772e5386836b56d21f0860024127abc7414b2624a208bb7dba4f08737",
       "overflow": false,
       "offenders": [
         {

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\34295403.webp",
+      "sha256": "a828f7eb2c30c39cf012a30b5846fb22e685e9cf1bfa88538cc2d981d45b5cb6",
+      "folder": "Drainora",
+      "id": "drainora",
+      "replacement": {
+        "id": "39885416",
+        "source": "https://www.pexels.com/photo/close-up-of-plumber-working-with-copper-pipe-39885416/",
+        "category": "plumbing",
+        "description": "Close-up of Plumber Working with Copper Pipe",
+        "bytes": 287158,
+        "sha256": "f2f8a286c646d9d732527ab73c43f952b479e8ff2c63dbc7eb96aa5da3a7d1f3",
+        "download": "https://images.pexels.com/photos/39885416/pexels-photo-39885416.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/39885416/pexels-photo-39885416.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "ee36f66915af19cf94d019590034623debb242d617a2465f0a67953cc73aa392",
+      "replacementBytes": 55394,
+      "alt": "Close-up of Plumber Working with Copper Pipe",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "locations/cloud-lake/index.html",
+        "services/grease-trap-cleaning/index.html",
+        "services/hydro-jetting/index.html",
+        "services/kitchen-sink-drain-cleaning/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\16509869.webp",
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "folder": "Drainora",
+      "id": "drainora",
+      "replacement": {
+        "id": "36786758",
+        "source": "https://www.pexels.com/photo/industrial-pipe-with-pressure-gauge-and-valve-close-up-36786758/",
+        "category": "plumbing",
+        "description": "Industrial Pipe with Pressure Gauge and Valve Close-up",
+        "bytes": 336315,
+        "sha256": "a88d9097f3bc1c416850e7aafed7d26b277e0f744cacc7dd0b5e27d8c1df50b3",
+        "download": "https://images.pexels.com/photos/36786758/pexels-photo-36786758.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        715
+      ],
+      "download": "https://images.pexels.com/photos/36786758/pexels-photo-36786758.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "replacementSha256": "84a3dc05ca3908e3f269da9a1db73e21770b6cfabeff8dfce4a2a39a0c374bd1",
+      "replacementBytes": 71646,
+      "alt": "Industrial Pipe with Pressure Gauge and Valve Close-up",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "locations/boynton-beach/index.html",
+        "services/grease-trap-cleaning/index.html",
+        "services/kitchen-sink-drain-cleaning/index.html",
+        "services/sewer-line-cleaning/index.html",
+        "services/toilet-drain-cleaning/index.html",
+        "services/tub-and-shower-drain-cleaning/index.html",
+        "services/video-camera-drain-inspection/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\32588548.webp",
+      "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "folder": "Drainora",
+      "id": "drainora",
+      "replacement": {
+        "id": "3761559",
+        "source": "https://www.pexels.com/photo/close-up-photo-of-white-ceramic-sink-with-stainless-steel-faucet-3761559/",
+        "category": "fixture",
+        "description": "Close-up Photo of White Ceramic Sink With Stainless Steel Faucet",
+        "bytes": 71140,
+        "sha256": "c0758a588611348853ac005194fc70b89cf2d9f610591daa71aea961514031f2",
+        "download": "https://images.pexels.com/photos/3761559/pexels-photo-3761559.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "download": "https://images.pexels.com/photos/3761559/pexels-photo-3761559.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "replacementSha256": "46fe4f05228a956f9f38316f976ec634d1817a40e911660463f2061bad6f7fbc",
+      "replacementBytes": 48014,
+      "alt": "Close-up Photo of White Ceramic Sink With Stainless Steel Faucet",
+      "pages": [
+        "index.html",
+        "locations/belle-glade/index.html",
+        "services/drain-repair-and-replacement/index.html"
+      ]
+    }
+  ]
+}

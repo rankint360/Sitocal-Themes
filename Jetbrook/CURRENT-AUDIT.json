@@ -1,7 +1,7 @@
 {
   "id": "jetbrook",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 20,
   "currentPages": 21,
   "responsiveChecks": 63,
@@ -47,6 +47,13 @@
       ]
     }
   },
-  "deployBytes": 2576016,
-  "sourceBytes": 9109291
+  "deployBytes": 2664272,
+  "sourceBytes": 9274257,
+  "photoRefresh": {
+    "id": "jetbrook",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 1
+  }
 }

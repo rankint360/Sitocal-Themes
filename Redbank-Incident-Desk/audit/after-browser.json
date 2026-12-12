@@ -124,7 +124,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 1366,
-      "sourceSha256": "0e114a58f91f2991e032bd3b9a148ecfbb42d13be83fff219c94d5c4bbe3d54d",
+      "sourceSha256": "9a329ace35f1b35f46c585f28b4346e36765e19d214c0a6d0e19985142ed95d3",
       "overflow": false,
       "offenders": [
         {
@@ -162,7 +162,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 390,
-      "sourceSha256": "0e114a58f91f2991e032bd3b9a148ecfbb42d13be83fff219c94d5c4bbe3d54d",
+      "sourceSha256": "9a329ace35f1b35f46c585f28b4346e36765e19d214c0a6d0e19985142ed95d3",
       "overflow": false,
       "offenders": [
         {
@@ -224,7 +224,7 @@
     {
       "file": "flood-cleanup/index.html",
       "width": 320,
-      "sourceSha256": "0e114a58f91f2991e032bd3b9a148ecfbb42d13be83fff219c94d5c4bbe3d54d",
+      "sourceSha256": "9a329ace35f1b35f46c585f28b4346e36765e19d214c0a6d0e19985142ed95d3",
       "overflow": false,
       "offenders": [
         {
@@ -286,7 +286,7 @@
     {
       "file": "index.html",
       "width": 1366,
-      "sourceSha256": "8205744738824bfa8660cc56871749d23aecd3c5ea23959cbf62e19321cc578e",
+      "sourceSha256": "abf12349c74e28c8cab052ca25ff8a4d551cdb5319dcf85c34d25ccfb5c6e3f2",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -299,7 +299,7 @@
     {
       "file": "index.html",
       "width": 390,
-      "sourceSha256": "8205744738824bfa8660cc56871749d23aecd3c5ea23959cbf62e19321cc578e",
+      "sourceSha256": "abf12349c74e28c8cab052ca25ff8a4d551cdb5319dcf85c34d25ccfb5c6e3f2",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -312,7 +312,7 @@
     {
       "file": "index.html",
       "width": 320,
-      "sourceSha256": "8205744738824bfa8660cc56871749d23aecd3c5ea23959cbf62e19321cc578e",
+      "sourceSha256": "abf12349c74e28c8cab052ca25ff8a4d551cdb5319dcf85c34d25ccfb5c6e3f2",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -325,7 +325,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 1366,
-      "sourceSha256": "48c87ee46ca7249fabf55a977d0f0772246d9e1104c1fb717cf908a17559e9ef",
+      "sourceSha256": "a45424bacc7c427561d0bc517208126695194c6d7078e6875dc44112d772938b",
       "overflow": false,
       "offenders": [
         {
@@ -363,7 +363,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 390,
-      "sourceSha256": "48c87ee46ca7249fabf55a977d0f0772246d9e1104c1fb717cf908a17559e9ef",
+      "sourceSha256": "a45424bacc7c427561d0bc517208126695194c6d7078e6875dc44112d772938b",
       "overflow": false,
       "offenders": [
         {
@@ -425,7 +425,7 @@
     {
       "file": "leak-and-burst-pipe-cleanup/index.html",
       "width": 320,
-      "sourceSha256": "48c87ee46ca7249fabf55a977d0f0772246d9e1104c1fb717cf908a17559e9ef",
+      "sourceSha256": "a45424bacc7c427561d0bc517208126695194c6d7078e6875dc44112d772938b",
       "overflow": false,
       "offenders": [
         {
@@ -487,7 +487,7 @@
     {
       "file": "locations/index.html",
       "width": 1366,
-      "sourceSha256": "940d562bd3d071fd4b5ed7de64548cf61a080c358ca7b9b6bfc5b73e4ad267bc",
+      "sourceSha256": "02f619fd52295825d620101a233bb1269b96527cf73193444194aa5df42b50fa",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -500,7 +500,7 @@
     {
       "file": "locations/index.html",
       "width": 390,
-      "sourceSha256": "940d562bd3d071fd4b5ed7de64548cf61a080c358ca7b9b6bfc5b73e4ad267bc",
+      "sourceSha256": "02f619fd52295825d620101a233bb1269b96527cf73193444194aa5df42b50fa",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -513,7 +513,7 @@
     {
       "file": "locations/index.html",
       "width": 320,
-      "sourceSha256": "940d562bd3d071fd4b5ed7de64548cf61a080c358ca7b9b6bfc5b73e4ad267bc",
+      "sourceSha256": "02f619fd52295825d620101a233bb1269b96527cf73193444194aa5df42b50fa",
       "overflow": false,
       "offenders": [],
       "brokenImages": [],
@@ -571,49 +571,49 @@
           "tag": "ARTICLE",
           "class": "s-rev__card s-rev__card--paper",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 705
-        },
-        {
-          "tag": "SPAN",
-          "class": "s-rev__mark",
-          "text": "",
-          "right": 437
+          "right": 994
         },
         {
           "tag": "BLOCKQUOTE",
           "class": "",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "P",
           "class": "",
           "text": "I highly recommend their mold remediation services. They han",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "FOOTER",
           "class": "s-rev__cite",
           "text": "JJohn D.Property Manager, Downtown Austin",
-          "right": 681
-        },
-        {
-          "tag": "SPAN",
-          "class": "avatar avatar--soft",
-          "text": "J",
-          "right": 437
+          "right": 956
         },
         {
           "tag": "SPAN",
           "class": "",
           "text": "John D.Property Manager, Downtown Austin",
-          "right": 647
+          "right": 861
         },
         {
           "tag": "STRONG",
           "class": "",
           "text": "John D.",
-          "right": 448
+          "right": 662
+        },
+        {
+          "tag": "SPAN",
+          "class": "t-small",
+          "text": "Property Manager, Downtown Austin",
+          "right": 861
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "s-rev__card s-rev__card--lilac",
+          "text": "The team was thorough and knowledgeable. They removed the mo",
+          "right": 1490
         }
       ],
       "brokenImages": [],
@@ -772,49 +772,49 @@
           "tag": "ARTICLE",
           "class": "s-rev__card s-rev__card--paper",
           "text": "I highly recommend their Repairs and Rebuild services. They ",
-          "right": 705
-        },
-        {
-          "tag": "SPAN",
-          "class": "s-rev__mark",
-          "text": "",
-          "right": 437
+          "right": 994
         },
         {
           "tag": "BLOCKQUOTE",
           "class": "",
           "text": "I highly recommend their Repairs and Rebuild services. They ",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "P",
           "class": "",
           "text": "I highly recommend their Repairs and Rebuild services. They ",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "FOOTER",
           "class": "s-rev__cite",
           "text": "JJames T.Property Manager, Round Rock",
-          "right": 681
-        },
-        {
-          "tag": "SPAN",
-          "class": "avatar avatar--soft",
-          "text": "J",
-          "right": 437
+          "right": 956
         },
         {
           "tag": "SPAN",
           "class": "",
           "text": "James T.Property Manager, Round Rock",
-          "right": 663
+          "right": 821
         },
         {
           "tag": "STRONG",
           "class": "",
           "text": "James T.",
-          "right": 513
+          "right": 672
+        },
+        {
+          "tag": "SPAN",
+          "class": "t-small",
+          "text": "Property Manager, Round Rock",
+          "right": 821
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "s-rev__card s-rev__card--lilac",
+          "text": "The team was thorough and kept me informed throughout the Re",
+          "right": 1490
         }
       ],
       "brokenImages": [],
@@ -1051,49 +1051,49 @@
           "tag": "ARTICLE",
           "class": "s-rev__card s-rev__card--paper",
           "text": "I highly recommend this team for structural drying. They res",
-          "right": 705
-        },
-        {
-          "tag": "SPAN",
-          "class": "s-rev__mark",
-          "text": "",
-          "right": 437
+          "right": 994
         },
         {
           "tag": "BLOCKQUOTE",
           "class": "",
           "text": "I highly recommend this team for structural drying. They res",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "P",
           "class": "",
           "text": "I highly recommend this team for structural drying. They res",
-          "right": 681
+          "right": 956
         },
         {
           "tag": "FOOTER",
           "class": "s-rev__cite",
           "text": "MMark T.Property Manager, North Loop",
-          "right": 681
-        },
-        {
-          "tag": "SPAN",
-          "class": "avatar avatar--soft",
-          "text": "M",
-          "right": 437
+          "right": 956
         },
         {
           "tag": "SPAN",
           "class": "",
           "text": "Mark T.Property Manager, North Loop",
-          "right": 659
+          "right": 817
         },
         {
           "tag": "STRONG",
           "class": "",
           "text": "Mark T.",
-          "right": 504
+          "right": 662
+        },
+        {
+          "tag": "SPAN",
+          "class": "t-small",
+          "text": "Property Manager, North Loop",
+          "right": 817
+        },
+        {
+          "tag": "ARTICLE",
+          "class": "s-rev__card s-rev__card--lilac",
+          "text": "After heavy flooding, I called Redbank Incident Desk. They w",
+          "right": 1490
         }
       ],
       "brokenImages": [],
@@ -1354,7 +1354,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 1366,
-      "sourceSha256": "0a4cd368aafc7cfc6daa21b973d9cc7f658070fcd112494b7ed663b65449825e",
+      "sourceSha256": "3d174ad9995fd79c260921d5c5cd489e26ede37c811420bd9ef4f7ee62b36508",
       "overflow": false,
       "offenders": [
         {
@@ -1380,7 +1380,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 390,
-      "sourceSha256": "0a4cd368aafc7cfc6daa21b973d9cc7f658070fcd112494b7ed663b65449825e",
+      "sourceSha256": "3d174ad9995fd79c260921d5c5cd489e26ede37c811420bd9ef4f7ee62b36508",
       "overflow": false,
       "offenders": [
         {
@@ -1442,7 +1442,7 @@
     {
       "file": "water-damage-restoration-cedar-park/index.html",
       "width": 320,
-      "sourceSha256": "0a4cd368aafc7cfc6daa21b973d9cc7f658070fcd112494b7ed663b65449825e",
+      "sourceSha256": "3d174ad9995fd79c260921d5c5cd489e26ede37c811420bd9ef4f7ee62b36508",
       "overflow": false,
       "offenders": [
         {
@@ -1504,7 +1504,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 1366,
-      "sourceSha256": "ecfaa0c3c5e8536d1e738ca085e15e5d47efa82ee769b97e712317d9f67d9b0e",
+      "sourceSha256": "5bf0044dcedfc52d93c80e420e0476441707d05168c8bc96f483cfa404902271",
       "overflow": false,
       "offenders": [
         {
@@ -1566,7 +1566,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 390,
-      "sourceSha256": "ecfaa0c3c5e8536d1e738ca085e15e5d47efa82ee769b97e712317d9f67d9b0e",
+      "sourceSha256": "5bf0044dcedfc52d93c80e420e0476441707d05168c8bc96f483cfa404902271",
       "overflow": false,
       "offenders": [
         {
@@ -1628,7 +1628,7 @@
     {
       "file": "water-damage-restoration-georgetown/index.html",
       "width": 320,
-      "sourceSha256": "ecfaa0c3c5e8536d1e738ca085e15e5d47efa82ee769b97e712317d9f67d9b0e",
+      "sourceSha256": "5bf0044dcedfc52d93c80e420e0476441707d05168c8bc96f483cfa404902271",
       "overflow": false,
       "offenders": [
         {
@@ -1690,7 +1690,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 1366,
-      "sourceSha256": "4cb7a3ab8798ba4057001a8e17749c20547d6f01c87bfc6dc388fba757ae853f",
+      "sourceSha256": "6e92fa3d10672685fe0b236977cb04c18c7212a892af12794e6896d1fe08df9f",
       "overflow": false,
       "offenders": [
         {
@@ -1752,7 +1752,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 390,
-      "sourceSha256": "4cb7a3ab8798ba4057001a8e17749c20547d6f01c87bfc6dc388fba757ae853f",
+      "sourceSha256": "6e92fa3d10672685fe0b236977cb04c18c7212a892af12794e6896d1fe08df9f",
       "overflow": false,
       "offenders": [
         {
@@ -1814,7 +1814,7 @@
     {
       "file": "water-damage-restoration-leander/index.html",
       "width": 320,
-      "sourceSha256": "4cb7a3ab8798ba4057001a8e17749c20547d6f01c87bfc6dc388fba757ae853f",
+      "sourceSha256": "6e92fa3d10672685fe0b236977cb04c18c7212a892af12794e6896d1fe08df9f",
       "overflow": false,
       "offenders": [
         {

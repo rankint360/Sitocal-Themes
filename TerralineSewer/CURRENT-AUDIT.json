@@ -1,7 +1,7 @@
 {
   "id": "terraline-sewer",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 194,
   "currentPages": 196,
   "responsiveChecks": 588,
@@ -47,6 +47,13 @@
       "Create a graphite-and-sand sewer inspection theme with a camera-first planning layout, numbered repair options and a searchable service directory. Keep complete SEO files."
     ]
   },
-  "deployBytes": 3701425,
-  "sourceBytes": 8879549
+  "deployBytes": 3794326,
+  "sourceBytes": 9025309,
+  "photoRefresh": {
+    "id": "terraline-sewer",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 3
+  }
 }

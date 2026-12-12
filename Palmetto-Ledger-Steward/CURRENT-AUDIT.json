@@ -1,7 +1,7 @@
 {
   "id": "palmetto-ledger-steward",
   "status": "verified",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create a warm-white and dark-sage property-prevention variation with seasonal checklists, architectural photographs and a restrained inspection timeline. Keep accessible native menus and offline demonstration forms."
     ]
   },
-  "deployBytes": 2839235,
-  "sourceBytes": 5304303
+  "deployBytes": 3025585,
+  "sourceBytes": 5666408,
+  "photoRefresh": {
+    "id": "palmetto-ledger-steward",
+    "date": "2026-12-11",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "photos": 3
+  }
 }

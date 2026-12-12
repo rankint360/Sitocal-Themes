@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/34295403.webp",
+      "photoId": "39885416",
+      "source": "https://www.pexels.com/photo/close-up-of-plumber-working-with-copper-pipe-39885416/",
+      "download": "https://images.pexels.com/photos/39885416/pexels-photo-39885416.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Close-up of Plumber Working with Copper Pipe",
+      "sha256": "ee36f66915af19cf94d019590034623debb242d617a2465f0a67953cc73aa392",
+      "supersedesSha256": "a828f7eb2c30c39cf012a30b5846fb22e685e9cf1bfa88538cc2d981d45b5cb6",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "36786758",
+      "source": "https://www.pexels.com/photo/industrial-pipe-with-pressure-gauge-and-valve-close-up-36786758/",
+      "download": "https://images.pexels.com/photos/36786758/pexels-photo-36786758.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "Industrial Pipe with Pressure Gauge and Valve Close-up",
+      "sha256": "84a3dc05ca3908e3f269da9a1db73e21770b6cfabeff8dfce4a2a39a0c374bd1",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/32588548.webp",
+      "photoId": "3761559",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-white-ceramic-sink-with-stainless-steel-faucet-3761559/",
+      "download": "https://images.pexels.com/photos/3761559/pexels-photo-3761559.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "alt": "Close-up Photo of White Ceramic Sink With Stainless Steel Faucet",
+      "sha256": "46fe4f05228a956f9f38316f976ec634d1817a40e911660463f2061bad6f7fbc",
+      "supersedesSha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

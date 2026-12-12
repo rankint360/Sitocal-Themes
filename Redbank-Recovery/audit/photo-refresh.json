@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\images\\gen\\redbank-recovery-team-at-work-ba55e640.webp",
+      "sha256": "739c34228d91a5d721908bd3ecf115fd3fff0cc491d0fb55c2215d50bbecb95d",
+      "folder": "Redbank-Recovery",
+      "id": "redbank-recovery",
+      "replacement": {
+        "id": "5502256",
+        "source": "https://www.pexels.com/photo/empty-room-with-blue-walls-and-silver-chandelier-5502256/",
+        "category": "interior",
+        "description": "",
+        "bytes": 117423,
+        "sha256": "7d6ad3cccd4a79de7a46063890f8b290b89386120fdc0d87374067b8a97754a2",
+        "download": "https://images.pexels.com/photos/5502256/pexels-photo-5502256.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1280,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/5502256/pexels-photo-5502256.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "e01dcf958062a6966fbf87dfb2a8f09e2343be7304b021ca8471aca57cbec79f",
+      "replacementBytes": 57760,
+      "alt": "Empty room with blue walls and silver chandelier",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "flood-cleanup/index.html",
+        "leak-and-burst-pipe-cleanup/index.html",
+        "mold-remediation/index.html",
+        "repairs-and-rebuild/index.html",
+        "services/index.html",
+        "structural-drying/index.html",
+        "water-damage-restoration-austin/index.html",
+        "water-damage-restoration-cedar-park/index.html",
+        "water-damage-restoration-georgetown/index.html",
+        "water-damage-restoration-leander/index.html",
+        "water-damage-restoration-pflugerville/index.html",
+        "water-damage-restoration-round-rock/index.html",
+        "water-extraction/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\gen\\careful-professional-work-6f70de03.webp",
+      "sha256": "c19b044538a7acb0d80cc60bb7ffab9c18aad0c2a19a0815d54fa1c4caef5597",
+      "folder": "Redbank-Recovery",
+      "id": "redbank-recovery",
+      "replacement": {
+        "id": "7601085",
+        "source": "https://www.pexels.com/photo/an-empty-living-room-7601085/",
+        "category": "interior",
+        "description": "",
+        "bytes": 115134,
+        "sha256": "cfc6942b963d070ad7886fa949617ed62fd7ef1ed866bc252c784ce00b1d6b75",
+        "download": "https://images.pexels.com/photos/7601085/pexels-photo-7601085.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1280,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/7601085/pexels-photo-7601085.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "77e6e0d74325eae1d9baa924be0dbc4a1e6484d0ee1a336d31a2ade0ccef0871",
+      "replacementBytes": 56256,
+      "alt": "An empty living room",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "flood-cleanup/index.html",
+        "leak-and-burst-pipe-cleanup/index.html",
+        "mold-remediation/index.html",
+        "repairs-and-rebuild/index.html",
+        "services/index.html",
+        "structural-drying/index.html",
+        "water-damage-restoration-austin/index.html",
+        "water-damage-restoration-cedar-park/index.html",
+        "water-damage-restoration-georgetown/index.html",
+        "water-damage-restoration-leander/index.html",
+        "water-damage-restoration-pflugerville/index.html",
+        "water-damage-restoration-round-rock/index.html",
+        "water-extraction/index.html"
+      ]
+    }
+  ]
+}

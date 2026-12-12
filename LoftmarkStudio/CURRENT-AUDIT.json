@@ -1,7 +1,7 @@
 {
   "id": "loftmark-studio",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 36,
   "currentPages": 38,
   "responsiveChecks": 114,
@@ -47,6 +47,13 @@
       "Create a pale-limestone and copper home-comfort variation with an architectural photo journal, accessible preparation expanders and understated photo motion. Keep all enquiries as offline demonstrations."
     ]
   },
-  "deployBytes": 4310397,
-  "sourceBytes": 8284279
+  "deployBytes": 4399374,
+  "sourceBytes": 8412611,
+  "photoRefresh": {
+    "id": "loftmark-studio",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 2
+  }
 }

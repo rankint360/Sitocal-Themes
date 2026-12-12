@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/36583708.webp",
+      "photoId": "30335443",
+      "source": "https://www.pexels.com/photo/macro-shot-of-an-ant-climbing-on-a-stick-30335443/",
+      "download": "https://images.pexels.com/photos/30335443/pexels-photo-30335443.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Macro Shot of an Ant Climbing on a Stick",
+      "sha256": "8d4bb521e6dcd5ed731e2d6feafc69aa88bada50cbb0abd9e28d7e731b200305",
+      "supersedesSha256": "44a8f81e1210095c17a410c35e9f2cce373828dd12bb87ea27f992b2504e2268",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "4832515",
+      "source": "https://www.pexels.com/photo/photo-of-a-driveway-and-a-house-4832515/",
+      "download": "https://images.pexels.com/photos/4832515/pexels-photo-4832515.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Photo of a driveway and a house",
+      "sha256": "9c75edad4b9467251c71778a79de52f1a56b4d1aabc0edef50948a9da47edec4",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

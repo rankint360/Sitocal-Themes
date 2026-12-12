@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\39743618.webp",
+      "sha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3",
+      "folder": "CivicBastion-Routebook",
+      "id": "civicbastion-routebook",
+      "replacement": {
+        "id": "28272345",
+        "source": "https://www.pexels.com/photo/a-home-with-brick-walkway-and-red-brick-driveway-28272345/",
+        "category": "property",
+        "description": "View of the Driveway and Exterior of a Bungalow",
+        "bytes": 280595,
+        "sha256": "2c8f84cefff0544fe53788e0e6379cb7c7da7d83e4742aee73e6fe85bdbb934d",
+        "download": "https://images.pexels.com/photos/28272345/pexels-photo-28272345.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "download": "https://images.pexels.com/photos/28272345/pexels-photo-28272345.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1440&fit=crop&q=84&fm=webp",
+      "replacementSha256": "67d2e45256967d09406c2a44a9de222d267fad752a4e2941428695596bd910f3",
+      "replacementBytes": 262676,
+      "alt": "View of the Driveway and Exterior of a Bungalow",
+      "pages": [
+        "index.html",
+        "contact/index.html",
+        "general-pest-control/index.html",
+        "integrated-pest-management-solutions/index.html",
+        "locations/index.html",
+        "pest-control-consultation-services/index.html",
+        "pest-control-services-downtown-los-angeles/index.html",
+        "pest-control-services-silver-lake/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\gen\\civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "sha256": "22b4d0f43acd216acae40cfb563932bb0516fa7eb985929f0127e311e7af929a",
+      "folder": "CivicBastion-Routebook",
+      "id": "civicbastion-routebook",
+      "replacement": {
+        "id": "19789841",
+        "source": "https://www.pexels.com/photo/smoke-used-for-pest-control-19789841/",
+        "category": "pest",
+        "description": "Smoke Used for Pest Control",
+        "bytes": 217940,
+        "sha256": "5da70a25c5ba784025e7cd31415dbde911ea000c797577a7243af6a85a0b6b01",
+        "download": "https://images.pexels.com/photos/19789841/pexels-photo-19789841.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        867,
+        650
+      ],
+      "download": "https://images.pexels.com/photos/19789841/pexels-photo-19789841.jpeg?auto=compress&cs=tinysrgb&w=867&h=650&fit=crop&q=84&fm=webp",
+      "replacementSha256": "95e3cbae375d151cd6a33bbdd1a37f2e6dd14ba58d8048fa43c9bfa3b13fb648",
+      "replacementBytes": 80300,
+      "alt": "Smoke Used for Pest Control",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "fumigation-services/index.html",
+        "integrated-pest-management-solutions/index.html",
+        "locations/index.html",
+        "pest-control-consultation-services/index.html",
+        "pest-control-services-downtown-los-angeles/index.html",
+        "pest-control-services-hollywood/index.html",
+        "pest-control-services-koreatown/index.html",
+        "pest-control-services-westwood/index.html",
+        "privacy-policy/index.html",
+        "services/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\gen\\technician-using-tools-during-a-service-visit-bc075929.webp",
+      "sha256": "abafb9ea9cd15a2433512b4794db3486f698c898681e739cf5ab6c02d4fd0e10",
+      "folder": "CivicBastion-Routebook",
+      "id": "civicbastion-routebook",
+      "replacement": {
+        "id": "11986786",
+        "source": "https://www.pexels.com/photo/brown-ant-on-white-surface-11986786/",
+        "category": "insect",
+        "description": "Brown Ant on White Surface",
+        "bytes": 61003,
+        "sha256": "6dc1ae51a7c4925e1a378ddabcedc8e9e2a38d512f30c9dd13b31e1715cea8c9",
+        "download": "https://images.pexels.com/photos/11986786/pexels-photo-11986786.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        878,
+        650
+      ],
+      "download": "https://images.pexels.com/photos/11986786/pexels-photo-11986786.jpeg?auto=compress&cs=tinysrgb&w=878&h=650&fit=crop&q=84&fm=webp",
+      "replacementSha256": "259f32065f7bafb7623a1c6a847fbaea49fdcff1748ad7a32dd5624b524ecf52",
+      "replacementBytes": 18964,
+      "alt": "Brown Ant on White Surface",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "fumigation-services/index.html",
+        "general-pest-control/index.html",
+        "integrated-pest-management-solutions/index.html",
+        "pest-control-consultation-services/index.html",
+        "pest-control-services-westwood/index.html",
+        "seasonal-pest-control-packages/index.html",
+        "services/index.html"
+      ]
+    }
+  ]
+}

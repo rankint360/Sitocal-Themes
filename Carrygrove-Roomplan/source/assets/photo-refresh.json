@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/32803122.webp",
+      "photoId": "4969867",
+      "source": "https://www.pexels.com/photo/contemporary-residential-house-with-green-backyard-in-sunlight-4969867/",
+      "download": "https://images.pexels.com/photos/4969867/pexels-photo-4969867.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Contemporary residential house with green backyard in sunlight",
+      "sha256": "84b72c57edccd241212f27abe76853072cce9ac4361b35d943d0435a1d2ef7c3",
+      "supersedesSha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/vendor/5c58cd0de7.jpeg",
+      "photoId": "7464466",
+      "source": "https://www.pexels.com/photo/woman-surrounded-by-moving-boxes-7464466/",
+      "download": "https://images.pexels.com/photos/7464466/pexels-photo-7464466.jpeg?auto=compress&cs=tinysrgb&w=1880&h=1253&fit=crop&q=84&fm=jpg",
+      "alt": "Woman Surrounded by Moving Boxes",
+      "sha256": "ceb8ae33a057f9c778d1055b8a45c862712708e9766bd9be8e74e50c25dbba95",
+      "supersedesSha256": "f4294c7a0ff3a21c1e079d94d2b77de0a01d4b092c5de34d8b6cec59e7d4127d",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

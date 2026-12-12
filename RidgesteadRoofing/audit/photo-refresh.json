@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\roof-c0268a7a428a.webp",
+      "sha256": "782ebcb4f53649102ecd2eecbbf3c792c649883745acae4e8c6440ec2258b12b",
+      "folder": "RidgesteadRoofing",
+      "id": "ridgestead-roofing",
+      "replacement": {
+        "id": "9431615",
+        "source": "https://www.pexels.com/photo/handyman-putting-roof-tiles-on-roof-9431615/",
+        "category": "roofing",
+        "description": "Handyman putting Roof Tiles on Roof",
+        "bytes": 205191,
+        "sha256": "418bf63dffdf6142ebc0337ba2905e105629a2a3589a804c9f3abbb0b9dbfd75",
+        "download": "https://images.pexels.com/photos/9431615/pexels-photo-9431615.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "download": "https://images.pexels.com/photos/9431615/pexels-photo-9431615.jpeg?auto=compress&cs=tinysrgb&w=1448&h=1086&fit=crop&q=84&fm=webp",
+      "replacementSha256": "658a2d06b0b848718a3cb4a08b411246bead830ffdf0a262800b09ae176cbd37",
+      "replacementBytes": 181582,
+      "alt": "Handyman putting Roof Tiles on Roof",
+      "pages": [
+        "index.html",
+        "residential/index.html"
+      ]
+    },
+    {
+      "path": "assets\\roof-4a72e8a36578.webp",
+      "sha256": "5a3dac6859bac3d47f8cb224f26407e19d3ad9d9f893d92c2336f254704e8bb9",
+      "folder": "RidgesteadRoofing",
+      "id": "ridgestead-roofing",
+      "replacement": {
+        "id": "5264807",
+        "source": "https://www.pexels.com/photo/people-repairing-house-roof-5264807/",
+        "category": "roofing",
+        "description": "People Repairing House Roof",
+        "bytes": 232110,
+        "sha256": "732cb24afc68dfabd93813ac7289a2c11f2c50541a037e98cd72159e523511c3",
+        "download": "https://images.pexels.com/photos/5264807/pexels-photo-5264807.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "download": "https://images.pexels.com/photos/5264807/pexels-photo-5264807.jpeg?auto=compress&cs=tinysrgb&w=1448&h=1086&fit=crop&q=84&fm=webp",
+      "replacementSha256": "41ce953c5bcf75872a9f7d1e1195ef7a96c6c4841041c1620162e3c2fd1ad27d",
+      "replacementBytes": 198596,
+      "alt": "People Repairing House Roof",
+      "pages": [
+        "index.html",
+        "services/roof-inspection/index.html",
+        "services/roof-maintenance/index.html"
+      ]
+    },
+    {
+      "path": "assets\\roof-09777703dc01.webp",
+      "sha256": "5fe24e614fac926955dada7f8c9387d20912addb9358736225f37046e901d25b",
+      "folder": "RidgesteadRoofing",
+      "id": "ridgestead-roofing",
+      "replacement": {
+        "id": "7788245",
+        "source": "https://www.pexels.com/photo/a-carpenter-on-the-roof-7788245/",
+        "category": "roofing",
+        "description": "A Carpenter on the Roof",
+        "bytes": 330477,
+        "sha256": "f63ef38a1bfffd0467869a354d22b6a9b2252a0d4c010f6d03dbb9d1ad03804c",
+        "download": "https://images.pexels.com/photos/7788245/pexels-photo-7788245.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "download": "https://images.pexels.com/photos/7788245/pexels-photo-7788245.jpeg?auto=compress&cs=tinysrgb&w=1448&h=1086&fit=crop&q=84&fm=webp",
+      "replacementSha256": "240d8ec32d9a7ac8bdbb9cd9426ed95c7d5b378d2523535cca1e1c8437dd1f1f",
+      "replacementBytes": 148840,
+      "alt": "A Carpenter on the Roof",
+      "pages": [
+        "index.html",
+        "how-it-works/index.html",
+        "residential/index.html",
+        "services/hail-damage/index.html",
+        "services/roof-replacement/index.html"
+      ]
+    }
+  ]
+}

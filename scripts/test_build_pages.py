@@ -3,6 +3,15 @@ from pathlib import Path
 spec=importlib.util.spec_from_file_location('build_pages',Path(__file__).with_name('build_pages.py'))
 builder=importlib.util.module_from_spec(spec);spec.loader.exec_module(builder)
 class AssetValidation(unittest.TestCase):
+ def test_cached_inventory_preserves_normalized_directory_and_query_links(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);(root/'assets').mkdir();(root/'nested').mkdir()
+   (root/'assets/photo.jpg').write_bytes(b'fixture')
+   (root/'index.html').write_text('<a href="/nested/">Directory</a><img src="/assets/./photo.jpg?v=1">')
+   (root/'nested/index.html').write_text('<a href="/">Home</a><img src="/assets/../assets/photo.jpg?v=2">')
+   self.assertEqual(builder.validate_assets(root),3)
+   (root/'assets/photo.jpg').unlink()
+   with self.assertRaisesRegex(ValueError,'Missing paths'):builder.validate_assets(root)
  def test_encoded_inline_background_paths_are_prefixed_once(self):
   for quote in ['"', "'", '&quot;', '&#34;', '&#39;', '&#x22;', '&apos;', '']:
    original='url('+quote+'/assets/photo.webp'+quote+')'

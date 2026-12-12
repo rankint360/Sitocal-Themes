@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\residential-hero.webp",
+      "sha256": "7232e2b860629f5187069470027d1ceb28283e6db44656d3ed9b3c88dd40497c",
+      "folder": "OvercrestGarageDoors",
+      "id": "overcrest-garage-doors",
+      "replacement": {
+        "id": "12463975",
+        "source": "https://www.pexels.com/photo/exterior-of-garage-doors-12463975/",
+        "category": "garage",
+        "description": "",
+        "bytes": 109596,
+        "sha256": "6048c82d0d138d6707c00505f3c80698bad09381695b8ff72d9e58271b9891b0",
+        "download": "https://images.pexels.com/photos/12463975/pexels-photo-12463975.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1201
+      ],
+      "download": "https://images.pexels.com/photos/12463975/pexels-photo-12463975.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1201&fit=crop&q=84&fm=webp",
+      "replacementSha256": "aa474b99d01b0098d80a8e7d56b832cf75816e14fd8783f135e804e37fb84571",
+      "replacementBytes": 170886,
+      "alt": "Exterior of garage doors",
+      "pages": [
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\residential-brick.webp",
+      "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "folder": "OvercrestGarageDoors",
+      "id": "overcrest-garage-doors",
+      "replacement": {
+        "id": "35996694",
+        "source": "https://www.pexels.com/photo/charming-residential-house-with-garden-pathway-35996694/",
+        "category": "property",
+        "description": "",
+        "bytes": 262771,
+        "sha256": "f73618230361e44f6926976c9343495523e091bf25de34433ce4a7233360af90",
+        "download": "https://images.pexels.com/photos/35996694/pexels-photo-35996694.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "download": "https://images.pexels.com/photos/35996694/pexels-photo-35996694.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "replacementSha256": "2431dbbf48a46e9490a8f05a7228925d14eebaad5fa649a94bd36c8fdd9093e9",
+      "replacementBytes": 427700,
+      "alt": "Charming residential house with garden pathway",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "about-us/index.html",
+        "blog/index.html",
+        "contact/index.html",
+        "contact-us/index.html",
+        "garage-doors-with-windows-7-things-to-know/index.html",
+        "how-to-fix-garage-door-sensor/index.html",
+        "residential-garage-door-fishers-island-ny/index.html",
+        "services/index.html",
+        "category/garage-door-repair/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\residential-suburban.webp",
+      "sha256": "d2dd49d9971178144f0bf6f28446c70e614b09d2e4a5d61e07b02af4afc68040",
+      "folder": "OvercrestGarageDoors",
+      "id": "overcrest-garage-doors",
+      "replacement": {
+        "id": "33752181",
+        "source": "https://www.pexels.com/photo/modern-minimalist-house-with-greenery-33752181/",
+        "category": "property",
+        "description": "",
+        "bytes": 271575,
+        "sha256": "6acaa28109fc9b63a46b3bdfb7a12a9d8368f992f98b52366674bec48928d8b9",
+        "download": "https://images.pexels.com/photos/33752181/pexels-photo-33752181.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "download": "https://images.pexels.com/photos/33752181/pexels-photo-33752181.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1200&fit=crop&q=84&fm=webp",
+      "replacementSha256": "cb017fddc87ee3e1665ff92abd3cf14338f80c7759f38b3ebce775e960910dab",
+      "replacementBytes": 356808,
+      "alt": "Modern minimalist house with greenery",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "about-us/index.html",
+        "blog/index.html",
+        "contact/index.html",
+        "contact-us/index.html",
+        "garage-doors-with-windows-7-things-to-know/index.html",
+        "how-to-fix-garage-door-sensor/index.html",
+        "residential-garage-door-fishers-island-ny/index.html",
+        "services/index.html"
+      ]
+    }
+  ]
+}

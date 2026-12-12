@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "Trackstead-Forge",
+      "id": "trackstead-forge",
+      "replacement": {
+        "id": "8186510",
+        "source": "https://www.pexels.com/photo/driveway-to-a-garage-by-a-house-8186510/",
+        "category": "property",
+        "description": "",
+        "bytes": 181090,
+        "sha256": "fe1cb52909609f3ceb890d56a8ccc79128633e7fcc7aa2184216e7abec868a9b",
+        "download": "https://images.pexels.com/photos/8186510/pexels-photo-8186510.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/8186510/pexels-photo-8186510.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "c5316b334e203d06d1c07ead4d61307e2bf2616a7ac0a99c4a2e557a401d3785",
+      "replacementBytes": 104478,
+      "alt": "Driveway to a garage by a house",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "about/index.html",
+        "locations/boone/index.html",
+        "locations/pueblo-west/index.html",
+        "locations/university-park/index.html",
+        "services/garage-door-repair/index.html",
+        "services/panel-replacement/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\residential-brick.webp",
+      "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "folder": "Trackstead-Forge",
+      "id": "trackstead-forge",
+      "replacement": {
+        "id": "39909213",
+        "source": "https://www.pexels.com/photo/modern-residential-house-with-garden-39909213/",
+        "category": "property",
+        "description": "",
+        "bytes": 356871,
+        "sha256": "9d892f4cb36851990c2c47d898a52e9ae104cd73e29ffd5435aed07e69dd9578",
+        "download": "https://images.pexels.com/photos/39909213/pexels-photo-39909213.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "download": "https://images.pexels.com/photos/39909213/pexels-photo-39909213.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "replacementSha256": "5c4e18fc1bc21e8e48c799cfb5a6d176dced4235750ab92f065e6afe13053d7a",
+      "replacementBytes": 302822,
+      "alt": "Modern residential house with garden",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "contact/index.html",
+        "locations/bessemer/index.html",
+        "locations/boone/index.html",
+        "locations/pueblo-west/index.html",
+        "locations/university-park/index.html",
+        "services/cable-replacement/index.html",
+        "services/commercial-garage-door-services/index.html",
+        "services/garage-door-installation/index.html",
+        "services/garage-door-insulation/index.html",
+        "services/garage-door-opener-installation/index.html",
+        "services/garage-door-opener-repair/index.html",
+        "services/garage-door-repair/index.html",
+        "services/panel-replacement/index.html",
+        "services/tilt-up-garage-doors/index.html"
+      ]
+    }
+  ]
+}

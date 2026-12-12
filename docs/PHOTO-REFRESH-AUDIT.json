@@ -1,0 +1,1000 @@
+{
+  "started": "2026-12-11",
+  "counts": {
+    "libraryThemes": 48,
+    "builderOnlyDesigns": 12,
+    "cardsPerSelector": 60,
+    "refreshedThemes": 32,
+    "replacedPhotographs": 67,
+    "htmlPagesRechecked": 1049,
+    "responsiveChecks": 3147,
+    "editablePagesRechecked": 997,
+    "changedAltTextPages": 798
+  },
+  "primaryPhotos": {
+    "duplicateGroupsBefore": 32,
+    "duplicateGroupsAfter": 0,
+    "scope": "First three distinct homepage photo assets: images over 18KB or explicitly curated in assets/photo-refresh.json. Byte-identical comparison; archived and supporting images excluded."
+  },
+  "builtins": "All 12 passed actual browser heading/SEO customization, draft preview, save/reload, saved preview, ZIP photograph and SEO checks on a disposable local account. See BUILTIN-WORKFLOW-VERIFICATION.json.",
+  "builderPreviews": "60 loaded and scrolling cards verified in Step 6 and 60 in Customize a Theme. Completed Drainora worker build, Open editor, save/autosave and saved preview passed.",
+  "galleryHeader": "Upper-right Build Dream Website with SiteLocal button links to https://sitelocal.cc/; intro/title pill/heading centered. Header deployment already verified live.",
+  "regression": "npm run check; 258/258 npm tests; 5 gallery validator tests. New Builder photo URLs include each theme version. Previous package versions retained with verified checksums.",
+  "buildValidation": "File inventory and repeated-link caching preserve validation scope while avoiding redundant filesystem probes; HTML without CSS URL functions skips unnecessary inline-style parsing.",
+  "publication": "Validated locally; final repository publication and Cloudflare image rollout verification pending.",
+  "limitations": [
+    "The 12 built-in designs remain Builder-only; the separate library contains 48 themes.",
+    "The photo comparison covers primary homepage asset bytes, not perceptual similarity or every supporting/historical photo. Related supporting stock photos may intentionally repeat.",
+    "Production customer projects and paid AI generation were not used for exhaustive workflow tests."
+  ],
+  "themes": [
+    {
+      "id": "carrygrove-roomplan",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 2,
+      "folder": "Carrygrove-Roomplan",
+      "htmlPages": 23,
+      "responsiveChecks": 69,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/32803122.webp",
+          "photoId": "4969867",
+          "source": "https://www.pexels.com/photo/contemporary-residential-house-with-green-backyard-in-sunlight-4969867/",
+          "sha256": "84b72c57edccd241212f27abe76853072cce9ac4361b35d943d0435a1d2ef7c3"
+        },
+        {
+          "file": "assets/vendor/5c58cd0de7.jpeg",
+          "photoId": "7464466",
+          "source": "https://www.pexels.com/photo/woman-surrounded-by-moving-boxes-7464466/",
+          "sha256": "ceb8ae33a057f9c778d1055b8a45c862712708e9766bd9be8e74e50c25dbba95"
+        }
+      ]
+    },
+    {
+      "id": "cascade-junction-fixture-desk",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 1,
+      "folder": "Cascade-Junction-Fixture-Desk",
+      "htmlPages": 24,
+      "responsiveChecks": 72,
+      "editablePages": 22,
+      "savedPreviews": 22,
+      "exportedEditedPages": 22,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8146198.webp",
+          "photoId": "7005459",
+          "source": "https://www.pexels.com/photo/interior-of-empty-modern-room-7005459/",
+          "sha256": "b6a691b604a4ec88a2b7219cea7f32d41cf4dfbf697ceb10d358ff63465da5f1"
+        }
+      ]
+    },
+    {
+      "id": "cascade-junction-plumbing",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 1,
+      "folder": "Cascade-Junction-Plumbing",
+      "htmlPages": 24,
+      "responsiveChecks": 72,
+      "editablePages": 22,
+      "savedPreviews": 22,
+      "exportedEditedPages": 22,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/images/pool/copper-tee-dark-1200.webp",
+          "photoId": "35016079",
+          "source": "https://www.pexels.com/photo/close-up-of-rusty-industrial-water-pipe-35016079/",
+          "sha256": "2c9061d75f6010ee457edef4a6b49f46126125594ec0477733d99b6b94184148"
+        }
+      ]
+    },
+    {
+      "id": "citruswatch-pest-care",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 2,
+      "folder": "CitruswatchPestCare",
+      "htmlPages": 34,
+      "responsiveChecks": 102,
+      "editablePages": 33,
+      "savedPreviews": 33,
+      "exportedEditedPages": 33,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/36583708.webp",
+          "photoId": "30335443",
+          "source": "https://www.pexels.com/photo/macro-shot-of-an-ant-climbing-on-a-stick-30335443/",
+          "sha256": "8d4bb521e6dcd5ed731e2d6feafc69aa88bada50cbb0abd9e28d7e731b200305"
+        },
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "4832515",
+          "source": "https://www.pexels.com/photo/photo-of-a-driveway-and-a-house-4832515/",
+          "sha256": "9c75edad4b9467251c71778a79de52f1a56b4d1aabc0edef50948a9da47edec4"
+        }
+      ]
+    },
+    {
+      "id": "civicbastion-routebook",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 3,
+      "folder": "CivicBastion-Routebook",
+      "htmlPages": 19,
+      "responsiveChecks": 57,
+      "editablePages": 17,
+      "savedPreviews": 17,
+      "exportedEditedPages": 17,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/39743618.webp",
+          "photoId": "28272345",
+          "source": "https://www.pexels.com/photo/a-home-with-brick-walkway-and-red-brick-driveway-28272345/",
+          "sha256": "67d2e45256967d09406c2a44a9de222d267fad752a4e2941428695596bd910f3"
+        },
+        {
+          "file": "assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+          "photoId": "19789841",
+          "source": "https://www.pexels.com/photo/smoke-used-for-pest-control-19789841/",
+          "sha256": "95e3cbae375d151cd6a33bbdd1a37f2e6dd14ba58d8048fa43c9bfa3b13fb648"
+        },
+        {
+          "file": "assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+          "photoId": "11986786",
+          "source": "https://www.pexels.com/photo/brown-ant-on-white-surface-11986786/",
+          "sha256": "259f32065f7bafb7623a1c6a847fbaea49fdcff1748ad7a32dd5624b524ecf52"
+        }
+      ]
+    },
+    {
+      "id": "copperline",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 2,
+      "folder": "Copperline",
+      "htmlPages": 24,
+      "responsiveChecks": 72,
+      "editablePages": 23,
+      "savedPreviews": 23,
+      "exportedEditedPages": 23,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/32803122.webp",
+          "photoId": "140963",
+          "source": "https://www.pexels.com/photo/white-painted-house-near-green-leafed-trees-140963/",
+          "sha256": "98c78b2405e9b4658a856bda95f4bdb2200262ba93dc4028f2af8c0320441dc7"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "29226620",
+          "source": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/",
+          "sha256": "11f1735cc89b474b83881330e30d884730c0d98fe1bc963fcec1e999ad825c12"
+        }
+      ]
+    },
+    {
+      "id": "drainora",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 3,
+      "folder": "Drainora",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/34295403.webp",
+          "photoId": "39885416",
+          "source": "https://www.pexels.com/photo/close-up-of-plumber-working-with-copper-pipe-39885416/",
+          "sha256": "ee36f66915af19cf94d019590034623debb242d617a2465f0a67953cc73aa392"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "36786758",
+          "source": "https://www.pexels.com/photo/industrial-pipe-with-pressure-gauge-and-valve-close-up-36786758/",
+          "sha256": "84a3dc05ca3908e3f269da9a1db73e21770b6cfabeff8dfce4a2a39a0c374bd1"
+        },
+        {
+          "file": "assets/pexels/32588548.webp",
+          "photoId": "3761559",
+          "source": "https://www.pexels.com/photo/close-up-photo-of-white-ceramic-sink-with-stainless-steel-faucet-3761559/",
+          "sha256": "46fe4f05228a956f9f38316f976ec634d1817a40e911660463f2061bad6f7fbc"
+        }
+      ]
+    },
+    {
+      "id": "duneshield",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 2,
+      "folder": "DuneShield",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/36302077.webp",
+          "photoId": "19789837",
+          "source": "https://www.pexels.com/photo/pest-exterminator-fogging-the-yard-19789837/",
+          "sha256": "0369d8264399ce280ff03440319973f2b60088d05393cacccdbd60155411ff7b"
+        },
+        {
+          "file": "assets/pexels/8146198.webp",
+          "photoId": "20773072",
+          "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-living-room-with-a-fireplace-20773072/",
+          "sha256": "b2755324b5d9ec8441b7d1ae364dd22afcee29d718ebc655c508bda937a23dc4"
+        }
+      ]
+    },
+    {
+      "id": "duneshield-courtyard",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 3,
+      "folder": "DuneShield-Courtyard",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "4529496",
+          "source": "https://www.pexels.com/photo/a-house-with-a-lawn-4529496/",
+          "sha256": "afa84264f57caa6764993698e4f20f242d3c11a59e7a80cc9d9ca0894b577b98"
+        },
+        {
+          "file": "assets/pexels/32803122.webp",
+          "photoId": "38852707",
+          "source": "https://www.pexels.com/photo/sunny-backyard-with-garden-and-house-exterior-38852707/",
+          "sha256": "eb08fc2c7877e033c5366edcaf6015a49c80e383c3661015f3a7beb80db7b686"
+        },
+        {
+          "file": "assets/images/gen/duneshield-courtyard-technicians-c0d4cddb.webp",
+          "photoId": "8155518",
+          "source": "https://www.pexels.com/photo/close-up-of-insect-on-surface-8155518/",
+          "sha256": "51763a7f75318055daef75ec28a993803d6f39a7c4d1106b0e4646fc996a1494"
+        }
+      ]
+    },
+    {
+      "id": "jetbrook",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 1,
+      "folder": "Jetbrook",
+      "htmlPages": 21,
+      "responsiveChecks": 63,
+      "editablePages": 19,
+      "savedPreviews": 19,
+      "exportedEditedPages": 19,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/32588548.webp",
+          "photoId": "5789049",
+          "source": "https://www.pexels.com/photo/a-white-ceramic-sink-in-the-bathroom-5789049/",
+          "sha256": "e54a4413b2a09a5f771d383191cf84af9b12b2cd6c35fdeba1cb08a689b5594d"
+        }
+      ]
+    },
+    {
+      "id": "jetbrook-linecheck",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 2,
+      "folder": "Jetbrook-Linecheck",
+      "htmlPages": 21,
+      "responsiveChecks": 63,
+      "editablePages": 19,
+      "savedPreviews": 19,
+      "exportedEditedPages": 19,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/32588548.webp",
+          "photoId": "15585294",
+          "source": "https://www.pexels.com/photo/washbasin-in-bathroom-15585294/",
+          "sha256": "435a2a5727e036ca04dd50b8aa29c4cfcb15343b907b3823862539672758c2ca"
+        },
+        {
+          "file": "assets/pexels/5237888.webp",
+          "photoId": "12251075",
+          "source": "https://www.pexels.com/photo/close-up-of-sink-12251075/",
+          "sha256": "207c61cf86f44d679c42f05d2941fd2093ac66e687ed2e515d8a6d7503552543"
+        }
+      ]
+    },
+    {
+      "id": "liftstone-doors",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 1,
+      "folder": "LiftstoneDoors",
+      "htmlPages": 3,
+      "responsiveChecks": 9,
+      "editablePages": 2,
+      "savedPreviews": 2,
+      "exportedEditedPages": 2,
+      "exportBrowserChecks": 4,
+      "photoSources": [
+        {
+          "file": "assets/pexels/residential-brick.webp",
+          "photoId": "12870089",
+          "source": "https://www.pexels.com/photo/brown-brick-house-and-concrete-driveway-under-blue-sky-12870089/",
+          "sha256": "12996c9a31d9c61d904b472be70bfe144fd0667c82908b60e672e2c450d94475"
+        }
+      ]
+    },
+    {
+      "id": "liftstone-workshop",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 2,
+      "folder": "LiftstoneWorkshop",
+      "htmlPages": 3,
+      "responsiveChecks": 9,
+      "editablePages": 2,
+      "savedPreviews": 2,
+      "exportedEditedPages": 2,
+      "exportBrowserChecks": 4,
+      "photoSources": [
+        {
+          "file": "assets/pexels/residential-hero.webp",
+          "photoId": "9794375",
+          "source": "https://www.pexels.com/photo/red-shutter-on-concrete-wall-building-9794375/",
+          "sha256": "55d5c8b3c9ada5643f5afdef8da55001049313886b0b7e221b50add07a0a00e7"
+        },
+        {
+          "file": "assets/pexels/residential-brick.webp",
+          "photoId": "7475555",
+          "source": "https://www.pexels.com/photo/exterior-of-old-building-with-gray-doors-7475555/",
+          "sha256": "0db2ee45e1bd97196ebafc5657b2de779b04d1cd661d95b57de215c2850397ea"
+        }
+      ]
+    },
+    {
+      "id": "loftmark-studio",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 2,
+      "folder": "LoftmarkStudio",
+      "htmlPages": 38,
+      "responsiveChecks": 114,
+      "editablePages": 37,
+      "savedPreviews": 37,
+      "exportedEditedPages": 37,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/6124239.jpg",
+          "photoId": "38749891",
+          "source": "https://www.pexels.com/photo/construction-worker-installing-roof-insulation-38749891/",
+          "sha256": "1b77addac16d82b1702dbf4befceea09f573cb517cad53a8da71499c58ef4ab0"
+        },
+        {
+          "file": "assets/spray-foam.jpg",
+          "photoId": "38749883",
+          "source": "https://www.pexels.com/photo/construction-worker-cutting-roof-insulation-board-38749883/",
+          "sha256": "725690f4e0a5344fd2ea70444084416be96e40380880b97cc1dabff8547f05a0"
+        }
+      ]
+    },
+    {
+      "id": "overcrest-garage-doors",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 3,
+      "folder": "OvercrestGarageDoors",
+      "htmlPages": 13,
+      "responsiveChecks": 39,
+      "editablePages": 12,
+      "savedPreviews": 12,
+      "exportedEditedPages": 12,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/residential-hero.webp",
+          "photoId": "12463975",
+          "source": "https://www.pexels.com/photo/exterior-of-garage-doors-12463975/",
+          "sha256": "aa474b99d01b0098d80a8e7d56b832cf75816e14fd8783f135e804e37fb84571"
+        },
+        {
+          "file": "assets/pexels/residential-brick.webp",
+          "photoId": "35996694",
+          "source": "https://www.pexels.com/photo/charming-residential-house-with-garden-pathway-35996694/",
+          "sha256": "2431dbbf48a46e9490a8f05a7228925d14eebaad5fa649a94bd36c8fdd9093e9"
+        },
+        {
+          "file": "assets/pexels/residential-suburban.webp",
+          "photoId": "33752181",
+          "source": "https://www.pexels.com/photo/modern-minimalist-house-with-greenery-33752181/",
+          "sha256": "cb017fddc87ee3e1665ff92abd3cf14338f80c7759f38b3ebce775e960910dab"
+        }
+      ]
+    },
+    {
+      "id": "palmetto-ledger",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 1,
+      "folder": "Palmetto-Ledger",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/36583708.webp",
+          "photoId": "35988567",
+          "source": "https://www.pexels.com/photo/close-up-of-red-ants-on-a-pink-surface-35988567/",
+          "sha256": "c789eecea57541ef00a696b0956ae955d220d72f38fb2e04d63a479a15f758c9"
+        }
+      ]
+    },
+    {
+      "id": "palmetto-ledger-steward",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 3,
+      "folder": "Palmetto-Ledger-Steward",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/36302077.webp",
+          "photoId": "16851355",
+          "source": "https://www.pexels.com/photo/man-in-protective-clothing-for-pesticide-disinfection-16851355/",
+          "sha256": "8c2e84c5d6cc4fa9a4e3394a8e8bc7d7043b9de7a0637681c9817351690d002e"
+        },
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "8583907",
+          "source": "https://www.pexels.com/photo/white-and-blue-house-exterior-8583907/",
+          "sha256": "8b2be6593fd32991a4a25b473692c56fcbae12cbf01c6f83f0da9aed006b09d3"
+        },
+        {
+          "file": "assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+          "photoId": "11749476",
+          "source": "https://www.pexels.com/photo/an-ant-on-a-twig-11749476/",
+          "sha256": "6cfd488e8de49ba3fcf0a95f98d9383494d1eeadc2eaa40c052cbb5d254d61d9"
+        }
+      ]
+    },
+    {
+      "id": "pestward",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 1,
+      "folder": "Pestward",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/39743618.webp",
+          "photoId": "33356576",
+          "source": "https://www.pexels.com/photo/charming-suburban-house-with-white-suv-parked-in-driveway-33356576/",
+          "sha256": "0588aee30d95c3c751c6a255b44b84d7eef5860b3cfeee88909336df122ed04a"
+        }
+      ]
+    },
+    {
+      "id": "pestward-fieldworks",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 3,
+      "folder": "Pestward-Fieldworks",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/39743618.webp",
+          "photoId": "10628465",
+          "source": "https://www.pexels.com/photo/a-white-house-with-a-driveway-10628465/",
+          "sha256": "1f5f8dc4a9aa8449ffb8671d090dd436a1836eed88c7a59a56e82eabb702dc0a"
+        },
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "36777840",
+          "source": "https://www.pexels.com/photo/modern-suburban-home-surrounded-by-tall-trees-36777840/",
+          "sha256": "e0bffc7693758572c16c8535fbbca6c8ca1a628223ea8b1b65d53b69edb7c78b"
+        },
+        {
+          "file": "assets/pexels/37116606.webp",
+          "photoId": "30060504",
+          "source": "https://www.pexels.com/photo/macro-shot-of-ant-and-insect-on-leaf-30060504/",
+          "sha256": "b7bd822e8794595bd0c9f4eaedd4b14c09cc442806f347a9cbb76f7b957698da"
+        }
+      ]
+    },
+    {
+      "id": "redbank-incident-desk",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 1,
+      "folder": "Redbank-Incident-Desk",
+      "htmlPages": 21,
+      "responsiveChecks": 63,
+      "editablePages": 19,
+      "savedPreviews": 19,
+      "exportedEditedPages": 19,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "9459185",
+          "source": "https://www.pexels.com/photo/photo-of-a-car-in-front-of-a-house-9459185/",
+          "sha256": "ac23ba52b29bc8ec3815c0b08eb3532175645596e42d9ac6b2d0cf7669ac6b7d"
+        }
+      ]
+    },
+    {
+      "id": "redbank-recovery",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 2,
+      "folder": "Redbank-Recovery",
+      "htmlPages": 21,
+      "responsiveChecks": 63,
+      "editablePages": 19,
+      "savedPreviews": 19,
+      "exportedEditedPages": 19,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/images/gen/redbank-recovery-team-at-work-ba55e640.webp",
+          "photoId": "5502256",
+          "source": "https://www.pexels.com/photo/empty-room-with-blue-walls-and-silver-chandelier-5502256/",
+          "sha256": "e01dcf958062a6966fbf87dfb2a8f09e2343be7304b021ca8471aca57cbec79f"
+        },
+        {
+          "file": "assets/images/gen/careful-professional-work-6f70de03.webp",
+          "photoId": "7601085",
+          "source": "https://www.pexels.com/photo/an-empty-living-room-7601085/",
+          "sha256": "77e6e0d74325eae1d9baa924be0dbc4a1e6484d0ee1a336d31a2ade0ccef0871"
+        }
+      ]
+    },
+    {
+      "id": "ridgestead-roofing",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 3,
+      "folder": "RidgesteadRoofing",
+      "htmlPages": 18,
+      "responsiveChecks": 54,
+      "editablePages": 17,
+      "savedPreviews": 17,
+      "exportedEditedPages": 17,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/roof-c0268a7a428a.webp",
+          "photoId": "9431615",
+          "source": "https://www.pexels.com/photo/handyman-putting-roof-tiles-on-roof-9431615/",
+          "sha256": "658a2d06b0b848718a3cb4a08b411246bead830ffdf0a262800b09ae176cbd37"
+        },
+        {
+          "file": "assets/roof-4a72e8a36578.webp",
+          "photoId": "5264807",
+          "source": "https://www.pexels.com/photo/people-repairing-house-roof-5264807/",
+          "sha256": "41ce953c5bcf75872a9f7d1e1195ef7a96c6c4841041c1620162e3c2fd1ad27d"
+        },
+        {
+          "file": "assets/roof-09777703dc01.webp",
+          "photoId": "7788245",
+          "source": "https://www.pexels.com/photo/a-carpenter-on-the-roof-7788245/",
+          "sha256": "240d8ec32d9a7ac8bdbb9cd9426ed95c7d5b378d2523535cca1e1c8437dd1f1f"
+        }
+      ]
+    },
+    {
+      "id": "rillstead-drybook",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 1,
+      "folder": "Rillstead-Drybook",
+      "htmlPages": 23,
+      "responsiveChecks": 69,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8146198.webp",
+          "photoId": "18041821",
+          "source": "https://www.pexels.com/photo/interior-of-an-empty-modern-room-18041821/",
+          "sha256": "733e63e32d0666b1022e81678c6b1b7215ccb36ea5a16b282050dcfb35870048"
+        }
+      ]
+    },
+    {
+      "id": "rillstead-restoration",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 2,
+      "folder": "Rillstead-Restoration",
+      "htmlPages": 23,
+      "responsiveChecks": 69,
+      "editablePages": 21,
+      "savedPreviews": 21,
+      "exportedEditedPages": 21,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/images/demo/crew-extraction-1600.webp",
+          "photoId": "10981670",
+          "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-house-10981670/",
+          "sha256": "24e2137eb33061ae47ea69080362a8fcd57a6c96076b1a48a46ece25c99cdde8"
+        },
+        {
+          "file": "assets/images/demo/dry-carpet-room-1600.webp",
+          "photoId": "4933251",
+          "source": "https://www.pexels.com/photo/an-empty-living-room-4933251/",
+          "sha256": "3297a7e74700821e3eccb39cb8273984664b0a06a7eaec4a62f041148162f068"
+        }
+      ]
+    },
+    {
+      "id": "slabtrace",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 2,
+      "folder": "SlabTrace",
+      "htmlPages": 20,
+      "responsiveChecks": 60,
+      "editablePages": 18,
+      "savedPreviews": 18,
+      "exportedEditedPages": 18,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "6835133",
+          "source": "https://www.pexels.com/photo/american-house-in-suburb-6835133/",
+          "sha256": "15faa64b04065cc310ee858e6bb009ddab8b2c864a61e54037876a17494dff27"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "8135115",
+          "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-bathroom-lavatory-8135115/",
+          "sha256": "539de19c82bc27d80941455b8fa3cb02431130605976a28ebfe441edb190cb9e"
+        }
+      ]
+    },
+    {
+      "id": "slabtrace-survey",
+      "date": "2026-12-11",
+      "previousVersion": "1.4.0",
+      "version": "1.4.1",
+      "photos": 3,
+      "folder": "SlabTrace-Survey",
+      "htmlPages": 20,
+      "responsiveChecks": 60,
+      "editablePages": 18,
+      "savedPreviews": 18,
+      "exportedEditedPages": 18,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/39743618.webp",
+          "photoId": "9203787",
+          "source": "https://www.pexels.com/photo/an-aerial-shot-of-a-house-with-a-backyard-9203787/",
+          "sha256": "aeca245847a892b8f7bcda02c84b02d8e87871f8d59203ee4e7301603c85f905"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "19991836",
+          "source": "https://www.pexels.com/photo/view-of-a-sink-and-mirror-in-a-modern-bathroom-19991836/",
+          "sha256": "757c1a22a0a52e4c917e2a34e3f65a25f610d6adc9888383ea86743624f82c91"
+        },
+        {
+          "file": "assets/vendor/ec3f0a13c2.jpeg",
+          "photoId": "34295405",
+          "source": "https://www.pexels.com/photo/modern-stainless-steel-sink-in-a-kitchen-34295405/",
+          "sha256": "bcaf4061438366f91e5174650d5a566aabb20f8c7a7a36190034f33c29a0e23f"
+        }
+      ]
+    },
+    {
+      "id": "terraline-fieldworks",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 3,
+      "folder": "TerralineFieldworks",
+      "htmlPages": 196,
+      "responsiveChecks": 588,
+      "editablePages": 195,
+      "savedPreviews": 195,
+      "exportedEditedPages": 195,
+      "exportBrowserChecks": 6,
+      "photoSources": [
+        {
+          "file": "assets/pexels/12880833.webp",
+          "photoId": "38936314",
+          "source": "https://www.pexels.com/photo/rusted-valve-on-industrial-water-pipe-38936314/",
+          "sha256": "9a37734b1c5dd34de39570b18482b315429d34f21b14cded78c4abf8d04d48ef"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "19916747",
+          "source": "https://www.pexels.com/photo/sink-in-a-bathroom-19916747/",
+          "sha256": "1959eed70d931f45b147d8043b075ce5aa6613dcc0091a8594b6c8e387bfa04c"
+        },
+        {
+          "file": "assets/pexels/10099103.webp",
+          "photoId": "34410071",
+          "source": "https://www.pexels.com/photo/modern-kitchen-sink-with-countertop-and-faucet-34410071/",
+          "sha256": "0d49af5e3a6f8265c9f0d62ee7bb0edacd61d78bc6b2fd2ae97b375fa430f522"
+        }
+      ]
+    },
+    {
+      "id": "terraline-sewer",
+      "date": "2026-12-11",
+      "previousVersion": "1.1.0",
+      "version": "1.1.1",
+      "photos": 3,
+      "folder": "TerralineSewer",
+      "htmlPages": 196,
+      "responsiveChecks": 588,
+      "editablePages": 195,
+      "savedPreviews": 195,
+      "exportedEditedPages": 195,
+      "exportBrowserChecks": 6,
+      "photoSources": [
+        {
+          "file": "assets/pexels/32803122.webp",
+          "photoId": "4819076",
+          "source": "https://www.pexels.com/photo/courtyard-of-old-residential-house-in-countryside-4819076/",
+          "sha256": "353499ea0513487ca4edfc5327c8d2b24fa9e248f8c3ac9fb662d5382a584e3e"
+        },
+        {
+          "file": "assets/pexels/12880833.webp",
+          "photoId": "32502650",
+          "source": "https://www.pexels.com/photo/industrial-water-pipe-installation-with-valves-32502650/",
+          "sha256": "23e04893ea917002593f1196dd357d2663dc0d59e641b7bd1ef1f87e65ec4170"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "7745941",
+          "source": "https://www.pexels.com/photo/a-sink-and-a-faucet-7745941/",
+          "sha256": "cc1513af3f6f2b8cd4a9a6dc7aab11524dbd946bef616c4a3cd58273d4500049"
+        }
+      ]
+    },
+    {
+      "id": "tidewell-plumbing",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 2,
+      "folder": "Tidewell-Plumbing",
+      "htmlPages": 33,
+      "responsiveChecks": 99,
+      "editablePages": 31,
+      "savedPreviews": 31,
+      "exportedEditedPages": 31,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "31376756",
+          "source": "https://www.pexels.com/photo/charming-suburban-home-with-green-lawn-and-driveway-31376756/",
+          "sha256": "9482fad7684f6055a74733c519cacfda9c2ba02a6aeebb4ad9975820af4aa282"
+        },
+        {
+          "file": "assets/pexels/32588548.webp",
+          "photoId": "6920608",
+          "source": "https://www.pexels.com/photo/photo-of-a-bathroom-sink-6920608/",
+          "sha256": "e16c23fee6512e669123b1160fe8c41539b8162fe614eb7274e9daab90c8e3cd"
+        }
+      ]
+    },
+    {
+      "id": "tidewell-service-desk",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 3,
+      "folder": "Tidewell-Service-Desk",
+      "htmlPages": 33,
+      "responsiveChecks": 99,
+      "editablePages": 31,
+      "savedPreviews": 31,
+      "exportedEditedPages": 31,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/12880833.webp",
+          "photoId": "40786140",
+          "source": "https://www.pexels.com/photo/industrial-red-valves-and-pipes-close-up-40786140/",
+          "sha256": "548759bb54be686d515388ec8e008f9fb02beeef981add810fe726923f9269c3"
+        },
+        {
+          "file": "assets/pexels/16509869.webp",
+          "photoId": "6899349",
+          "source": "https://www.pexels.com/photo/bathroom-interior-with-bidet-near-sink-and-bath-with-shower-6899349/",
+          "sha256": "08972820ba04185a471576c87db1dd991040be091970b124f873d60a2cee99de"
+        },
+        {
+          "file": "assets/pexels/32588548.webp",
+          "photoId": "6654114",
+          "source": "https://www.pexels.com/photo/a-bronze-faucet-on-a-kitchen-sink-6654114/",
+          "sha256": "ddf81f504d81c0e4c0ff166b6b60cc9426ec39df7611efa8f774d371ee12a33b"
+        }
+      ]
+    },
+    {
+      "id": "trackstead",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 2,
+      "folder": "Trackstead",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/residential-hero.webp",
+          "photoId": "14193874",
+          "source": "https://www.pexels.com/photo/garage-doors-in-building-14193874/",
+          "sha256": "5d97cf2d173d725c022d889c93de8fb841773029dc4aeaaf78f088206c52264f"
+        },
+        {
+          "file": "assets/pexels/residential-brick.webp",
+          "photoId": "4946621",
+          "source": "https://www.pexels.com/photo/exterior-of-residential-house-with-green-plants-4946621/",
+          "sha256": "83adda0dfeffde62d9aaa18d943202f0339862d4dd9bc6509f29ab97854b4c96"
+        }
+      ]
+    },
+    {
+      "id": "trackstead-forge",
+      "date": "2026-12-11",
+      "previousVersion": "1.5.0",
+      "version": "1.5.1",
+      "photos": 2,
+      "folder": "Trackstead-Forge",
+      "htmlPages": 22,
+      "responsiveChecks": 66,
+      "editablePages": 20,
+      "savedPreviews": 20,
+      "exportedEditedPages": 20,
+      "exportBrowserChecks": 8,
+      "photoSources": [
+        {
+          "file": "assets/pexels/8031873.webp",
+          "photoId": "8186510",
+          "source": "https://www.pexels.com/photo/driveway-to-a-garage-by-a-house-8186510/",
+          "sha256": "c5316b334e203d06d1c07ead4d61307e2bf2616a7ac0a99c4a2e557a401d3785"
+        },
+        {
+          "file": "assets/pexels/residential-brick.webp",
+          "photoId": "39909213",
+          "source": "https://www.pexels.com/photo/modern-residential-house-with-garden-39909213/",
+          "sha256": "5c4e18fc1bc21e8e48c799cfb5a6d176dced4235750ab92f065e6afe13053d7a"
+        }
+      ]
+    }
+  ],
+  "mockups": {
+    "fullyPaintedPreviews": 60,
+    "librarySnapshots": 48,
+    "builderSnapshots": 60,
+    "method": "Scroll and paint the whole page before capture; content-hash revisions refresh both Builder selectors. Gallery snapshots are separate from immutable theme archives."
+  },
+  "sourceRepairs": {
+    "portraitLayouts": [
+      "jetbrook",
+      "jetbrook-linecheck"
+    ],
+    "badLocalPreloadsCorrected": 6,
+    "rechecked": [
+      "jetbrook",
+      "jetbrook-linecheck",
+      "duneshield"
+    ]
+  },
+  "cacheFreshness": "Preview index JSON now returns no-store for GET/HEAD and the client explicitly bypasses old cached indexes. JPEGs remain cacheable at content-hash URLs. Focused HTTP regression verifies both policies.",
+  "galleryLayout": {
+    "passed": true,
+    "results": [
+      {
+        "width": 1366,
+        "cards": 48,
+        "firstRow": [
+          582,
+          582,
+          582
+        ],
+        "pillCentered": true,
+        "introCentered": true,
+        "cta": "Build Dream Website with SiteLocal ↗",
+        "url": "https://sitelocal.cc/",
+        "overflow": false,
+        "images": true
+      },
+      {
+        "width": 390,
+        "cards": 48,
+        "firstRow": [
+          552,
+          895,
+          1238
+        ],
+        "pillCentered": true,
+        "introCentered": true,
+        "cta": "Build Dream Website with SiteLocal ↗",
+        "url": "https://sitelocal.cc/",
+        "overflow": false,
+        "images": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\residential-brick.webp",
+      "sha256": "5fe2a77874512c51bebdc9ef835151ee922da577160465cd56615cf93f9218c3",
+      "folder": "LiftstoneDoors",
+      "id": "liftstone-doors",
+      "replacement": {
+        "id": "12870089",
+        "source": "https://www.pexels.com/photo/brown-brick-house-and-concrete-driveway-under-blue-sky-12870089/",
+        "category": "garage",
+        "description": "",
+        "bytes": 223834,
+        "sha256": "06b61503744ab50e102cdbb7a6b392c9be2ce4515f35f350e9f3a10e215a03dc",
+        "download": "https://images.pexels.com/photos/12870089/pexels-photo-12870089.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1800,
+        1350
+      ],
+      "download": "https://images.pexels.com/photos/12870089/pexels-photo-12870089.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1350&fit=crop&q=84&fm=webp",
+      "replacementSha256": "12996c9a31d9c61d904b472be70bfe144fd0667c82908b60e672e2c450d94475",
+      "replacementBytes": 329868,
+      "alt": "Brown brick house and concrete driveway under blue sky",
+      "pages": [
+        "index.html"
+      ]
+    }
+  ]
+}

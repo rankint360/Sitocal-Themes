@@ -1,0 +1,17 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8146198.webp",
+      "photoId": "18041821",
+      "source": "https://www.pexels.com/photo/interior-of-an-empty-modern-room-18041821/",
+      "download": "https://images.pexels.com/photos/18041821/pexels-photo-18041821.jpeg?auto=compress&cs=tinysrgb&w=1080&h=721&fit=crop&q=84&fm=webp",
+      "alt": "Interior of an empty modern room",
+      "sha256": "733e63e32d0666b1022e81678c6b1b7215ccb36ea5a16b282050dcfb35870048",
+      "supersedesSha256": "449e84851fd4304a8b3e04a16914a4ebfa8377a3042dcbf31e99cee50b1565af",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

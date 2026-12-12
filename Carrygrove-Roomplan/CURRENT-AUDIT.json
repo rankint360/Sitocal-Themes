@@ -1,7 +1,7 @@
 {
   "id": "carrygrove-roomplan",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 22,
   "currentPages": 23,
   "responsiveChecks": 69,
@@ -27,6 +27,13 @@
       "Create a slate-and-soft-yellow relocation workbook with numbered move stages, loading photographs and clear household planning cards. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
     ]
   },
-  "deployBytes": 5815097,
-  "sourceBytes": 6735805
+  "deployBytes": 5936520,
+  "sourceBytes": 6957720,
+  "photoRefresh": {
+    "id": "carrygrove-roomplan",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 2
+  }
 }

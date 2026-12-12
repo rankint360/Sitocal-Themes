@@ -43,5 +43,6 @@
       "photo": "https://www.pexels.com/photo/worker-fumigating-industrial-warehouse-36302077/",
       "url": "https://images.pexels.com/photos/36302077/pexels-photo-36302077.jpeg?auto=compress&cs=tinysrgb&w=1080&fm=webp"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

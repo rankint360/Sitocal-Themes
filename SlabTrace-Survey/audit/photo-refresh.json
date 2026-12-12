@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\39743618.webp",
+      "sha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3",
+      "folder": "SlabTrace-Survey",
+      "id": "slabtrace-survey",
+      "replacement": {
+        "id": "9203787",
+        "source": "https://www.pexels.com/photo/an-aerial-shot-of-a-house-with-a-backyard-9203787/",
+        "category": "property",
+        "description": "",
+        "bytes": 227836,
+        "sha256": "d9911a2656f09cafd785674777da6ceb0843258644880ba617f0fd12b011c00f",
+        "download": "https://images.pexels.com/photos/9203787/pexels-photo-9203787.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "download": "https://images.pexels.com/photos/9203787/pexels-photo-9203787.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1440&fit=crop&q=84&fm=webp",
+      "replacementSha256": "aeca245847a892b8f7bcda02c84b02d8e87871f8d59203ee4e7301603c85f905",
+      "replacementBytes": 250076,
+      "alt": "An aerial shot of a house with a backyard",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "blog/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/price-of-slab-leak-detection-in-baltimore/index.html",
+        "locations/slab-leak-detection-in-canton/index.html",
+        "locations/slab-leak-detection-in-fells-point/index.html",
+        "locations/slab-leak-detection-in-inner-harbor/index.html",
+        "locations/slab-leak-detection-in-mount-vernon/index.html",
+        "services/slab-leak-detection/index.html",
+        "services/water-line-inspection/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\16509869.webp",
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "folder": "SlabTrace-Survey",
+      "id": "slabtrace-survey",
+      "replacement": {
+        "id": "19991836",
+        "source": "https://www.pexels.com/photo/view-of-a-sink-and-mirror-in-a-modern-bathroom-19991836/",
+        "category": "fixture",
+        "description": "View of a Sink and Mirror in a Modern Bathroom",
+        "bytes": 130162,
+        "sha256": "39fc1e8ff4f034f82deca24debbad23457113c052eff66e3564c81a57f0201cf",
+        "download": "https://images.pexels.com/photos/19991836/pexels-photo-19991836.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        715
+      ],
+      "download": "https://images.pexels.com/photos/19991836/pexels-photo-19991836.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "replacementSha256": "757c1a22a0a52e4c917e2a34e3f65a25f610d6adc9888383ea86743624f82c91",
+      "replacementBytes": 19838,
+      "alt": "View of a Sink and Mirror in a Modern Bathroom",
+      "pages": [
+        "index.html",
+        "sitemap.html",
+        "blog/index.html",
+        "contact/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/index.html",
+        "blog/price-of-slab-leak-detection-in-baltimore/index.html",
+        "blog/slab-leak-diy/index.html",
+        "locations/slab-leak-detection-in-canton/index.html",
+        "locations/slab-leak-detection-in-mount-vernon/index.html",
+        "services/leak-location-services/index.html",
+        "services/slab-leak-repair/index.html"
+      ]
+    },
+    {
+      "path": "assets\\vendor\\ec3f0a13c2.jpeg",
+      "sha256": "ba1e3bfe6e69077251adfb117b6c69fa21291aa843288c365b6e3ffd7a7b0ff7",
+      "folder": "SlabTrace-Survey",
+      "id": "slabtrace-survey",
+      "replacement": {
+        "id": "34295405",
+        "source": "https://www.pexels.com/photo/modern-stainless-steel-sink-in-a-kitchen-34295405/",
+        "category": "fixture",
+        "description": "Modern stainless steel sink in a kitchen",
+        "bytes": 104311,
+        "sha256": "fad5e47e01b0bf0a9929ed98b69a6833f00a8a69b8d6aa20e7e294531e8f3599",
+        "download": "https://images.pexels.com/photos/34295405/pexels-photo-34295405.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        940,
+        627
+      ],
+      "download": "https://images.pexels.com/photos/34295405/pexels-photo-34295405.jpeg?auto=compress&cs=tinysrgb&w=940&h=627&fit=crop&q=84&fm=jpg",
+      "replacementSha256": "bcaf4061438366f91e5174650d5a566aabb20f8c7a7a36190034f33c29a0e23f",
+      "replacementBytes": 56348,
+      "alt": "Modern stainless steel sink in a kitchen",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "locations/slab-leak-detection-in-canton/index.html",
+        "locations/slab-leak-detection-in-fells-point/index.html",
+        "locations/slab-leak-detection-in-mount-vernon/index.html",
+        "services/leak-location-services/index.html",
+        "services/slab-leak-repair/index.html"
+      ]
+    }
+  ]
+}

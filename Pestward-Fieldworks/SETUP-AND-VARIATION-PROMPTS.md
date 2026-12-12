@@ -1,10 +1,10 @@
-# Pestward Fieldworks 1.5.0
+# Pestward Fieldworks 1.5.1
 
 Moss-and-chalk rodent prevention fieldbook: an access-point sketch, accurate rodent photography, squared property notes and restrained inspection cards.
 
 ## Deployment
 
-Extract `pestward-fieldworks-netlify-deploy-v1.5.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+Extract `pestward-fieldworks-netlify-deploy-v1.5.1.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
 The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
 

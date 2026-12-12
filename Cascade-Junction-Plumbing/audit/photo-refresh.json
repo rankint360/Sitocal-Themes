@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\images\\pool\\copper-tee-dark-1200.webp",
+      "sha256": "d430e379c79e978ea7561c2f093e412b872a15fc9438f9b7bd5ce2ff4792616c",
+      "folder": "Cascade-Junction-Plumbing",
+      "id": "cascade-junction-plumbing",
+      "replacement": {
+        "id": "35016079",
+        "source": "https://www.pexels.com/photo/close-up-of-rusty-industrial-water-pipe-35016079/",
+        "category": "plumbing",
+        "description": "Close-up of Rusty Industrial Water Pipe",
+        "bytes": 66230,
+        "sha256": "7100b75a0d23ab7288bc81bf442d0d7d770f46814053f20391e33e849e245497",
+        "download": "https://images.pexels.com/photos/35016079/pexels-photo-35016079.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1200,
+        1800
+      ],
+      "download": "https://images.pexels.com/photos/35016079/pexels-photo-35016079.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1800&fit=crop&q=84&fm=webp",
+      "replacementSha256": "2c9061d75f6010ee457edef4a6b49f46126125594ec0477733d99b6b94184148",
+      "replacementBytes": 44118,
+      "alt": "Close-up of Rusty Industrial Water Pipe",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "drain-clearing/index.html",
+        "fixture-installation/index.html",
+        "leak-detection/index.html",
+        "plumbing-ballard/index.html",
+        "plumbing-capitol-hill/index.html",
+        "plumbing-fremont/index.html",
+        "plumbing-queen-anne/index.html",
+        "plumbing-seatac/index.html",
+        "plumbing-tukwila/index.html",
+        "repiping/index.html",
+        "services/index.html",
+        "sewer-line-repair/index.html",
+        "water-heater-repair/index.html"
+      ]
+    }
+  ]
+}

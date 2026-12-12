@@ -1,7 +1,7 @@
 {
   "id": "trackstead",
   "status": "verified",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baselinePages": 21,
   "currentPages": 22,
   "responsiveChecks": 66,
@@ -47,6 +47,13 @@
       "Create a navy-and-copper residential garage-door theme with project photo plates, clear inspection preparation and a practical maintenance directory. Keep portable SEO exports."
     ]
   },
-  "deployBytes": 3660120,
-  "sourceBytes": 7904249
+  "deployBytes": 3613749,
+  "sourceBytes": 7612227,
+  "photoRefresh": {
+    "id": "trackstead",
+    "date": "2026-12-11",
+    "previousVersion": "1.5.0",
+    "version": "1.5.1",
+    "photos": 2
+  }
 }

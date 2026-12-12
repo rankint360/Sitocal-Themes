@@ -67,5 +67,6 @@
       "url": "https://images.pexels.com/photos/1051243/pexels-photo-1051243.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp",
       "verified": "Source page and downloaded photograph visually checked during the premium audit."
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

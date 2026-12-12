@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\36302077.webp",
+      "sha256": "fdcc6460d24cffe17fe179b094244f6ca8edc8a652d9ae679909222ebce1054e",
+      "folder": "Palmetto-Ledger-Steward",
+      "id": "palmetto-ledger-steward",
+      "replacement": {
+        "id": "16851355",
+        "source": "https://www.pexels.com/photo/man-in-protective-clothing-for-pesticide-disinfection-16851355/",
+        "category": "pest",
+        "description": "Man in Protective Clothing for Pesticide Disinfection",
+        "bytes": 199666,
+        "sha256": "8bf24753f0a97aaedc6b226328bcf27befa007357c3d6d85bb167782721b8265",
+        "download": "https://images.pexels.com/photos/16851355/pexels-photo-16851355.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1801
+      ],
+      "download": "https://images.pexels.com/photos/16851355/pexels-photo-16851355.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1801&fit=crop&q=84&fm=webp",
+      "replacementSha256": "8c2e84c5d6cc4fa9a4e3394a8e8bc7d7043b9de7a0637681c9817351690d002e",
+      "replacementBytes": 209628,
+      "alt": "Man in Protective Clothing for Pesticide Disinfection",
+      "pages": [
+        "index.html",
+        "blog/index.html",
+        "integrated-pest-management-ipm/index.html",
+        "locations/index.html",
+        "pest-control-for-restaurants/index.html",
+        "pest-control-for-schools/index.html",
+        "pest-control-for-warehouses/index.html",
+        "pest-control-old-naples/index.html",
+        "pest-control-park-shore/index.html",
+        "pest-control-pelican-bay/index.html",
+        "residential-pest-control/index.html",
+        "services/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\8031873.webp",
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "folder": "Palmetto-Ledger-Steward",
+      "id": "palmetto-ledger-steward",
+      "replacement": {
+        "id": "8583907",
+        "source": "https://www.pexels.com/photo/white-and-blue-house-exterior-8583907/",
+        "category": "property",
+        "description": "",
+        "bytes": 191782,
+        "sha256": "275895608f57bd058bef508c8d25839ef8daadd8f73ffab58e8978e9fe9de49c",
+        "download": "https://images.pexels.com/photos/8583907/pexels-photo-8583907.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        720
+      ],
+      "download": "https://images.pexels.com/photos/8583907/pexels-photo-8583907.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "replacementSha256": "8b2be6593fd32991a4a25b473692c56fcbae12cbf01c6f83f0da9aed006b09d3",
+      "replacementBytes": 124332,
+      "alt": "White and blue house exterior",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "pest-control-for-restaurants/index.html",
+        "pest-control-for-schools/index.html",
+        "pest-control-golden-gate/index.html",
+        "pest-control-lely-resort/index.html",
+        "pest-control-old-naples/index.html",
+        "pest-control-park-shore/index.html",
+        "pest-control-pelican-bay/index.html"
+      ]
+    },
+    {
+      "path": "assets\\images\\gen\\service-professional-preparing-equipment-236493ca.webp",
+      "sha256": "be9821984c893bd2862e111594c0e1d8b004a75327522fb5400423cd8aa79480",
+      "folder": "Palmetto-Ledger-Steward",
+      "id": "palmetto-ledger-steward",
+      "replacement": {
+        "id": "11749476",
+        "source": "https://www.pexels.com/photo/an-ant-on-a-twig-11749476/",
+        "category": "insect",
+        "description": "An Ant on a Twig",
+        "bytes": 108443,
+        "sha256": "6c629b585da6a31c63030fe20ecbb88864ac6b17796a7821dde8391b7d178058",
+        "download": "https://images.pexels.com/photos/11749476/pexels-photo-11749476.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        720,
+        480
+      ],
+      "download": "https://images.pexels.com/photos/11749476/pexels-photo-11749476.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop&q=84&fm=webp",
+      "replacementSha256": "6cfd488e8de49ba3fcf0a95f98d9383494d1eeadc2eaa40c052cbb5d254d61d9",
+      "replacementBytes": 15408,
+      "alt": "An Ant on a Twig",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "contact/index.html",
+        "integrated-pest-management-ipm/index.html",
+        "locations/index.html",
+        "pest-control-for-restaurants/index.html",
+        "pest-control-for-warehouses/index.html",
+        "pest-control-golden-gate/index.html",
+        "pest-control-lely-resort/index.html",
+        "pest-control-old-naples/index.html",
+        "pest-control-pelican-bay/index.html",
+        "privacy-policy/index.html",
+        "residential-pest-control/index.html",
+        "services/index.html"
+      ]
+    }
+  ]
+}

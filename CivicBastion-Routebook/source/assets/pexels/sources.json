@@ -50,5 +50,6 @@
       "photo": "https://www.pexels.com/photo/close-up-macro-of-ant-on-wooden-surface-36583708/",
       "url": "https://images.pexels.com/photos/36583708/pexels-photo-36583708.jpeg?auto=compress&cs=tinysrgb&w=1080&fm=webp"
     }
-  ]
+  ],
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

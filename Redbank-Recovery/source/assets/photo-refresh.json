@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/images/gen/redbank-recovery-team-at-work-ba55e640.webp",
+      "photoId": "5502256",
+      "source": "https://www.pexels.com/photo/empty-room-with-blue-walls-and-silver-chandelier-5502256/",
+      "download": "https://images.pexels.com/photos/5502256/pexels-photo-5502256.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Empty room with blue walls and silver chandelier",
+      "sha256": "e01dcf958062a6966fbf87dfb2a8f09e2343be7304b021ca8471aca57cbec79f",
+      "supersedesSha256": "739c34228d91a5d721908bd3ecf115fd3fff0cc491d0fb55c2215d50bbecb95d",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/gen/careful-professional-work-6f70de03.webp",
+      "photoId": "7601085",
+      "source": "https://www.pexels.com/photo/an-empty-living-room-7601085/",
+      "download": "https://images.pexels.com/photos/7601085/pexels-photo-7601085.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop&q=84&fm=webp",
+      "alt": "An empty living room",
+      "sha256": "77e6e0d74325eae1d9baa924be0dbc4a1e6484d0ee1a336d31a2ade0ccef0871",
+      "supersedesSha256": "c19b044538a7acb0d80cc60bb7ffab9c18aad0c2a19a0815d54fa1c4caef5597",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/12880833.webp",
+      "photoId": "38936314",
+      "source": "https://www.pexels.com/photo/rusted-valve-on-industrial-water-pipe-38936314/",
+      "download": "https://images.pexels.com/photos/38936314/pexels-photo-38936314.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Rusted Valve on Industrial Water Pipe",
+      "sha256": "9a37734b1c5dd34de39570b18482b315429d34f21b14cded78c4abf8d04d48ef",
+      "supersedesSha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "19916747",
+      "source": "https://www.pexels.com/photo/sink-in-a-bathroom-19916747/",
+      "download": "https://images.pexels.com/photos/19916747/pexels-photo-19916747.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "Sink in a Bathroom",
+      "sha256": "1959eed70d931f45b147d8043b075ce5aa6613dcc0091a8594b6c8e387bfa04c",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/10099103.webp",
+      "photoId": "34410071",
+      "source": "https://www.pexels.com/photo/modern-kitchen-sink-with-countertop-and-faucet-34410071/",
+      "download": "https://images.pexels.com/photos/34410071/pexels-photo-34410071.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Modern Kitchen Sink with Countertop and Faucet",
+      "sha256": "0d49af5e3a6f8265c9f0d62ee7bb0edacd61d78bc6b2fd2ae97b375fa430f522",
+      "supersedesSha256": "6fffbfb3c618835244e590f435e014ddb587f0591902bac0b45de43a7209a9b5",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

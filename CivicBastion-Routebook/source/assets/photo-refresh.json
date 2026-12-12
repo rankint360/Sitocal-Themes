@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/39743618.webp",
+      "photoId": "28272345",
+      "source": "https://www.pexels.com/photo/a-home-with-brick-walkway-and-red-brick-driveway-28272345/",
+      "download": "https://images.pexels.com/photos/28272345/pexels-photo-28272345.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1440&fit=crop&q=84&fm=webp",
+      "alt": "View of the Driveway and Exterior of a Bungalow",
+      "sha256": "67d2e45256967d09406c2a44a9de222d267fad752a4e2941428695596bd910f3",
+      "supersedesSha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "photoId": "19789841",
+      "source": "https://www.pexels.com/photo/smoke-used-for-pest-control-19789841/",
+      "download": "https://images.pexels.com/photos/19789841/pexels-photo-19789841.jpeg?auto=compress&cs=tinysrgb&w=867&h=650&fit=crop&q=84&fm=webp",
+      "alt": "Smoke Used for Pest Control",
+      "sha256": "95e3cbae375d151cd6a33bbdd1a37f2e6dd14ba58d8048fa43c9bfa3b13fb648",
+      "supersedesSha256": "22b4d0f43acd216acae40cfb563932bb0516fa7eb985929f0127e311e7af929a",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+      "photoId": "11986786",
+      "source": "https://www.pexels.com/photo/brown-ant-on-white-surface-11986786/",
+      "download": "https://images.pexels.com/photos/11986786/pexels-photo-11986786.jpeg?auto=compress&cs=tinysrgb&w=878&h=650&fit=crop&q=84&fm=webp",
+      "alt": "Brown Ant on White Surface",
+      "sha256": "259f32065f7bafb7623a1c6a847fbaea49fdcff1748ad7a32dd5624b524ecf52",
+      "supersedesSha256": "abafb9ea9cd15a2433512b4794db3486f698c898681e739cf5ab6c02d4fd0e10",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

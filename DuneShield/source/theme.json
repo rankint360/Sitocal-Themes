@@ -1,7 +1,7 @@
 {
   "name": "DuneShield",
   "id": "duneshield",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "category": "Household pest control",
   "variant": "clone",
   "demo": true,
@@ -57,7 +57,7 @@
         }
       ],
       "image": "/assets/pexels/8146198.webp",
-      "imageAlt": "Tiled floor and windows in an interior",
+      "imageAlt": "Empty interior of a modern living room with a fireplace",
       "fieldCount": 24
     },
     {
@@ -220,7 +220,7 @@
         }
       ],
       "image": "/assets/pexels/8146198.webp",
-      "imageAlt": "Tiled floor and windows in an interior",
+      "imageAlt": "Empty interior of a modern living room with a fireplace",
       "fieldCount": 49
     },
     {

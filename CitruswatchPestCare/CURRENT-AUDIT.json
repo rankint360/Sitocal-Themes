@@ -1,7 +1,7 @@
 {
   "id": "citruswatch-pest-care",
   "status": "verified",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baselinePages": 32,
   "currentPages": 34,
   "responsiveChecks": 102,
@@ -27,6 +27,13 @@
       "Create a sand-and-charcoal pest-care fieldbook with perimeter diagrams, factual pest photographs and a household preparation checklist. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
     ]
   },
-  "deployBytes": 2797539,
-  "sourceBytes": 5291395
+  "deployBytes": 2753966,
+  "sourceBytes": 5126846,
+  "photoRefresh": {
+    "id": "citruswatch-pest-care",
+    "date": "2026-12-11",
+    "previousVersion": "1.1.0",
+    "version": "1.1.1",
+    "photos": 2
+  }
 }

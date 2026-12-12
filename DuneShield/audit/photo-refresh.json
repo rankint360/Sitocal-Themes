@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\36302077.webp",
+      "sha256": "fdcc6460d24cffe17fe179b094244f6ca8edc8a652d9ae679909222ebce1054e",
+      "folder": "DuneShield",
+      "id": "duneshield",
+      "replacement": {
+        "id": "19789837",
+        "source": "https://www.pexels.com/photo/pest-exterminator-fogging-the-yard-19789837/",
+        "category": "pest",
+        "description": "Pest Exterminator Fogging the Yard",
+        "bytes": 179207,
+        "sha256": "2c06cd62c853bca4d947ca925c42ded04d7737eee1021ad445e0d1c3a6a24bf7",
+        "download": "https://images.pexels.com/photos/19789837/pexels-photo-19789837.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1801
+      ],
+      "download": "https://images.pexels.com/photos/19789837/pexels-photo-19789837.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1801&fit=crop&q=84&fm=webp",
+      "replacementSha256": "0369d8264399ce280ff03440319973f2b60088d05393cacccdbd60155411ff7b",
+      "replacementBytes": 144966,
+      "alt": "Pest Exterminator Fogging the Yard",
+      "pages": [
+        "index.html",
+        "blog/why-are-there-ants-in-my-naples-home/index.html",
+        "locations/pest-control-in-old-naples/index.html",
+        "services/flea-and-tick-control/index.html"
+      ]
+    },
+    {
+      "path": "assets\\pexels\\8146198.webp",
+      "sha256": "449e84851fd4304a8b3e04a16914a4ebfa8377a3042dcbf31e99cee50b1565af",
+      "folder": "DuneShield",
+      "id": "duneshield",
+      "replacement": {
+        "id": "20773072",
+        "source": "https://www.pexels.com/photo/empty-interior-of-a-modern-living-room-with-a-fireplace-20773072/",
+        "category": "interior",
+        "description": "",
+        "bytes": 181305,
+        "sha256": "d24b66aa5850f25d12da531834489860b97ea825a9578f29addc27c0401df463",
+        "download": "https://images.pexels.com/photos/20773072/pexels-photo-20773072.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        721
+      ],
+      "download": "https://images.pexels.com/photos/20773072/pexels-photo-20773072.jpeg?auto=compress&cs=tinysrgb&w=1080&h=721&fit=crop&q=84&fm=webp",
+      "replacementSha256": "b2755324b5d9ec8441b7d1ae364dd22afcee29d718ebc655c508bda937a23dc4",
+      "replacementBytes": 98156,
+      "alt": "Empty interior of a modern living room with a fireplace",
+      "pages": [
+        "index.html",
+        "about/index.html",
+        "blog/index.html",
+        "locations/index.html",
+        "privacy-policy/index.html",
+        "services/mosquito-control/index.html",
+        "services/spider-control/index.html",
+        "services/termite-control/index.html"
+      ]
+    }
+  ]
+}

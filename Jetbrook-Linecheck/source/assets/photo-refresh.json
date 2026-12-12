@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/32588548.webp",
+      "photoId": "15585294",
+      "source": "https://www.pexels.com/photo/washbasin-in-bathroom-15585294/",
+      "download": "https://images.pexels.com/photos/15585294/pexels-photo-15585294.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop&q=84&fm=webp",
+      "alt": "Washbasin in Bathroom",
+      "sha256": "435a2a5727e036ca04dd50b8aa29c4cfcb15343b907b3823862539672758c2ca",
+      "supersedesSha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/5237888.webp",
+      "photoId": "12251075",
+      "source": "https://www.pexels.com/photo/close-up-of-sink-12251075/",
+      "download": "https://images.pexels.com/photos/12251075/pexels-photo-12251075.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "Close up of Sink",
+      "sha256": "207c61cf86f44d679c42f05d2941fd2093ac66e687ed2e515d8a6d7503552543",
+      "supersedesSha256": "c2ca338a6eba58154959f4da4b1a8d48d51887ec04a2394db178eeafff05dae3",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

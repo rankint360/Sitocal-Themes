@@ -1,10 +1,10 @@
-# Cascade Junction Plumbing 1.4.0
+# Cascade Junction Plumbing 1.4.1
 
 Charcoal-and-fired-copper plumbing workshop: oversized working-detail photography, bold trade typography, rounded inspection sheets and accessible symptom guidance.
 
 ## Deployment
 
-Extract `cascade-junction-plumbing-netlify-deploy-v1.4.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+Extract `cascade-junction-plumbing-netlify-deploy-v1.4.1.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
 The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
 

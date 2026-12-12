@@ -1,0 +1,37 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/32803122.webp",
+      "photoId": "4819076",
+      "source": "https://www.pexels.com/photo/courtyard-of-old-residential-house-in-countryside-4819076/",
+      "download": "https://images.pexels.com/photos/4819076/pexels-photo-4819076.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Courtyard of old residential house in countryside",
+      "sha256": "353499ea0513487ca4edfc5327c8d2b24fa9e248f8c3ac9fb662d5382a584e3e",
+      "supersedesSha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/12880833.webp",
+      "photoId": "32502650",
+      "source": "https://www.pexels.com/photo/industrial-water-pipe-installation-with-valves-32502650/",
+      "download": "https://images.pexels.com/photos/32502650/pexels-photo-32502650.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "alt": "Industrial Water Pipe Installation with Valves",
+      "sha256": "23e04893ea917002593f1196dd357d2663dc0d59e641b7bd1ef1f87e65ec4170",
+      "supersedesSha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "7745941",
+      "source": "https://www.pexels.com/photo/a-sink-and-a-faucet-7745941/",
+      "download": "https://images.pexels.com/photos/7745941/pexels-photo-7745941.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "A Sink and a Faucet",
+      "sha256": "cc1513af3f6f2b8cd4a9a6dc7aab11524dbd946bef616c4a3cd58273d4500049",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}

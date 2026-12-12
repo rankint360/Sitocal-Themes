@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "replacements": [
+    {
+      "path": "assets\\pexels\\32803122.webp",
+      "sha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c",
+      "folder": "Carrygrove-Roomplan",
+      "id": "carrygrove-roomplan",
+      "replacement": {
+        "id": "4969867",
+        "source": "https://www.pexels.com/photo/contemporary-residential-house-with-green-backyard-in-sunlight-4969867/",
+        "category": "property",
+        "description": "Contemporary residential house with green backyard in sunlight",
+        "bytes": 659196,
+        "sha256": "4d9cc27e5467702fc4292ee372764e33b2dbe82eca2d2a5e0e3c847e614506da",
+        "download": "https://images.pexels.com/photos/4969867/pexels-photo-4969867.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1080,
+        1620
+      ],
+      "download": "https://images.pexels.com/photos/4969867/pexels-photo-4969867.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1620&fit=crop&q=84&fm=webp",
+      "replacementSha256": "84b72c57edccd241212f27abe76853072cce9ac4361b35d943d0435a1d2ef7c3",
+      "replacementBytes": 423202,
+      "alt": "Contemporary residential house with green backyard in sunlight",
+      "pages": [
+        "index.html",
+        "moving-austin/index.html",
+        "services/index.html"
+      ]
+    },
+    {
+      "path": "assets\\vendor\\5c58cd0de7.jpeg",
+      "sha256": "f4294c7a0ff3a21c1e079d94d2b77de0a01d4b092c5de34d8b6cec59e7d4127d",
+      "folder": "Carrygrove-Roomplan",
+      "id": "carrygrove-roomplan",
+      "replacement": {
+        "id": "7464466",
+        "source": "https://www.pexels.com/photo/woman-surrounded-by-moving-boxes-7464466/",
+        "category": "moving",
+        "description": "Woman Surrounded by Moving Boxes",
+        "bytes": 96910,
+        "sha256": "81840a513318503773ab84b1f63848d158effb0fa7254b0c0afe41ad95abe5d9",
+        "download": "https://images.pexels.com/photos/7464466/pexels-photo-7464466.jpeg?auto=compress&cs=tinysrgb&w=1280&q=85"
+      },
+      "dimensions": [
+        1880,
+        1253
+      ],
+      "download": "https://images.pexels.com/photos/7464466/pexels-photo-7464466.jpeg?auto=compress&cs=tinysrgb&w=1880&h=1253&fit=crop&q=84&fm=jpg",
+      "replacementSha256": "ceb8ae33a057f9c778d1055b8a45c862712708e9766bd9be8e74e50c25dbba95",
+      "replacementBytes": 184395,
+      "alt": "Woman Surrounded by Moving Boxes",
+      "pages": [
+        "index.html",
+        "long-distance-moving/index.html",
+        "moving-austin/index.html",
+        "moving-buda/index.html",
+        "moving-cedar-park/index.html",
+        "moving-round-rock/index.html",
+        "specialty-items/index.html"
+      ]
+    }
+  ]
+}

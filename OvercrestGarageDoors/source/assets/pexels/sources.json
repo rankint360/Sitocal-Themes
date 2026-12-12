@@ -22,5 +22,6 @@
     "page": "https://www.pexels.com/photo/clear-sky-over-house-4832506/",
     "author": "Curtis Adams",
     "license": "https://www.pexels.com/license/"
-  }
+  },
+  "currentPhotoRefresh": "For replaced stable image URL aliases, ../photo-refresh.json supplies the current Pexels photograph, source, alt text and checksum. Legacy entries below describe the superseded photograph unless the alias is absent from that ledger."
 }

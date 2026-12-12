@@ -1,0 +1,27 @@
+{
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "date": "2026-12-11",
+  "images": [
+    {
+      "file": "assets/pexels/8031873.webp",
+      "photoId": "6835133",
+      "source": "https://www.pexels.com/photo/american-house-in-suburb-6835133/",
+      "download": "https://images.pexels.com/photos/6835133/pexels-photo-6835133.jpeg?auto=compress&cs=tinysrgb&w=1080&h=720&fit=crop&q=84&fm=webp",
+      "alt": "American house in suburb",
+      "sha256": "15faa64b04065cc310ee858e6bb009ddab8b2c864a61e54037876a17494dff27",
+      "supersedesSha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    },
+    {
+      "file": "assets/pexels/16509869.webp",
+      "photoId": "8135115",
+      "source": "https://www.pexels.com/photo/a-close-up-shot-of-a-bathroom-lavatory-8135115/",
+      "download": "https://images.pexels.com/photos/8135115/pexels-photo-8135115.jpeg?auto=compress&cs=tinysrgb&w=1080&h=715&fit=crop&q=84&fm=webp",
+      "alt": "A Close-Up Shot of a Bathroom Lavatory",
+      "sha256": "539de19c82bc27d80941455b8fa3cb02431130605976a28ebfe441edb190cb9e",
+      "supersedesSha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f",
+      "review": "Downloaded from original Pexels photo source; contact sheet visually inspected. Cropped to preserve the previous image dimensions. The existing asset URL is a compatibility alias, not a Pexels photo identifier."
+    }
+  ]
+}
