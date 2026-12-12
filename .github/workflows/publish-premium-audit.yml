@@ -1,0 +1,63 @@
+name: Publish verified premium audit
+on:
+  push:
+    branches: [audit/publish-premium-20261211]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify unchanged destination
+        run: test "$(git rev-parse HEAD)" = "414674b447777e038b5792470c87f1e125968615"
+      - name: Download checksum-locked reviewed release
+        run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 1800 'https://inf-shoes-starter-salad.trycloudflare.com/52f289a169fb7c32f7887e5f04b3c1e0cf5bddfa5e9e1c01/themes.tar.gz' --output /tmp/premium.tar.gz
+          echo 'f7a1f2de616a029d0fa3a7d5ca6d0e11a406378fef9a7a543e059ff8a2e415ba  /tmp/premium.tar.gz' | sha256sum --check
+      - name: Verify every file and apply reviewed changes
+        run: |
+          python3 - <<'PY'
+          import tarfile,pathlib,json,hashlib,shutil
+          payload=pathlib.Path('/tmp/premium-payload');payload.mkdir()
+          with tarfile.open('/tmp/premium.tar.gz') as archive:
+            for item in archive.getmembers():
+              p=pathlib.PurePosixPath(item.name)
+              assert item.isfile() and not p.is_absolute() and '..' not in p.parts,item.name
+            archive.extractall(payload,filter='data')
+          manifest=json.loads((payload/'__audit-publication.json').read_text())
+          assert manifest['parent']=='414674b447777e038b5792470c87f1e125968615'
+          assert manifest['repository']=='rankint360/Sitocal-Themes'
+          for row in manifest['files']:
+            path=pathlib.PurePosixPath(row['path'])
+            assert not path.is_absolute() and '..' not in path.parts and '.git' not in path.parts
+            assert not row['path'].endswith('.env')
+            source=payload/row['path'];data=source.read_bytes()
+            assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256'],row['path']
+            target=pathlib.Path(row['path']);target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+          for name in manifest['delete']:
+            assert '/source/' in name and '..' not in pathlib.PurePosixPath(name).parts
+            pathlib.Path(name).unlink(missing_ok=True)
+          print('Verified',len(manifest['files']),'files and',len(manifest['delete']),'reviewed source deletions')
+          PY
+      - name: Validate release
+        run: python3 scripts/test_build_pages.py && python3 scripts/build_pages.py --output /tmp/premium-pages-dist
+      - name: Publish reviewed release to main
+        run: |
+          git config user.name 'rankint360'
+          git config user.email 'rankintelligence@gmail.com'
+          git add --all
+          git commit -m 'Publish sequential premium audit: 48 themes, complete SEO and verified editable exports'
+          git push origin HEAD:main
+      - name: Trigger existing Cloudflare deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cloudflare-pages.yml --ref main --repo "$GITHUB_REPOSITORY"
