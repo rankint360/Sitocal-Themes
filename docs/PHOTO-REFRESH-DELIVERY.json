@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-12",
+  "counts": {
+    "publicLibraryThemes": 48,
+    "builderOnlyDesigns": 12,
+    "choicesPerBuilderSelector": 60
+  },
+  "themesCodeCommit": "56d5ebd56a800d10faff6064606ea665b56f0df5",
+  "themesSnapshotGuardCommit": "76cae6469c3f86b98196c9ef3cbd8b6aa431776b",
+  "platformCodeCommit": "6d95ede29c3a27a8a97819413977880084e0bb4b",
+  "workflowRuns": {
+    "themesPublication": "https://github.com/rankint360/Sitocal-Themes/actions/runs/48956888139",
+    "cloudflare": "https://github.com/rankint360/Sitocal-Themes/actions/runs/48958851673",
+    "platformPublication": "https://github.com/rankint360/SITOCAL/actions/runs/48958625524"
+  },
+  "libraryLive": {
+    "phase": "library",
+    "checks": 115,
+    "matches": 115,
+    "failed": [],
+    "extra": {
+      "libraryCards": 48,
+      "ctaUpdated": true,
+      "rootSnapshots": 48
+    }
+  },
+  "platformLive": {
+    "phase": "platform",
+    "checks": 60,
+    "matches": 60,
+    "failed": [],
+    "extra": {
+      "indexCacheControl": "no-store",
+      "builderIndexMatches": true
+    }
+  },
+  "authenticatedSelectors": {
+    "passed": true,
+    "url": "https://app.sitelocal.cc/create-website",
+    "method": "Existing signed-in browser; resumed Category label verification draft; actual UI keyboard focus walked every card in Step 6 and Customize a Theme. Read-only DOM checks confirmed image decode, categories and versioned image URLs. No generation was invoked.",
+    "selectors": [
+      {
+        "id": "builder-theme-gallery",
+        "cards": 60,
+        "loadedImages": 60,
+        "builtInDesigns": 12
+      },
+      {
+        "id": "builder-custom-theme-gallery",
+        "cards": 60,
+        "loadedImages": 60,
+        "builtInDesigns": 12
+      }
+    ],
+    "sameIdsCategoriesAndImageUrls": true,
+    "versionedImages": true,
+    "previewMotion": {
+      "civic": {
+        "counter": "04",
+        "section": "Your next step in Austin",
+        "translateY": -805.833
+      },
+      "drainora": {
+        "counter": "01",
+        "section": "Drain cleaning in Jupiter",
+        "translateYStart": -4.739,
+        "translateYLater": -142.436
+      }
+    },
+    "builtInCategories": {
+      "Orchard": "Home maintenance",
+      "Clay": "Plumbing",
+      "Slate": "Roofing",
+      "Forge": "Garage doors",
+      "Harbor": "Plumbing",
+      "Canopy": "Pest control",
+      "Volt": "Electrical home services",
+      "Restore": "Water damage restoration",
+      "Summit": "Roofing",
+      "Bloom": "Bathroom remodeling",
+      "Thermal": "HVAC",
+      "Civic": "Home maintenance"
+    }
+  },
+  "validation": {
+    "npmCheck": true,
+    "ciTests": 258,
+    "ciFailures": 0,
+    "galleryTests": 6,
+    "assembledThemes": 48,
+    "assembledFiles": 8603,
+    "localScrollingCards": 120,
+    "builtInEditSavePreviewExportWorkflows": 12,
+    "htmlPages": 1049,
+    "responsiveChecks": 3147,
+    "editablePages": 997
+  },
+  "publicationIncident": "First private publication stopped before pushing: media HTTP fixture timed out between cancellation and recovery. Fixture now waits for cancelled status, validates HTTP responses and reports the last run state. Corrected CI passed 258/258; production media code and request limits were unchanged.",
+  "deploymentIncident": "Initial platform live check received HTTP 502 during deployment; after recovery all 60 image hashes and the no-store metadata index matched.",
+  "photos": {
+    "replacements": 67,
+    "themesUpdated": 32,
+    "altTextPages": 798,
+    "primaryByteIdenticalGroupsBefore": 32,
+    "primaryByteIdenticalGroupsAfter": 0,
+    "scope": "First three primary homepage photograph asset selections in current releases, not perceptual similarity or every supporting/historical image."
+  },
+  "compatibility": "Previous theme ZIP versions retained for saved projects. The 12 built-in designs remain Builder-only. No paid generation or live customer-site edits were used."
+}

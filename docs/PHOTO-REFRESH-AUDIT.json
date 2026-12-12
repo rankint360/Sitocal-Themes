@@ -19,9 +19,9 @@
   "builtins": "All 12 passed actual browser heading/SEO customization, draft preview, save/reload, saved preview, ZIP photograph and SEO checks on a disposable local account. See BUILTIN-WORKFLOW-VERIFICATION.json.",
   "builderPreviews": "60 loaded and scrolling cards verified in Step 6 and 60 in Customize a Theme. Completed Drainora worker build, Open editor, save/autosave and saved preview passed.",
   "galleryHeader": "Upper-right Build Dream Website with SiteLocal button links to https://sitelocal.cc/; intro/title pill/heading centered. Header deployment already verified live.",
-  "regression": "npm run check; 258/258 npm tests; 5 gallery validator tests. New Builder photo URLs include each theme version. Previous package versions retained with verified checksums.",
+  "regression": "npm run check; 258/258 tests in corrected publication CI; six gallery validator tests. Previous package versions retained with verified checksums.",
   "buildValidation": "File inventory and repeated-link caching preserve validation scope while avoiding redundant filesystem probes; HTML without CSS URL functions skips unnecessary inline-style parsing.",
-  "publication": "Validated locally; final repository publication and Cloudflare image rollout verification pending.",
+  "publication": "Delivered and verified live; see PHOTO-REFRESH-DELIVERY.json.",
   "limitations": [
     "The 12 built-in designs remain Builder-only; the separate library contains 48 themes.",
     "The photo comparison covers primary homepage asset bytes, not perceptual similarity or every supporting/historical photo. Related supporting stock photos may intentionally repeat.",
