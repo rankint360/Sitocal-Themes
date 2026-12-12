@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "tidewell-service-desk",
+  "editablePages": 31,
+  "editableFields": 3202,
+  "savedPreviews": 31,
+  "exportedEditedPages": 31,
+  "exportBytes": 3396285,
+  "exportSha256": "eb0a42c150d02137cbbf71de59629fc808a0e69b2c86b7704b4d5d1ff511b91b",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

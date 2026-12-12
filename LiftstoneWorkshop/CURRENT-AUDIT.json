@@ -1,0 +1,32 @@
+{
+  "id": "liftstone-workshop",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 1,
+  "currentPages": 3,
+  "responsiveChecks": 9,
+  "editablePages": 2,
+  "profile": {
+    "direction": "Olive-charcoal and warm-linen door workshop: tall residential photo plates, quiet serif accents, a measured repair catalogue and lightly rounded project corners.",
+    "accent": "#72643c",
+    "ink": "#29372d",
+    "muted": "#536052",
+    "surface": "#eeece3",
+    "card": "#fbfaf4",
+    "line": "#c6cabc",
+    "radius": "28px 5px 5px 5px",
+    "shadow": "0 12px 24px #29372d12",
+    "layout": "door-workshop",
+    "heading": "inherit",
+    "breakpoint": 1000,
+    "relatedHeading": "Find the page you need",
+    "relatedIntro": "Browse the website directory and return to the service and project sections.",
+    "extraCss": "body{background:#fbfaf4}.work-hero{background:#eeeade}.hero-copy .lead{font-size:1.125rem;line-height:1.75}.hero-copy h1{font-size:clamp(4rem,7vw,7.5rem);line-height:.95}.hero-copy h1 em{color:#68714e}.hero-image{overflow:hidden;border-radius:0 0 0 58px}.hero-image>img{border-radius:0!important;outline:none;box-shadow:none;object-position:60% center}.hero-image figcaption{border-radius:20px 4px 4px 4px}.service{border-bottom:2px solid #a1a88d}.service>img{border-radius:20px 4px 4px 4px}.service h3{font-size:1.55rem}.service p{font-size:1rem;line-height:1.75}.approach img{border-radius:4px 42px 4px 4px}.project-grid img{border-radius:4px 4px 32px 4px}.project-grid figure:nth-child(2) img{border-radius:32px 4px 4px 4px}.premium-mobile-nav summary{color:#29372d;background:#fbfaf4;border-color:#a1a88d}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}.theme-header .bar{flex-wrap:nowrap}.theme-header .premium-mobile-nav{padding:0;border:0}.premium-site-map,.premium-error-page{width:min(1100px,calc(100% - 2rem));margin:3rem auto}.premium-related--door-workshop .premium-related-grid>a{border-radius:4px;border-left:3px solid #72643c}.quote form{border-radius:24px 4px 4px 4px}.hero-foot{font-size:.875rem!important}.specialties{font-size:.875rem}.demo-note{font-size:.875rem!important}@media(max-width:1000px){#theme-nav,.menu-toggle{display:none!important}.theme-header .bar{gap:.5rem}.theme-header .theme-logo{font-size:1.5rem}.theme-logo small{font-size:.6rem}.hero-copy h1{font-size:clamp(3.2rem,7.5vw,5.5rem)}}@media(max-width:400px){.theme-header .theme-logo{font-size:1.15rem;gap:.5rem}.theme-logo small{letter-spacing:.04em}.theme-header .door-mark{font-size:1.2rem;padding:.5rem}.theme-header .bar{width:calc(100% - 2rem)}}\n.work-hero .hero-copy h1{color:#29372d}.work-hero .hero-copy .lead,.work-hero .hero-copy .hero-foot{color:#465342}.work-hero .hero-copy .eyebrow{color:#765528}.quote form .fine{color:#536052}.work-hero .hero-copy .lead{font-family:Arial,sans-serif;font-size:1.0625rem}.hero-copy .eyebrow{font-size:.875rem}",
+    "variationPrompts": [
+      "Create an olive-and-linen garage-door studio theme with quiet architectural photography, repair comparison cards and a hardware inspection journal. Keep all sections editable and retain portable SEO exports.",
+      "Create a graphite-and-sand overhead-door workshop variation with a warm project gallery, numbered service preparation notes and a compact quote panel. Preserve accessible navigation and disconnected demonstration forms."
+    ]
+  },
+  "deployBytes": 2588544,
+  "sourceBytes": 6505545
+}

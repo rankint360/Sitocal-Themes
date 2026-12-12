@@ -1,0 +1,47 @@
+{
+  "theme": "dryhaven-water-removal",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "eb80529b8c39faca47c4bc01cd55f7bb2b1662b4e28328ae09704b4852a9023a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "eb80529b8c39faca47c4bc01cd55f7bb2b1662b4e28328ae09704b4852a9023a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "eb80529b8c39faca47c4bc01cd55f7bb2b1662b4e28328ae09704b4852a9023a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

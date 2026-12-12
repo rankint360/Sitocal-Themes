@@ -1,0 +1,985 @@
+{
+  "theme": "emberwell-water-heating",
+  "pages": 15,
+  "checks": 30,
+  "menu": true,
+  "results": [
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "5c2062a2665cdb29b5d6466e4193fdc03507bbca5b00ca11635724a43a991f71",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "carousel__track",
+          "text": "Our tank started leaking on a Friday night before a family p",
+          "right": 2928
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "Pilot light kept going out on our Bradford White. Two other ",
+          "right": 1456
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Pilot light kept going out on our Bradford White. Two other ",
+          "right": 1420
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "Aisha K.Homeowner, Boise Bench",
+          "right": 1420
+        },
+        {
+          "tag": "LI",
+          "class": "review review--wide",
+          "text": "Tankless unit was throwing an error code and we had no hot w",
+          "right": 2048
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Tankless unit was throwing an error code and we had no hot w",
+          "right": 2012
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "Tomás G.Homeowner, North End Boise",
+          "right": 2012
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "text": "Tomás G.",
+          "right": 1583
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "5c2062a2665cdb29b5d6466e4193fdc03507bbca5b00ca11635724a43a991f71",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "UL",
+          "class": "carousel__track",
+          "text": "Our tank started leaking on a Friday night before a family p",
+          "right": 2086
+        },
+        {
+          "tag": "LI",
+          "class": "review review--accent",
+          "text": "I'd been putting off replacing our old gas heater for two ye",
+          "right": 699
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "I'd been putting off replacing our old gas heater for two ye",
+          "right": 675
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "Devon P.Homeowner, Downtown Boise",
+          "right": 675
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "da11bf0b5ec49ba0e7b11d59d622d934884dd9b7e8972b115fa3da1647c20be7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "da11bf0b5ec49ba0e7b11d59d622d934884dd9b7e8972b115fa3da1647c20be7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html",
+      "width": 1366,
+      "sourceSha256": "2f99b2b78bdf3e4eac50ebe83f23e26e45b7551a58aaec86923d24f611dd950d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html",
+      "width": 390,
+      "sourceSha256": "2f99b2b78bdf3e4eac50ebe83f23e26e45b7551a58aaec86923d24f611dd950d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "f335a3710cb6dd9e9f9d34b37a6391c0a3bb49fc70a1142571568135a6bf45d7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "f335a3710cb6dd9e9f9d34b37a6391c0a3bb49fc70a1142571568135a6bf45d7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "9a58c53323f7f327dbc70ddac289e8e1efb5f7fae3cc319c50219e08d19f4a32",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 1434
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 1491
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Whether it leaks or not",
+          "right": 1491
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--ink marquee",
+          "text": "Photos of what we findTest the T&P valveCheck the anode rodC",
+          "right": 1434
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Photos of what we findTest the T&P valveCheck the anode rodC",
+          "right": 2076
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Check the anode rod",
+          "right": 1381
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Confirm no leaks before leaving",
+          "right": 2076
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "9a58c53323f7f327dbc70ddac289e8e1efb5f7fae3cc319c50219e08d19f4a32",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 415
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 941
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "How long it has acted up",
+          "right": 618
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "sourceSha256": "6e804d8e1fc4b87a8e3b5715232cc3babf57bbae88f6a27d08c5d3d48226f735",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "sourceSha256": "6e804d8e1fc4b87a8e3b5715232cc3babf57bbae88f6a27d08c5d3d48226f735",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plumbing-water-heater-downtown-boise/index.html",
+      "width": 1366,
+      "sourceSha256": "d7e0edce9bc07b8df45ae84022a8159aacaff64130026cf69d31ded5082d7856",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plumbing-water-heater-downtown-boise/index.html",
+      "width": 390,
+      "sourceSha256": "d7e0edce9bc07b8df45ae84022a8159aacaff64130026cf69d31ded5082d7856",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "marquee marquee--pausable lreviews__row",
+          "text": "Our water heater started leaking on a Friday night. We calle",
+          "right": 984
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Our water heater started leaking on a Friday night. We calle",
+          "right": 984
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "We manage a building near the Basque Block and needed three ",
+          "right": 640
+        },
+        {
+          "tag": "P",
+          "class": "review__text",
+          "text": "We manage a building near the Basque Block and needed three ",
+          "right": 607
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "David L.Basque Block",
+          "right": 607
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "text": "David L.",
+          "right": 425
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Basque Block",
+          "right": 535
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "Our tankless unit threw an error code and we had no hot wate",
+          "right": 968
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plumbing-water-heater-north-end-boise/index.html",
+      "width": 1366,
+      "sourceSha256": "5236a059736eab413c35935c7829f9f95888f82f3923963fc1a9f717acebd844",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plumbing-water-heater-north-end-boise/index.html",
+      "width": 390,
+      "sourceSha256": "5236a059736eab413c35935c7829f9f95888f82f3923963fc1a9f717acebd844",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "marquee marquee--pausable lreviews__row",
+          "text": "Our water heater died on a Friday night, and we had family c",
+          "right": 984
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Our water heater died on a Friday night, and we had family c",
+          "right": 984
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "We needed a tankless install in our 1920s bungalow. They pro",
+          "right": 640
+        },
+        {
+          "tag": "P",
+          "class": "review__text",
+          "text": "We needed a tankless install in our 1920s bungalow. They pro",
+          "right": 607
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "David L.Harrison Boulevard",
+          "right": 607
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "text": "David L.",
+          "right": 425
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Harrison Boulevard",
+          "right": 576
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "A leak from our water heater was running into the basement. ",
+          "right": 968
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "c77ce6aaefd241967b04986e513db7881e92fe178cd4bca688c830f829ba49e2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "c77ce6aaefd241967b04986e513db7881e92fe178cd4bca688c830f829ba49e2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "sourceSha256": "1ba2479b9a7cfc57655ace9f00bc81a82b19cad56f96a8532456e75551b43554",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "sourceSha256": "1ba2479b9a7cfc57655ace9f00bc81a82b19cad56f96a8532456e75551b43554",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 394
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 3,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tankless-water-heater-installation/index.html",
+      "width": 1366,
+      "sourceSha256": "e52814ae943ba599f412f78b7735f1b676f83eec64cd79d1222319d68ef2aa05",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseHarris RanchBoise BenchFoothill",
+          "right": 2771
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Harris Ranch",
+          "right": 1864
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 2384
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Foothills",
+          "right": 2771
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tankless-water-heater-installation/index.html",
+      "width": 390,
+      "sourceSha256": "e52814ae943ba599f412f78b7735f1b676f83eec64cd79d1222319d68ef2aa05",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseHarris RanchBoise BenchFoothill",
+          "right": 1566
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Downtown Boise",
+          "right": 745
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Harris Ranch",
+          "right": 1050
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 1344
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Foothills",
+          "right": 1566
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tankless-water-heater-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "99af7d4f86a818039982a6150ed536ee29262ee1250d57bbd83eb89af8f962fb",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseBoise BenchEast End",
+          "right": 2238
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 1844
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 2238
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tankless-water-heater-repair/index.html",
+      "width": 390,
+      "sourceSha256": "99af7d4f86a818039982a6150ed536ee29262ee1250d57bbd83eb89af8f962fb",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseBoise BenchEast End",
+          "right": 1264
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Downtown Boise",
+          "right": 745
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 1039
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 1264
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-installation/index.html",
+      "width": 1366,
+      "sourceSha256": "05dd945f7c3924abae6fc7c5c65aade799e1feb674f052119ccff3c0a32a50b9",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseDepot BenchHarris RanchEast End",
+          "right": 2793
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Depot Bench",
+          "right": 1860
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Harris Ranch",
+          "right": 2400
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 2793
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-installation/index.html",
+      "width": 390,
+      "sourceSha256": "05dd945f7c3924abae6fc7c5c65aade799e1feb674f052119ccff3c0a32a50b9",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "North End BoiseDowntown BoiseDepot BenchHarris RanchEast End",
+          "right": 1578
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Downtown Boise",
+          "right": 745
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Depot Bench",
+          "right": 1048
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Harris Ranch",
+          "right": 1353
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 1578
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-leak-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "7bc3c3eb3fff949899a0d4025d2d366ac0294ae521cbc6321041e3b96ebf4369",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Downtown BoiseNorth End BoiseEast EndBoise BenchSoutheast Bo",
+          "right": 2896
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 1717
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 2238
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Southeast Boise",
+          "right": 2896
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-leak-repair/index.html",
+      "width": 390,
+      "sourceSha256": "7bc3c3eb3fff949899a0d4025d2d366ac0294ae521cbc6321041e3b96ebf4369",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Downtown BoiseNorth End BoiseEast EndBoise BenchSoutheast Bo",
+          "right": 1633
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "North End Boise",
+          "right": 745
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 970
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 1264
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Southeast Boise",
+          "right": 1633
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "fab98f034013f6f3791fe531fcf89d47d1e522dd9c21aba0d712bceece06e633",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Downtown BoiseNorth End BoiseEast EndBoise BenchSoutheast Bo",
+          "right": 2896
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 1717
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 2238
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Southeast Boise",
+          "right": 2896
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "width": 390,
+      "sourceSha256": "fab98f034013f6f3791fe531fcf89d47d1e522dd9c21aba0d712bceece06e633",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Downtown BoiseNorth End BoiseEast EndBoise BenchSoutheast Bo",
+          "right": 1633
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "North End Boise",
+          "right": 745
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "East End",
+          "right": 970
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Boise Bench",
+          "right": 1264
+        },
+        {
+          "tag": "LI",
+          "class": "local__place",
+          "text": "Southeast Boise",
+          "right": 1633
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

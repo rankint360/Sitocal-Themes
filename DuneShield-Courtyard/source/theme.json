@@ -1,0 +1,476 @@
+{
+  "name": "DuneShield Courtyard",
+  "id": "duneshield-courtyard",
+  "version": "1.4.0",
+  "category": "Household pest control",
+  "variant": "companion",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control Naples FL | Exterminator in Naples",
+      "description": "For effective Pest Control Naples FL, trust our experienced team. We offer affordable Exterminator in Naples for all your pest issues. Contact us today!",
+      "label": "Start where the pests keep returning.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "A landscaped home with a screened porch and exterior planting",
+      "fieldCount": 94
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Pest Control Naples FL | Exterminator in Naples",
+      "description": "Learn about Pest Control Naples FL and our experienced Exterminator in Naples. Trust our licensed team for effective pest management solutions.",
+      "label": "About Pest Control Naples FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Pest Control Naples FL",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/images/gen/duneshield-courtyard-technicians-c0d4cddb.webp",
+      "imageAlt": "DuneShield Courtyard technicians",
+      "fieldCount": 44
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Blog | DuneShield Courtyard",
+      "description": "Practical guides and local tips for Pest Control in Naples.",
+      "label": "Pest Control insights for Naples",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control insights for Naples",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/pexels/36302077.webp",
+      "imageAlt": "Pest-control worker using a fogging machine in a warehouse",
+      "fieldCount": 24
+    },
+    {
+      "file": "blog/how-to-get-rid-of-bed-bugs-in-naples/index.html",
+      "route": "/blog/how-to-get-rid-of-bed-bugs-in-naples/",
+      "title": "How to Get Rid of Bed Bugs in Naples - Effective Solutions",
+      "description": "Learn how to get rid of bed bugs in Naples with effective tips and solutions. Discover prevention methods and when to call professionals.",
+      "label": "How to get rid of bed bugs in Naples",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control insights for Naples",
+          "route": "/blog/"
+        },
+        {
+          "name": "How to get rid of bed bugs in Naples",
+          "route": "/blog/how-to-get-rid-of-bed-bugs-in-naples/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "Landscaped residential property shown for pest-prevention context",
+      "fieldCount": 52
+    },
+    {
+      "file": "blog/why-are-there-ants-in-my-naples-home/index.html",
+      "route": "/blog/why-are-there-ants-in-my-naples-home/",
+      "title": "Why are there ants in my Naples home?",
+      "description": "Discover the reasons for ant presence in Naples homes and how to prevent infestations effectively.",
+      "label": "Why are there ants in my Naples home?",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control insights for Naples",
+          "route": "/blog/"
+        },
+        {
+          "name": "Why are there ants in my Naples home?",
+          "route": "/blog/why-are-there-ants-in-my-naples-home/"
+        }
+      ],
+      "image": "/assets/images/gen/blog-220842a9.webp",
+      "imageAlt": "Why are there ants in my Naples home?",
+      "fieldCount": 51
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Pest Control Naples FL | Exterminator in Naples",
+      "description": "Contact Pest Control Naples FL for effective pest solutions. Call us at (239) 555-0142 for prompt assistance in Naples.",
+      "label": "Contact Pest Control Naples FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Pest Control Naples FL",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 36
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | DuneShield Courtyard",
+      "description": "We proudly serve the Naples community, offering reliable pest control solutions in various neighborhoods. Our Exterminator in Naples is always ready to assist you.",
+      "label": "Pest Control Services in Naples",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Naples",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 50
+    },
+    {
+      "file": "locations/pest-control-in-old-naples/index.html",
+      "route": "/locations/pest-control-in-old-naples/",
+      "title": "Pest Control Old Naples | Exterminator in Old Naples",
+      "description": "Pest Control in Old Naples is essential for maintaining a pest-free home. Our Exterminator in Old Naples is ready to help. Call us today!",
+      "label": "Pest Control in Old Naples",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Naples",
+          "route": "/locations/"
+        },
+        {
+          "name": "Pest Control in Old Naples",
+          "route": "/locations/pest-control-in-old-naples/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 85
+    },
+    {
+      "file": "locations/pest-control-in-pelican-bay/index.html",
+      "route": "/locations/pest-control-in-pelican-bay/",
+      "title": "Pest Control Pelican Bay | Exterminator in Pelican Bay",
+      "description": "Pest Control in Pelican Bay is essential for maintaining a pest-free home. Count on our Exterminator near Pelican Bay for effective solutions. Call today!",
+      "label": "Pest Control in Pelican Bay",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Naples",
+          "route": "/locations/"
+        },
+        {
+          "name": "Pest Control in Pelican Bay",
+          "route": "/locations/pest-control-in-pelican-bay/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 85
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - DuneShield Courtyard",
+      "description": "Learn about how DuneShield Courtyard in Naples, Florida, collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/pexels/11144654.webp",
+      "imageAlt": "Cockroach on a wood surface",
+      "fieldCount": 49
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Naples FL Services",
+      "description": "Explore our Pest Control Naples FL services tailored to meet your pest management needs effectively.",
+      "label": "Comprehensive Pest Control Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/pexels/36302077.webp",
+      "imageAlt": "Pest-control worker using a fogging machine in a warehouse",
+      "fieldCount": 54
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "route": "/services/ant-control/",
+      "title": "Ant Control Naples FL | Affordable Ant Control Naples",
+      "description": "Ant Control Naples FL is essential for homeowners dealing with infestations. Get affordable ant control solutions from our expert team today!",
+      "label": "Ant Control Naples FL: Expert Solutions for Your Home",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Ant Control Naples FL: Expert Solutions for Your Home",
+          "route": "/services/ant-control/"
+        }
+      ],
+      "image": "/assets/pexels/36583708.webp",
+      "imageAlt": "Black ant on wood",
+      "fieldCount": 102
+    },
+    {
+      "file": "services/bed-bug-extermination/index.html",
+      "route": "/services/bed-bug-extermination/",
+      "title": "Bed Bug Extermination Naples FL | Affordable Bed Bug Control",
+      "description": "Bed Bug Extermination Naples FL is essential for effective pest control. Contact us for affordable bed bug removal today!",
+      "label": "Expert Bed Bug Extermination Naples FL You Can Trust",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Expert Bed Bug Extermination Naples FL You Can Trust",
+          "route": "/services/bed-bug-extermination/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 106
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "route": "/services/cockroach-control/",
+      "title": "Cockroach Control Naples FL | Affordable Pest Solutions",
+      "description": "Cockroach Control Naples FL is essential for homes facing infestations. Get affordable solutions from local experts today!",
+      "label": "Cockroach Control Naples FL: Effective Solutions for Your Home",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Cockroach Control Naples FL: Effective Solutions for Your Home",
+          "route": "/services/cockroach-control/"
+        }
+      ],
+      "image": "/assets/pexels/11144654.webp",
+      "imageAlt": "Cockroach on a wood surface",
+      "fieldCount": 104
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "route": "/services/flea-and-tick-control/",
+      "title": "Flea and Tick Control Naples FL | Affordable Flea Removal",
+      "description": "Flea and Tick Control Naples FL is essential for protecting your home. Get affordable flea pest control Naples services from our licensed experts.",
+      "label": "Flea and Tick Control Naples FL for Your Peace of Mind",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Flea and Tick Control Naples FL for Your Peace of Mind",
+          "route": "/services/flea-and-tick-control/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 104
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "route": "/services/mosquito-control/",
+      "title": "Mosquito Control Naples FL | Affordable Mosquito Control Naples",
+      "description": "Mosquito Control Naples FL is essential for your home. Get affordable mosquito pest control Naples services now. Call today for a free estimate!",
+      "label": "Mosquito Control Naples FL: Protect Your Home",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Mosquito Control Naples FL: Protect Your Home",
+          "route": "/services/mosquito-control/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 104
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "route": "/services/rodent-control/",
+      "title": "Rodent Control Naples FL | Affordable Rodent Control Naples",
+      "description": "Rodent Control Naples FL is essential for keeping your home safe. Our affordable rodent control services protect your Naples home. Call us today!",
+      "label": "Rodent Control Naples FL: Protect Your Home Today",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Rodent Control Naples FL: Protect Your Home Today",
+          "route": "/services/rodent-control/"
+        }
+      ],
+      "image": "/assets/pexels/37116606.webp",
+      "imageAlt": "Small rodent among plants",
+      "fieldCount": 106
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "route": "/services/spider-control/",
+      "title": "Spider Control Naples FL | Affordable Spider Pest Control Naples",
+      "description": "Spider Control Naples FL is essential for local homes. Get affordable Spider Control Naples services today. Call for a free estimate!",
+      "label": "Spider Control Naples FL for Your Peace of Mind",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Spider Control Naples FL for Your Peace of Mind",
+          "route": "/services/spider-control/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 102
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "route": "/services/termite-control/",
+      "title": "Termite Control Naples FL | Affordable Termite Control Naples",
+      "description": "Termite Control Naples FL is essential for protecting your home. Get affordable termite inspection and treatment today. Call for a free estimate!",
+      "label": "Termite Control Naples FL for Your Home Protection",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Comprehensive Pest Control Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Termite Control Naples FL for Your Home Protection",
+          "route": "/services/termite-control/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 106
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | DuneShield Courtyard",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 15
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": true
+  }
+}

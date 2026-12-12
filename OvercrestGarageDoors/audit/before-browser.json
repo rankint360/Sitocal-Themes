@@ -1,0 +1,411 @@
+{
+  "theme": "overcrest-garage-doors",
+  "pages": 11,
+  "checks": 22,
+  "menu": true,
+  "results": [
+    {
+      "file": "about-us/index.html",
+      "width": 1366,
+      "sourceSha256": "5d58e526504622bc80f79e5b805f843c92b980ba390fc9495894e14017c6516c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about-us/index.html",
+      "width": 390,
+      "sourceSha256": "5d58e526504622bc80f79e5b805f843c92b980ba390fc9495894e14017c6516c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "5d58e526504622bc80f79e5b805f843c92b980ba390fc9495894e14017c6516c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "5d58e526504622bc80f79e5b805f843c92b980ba390fc9495894e14017c6516c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "a33a089ac1d6637696672524458d0a83a81bd5a139accd67fcb731a3b03ce791",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "a33a089ac1d6637696672524458d0a83a81bd5a139accd67fcb731a3b03ce791",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "ac106c7c00b196b78755e36d126700a331f7d1a03f2902e36c6034a22e6962f9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "width": 390,
+      "sourceSha256": "ac106c7c00b196b78755e36d126700a331f7d1a03f2902e36c6034a22e6962f9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact-us/index.html",
+      "width": 1366,
+      "sourceSha256": "cc248fbda632d961f560e62cc0239da5e0c6dab30360767c374acc45e1ccd3e3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact-us/index.html",
+      "width": 390,
+      "sourceSha256": "cc248fbda632d961f560e62cc0239da5e0c6dab30360767c374acc45e1ccd3e3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "cc248fbda632d961f560e62cc0239da5e0c6dab30360767c374acc45e1ccd3e3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "cc248fbda632d961f560e62cc0239da5e0c6dab30360767c374acc45e1ccd3e3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "width": 1366,
+      "sourceSha256": "a9cdfc519291125b9b449807d76deedf7c1f11392708c169d791286a0335e7c7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "width": 390,
+      "sourceSha256": "a9cdfc519291125b9b449807d76deedf7c1f11392708c169d791286a0335e7c7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "width": 1366,
+      "sourceSha256": "916aa257bf5a76495c6a3b1e41b6712fcb976f96abdd12f91ab036c201afb88d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "width": 390,
+      "sourceSha256": "916aa257bf5a76495c6a3b1e41b6712fcb976f96abdd12f91ab036c201afb88d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "f014896dd772a90b3310775dada720d8dff3a83ac56368487fd5b88f727a9134",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 2672
+        },
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 4003
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "pg-quote",
+          "text": "“Finally, someone who explains things like a normal person.”",
+          "right": 1720
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "text": "“Finally, someone who explains things like a normal person.”",
+          "right": 1689
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "“I've dealt with repair companies where you nod along becaus",
+          "right": 1689
+        },
+        {
+          "tag": "FOOTER",
+          "class": "",
+          "text": "AnthonyWestchester",
+          "right": 1689
+        },
+        {
+          "tag": "CITE",
+          "class": "",
+          "text": "Anthony",
+          "right": 1689
+        },
+        {
+          "tag": "SPAN",
+          "class": "pg-loc",
+          "text": "Westchester",
+          "right": 1437
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "f014896dd772a90b3310775dada720d8dff3a83ac56368487fd5b88f727a9134",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 750
+        },
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 1120
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "pg-quote",
+          "text": "“The opener was the problem. Not the door.”“I kept assuming ",
+          "right": 722
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "text": "“The opener was the problem. Not the door.”",
+          "right": 697
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "“I kept assuming the whole garage door was failing. Turns ou",
+          "right": 697
+        },
+        {
+          "tag": "FOOTER",
+          "class": "",
+          "text": "DavidNYC",
+          "right": 697
+        },
+        {
+          "tag": "CITE",
+          "class": "",
+          "text": "David",
+          "right": 697
+        },
+        {
+          "tag": "SPAN",
+          "class": "pg-loc",
+          "text": "NYC",
+          "right": 436
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "width": 1366,
+      "sourceSha256": "c78c9e7db297493b7d7ef3406c104fac2598e6adc91f01de81d569a40d5acda9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "width": 390,
+      "sourceSha256": "c78c9e7db297493b7d7ef3406c104fac2598e6adc91f01de81d569a40d5acda9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "sourceSha256": "4845787574dbe1a7dc2e4dc64320b172ef3134ff02b3230de0c39d36d8c5d884",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "sourceSha256": "4845787574dbe1a7dc2e4dc64320b172ef3134ff02b3230de0c39d36d8c5d884",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Opener Service",
+          "right": 535
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Spring Replacement",
+          "right": 740
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Emergency Service",
+          "right": 936
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

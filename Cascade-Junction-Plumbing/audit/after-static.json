@@ -1,0 +1,237 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Cascade Junction Plumbing",
+      "description": "Page not found.",
+      "label": "Page not found",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Cascade Junction Plumbing",
+      "description": "A local plumbing crew in Seattle, WA that finds the cause first. Cascade Junction Plumbing – Plumbing in Seattle",
+      "label": "A crew that looks before it cuts.",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "blog/find-a-hidden-leak/index.html",
+      "route": "/blog/find-a-hidden-leak/",
+      "title": "How to find a hidden water leak before it finds your ceiling",
+      "description": "A ten-minute meter test, three places to look and the signs that mean it is time to call a technician with acoustic and thermal gear.",
+      "label": "How to find a hidden water leak before it finds your ceiling",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Practical guides from the local team.",
+      "description": "Straightforward advice for planning service, spotting problems early and understanding the options.",
+      "label": "Practical guides from the local team.",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "blog/when-a-drain-needs-a-camera/index.html",
+      "route": "/blog/when-a-drain-needs-a-camera/",
+      "title": "When a slow drain needs a camera",
+      "description": "Why a plunger fixes the symptom, and what a camera shows about the line behind the wall.",
+      "label": "When a slow drain needs a camera",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Cascade Junction Plumbing",
+      "description": "Contact – Cascade Junction Plumbing, Plumbing in Seattle. See how the work is done and get in touch about your job.",
+      "label": "Talk to the crew",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "drain-clearing/index.html",
+      "route": "/drain-clearing/",
+      "title": "Drain Clearing in Seattle",
+      "description": "Drain Clearing for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and under…",
+      "label": "Drain Clearing",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "fixture-installation/index.html",
+      "route": "/fixture-installation/",
+      "title": "Fixture Installation in Seattle",
+      "description": "Fixture Installation for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and…",
+      "label": "Fixture Installation",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Plumber in Seattle, WA | Cascade Junction Plumbing",
+      "description": "Leak detection, drain clearing, water heaters and repiping in Seattle, WA, from a local crew that finds the cause first.",
+      "label": "Plumbing that finds the problem, not just the puddle.",
+      "images": 21,
+      "issues": []
+    },
+    {
+      "file": "leak-detection/index.html",
+      "route": "/leak-detection/",
+      "title": "Leak Detection in Seattle",
+      "description": "Leak Detection for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and under…",
+      "label": "Leak Detection",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | Seattle & Surrounding Areas",
+      "description": "Cascade Junction Plumbing proudly serve Seattle & Surrounding Areas. See every area we cover for plumbing services.",
+      "label": "Areas we cover, one number to call.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "plumbing-ballard/index.html",
+      "route": "/plumbing-ballard/",
+      "title": "Plumbing in Ballard",
+      "description": "Plumbing for homes and businesses in Ballard, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in Ballard",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "plumbing-capitol-hill/index.html",
+      "route": "/plumbing-capitol-hill/",
+      "title": "Plumbing in Capitol Hill",
+      "description": "Plumbing for homes and businesses in Capitol Hill, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in Capitol Hill",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "plumbing-fremont/index.html",
+      "route": "/plumbing-fremont/",
+      "title": "Plumbing in Fremont",
+      "description": "Plumbing for homes and businesses in Fremont, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in Fremont",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "plumbing-queen-anne/index.html",
+      "route": "/plumbing-queen-anne/",
+      "title": "Plumbing in Queen Anne",
+      "description": "Plumbing for homes and businesses in Queen Anne, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in Queen Anne",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "plumbing-seatac/index.html",
+      "route": "/plumbing-seatac/",
+      "title": "Plumbing in SeaTac",
+      "description": "Plumbing for homes and businesses in SeaTac, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in SeaTac",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "plumbing-tukwila/index.html",
+      "route": "/plumbing-tukwila/",
+      "title": "Plumbing in Tukwila",
+      "description": "Plumbing for homes and businesses in Tukwila, near Seattle. Findings explained and a written plan before work starts.",
+      "label": "Plumbing in Tukwila",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy policy",
+      "description": "Privacy Policy – Cascade Junction Plumbing, Plumbing in Seattle. See how the work is done and get in touch about your job.",
+      "label": "Privacy Policy",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "repiping/index.html",
+      "route": "/repiping/",
+      "title": "Repiping in Seattle",
+      "description": "Repiping for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and under slabs…",
+      "label": "Repiping",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Plumbing Services | Cascade Junction Plumbing",
+      "description": "Explore the full range of plumbing services from Cascade Junction Plumbing in Seattle.",
+      "label": "What we fix, and how we find it.",
+      "images": 15,
+      "issues": []
+    },
+    {
+      "file": "sewer-line-repair/index.html",
+      "route": "/sewer-line-repair/",
+      "title": "Sewer Line Repair in Seattle",
+      "description": "Sewer Line Repair for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and…",
+      "label": "Sewer Line Repair",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Cascade Junction Plumbing",
+      "description": "Find every Cascade Junction Plumbing service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Cascade Junction Plumbing",
+      "description": "Page index.",
+      "label": "Page index",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "route": "/water-heater-repair/",
+      "title": "Water Heater Repair in Seattle",
+      "description": "Water Heater Repair for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and…",
+      "label": "Water Heater Repair",
+      "images": 17,
+      "issues": []
+    }
+  ],
+  "htmlCount": 24,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

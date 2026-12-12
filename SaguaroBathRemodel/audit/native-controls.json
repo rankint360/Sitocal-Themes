@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "How much does a bathroom remodel cost in Gilbert?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How long does a bathroom remodel take?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Is it worth remodeling my bathroom if everything still works?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you handle mold or water damage found during demolition?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What’s the difference between a bathroom renovation and a remodel?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you build walk-in and accessible showers?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

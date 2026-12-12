@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "How do I find an emergency dentist open right now?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much does an emergency dental visit cost without insurance?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Should I go to the ER for a toothache?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I be seen without dental insurance?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Is the helpline free?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Are there dentists open 24 hours?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": null,
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

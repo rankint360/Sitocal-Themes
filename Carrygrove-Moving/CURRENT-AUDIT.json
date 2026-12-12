@@ -1,0 +1,32 @@
+{
+  "id": "carrygrove-moving",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 22,
+  "currentPages": 23,
+  "responsiveChecks": 69,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Deep-green and lime moving concierge: rounded project photographs, calm room-planning guidance and practical expandable checklists replace script-dependent process panels.",
+    "accent": "#17613d",
+    "ink": "#173322",
+    "muted": "#496052",
+    "surface": "#edf3e8",
+    "card": "#fffef9",
+    "line": "#cbd8c4",
+    "radius": "28px 8px 28px 8px",
+    "shadow": "0 12px 30px #082d2012",
+    "layout": "moveplan",
+    "heading": "inherit",
+    "breakpoint": 980,
+    "relatedHeading": "Put the next part of your move in place",
+    "relatedIntro": "Compare moving services, check the areas served and use the planning guides to prepare for moving day.",
+    "extraCss": ".sc-photo-kicker,.form-note,.form-disclaimer,.footer-note{font-size:.875rem!important}.hero-photo.premium-photo{border-radius:0;box-shadow:none;outline:0}.carry-faq{border:1px solid #cbd8c4;border-radius:14px;padding:.4rem 1rem;background:#fff}.carry-faq summary{cursor:pointer;min-height:52px}.carry-faq>div{padding:.5rem .75rem 1rem}.carry-step{padding:.6rem 0;border-top:1px solid #508366}.carry-step summary{cursor:pointer;min-height:48px}.carry-step p{color:#e2eddc;font-size:1rem;padding:0 1rem 1rem}.process-stage{background:#dcefc7;color:#082d20;min-height:0;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center;gap:1.4rem;border-radius:28px 8px 28px 8px}.process-stage h3{font-size:clamp(2rem,4vw,3.1rem);line-height:1.12}.process-stage p{color:#244f35;font-size:1rem}.process-stage a{text-decoration:underline;min-height:44px}.carry-prep-label{letter-spacing:.13em;text-transform:uppercase;font-size:.875rem!important}.premium-related--moveplan{border-radius:24px 8px 24px 8px}.premium-related--moveplan .premium-related-grid>a{border-radius:14px;border-bottom:3px solid #8ebf2f}.nav-dropdown:hover .nav-dropdown-panel,.nav-dropdown:focus-within .nav-dropdown-panel{opacity:1;visibility:visible;transform:none;pointer-events:auto}.nav-backdrop{display:none!important}@media(max-width:980px){.nav-links{display:none!important}.main-nav{gap:.7rem}.nav-cta{display:none}.premium-mobile-nav summary{color:#082d20;background:#e8ff98;white-space:nowrap}.premium-mobile-nav nav{background:#fff;color:#173322}.brand-name{line-height:1.15}} main p.canopy-paragraph{font-size:max(1rem,1em)!important}.hero-lead.canopy-paragraph{font-size:1.1rem!important}\n.hero-side-note{display:block!important}.hero-side-note .canopy-paragraph{font-size:14px!important;color:#e1e7da!important}@media(max-width:800px){.hero-side-note{width:100%;padding:1.25rem;margin-top:1rem}}\n\n.hero-fact-card{display:block!important}.hero-fact-card .canopy-paragraph{font-size:14px!important;color:#e1e7da!important}@media(max-width:800px){.hero-fact-card{width:100%;padding:1.25rem;margin-top:1rem}}\n\n.testimonials-section .eyebrow{color:#dcecb6!important}\n",
+    "variationPrompts": [
+      "Create a navy-and-apricot moving theme with real packing photographs, a room-by-room inventory and a clear move-day timeline. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create an olive-and-ivory relocation journal with household photo plates, packing notes and a practical service-area directory. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 5853351,
+  "sourceBytes": 12165300
+}

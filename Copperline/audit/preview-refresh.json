@@ -1,0 +1,47 @@
+{
+  "theme": "copperline",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "a5dc75b74cd96ddb7c66d6123248b3593b5cb2c65304c2c7c01954ae1cdcaade",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "a5dc75b74cd96ddb7c66d6123248b3593b5cb2c65304c2c7c01954ae1cdcaade",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "a5dc75b74cd96ddb7c66d6123248b3593b5cb2c65304c2c7c01954ae1cdcaade",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

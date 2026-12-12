@@ -1,0 +1,47 @@
+{
+  "theme": "carrygrove-roomplan",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "247836e440bcfede992f502374df3479ab91f35374cf69aae4f073b2442fd36b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "247836e440bcfede992f502374df3479ab91f35374cf69aae4f073b2442fd36b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "247836e440bcfede992f502374df3479ab91f35374cf69aae4f073b2442fd36b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

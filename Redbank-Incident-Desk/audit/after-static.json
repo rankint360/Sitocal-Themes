@@ -1,0 +1,210 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Redbank Incident Desk",
+      "description": "Explore Page not found. Find service details, preparation guidance and related information from Redbank Incident Desk.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Redbank Incident Desk",
+      "description": "Learn about Redbank Incident Desk in Austin, your trusted partner for Water Damage Restoration in Austin.",
+      "label": "About Redbank Incident Desk in Austin",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Redbank Incident Desk",
+      "description": "Contact Water Damage Restoration in Austin for immediate assistance. Call us at (512) 555-0143 for fast response and expert care in Austin.",
+      "label": "Contact Water Damage Restoration in Austin",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "route": "/flood-cleanup/",
+      "title": "Flood Cleanup in Austin | Water Extraction Services",
+      "description": "Flood Cleanup in Austin is essential for restoring properties after water damage. Call us today for prompt, professional service.",
+      "label": "Flood Cleanup in Austin for Rapid Water Recovery",
+      "images": 32,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Water Damage Restoration in Austin",
+      "description": "Redbank Incident Desk offers Water Damage Restoration in Austin, ensuring quick recovery from floods and leaks. Contact us for reliable service.",
+      "label": "Organize the first call after water damage.",
+      "images": 30,
+      "issues": []
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "route": "/leak-and-burst-pipe-cleanup/",
+      "title": "Leak and Burst Pipe Cleanup in Austin | Water Extraction",
+      "description": "Leak and Burst Pipe Cleanup in Austin is essential for preventing water damage. Contact us today for reliable water extraction services.",
+      "label": "Leak and Burst Pipe Cleanup in Austin for Your Home",
+      "images": 32,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | Austin & Surrounding Areas",
+      "description": "Redbank Incident Desk proudly serve Austin & Surrounding Areas. See every area we cover for water damage restoration services.",
+      "label": "Areas We Serve in Austin",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "route": "/mold-remediation/",
+      "title": "Mold Remediation in Austin | Water Damage Cleanup",
+      "description": "Mold Remediation in Austin helps restore your home from mold damage. Get professional water damage cleanup today for a healthier environment.",
+      "label": "Mold Remediation in Austin for a Safe Home",
+      "images": 32,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - Redbank Incident Desk",
+      "description": "Learn how Redbank Incident Desk collects, uses, and protects your information in our Privacy Policy.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "route": "/repairs-and-rebuild/",
+      "title": "Repairs and Rebuild in Austin | Water Damage Restoration",
+      "description": "Repairs and Rebuild in Austin is essential for restoring your property after water damage. Call us today for expert assistance.",
+      "label": "Repairs and Rebuild in Austin for Your Property",
+      "images": 32,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Water Damage Restoration Services in Austin",
+      "description": "Explore our Water Damage Restoration services in Austin, including extraction, drying, and repairs. Fast and reliable solutions for your home.",
+      "label": "Comprehensive Water Damage Restoration Services",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Redbank Incident Desk",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Redbank Incident Desk",
+      "description": "Explore Page index. Find service details, preparation guidance and related information from Redbank Incident Desk.",
+      "label": "Page index",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "structural-drying/index.html",
+      "route": "/structural-drying/",
+      "title": "Structural Drying in Austin | Water Extraction Services",
+      "description": "Structural Drying in Austin is essential for restoring properties after water damage. Contact us for expert water extraction services.",
+      "label": "Structural Drying in Austin: Restore Your Home",
+      "images": 32,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-austin/index.html",
+      "route": "/water-damage-restoration-austin/",
+      "title": "Water Damage Restoration in Austin | Flood Cleanup",
+      "description": "Water Damage Restoration in Austin is essential for homeowners facing flooding issues. Our expert flood cleanup services are reliable and efficient.",
+      "label": "Reliable Water Damage Restoration in Austin",
+      "images": 28,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-cedar-park/index.html",
+      "route": "/water-damage-restoration-cedar-park/",
+      "title": "Water Damage Restoration in Cedar Park | Flood Cleanup",
+      "description": "Water Damage Restoration in Cedar Park is essential for homeowners facing flooding issues. Trust our team for effective flood cleanup and recovery.",
+      "label": "Water Damage Restoration in Cedar Park for Your Home",
+      "images": 24,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-georgetown/index.html",
+      "route": "/water-damage-restoration-georgetown/",
+      "title": "Water Damage Restoration in Georgetown | Flood Cleanup",
+      "description": "Water Damage Restoration in Georgetown is available with our Flood Cleanup services. Trust our team to handle your water damage needs today.",
+      "label": "Water Damage Restoration in Georgetown You Can Trust",
+      "images": 26,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-leander/index.html",
+      "route": "/water-damage-restoration-leander/",
+      "title": "Water Damage Restoration in Leander - Flood Cleanup",
+      "description": "Water Damage Restoration in Leander is available with our Flood Cleanup services. Contact us for immediate assistance and expert care.",
+      "label": "Water Damage Restoration in Leander You Can Trust",
+      "images": 27,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-pflugerville/index.html",
+      "route": "/water-damage-restoration-pflugerville/",
+      "title": "Water Damage Restoration in Pflugerville | Flood Cleanup",
+      "description": "Water Damage Restoration in Pflugerville is essential for homeowners facing leaks or floods. Contact us for effective Flood Cleanup and restoration.",
+      "label": "Expert Water Damage Restoration in Pflugerville",
+      "images": 24,
+      "issues": []
+    },
+    {
+      "file": "water-damage-restoration-round-rock/index.html",
+      "route": "/water-damage-restoration-round-rock/",
+      "title": "Water Damage Restoration in Round Rock | Flood Cleanup",
+      "description": "Water Damage Restoration in Round Rock is vital for protecting homes from flooding. Our Flood Cleanup services ensure your property is safe and dry.",
+      "label": "Water Damage Restoration in Round Rock You Can Trust",
+      "images": 27,
+      "issues": []
+    },
+    {
+      "file": "water-extraction/index.html",
+      "route": "/water-extraction/",
+      "title": "Water Extraction in Austin | Flood Cleanup",
+      "description": "Water Extraction in Austin is essential for flood cleanup. Trust our team for prompt and effective service. Call us today for help!",
+      "label": "Water Extraction in Austin for Effective Flood Recovery",
+      "images": 32,
+      "issues": []
+    }
+  ],
+  "htmlCount": 21,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "slabtrace",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 19,
+  "currentPages": 20,
+  "responsiveChecks": 60,
+  "editablePages": 18,
+  "profile": {
+    "direction": "Mineral-blue and chalk leak-detection journal: a real property hero, precise inspection guidance and rounded diagnostic photo plates.",
+    "accent": "#346479",
+    "ink": "#163d4c",
+    "muted": "#486271",
+    "surface": "#edf2f3",
+    "card": "#fbfcf9",
+    "line": "#cbd7da",
+    "radius": "22px 4px 22px 4px",
+    "shadow": "0 12px 28px #163d4c10",
+    "layout": "mineral-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Follow the leak investigation",
+    "relatedIntro": "Compare detection and repair options, review preparation guidance and find nearby service information.",
+    "extraCss": "body{background:#fbfcf9}:root{--t6-green:#bad7df;--t6-ink:#163d4c;--t6-muted:#486271;--t6-hairline:#cbd7da}.t6-band-ink{background:#163d4c;color:white}.t6-hero-overlay{background:linear-gradient(90deg,#102e3ce8,#102e3c99)!important}#home h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.6rem,5vw,4.7rem);max-width:17ch}.t6-nav-native{position:relative}.t6-nav-native>summary{cursor:pointer;padding:.75rem;font-size:1rem}.t6-nav-native[open]>.t6-nav-panel{display:block!important;opacity:1!important;visibility:visible!important;transform:none!important;pointer-events:auto!important}.t6-nav-panel{max-height:70vh;overflow-y:auto}.t6-nav-panel a{color:#163d4c}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{background:#edf2f3;color:#163d4c}.premium-mobile-nav nav{background:#fbfcf9}.t6-faq-item{border:1px solid #cbd7da;border-radius:12px;margin:.75rem 0}.t6-faq-item summary{padding:1.2rem;font-size:1.05rem}.t6-faq-item p{padding:0 1.2rem 1.2rem}.premium-photo-notes--mineral-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--mineral-journal img{width:100%;height:270px;object-fit:cover}.premium-photo-notes--mineral-journal figcaption{padding:1rem 0;color:#486271;border-bottom:1px solid #346479}#t6Drawer,#t6NavToggle{display:none!important}@media(max-width:1100px){.t6-nav-desktop{display:none!important}header>.t6-container{gap:.5rem!important;flex-wrap:wrap}#home{padding:4rem 0!important}}[data-zip-list]{display:flex!important;flex-wrap:wrap!important;justify-content:center;gap:.5rem;max-width:100%}[data-zip-list]>span{display:inline-flex;padding:.5rem .75rem;border:1px solid #cbd7da;border-radius:99px;background:#fbfcf9;color:#163d4c}@media(max-width:900px){.t6-toc{display:block!important;position:static!important;width:100%;margin:1.5rem 0}}[data-step-number]{color:#346479!important}",
+    "photoNotes": {
+      "label": "Investigation and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/16509869.webp",
+          "alt": "Worker using a spanner on pipework",
+          "caption": "Inspect accessible pipework and fittings"
+        },
+        {
+          "src": "/assets/pexels/12880833.webp",
+          "alt": "Workers around exposed pipes beside a building",
+          "caption": "Access planning is part of the repair scope"
+        },
+        {
+          "src": "/assets/pexels/8031873.webp",
+          "alt": "Landscaped home exterior",
+          "caption": "Keep the property context in view"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a mineral-blue and chalk slab leak detection theme with inspection photographs, precise service cards and an accessible diagnostic FAQ. Preserve editable routes and SEO packs.",
+      "Create a charcoal-and-copper leak investigation journal with numbered assessment stages, pipework photo plates and a clear service-area directory."
+    ],
+    "copyReplacements": [
+      {
+        "from": "baltimore",
+        "to": "Baltimore"
+      }
+    ]
+  },
+  "deployBytes": 2504538,
+  "sourceBytes": 10112044
+}

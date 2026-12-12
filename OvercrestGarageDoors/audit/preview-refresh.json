@@ -1,0 +1,194 @@
+{
+  "theme": "overcrest-garage-doors",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "dc72b1b101996691a36fed835d153990cd34572ff55a30ad7355fb20c7f37252",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 2672
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 2672
+        },
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 4003
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 4003
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "pg-quote",
+          "text": "“Finally, someone who explains things like a normal person.”",
+          "right": 1720
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "text": "“Finally, someone who explains things like a normal person.”",
+          "right": 1689
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "“I've dealt with repair companies where you nod along becaus",
+          "right": 1689
+        },
+        {
+          "tag": "FOOTER",
+          "class": "",
+          "text": "AnthonyWestchester",
+          "right": 1689
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "dc72b1b101996691a36fed835d153990cd34572ff55a30ad7355fb20c7f37252",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 750
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 750
+        },
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 1120
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 1120
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "pg-quote",
+          "text": "“The opener was the problem. Not the door.”“I kept assuming ",
+          "right": 722
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "text": "“The opener was the problem. Not the door.”",
+          "right": 697
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "“I kept assuming the whole garage door was failing. Turns ou",
+          "right": 697
+        },
+        {
+          "tag": "FOOTER",
+          "class": "",
+          "text": "DavidNYC",
+          "right": 697
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "dc72b1b101996691a36fed835d153990cd34572ff55a30ad7355fb20c7f37252",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 610
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 610
+        },
+        {
+          "tag": "DIV",
+          "class": "pg-slide",
+          "text": "",
+          "right": 910
+        },
+        {
+          "tag": "IMG",
+          "class": "pg-slide__art premium-photo",
+          "text": "",
+          "right": 910
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "pg-quote",
+          "text": "“The opener was the problem. Not the door.”“I kept assuming ",
+          "right": 582
+        },
+        {
+          "tag": "H3",
+          "class": "",
+          "text": "“The opener was the problem. Not the door.”",
+          "right": 557
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "“I kept assuming the whole garage door was failing. Turns ou",
+          "right": 557
+        },
+        {
+          "tag": "FOOTER",
+          "class": "",
+          "text": "DavidNYC",
+          "right": 557
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

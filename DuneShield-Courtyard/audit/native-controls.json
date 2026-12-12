@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01 · Patios and screens",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02 · Kitchens and baths",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03 · Outside the home",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

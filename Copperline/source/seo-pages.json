@@ -1,0 +1,512 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Copperline",
+    "description": "The requested page could not be found.",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found.",
+        "route": "/404.html"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "Our inspection-first approach | Copperline",
+    "description": "How Copperline approaches drain and sewer care.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Good work starts with good questions.",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/technician.jpg",
+    "imageAlt": "Technician carefully adjusting a pipe fitting"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Request an inspection | Copperline",
+    "description": "Try a demonstration inspection request.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Tell us about the drain problem.",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Drain care starts with a closer look | Copperline",
+    "description": "Inspection-led drain cleaning and sewer care in Jupiter and Palm Beach County.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      }
+    ],
+    "image": "/assets/technician.jpg",
+    "imageAlt": "Plumbing technician working on a pipe fitting with hand tools"
+  },
+  {
+    "file": "locations/belle-glade/index.html",
+    "route": "/locations/belle-glade/",
+    "title": "Drain care in Belle Glade | Copperline",
+    "description": "Inspection-led drain care for Belle Glade.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      },
+      {
+        "name": "A closer look. For Belle Glade.",
+        "route": "/locations/belle-glade/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/boca-raton/index.html",
+    "route": "/locations/boca-raton/",
+    "title": "Drain care in Boca Raton | Copperline",
+    "description": "Inspection-led drain care for Boca Raton.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      },
+      {
+        "name": "A closer look. For Boca Raton.",
+        "route": "/locations/boca-raton/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/boynton-beach/index.html",
+    "route": "/locations/boynton-beach/",
+    "title": "Drain care in Boynton Beach | Copperline",
+    "description": "Inspection-led drain care for Boynton Beach.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      },
+      {
+        "name": "A closer look. For Boynton Beach.",
+        "route": "/locations/boynton-beach/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/briny-breezes/index.html",
+    "route": "/locations/briny-breezes/",
+    "title": "Drain care in Briny Breezes | Copperline",
+    "description": "Inspection-led drain care for Briny Breezes.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      },
+      {
+        "name": "A closer look. For Briny Breezes.",
+        "route": "/locations/briny-breezes/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/cloud-lake/index.html",
+    "route": "/locations/cloud-lake/",
+    "title": "Drain care in Cloud Lake | Copperline",
+    "description": "Inspection-led drain care for Cloud Lake.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      },
+      {
+        "name": "A closer look. For Cloud Lake.",
+        "route": "/locations/cloud-lake/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Service areas | Copperline",
+    "description": "Drain-care information for Jupiter and neighboring Palm Beach County communities.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Jupiter. And the places around it.",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "privacy/index.html",
+    "route": "/privacy/",
+    "title": "Privacy information | Copperline",
+    "description": "Information about this demonstration website.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Your details stay in your browser.",
+        "route": "/privacy/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "services/commercial-drain-cleaning/index.html",
+    "route": "/services/commercial-drain-cleaning/",
+    "title": "Commercial Drain Cleaning | Copperline",
+    "description": "Drain care for busy kitchens, offices, and commercial properties.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Keep business flowing.",
+        "route": "/services/commercial-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/drain-repair-and-replacement/index.html",
+    "route": "/services/drain-repair-and-replacement/",
+    "title": "Drain Repair and Replacement | Copperline",
+    "description": "Practical repair options for damaged or deteriorating drainage pipes.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Restore the flow. Protect your home.",
+        "route": "/services/drain-repair-and-replacement/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/drain-snaking/index.html",
+    "route": "/services/drain-snaking/",
+    "title": "Drain Snaking | Copperline",
+    "description": "Targeted clearing for everyday blockages in household drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "A clear path through stubborn clogs.",
+        "route": "/services/drain-snaking/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/grease-trap-cleaning/index.html",
+    "route": "/services/grease-trap-cleaning/",
+    "title": "Grease Trap Cleaning | Copperline",
+    "description": "Routine grease-trap care for commercial kitchens and food businesses.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Cleaner kitchens start below the surface.",
+        "route": "/services/grease-trap-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/hydro-jetting/index.html",
+    "route": "/services/hydro-jetting/",
+    "title": "Hydro Jetting | Copperline",
+    "description": "High-pressure water clears stubborn buildup when the pipe condition allows.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "A deeper clean for your pipes.",
+        "route": "/services/hydro-jetting/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Drain & sewer services | Copperline",
+    "description": "Drain cleaning, inspection and repair services.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/kitchen-sink-drain-cleaning/index.html",
+    "route": "/services/kitchen-sink-drain-cleaning/",
+    "title": "Kitchen Sink Drain Cleaning | Copperline",
+    "description": "Clear food residue and buildup from hardworking kitchen drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "A fresh start for your kitchen.",
+        "route": "/services/kitchen-sink-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/sewer-line-cleaning/index.html",
+    "route": "/services/sewer-line-cleaning/",
+    "title": "Sewer Line Cleaning | Copperline",
+    "description": "Inspection-led solutions for backed-up or slow main sewer lines.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Get to the root of the problem.",
+        "route": "/services/sewer-line-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "services/toilet-drain-cleaning/index.html",
+    "route": "/services/toilet-drain-cleaning/",
+    "title": "Toilet Drain Cleaning | Copperline",
+    "description": "Careful troubleshooting and clearing for blocked toilet drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Leave the blockage behind.",
+        "route": "/services/toilet-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/10099103.webp",
+    "imageAlt": "Kitchen faucet against a tiled backsplash"
+  },
+  {
+    "file": "services/tub-and-shower-drain-cleaning/index.html",
+    "route": "/services/tub-and-shower-drain-cleaning/",
+    "title": "Tub and Shower Drain Cleaning | Copperline",
+    "description": "Remove hair and soap buildup from bath and shower drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "Make slow showers a thing of the past.",
+        "route": "/services/tub-and-shower-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/video-camera-drain-inspection/index.html",
+    "route": "/services/video-camera-drain-inspection/",
+    "title": "Video Camera Drain Inspection | Copperline",
+    "description": "A closer look inside accessible pipes to help guide the right solution.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Understand the problem. Choose the right treatment.",
+        "route": "/services/"
+      },
+      {
+        "name": "See the problem. Know the next step.",
+        "route": "/services/video-camera-drain-inspection/"
+      }
+    ],
+    "image": "/assets/pexels/10099103.webp",
+    "imageAlt": "Kitchen faucet against a tiled backsplash"
+  },
+  {
+    "file": "terms/index.html",
+    "route": "/terms/",
+    "title": "Demo terms | Copperline",
+    "description": "Terms for this demonstration.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "A demonstration. No service booking.",
+        "route": "/terms/"
+      }
+    ],
+    "image": "/assets/pexels/5237888.webp",
+    "imageAlt": "Hands washing dishes at a kitchen sink"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Copperline",
+    "description": "Find every Copperline service, service area and information page in one clear website directory.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ]
+  }
+]

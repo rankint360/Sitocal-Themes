@@ -1,0 +1,23 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Citruswatch Pest Care",
+        "html": "<a class=\"brand\" href=\"/\">\n<svg class=\"brand-mark\" fill=\"none\" viewBox=\"0 0 34 34\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"17\" cy=\"17\" r=\"15.5\" stroke=\"#E8A33D\" stroke-dasharray=\"4 3\" stroke-width=\"2\"></circle>\n<path d=\"M17 9L21 15H13L17 9Z\" fill=\"#E8A33D\"></path>\n<rect fill=\"#F5F6F4\" height=\"8\" rx=\"1\" width=\"10\" x=\"12\" y=\"17\"></rect>\n</svg>\n      Citruswatch Pest Care\n    </a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What DeLand customers say",
+        "tag": "SECTION",
+        "id": "",
+        "class": "section-alt",
+        "text": "What DeLand customers say ★★★★★ Showed up when they said they would and actually explained what was causing the ant problem instead of just spraying and leaving. Victoria Park homeowner ★★★★★ Had a wasp nest right by our front door and they handled it the same week I called. Haven't seen activity since. North DeLand resident ★★★★★ Straightforward pricing, no upsell pressure, and they came back at no charge when the roaches showed back up a few weeks later. Downtown DeLand resident",
+        "headings": 1
+      }
+    ],
+    "forms": 0
+  }
+]

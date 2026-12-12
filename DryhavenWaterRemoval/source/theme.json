@@ -1,61 +1,301 @@
 {
   "id": "dryhaven-water-removal",
   "name": "Dryhaven Water Removal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "Water damage removal & restoration",
   "demo": true,
   "pages": [
     {
+      "file": "index.html",
       "route": "/",
-      "file": "index.html"
+      "title": "Dryhaven Water Removal – Local Help Fast",
+      "description": "Water in your Provo basement, burst pipe, or flood? Connect with local water-damage pros. Serving Provo, Orem, Lehi, American Fork and nearby cities.",
+      "label": "Water Damage Removal in Provo, Utah",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 54
     },
     {
-      "route": "/services/basement-flooding-cleanup/",
-      "file": "services/basement-flooding-cleanup/index.html"
-    },
-    {
-      "route": "/services/burst-pipe-water-removal/",
-      "file": "services/burst-pipe-water-removal/index.html"
-    },
-    {
+      "file": "about/index.html",
       "route": "/about/",
-      "file": "about/index.html"
+      "title": "About Dryhaven Water Removal: How It Works",
+      "description": "Dryhaven Water Removal connects callers with independent providers. Learn how calls work and what to ask a local water damage provider before work",
+      "label": "About Dryhaven Water Removal",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Dryhaven Water Removal",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 47
     },
     {
-      "route": "/services/emergency-water-extraction/",
-      "file": "services/emergency-water-extraction/index.html"
-    },
-    {
-      "route": "/services/mold-inspection-after-water-damage/",
-      "file": "services/mold-inspection-after-water-damage/index.html"
-    },
-    {
+      "file": "alpine/index.html",
       "route": "/alpine/",
-      "file": "alpine/index.html"
+      "title": "Water Damage in Alpine, Utah | Emergency Help",
+      "description": "Water damage in Alpine? Spring floods, burst pipes and foundation cracks hit older homes hard. Local pros respond fast. Call now.",
+      "label": "Water Damage Cleanup in Alpine, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage Cleanup in Alpine, Utah",
+          "route": "/alpine/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 48
     },
     {
+      "file": "eagle-mountain/index.html",
       "route": "/eagle-mountain/",
-      "file": "eagle-mountain/index.html"
+      "title": "Water Damage Removal in Eagle Mountain, Utah",
+      "description": "Eagle Mountain water damage cleanup after floods, burst pipes & basement flooding. Local pros handle extraction, drying & mold prevention.",
+      "label": "Water Damage Removal in Eagle Mountain, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage Removal in Eagle Mountain, Utah",
+          "route": "/eagle-mountain/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 52
     },
     {
+      "file": "lehi/index.html",
       "route": "/lehi/",
-      "file": "lehi/index.html"
+      "title": "Water Damage in Lehi, Utah | Emergency Cleanup",
+      "description": "Water damage in Lehi? Spring runoff, burst pipes, and basement floods need fast removal. Find local water damage pros near you.",
+      "label": "Water Damage in Lehi, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage in Lehi, Utah",
+          "route": "/lehi/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 48
     },
     {
+      "file": "lindon/index.html",
       "route": "/lindon/",
-      "file": "lindon/index.html"
+      "title": "Water Damage Cleanup in Lindon, Utah — Fast Help",
+      "description": "Water damage in Lindon? Spring runoff and burst pipes flood basements fast. Local pros extract water, dry your home, prevent mold. Call now.",
+      "label": "Water Damage Cleanup in Lindon, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage Cleanup in Lindon, Utah",
+          "route": "/lindon/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 53
     },
     {
+      "file": "orem/index.html",
       "route": "/orem/",
-      "file": "orem/index.html"
+      "title": "Water Damage in Orem, Utah | Emergency Cleanup",
+      "description": "Water damage in Orem? Spring runoff, burst pipes, and basement flooding are common. Learn what to do first and find a local specialist.",
+      "label": "Water Damage in Orem, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage in Orem, Utah",
+          "route": "/orem/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 51
     },
     {
+      "file": "privacy/index.html",
       "route": "/privacy/",
-      "file": "privacy/index.html"
+      "title": "Privacy Policy | Dryhaven Water Removal",
+      "description": "How this referral website handles calls, form submissions, helper chat messages and basic website usage information.",
+      "label": "Privacy Policy",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 42
     },
     {
+      "file": "services/basement-flooding-cleanup/index.html",
+      "route": "/services/basement-flooding-cleanup/",
+      "title": "Basement Flooding Cleanup Provo UT | Emergency Water Removal",
+      "description": "Flooded basement in Provo? Emergency water extraction, drying and sanitizing. Serves 84601, 84602, 84604, 84606. Call now.",
+      "label": "What to Do RIGHT NOW If Your Provo Basement Is Flooded",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "What to Do RIGHT NOW If Your Provo Basement Is Flooded",
+          "route": "/services/basement-flooding-cleanup/"
+        }
+      ],
+      "image": "/assets/water-damage-db114c53958c.jpg",
+      "imageAlt": "Standing water across an unfinished interior",
+      "fieldCount": 64
+    },
+    {
+      "file": "services/burst-pipe-water-removal/index.html",
+      "route": "/services/burst-pipe-water-removal/",
+      "title": "Burst Pipe Water Removal Provo UT | Fast Cleanup",
+      "description": "Burst pipe flooding your Provo home? Local water removal pros extract standing water, dry subfloors and insulation, and prevent mold after freeze damage.",
+      "label": "Burst Pipe Water Removal in Provo",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Burst Pipe Water Removal in Provo",
+          "route": "/services/burst-pipe-water-removal/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 52
+    },
+    {
+      "file": "services/emergency-water-extraction/index.html",
+      "route": "/services/emergency-water-extraction/",
+      "title": "Emergency Water Extraction Provo UT | Fast Response",
+      "description": "Provo basements flood from spring snowmelt and burst pipes. Emergency water extraction in the first day prevents mold. Local pros respond fast.",
+      "label": "Emergency Water Extraction in Provo, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Emergency Water Extraction in Provo, Utah",
+          "route": "/services/emergency-water-extraction/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 52
+    },
+    {
+      "file": "services/mold-inspection-after-water-damage/index.html",
+      "route": "/services/mold-inspection-after-water-damage/",
+      "title": "Mold Inspection After Water Damage – Provo, UT",
+      "description": "Need a mold inspection after water damage in Provo, UT? We connect you with local certified inspectors fast. Free referral service — call now for same-day ",
+      "label": "Mold Inspection After Water Damage in Provo",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Mold Inspection After Water Damage in Provo",
+          "route": "/services/mold-inspection-after-water-damage/"
+        }
+      ],
+      "image": "/assets/water-damage-db114c53958c.jpg",
+      "imageAlt": "Standing water across an unfinished interior",
+      "fieldCount": 48
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Dryhaven Water Removal",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 6
+    },
+    {
+      "file": "water-damage-marketing-provo-ut/index.html",
       "route": "/water-damage-marketing-provo-ut/",
-      "file": "water-damage-marketing-provo-ut/index.html"
+      "title": "Water Damage Marketing & Pay Per Call Leads in Provo, UT",
+      "description": "Water Damage pay per call leads in Provo, UT: live phone calls from local homeowners. Pay for qualified calls, not clicks. Get started today.",
+      "label": "Water Damage Marketing & Pay Per Call Leads in Provo, Utah",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Damage Marketing & Pay Per Call Leads in Provo, Utah",
+          "route": "/water-damage-marketing-provo-ut/"
+        }
+      ],
+      "image": "/assets/water-damage-6ba9696f9c7d.jpg",
+      "imageAlt": "Water staining where a ceiling meets an interior wall",
+      "fieldCount": 52
     }
-  ]
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
 }

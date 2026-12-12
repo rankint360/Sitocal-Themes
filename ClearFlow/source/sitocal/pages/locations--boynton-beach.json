@@ -1,0 +1,2623 @@
+{
+  "contract": "sitocal.portable-theme/1",
+  "id": "locations--boynton-beach",
+  "path": "/locations/boynton-beach/",
+  "title": "Drain care in Boynton Beach | ClearFlow",
+  "nodes": [
+    {
+      "id": "locations--boynton-beach-n1",
+      "type": "element",
+      "tag": "html",
+      "attrs": {
+        "lang": "en"
+      },
+      "children": [
+        {
+          "id": "locations--boynton-beach-n2",
+          "type": "element",
+          "tag": "head",
+          "attrs": {},
+          "children": [
+            {
+              "id": "locations--boynton-beach-n3",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "charset": "utf-8"
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n4",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "viewport",
+                "content": "width=device-width,initial-scale=1"
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n5",
+              "type": "element",
+              "tag": "title",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n6",
+                  "type": "text",
+                  "value": "Drain care in Boynton Beach | ClearFlow"
+                }
+              ]
+            },
+            {
+              "id": "locations--boynton-beach-n7",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "description",
+                "content": "Explore drain-service options for Boynton Beach."
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n8",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/styles.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n9",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-gallery.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n10",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-presentation.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations--boynton-beach-n11",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "icon",
+                "href": "/assets/favicon.svg"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "locations--boynton-beach-n12",
+          "type": "element",
+          "tag": "body",
+          "attrs": {
+            "class": "variant-default variant-default variant-default variant-default"
+          },
+          "children": [
+            {
+              "id": "locations--boynton-beach-n13",
+              "type": "element",
+              "tag": "a",
+              "attrs": {
+                "class": "skip",
+                "href": "#main"
+              },
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n14",
+                  "type": "text",
+                  "value": "Skip to content"
+                }
+              ]
+            },
+            {
+              "id": "locations--boynton-beach-n15",
+              "type": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "topbar"
+              },
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n16",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n17",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n18",
+                          "type": "text",
+                          "value": "Local drain & sewer care · Jupiter, Florida"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n19",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {
+                        "class": "secondary"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n20",
+                          "type": "text",
+                          "value": "Residential & commercial · "
+                        },
+                        {
+                          "id": "locations--boynton-beach-n21",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n22",
+                              "type": "text",
+                              "value": "Drain & sewer services "
+                            },
+                            {
+                              "id": "locations--boynton-beach-n23",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "aria-hidden": "true"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n24",
+                                  "type": "text",
+                                  "value": "↗"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations--boynton-beach-n25",
+              "type": "element",
+              "tag": "header",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n26",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap header"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n27",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "aria-label": "ClearFlow home",
+                        "class": "brand",
+                        "href": "/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n28",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true",
+                            "class": "mark"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n29",
+                              "type": "text",
+                              "value": "≈"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n30",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n31",
+                              "type": "text",
+                              "value": "ClearFlow"
+                            },
+                            {
+                              "id": "locations--boynton-beach-n32",
+                              "type": "element",
+                              "tag": "small",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n33",
+                                  "type": "text",
+                                  "value": "DRAIN & SEWER SPECIALISTS"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n34",
+                      "type": "element",
+                      "tag": "button",
+                      "attrs": {
+                        "aria-controls": "navigation",
+                        "aria-expanded": "false",
+                        "class": "menu"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n35",
+                          "type": "text",
+                          "value": "Menu ☰"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n36",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Main navigation",
+                        "class": "nav",
+                        "id": "navigation"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n37",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n38",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n39",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n40",
+                              "type": "text",
+                              "value": "Services"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n41",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/about/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n42",
+                              "type": "text",
+                              "value": "About us"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n43",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n44",
+                              "type": "text",
+                              "value": "Service areas"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n45",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n46",
+                              "type": "text",
+                              "value": "Contact"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n47",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "class": "btn",
+                        "href": "/contact/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n48",
+                          "type": "text",
+                          "value": "Get an estimate "
+                        },
+                        {
+                          "id": "locations--boynton-beach-n49",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n50",
+                      "type": "element",
+                      "tag": "details",
+                      "attrs": {
+                        "class": "premium-mobile-nav"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n51",
+                          "type": "element",
+                          "tag": "summary",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n52",
+                              "type": "text",
+                              "value": "Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n53",
+                          "type": "element",
+                          "tag": "nav",
+                          "attrs": {
+                            "aria-label": "Mobile navigation"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n54",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n55",
+                                  "type": "text",
+                                  "value": "Home"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n56",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n57",
+                                  "type": "text",
+                                  "value": "Services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n58",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n59",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n60",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n61",
+                                  "type": "text",
+                                  "value": "About"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n62",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n63",
+                                  "type": "text",
+                                  "value": "Contact"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n64",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/site-map/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n65",
+                                  "type": "text",
+                                  "value": "All pages"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations--boynton-beach-n66",
+              "type": "element",
+              "tag": "main",
+              "attrs": {
+                "id": "main"
+              },
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n67",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-breadcrumb",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n68",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Breadcrumb"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n69",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n70",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n71",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n72",
+                              "type": "text",
+                              "value": "/"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n73",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n74",
+                              "type": "text",
+                              "value": "Close to home. Ready for your neighborhood."
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n75",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n76",
+                              "type": "text",
+                              "value": "/"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n77",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-current": "page"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n78",
+                              "type": "text",
+                              "value": "Clear drains. Closer to Boynton Beach."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n79",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap page-intro",
+                    "data-section": "hero"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n80",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "crumb"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n81",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n82",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n83",
+                          "type": "text",
+                          "value": " / Boynton Beach"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n84",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "eyebrow"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n85",
+                          "type": "text",
+                          "value": "Boynton Beach"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n86",
+                      "type": "element",
+                      "tag": "h1",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n87",
+                          "type": "text",
+                          "value": "Clear drains."
+                        },
+                        {
+                          "id": "locations--boynton-beach-n88",
+                          "type": "element",
+                          "tag": "br",
+                          "attrs": {},
+                          "children": []
+                        },
+                        {
+                          "id": "locations--boynton-beach-n89",
+                          "type": "text",
+                          "value": "Closer to Boynton Beach."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n90",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n91",
+                          "type": "text",
+                          "value": "Explore residential and commercial drain services for this example Boynton Beach service area."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n92",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "sc-photo sc-photo--place",
+                    "data-section": "photo-guide"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n93",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n94",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Home exterior framed by a leafy garden",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1620",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/32803122.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n95",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n96",
+                          "type": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "sc-photo-kicker"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n97",
+                              "type": "text",
+                              "value": "Service area notes"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n98",
+                          "type": "element",
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n99",
+                              "type": "text",
+                              "value": "Make access part of the plan"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n100",
+                          "type": "element",
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n101",
+                              "type": "text",
+                              "value": "Mention parking, building access and any site restrictions when describing the job."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n102",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "aria-label": "Illustrative service photographs",
+                    "class": "sc-photo-gallery"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n103",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n104",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Workers examining an exposed water pipe",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1620",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/12880833.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n105",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n106",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Plumber working on a pipe fitting",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1920",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/32588548.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n107",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "section wrap",
+                    "data-section": "services"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n108",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "section-head"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n109",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n110",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "eyebrow"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n111",
+                                  "type": "text",
+                                  "value": "Local drain solutions"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n112",
+                              "type": "element",
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n113",
+                                  "type": "text",
+                                  "value": "Find the right care for your Boynton Beach property."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n114",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "grid"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n115",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "card",
+                            "data-service": "commercial-drain-cleaning"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n116",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "aria-hidden": "true",
+                                "class": "icon"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n117",
+                                  "type": "text",
+                                  "value": "01"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n118",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n119",
+                                  "type": "text",
+                                  "value": "Commercial Drain Cleaning"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n120",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n121",
+                                  "type": "text",
+                                  "value": "Drain care for busy kitchens, offices, and commercial properties."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n122",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/commercial-drain-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n123",
+                                  "type": "text",
+                                  "value": "Explore service "
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n124",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n125",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n126",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "card",
+                            "data-service": "drain-snaking"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n127",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "aria-hidden": "true",
+                                "class": "icon"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n128",
+                                  "type": "text",
+                                  "value": "02"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n129",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n130",
+                                  "type": "text",
+                                  "value": "Drain Snaking"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n131",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n132",
+                                  "type": "text",
+                                  "value": "Targeted clearing for everyday blockages in household drains."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n133",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/drain-snaking/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n134",
+                                  "type": "text",
+                                  "value": "Explore service "
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n135",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n136",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n137",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "card",
+                            "data-service": "hydro-jetting"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n138",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "aria-hidden": "true",
+                                "class": "icon"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n139",
+                                  "type": "text",
+                                  "value": "03"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n140",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n141",
+                                  "type": "text",
+                                  "value": "Hydro Jetting"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n142",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n143",
+                                  "type": "text",
+                                  "value": "High-pressure water clears stubborn buildup when the pipe condition allows."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n144",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/hydro-jetting/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n145",
+                                  "type": "text",
+                                  "value": "Explore service "
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n146",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n147",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n148",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "section-tail"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n149",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "class": "btn outline",
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n150",
+                              "type": "text",
+                              "value": "Browse every service "
+                            },
+                            {
+                              "id": "locations--boynton-beach-n151",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "aria-hidden": "true"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n152",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "section wrap",
+                    "data-section": "process"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n153",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "section-head"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n154",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n155",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "eyebrow"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n156",
+                                  "type": "text",
+                                  "value": "A simpler process"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n157",
+                              "type": "element",
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n158",
+                                  "type": "text",
+                                  "value": "From backed up to back to normal."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n159",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "steps"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n160",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "step"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n161",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "number"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n162",
+                                  "type": "text",
+                                  "value": "01"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n163",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n164",
+                                  "type": "text",
+                                  "value": "Tell us what’s happening"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n165",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n166",
+                                  "type": "text",
+                                  "value": "Share the symptoms and where you’re seeing them. We’ll help you understand the next step."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n167",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "step"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n168",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "number"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n169",
+                                  "type": "text",
+                                  "value": "02"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n170",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n171",
+                                  "type": "text",
+                                  "value": "Understand your options"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n172",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n173",
+                                  "type": "text",
+                                  "value": "An inspection helps identify the cause. Review the proposed work and estimate before it begins."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n174",
+                          "type": "element",
+                          "tag": "article",
+                          "attrs": {
+                            "class": "step"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n175",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "number"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n176",
+                                  "type": "text",
+                                  "value": "03"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n177",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n178",
+                                  "type": "text",
+                                  "value": "Get your flow back"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n179",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n180",
+                                  "type": "text",
+                                  "value": "The team clears or repairs the issue, checks drainage, and explains how to help prevent a repeat."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n181",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap",
+                    "data-section": "quote",
+                    "id": "quote"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n182",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "quote"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n183",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n184",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "eyebrow"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n185",
+                                  "type": "text",
+                                  "value": "Let’s clear things up"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n186",
+                              "type": "element",
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n187",
+                                  "type": "text",
+                                  "value": "Tell us about"
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n188",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n189",
+                                  "type": "text",
+                                  "value": "the blockage."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n190",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n191",
+                                  "type": "text",
+                                  "value": "Which fixture is affected? How long has it been happening? Include anything you’ve already tried."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n192",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {
+                                "class": "notice"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n193",
+                                  "type": "text",
+                                  "value": "Demo form — please use sample details. Nothing is sent or saved."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n194",
+                          "type": "element",
+                          "tag": "form",
+                          "attrs": {
+                            "data-demo": ""
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n195",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n196",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "name"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n197",
+                                      "type": "text",
+                                      "value": "Your name"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n198",
+                                  "type": "element",
+                                  "tag": "input",
+                                  "attrs": {
+                                    "autocomplete": "off",
+                                    "id": "name",
+                                    "maxlength": "100",
+                                    "name": "name",
+                                    "placeholder": "Alex Sample",
+                                    "required": ""
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n199",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n200",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "email"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n201",
+                                      "type": "text",
+                                      "value": "Email address"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n202",
+                                  "type": "element",
+                                  "tag": "input",
+                                  "attrs": {
+                                    "autocomplete": "off",
+                                    "id": "email",
+                                    "name": "email",
+                                    "placeholder": "alex@example.com",
+                                    "required": "",
+                                    "type": "email"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n203",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field full"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n204",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "service"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n205",
+                                      "type": "text",
+                                      "value": "What can we help with?"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n206",
+                                  "type": "element",
+                                  "tag": "select",
+                                  "attrs": {
+                                    "id": "service",
+                                    "name": "service",
+                                    "required": ""
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n207",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {
+                                        "value": ""
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n208",
+                                          "type": "text",
+                                          "value": "Choose a service"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n209",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n210",
+                                          "type": "text",
+                                          "value": "Commercial Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n211",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n212",
+                                          "type": "text",
+                                          "value": "Drain Snaking"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n213",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n214",
+                                          "type": "text",
+                                          "value": "Hydro Jetting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n215",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n216",
+                                          "type": "text",
+                                          "value": "Sewer Line Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n217",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n218",
+                                          "type": "text",
+                                          "value": "Drain Repair and Replacement"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n219",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n220",
+                                          "type": "text",
+                                          "value": "Grease Trap Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n221",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n222",
+                                          "type": "text",
+                                          "value": "Toilet Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n223",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n224",
+                                          "type": "text",
+                                          "value": "Kitchen Sink Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n225",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n226",
+                                          "type": "text",
+                                          "value": "Tub and Shower Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n227",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n228",
+                                          "type": "text",
+                                          "value": "Video Camera Drain Inspection"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n229",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n230",
+                                          "type": "text",
+                                          "value": "I’m not sure yet"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n231",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field full"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n232",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "message"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n233",
+                                      "type": "text",
+                                      "value": "Tell us what’s happening"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n234",
+                                  "type": "element",
+                                  "tag": "textarea",
+                                  "attrs": {
+                                    "id": "message",
+                                    "maxlength": "2000",
+                                    "name": "message",
+                                    "placeholder": "For example: the kitchen sink is draining slowly."
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n235",
+                              "type": "element",
+                              "tag": "button",
+                              "attrs": {
+                                "class": "btn",
+                                "type": "submit"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n236",
+                                  "type": "text",
+                                  "value": "Try estimate form "
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n237",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n238",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {
+                                "class": "form-note"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n239",
+                                  "type": "text",
+                                  "value": "Demo only. No booking, payment, or service connection."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n240",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "status",
+                                "role": "status",
+                                "tabindex": "-1"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n241",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-related premium-related--journal",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n242",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n243",
+                          "type": "text",
+                          "value": "Plan your drain care"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n244",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n245",
+                          "type": "text",
+                          "value": "Compare inspection and cleaning options, or check the areas our team serves."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n246",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "premium-related-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n247",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/belle-glade/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n248",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n249",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Belle Glade."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n250",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n251",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Belle Glade."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n252",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n253",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n254",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/boca-raton/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n255",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n256",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Boca Raton."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n257",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n258",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Boca Raton."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n259",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n260",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n261",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/briny-breezes/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n262",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n263",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Briny Breezes."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n264",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n265",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Briny Breezes."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n266",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n267",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations--boynton-beach-n268",
+              "type": "element",
+              "tag": "footer",
+              "attrs": {
+                "class": "footer"
+              },
+              "children": [
+                {
+                  "id": "locations--boynton-beach-n269",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n270",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "footer-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n271",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n272",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "aria-label": "ClearFlow home",
+                                "class": "brand",
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n273",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true",
+                                    "class": "mark"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n274",
+                                      "type": "text",
+                                      "value": "≈"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n275",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {},
+                                  "children": [
+                                    {
+                                      "id": "locations--boynton-beach-n276",
+                                      "type": "text",
+                                      "value": "ClearFlow"
+                                    },
+                                    {
+                                      "id": "locations--boynton-beach-n277",
+                                      "type": "element",
+                                      "tag": "small",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations--boynton-beach-n278",
+                                          "type": "text",
+                                          "value": "DRAIN & SEWER SPECIALISTS"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n279",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n280",
+                                  "type": "text",
+                                  "value": "Clear drains. Clear answers."
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n281",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n282",
+                                  "type": "text",
+                                  "value": "Drain cleaning, inspection and repair."
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n283",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n284",
+                                  "type": "text",
+                                  "value": "Jupiter & Palm Beach County, Florida."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n285",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n286",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n287",
+                                  "type": "text",
+                                  "value": "Explore"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n288",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n289",
+                                  "type": "text",
+                                  "value": "About us"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n290",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n291",
+                                  "type": "text",
+                                  "value": "Our services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n292",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n293",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n294",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n295",
+                                  "type": "text",
+                                  "value": "Get an estimate"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n296",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n297",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n298",
+                                  "type": "text",
+                                  "value": "Drain care"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n299",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/commercial-drain-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n300",
+                                  "type": "text",
+                                  "value": "Commercial Drain Cleaning"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n301",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/drain-snaking/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n302",
+                                  "type": "text",
+                                  "value": "Drain Snaking"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n303",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/hydro-jetting/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n304",
+                                  "type": "text",
+                                  "value": "Hydro Jetting"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n305",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/sewer-line-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n306",
+                                  "type": "text",
+                                  "value": "Sewer Line Cleaning"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n307",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n308",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n309",
+                                  "type": "text",
+                                  "value": "Based in Jupiter"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n310",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n311",
+                                  "type": "text",
+                                  "value": "Palm Beach County"
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n312",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations--boynton-beach-n313",
+                                  "type": "text",
+                                  "value": "Florida"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n314",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/privacy/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n315",
+                                  "type": "text",
+                                  "value": "Privacy information"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations--boynton-beach-n316",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/terms/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations--boynton-beach-n317",
+                                  "type": "text",
+                                  "value": "Demo terms"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations--boynton-beach-n318",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "bottom"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n319",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n320",
+                              "type": "text",
+                              "value": "© 2026 ClearFlow"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations--boynton-beach-n321",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations--boynton-beach-n322",
+                              "type": "text",
+                              "value": "Demonstration website · No live bookings."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations--boynton-beach-n323",
+                  "type": "element",
+                  "tag": "nav",
+                  "attrs": {
+                    "aria-label": "Website directory",
+                    "class": "premium-footer-nav"
+                  },
+                  "children": [
+                    {
+                      "id": "locations--boynton-beach-n324",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/site-map/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations--boynton-beach-n325",
+                          "type": "text",
+                          "value": "Browse all pages"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "locations--boynton-beach-n67",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n79",
+      "type": "hero",
+      "label": "hero",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n92",
+      "type": "photo-guide",
+      "label": "photo-guide",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n102",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n107",
+      "type": "services",
+      "label": "services",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n152",
+      "type": "process",
+      "label": "process",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n181",
+      "type": "quote",
+      "label": "quote",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations--boynton-beach-n241",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    }
+  ],
+  "metadata": [
+    {
+      "kind": "title",
+      "nodeId": "locations--boynton-beach-n6",
+      "property": "value"
+    },
+    {
+      "kind": "description",
+      "nodeId": "locations--boynton-beach-n7",
+      "property": "attrs.content"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "The door is stuck. Should I keep trying the opener?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I replace a garage door spring myself?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Will a new opener solve a heavy door?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I choose a door style before an inspection?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": {
+    "total": 6,
+    "complete": "6 of 6 visual checks reviewed",
+    "reset": "0 of 6 visual checks reviewed"
+  },
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

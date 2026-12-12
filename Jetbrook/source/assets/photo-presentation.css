@@ -1,0 +1,14 @@
+/* Photo presentation for this theme. */
+:root{--sc-image-radius:12px;--sc-panel:#e9eef1;--sc-accent:#326685}
+main img, img[loading="lazy"], img[fetchpriority="high"]{border-radius:var(--sc-image-radius);max-width:100%}
+.sc-photo,.sc-photo-gallery{border-radius:calc(var(--sc-image-radius) + 4px)}
+.sc-photo{--sc-surface:var(--sc-panel);--sc-rule:var(--sc-accent)}
+.sc-photo figure,.sc-photo-gallery figure{border-radius:var(--sc-image-radius);overflow:hidden}
+.sc-photo figure img,.sc-photo-gallery figure img{border-radius:inherit;transition:transform 320ms ease,filter 320ms ease}
+.sc-photo figure,.sc-photo-gallery figure{transition:transform 260ms ease,box-shadow 260ms ease}
+.sc-photo-gallery{box-sizing:border-box}.sc-photo-gallery figure{box-sizing:border-box}
+.sc-photo-gallery{padding-left:clamp(.5rem,1.5vw,1rem);border-left:3px solid var(--sc-accent)}.sc-photo-gallery figure{border:1px solid var(--sc-accent)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.sc-photo-gallery figure:hover img,.sc-photo figure:hover img{transform:scale(1.035)}}
+@keyframes sc-photo-arrival{from{opacity:.82;transform:translateY(8px)}to{opacity:1;transform:none}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.sc-photo-gallery figure{animation:sc-photo-arrival linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}}
+@media(prefers-reduced-motion:reduce){.sc-photo-gallery figure,.sc-photo-gallery img,.sc-photo figure,.sc-photo img{animation:none!important;transition:none!important;transform:none!important}}

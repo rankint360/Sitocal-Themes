@@ -1,0 +1,18 @@
+{
+  "engine": "Native Chrome DOMParser; no third-party HTML or imaging libraries",
+  "baselineIssues": 77,
+  "direction": "Aubergine-and-porcelain home-comfort atelier: full-height material photographs, serif editorial headings, fine copper rules and clear preparation cards.",
+  "changes": [
+    "Complete searchable visitor directory and internal page links",
+    "Theme-specific photographic presentation and responsive layout",
+    "Domain-configurable canonical/social/structured metadata, sitemap, robots and llms files",
+    "Reviewed offline controls and accessible form status messages"
+  ],
+  "evidence": [
+    "after-static.json",
+    "after-browser.json",
+    "native-controls.json",
+    "editor-export.json",
+    "saved-export-browser.json"
+  ]
+}

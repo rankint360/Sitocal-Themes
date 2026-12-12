@@ -1,0 +1,52 @@
+{
+  "id": "pestward-fieldworks",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Moss-and-chalk rodent prevention fieldbook: an access-point sketch, accurate rodent photography, squared property notes and restrained inspection cards.",
+    "accent": "#79613a",
+    "ink": "#283f32",
+    "muted": "#50634f",
+    "surface": "#edf0e5",
+    "card": "#fffdf5",
+    "line": "#c7d0bd",
+    "radius": "4px 4px 28px 4px",
+    "shadow": "6px 6px 0 #c7d0bd35",
+    "layout": "rodent-fieldbook",
+    "heading": "Georgia,serif",
+    "breakpoint": 1023,
+    "relatedHeading": "Keep the inspection record connected",
+    "relatedIntro": "Review signs, access routes and prevention choices before planning the next visit.",
+    "extraCss": "body{background:#fffdf5}:root{--background:#fffdf5;--foreground:#283f32;--card:#fffdf5;--card-foreground:#283f32;--popover:#fffdf5;--popover-foreground:#283f32;--primary:#36576a;--primary-foreground:#fff;--secondary:#e8dec7;--secondary-foreground:#283f32;--muted:#edf0e5;--muted-foreground:#50634f;--accent:#dac594;--accent-foreground:#283f32;--border:#c7d0bd;--input:#b0bfc7;--ring:#8c6a2d}header>nav{background:#fffdf5f5;border-bottom:1px solid #c7d0bd}header a[data-site-brand]>span{display:inline!important;font-size:1.1rem}.pestward-hero{padding:9rem 0 4rem!important;background:#edf0e5}.pestward-hero>.relative>.container{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}.pestward-hero-copy{text-align:left!important;min-width:0}.pestward-hero h1{font:400 clamp(2.7rem,4.6vw,4.2rem)/1.08 Georgia,serif!important;max-width:17ch;margin-left:0!important;text-wrap:initial}.pestward-hero-copy p{margin-left:0!important;text-align:left!important;max-width:43ch;font-size:1.0625rem;line-height:1.75;text-wrap:initial}.pestward-hero-copy>div:last-child{justify-content:flex-start!important}.pestward-hero-photo{margin:0;padding:.6rem;background:#fffdf5;border:1px solid #c7d0bd;border-radius:8px 48px 8px 8px}.pestward-hero-photo img{width:100%;height:420px;object-fit:cover;border-radius:4px 40px 4px 4px;outline:none;box-shadow:none}.pestward-hero-photo figcaption{padding:1rem .5rem .5rem;font-size:.875rem;color:#50634f;line-height:1.6}.premium-photo-notes--rodent-fieldbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--rodent-fieldbook img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--rodent-fieldbook figcaption{font-size:.875rem;padding:1rem 0;border-bottom:2px solid #8c6a2d;color:#50634f}.premium-related--rodent-fieldbook .premium-related-grid>a{border-radius:4px;border-left:3px solid #8c6a2d}main p{font-size:max(1rem,1em)!important}.premium-mobile-nav{padding:0;border:0}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}header li:focus-within>div{visibility:visible!important;opacity:1!important;transform:translateX(-50%)!important}@media(max-width:1023px){.pestward-hero>.relative>.container{grid-template-columns:1fr;gap:2rem}.pestward-hero{padding-top:7rem!important}.pestward-hero h1{font-size:clamp(2.5rem,10vw,3.3rem)!important}.pestward-hero-photo img{height:300px}header .premium-mobile-nav{margin-top:.5rem;margin-bottom:.5rem}}\n:root{--primary:#3d5b43;--primary-foreground:#fff;--secondary:#e6dcc5;--secondary-foreground:#283f32;--accent:#dcc49c;--accent-foreground:#283f32}.field-hero{background:#283f32;color:#fffdf5;padding:9rem 1.5rem 4rem}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;width:min(1180px,100%);margin:auto;align-items:center}.field-hero h1{font:400 clamp(2.8rem,5vw,4.6rem)/1.07 Georgia,serif;color:#fffdf5;max-width:14ch}.field-hero p:not(.field-label){font-size:1.0625rem!important;line-height:1.75;color:#e3e9dc;max-width:44ch}.field-label{font-size:.875rem!important;letter-spacing:.12em;color:#dcc49c}.field-actions{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap;margin-top:1.75rem}.field-actions>a:first-child{background:#dcc49c;color:#283f32;padding:.85rem 1rem;border-radius:4px}.field-actions>a:last-child{color:#fffdf5;text-decoration:underline}.field-board{margin:0;padding:1.5rem;border:1px solid #a7baa577;border-radius:4px 28px 4px 4px;background:#ffffff08}.field-board svg{width:100%;height:auto}.field-board figcaption{font-size:.875rem;color:#e3e9dc;line-height:1.7;padding-top:1rem;border-top:1px solid #a7baa577}.field-guide{background:#edf0e5;color:#283f32}.field-guide summary{font-size:1.05rem}.premium-related--rodent-fieldbook .premium-related-grid>a{border-radius:4px;border-top:3px solid #79613a}header a[data-site-brand]>span{font-size:1rem!important;line-height:1.15}@media(max-width:1023px){.field-grid{grid-template-columns:1fr;gap:2rem}.field-hero{padding-top:8rem}.field-hero h1{font-size:clamp(2.5rem,9vw,3.5rem)}.field-board{padding:1rem}.field-hero p:not(.field-label){max-width:100%}}",
+    "photoNotes": {
+      "label": "Rodent and property details",
+      "items": [
+        {
+          "src": "/assets/pexels/19029037.webp",
+          "alt": "A brown rat on a pebbled surface outdoors",
+          "caption": "Illustrative rodent detail"
+        },
+        {
+          "src": "/assets/pexels/37116606.webp",
+          "alt": "A small brown rodent among outdoor plants",
+          "caption": "Observe the activity and the surroundings"
+        },
+        {
+          "src": "/assets/pexels/39743618.webp",
+          "alt": "A home entrance with a garden gate and planting",
+          "caption": "Look at access routes around the property"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a moss-and-chalk rodent prevention theme with building access sketches, accurate wildlife photographs and a clean observation journal. Preserve every editable page and complete SEO exports.",
+      "Create a pale-stone and dark-olive pest-exclusion variation with entry-point checklists, a practical photo directory and compact inspection request panels. Keep native keyboard controls and offline demo forms."
+    ]
+  },
+  "deployBytes": 2069135,
+  "sourceBytes": 3573740
+}

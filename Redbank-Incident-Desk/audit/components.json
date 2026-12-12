@@ -1,0 +1,171 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "structural-drying/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-austin/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-cedar-park/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-georgetown/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-leander/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-pflugerville/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-restoration-round-rock/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-extraction/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

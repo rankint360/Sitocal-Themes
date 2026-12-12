@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "jetbrook-linecheck",
+  "editablePages": 19,
+  "editableFields": 1395,
+  "savedPreviews": 19,
+  "exportedEditedPages": 19,
+  "exportBytes": 2570741,
+  "exportSha256": "7b86337869e41b06939c421d851043aca24a831b6aa48f72a9eba4d76788d009",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

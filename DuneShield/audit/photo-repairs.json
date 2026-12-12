@@ -1,0 +1,15 @@
+{
+  "replacements": [
+    {
+      "original": "assets/images/gen/blog-98238a5a.webp",
+      "replacement": "assets/pexels/8031873.webp",
+      "reason": "A medical scene was unrelated to pest-prevention content."
+    },
+    {
+      "original": "assets/images/gen/emergency-response-team-0922c552.webp",
+      "replacement": "assets/pexels/36302077.webp",
+      "reason": "A machine operator was unrelated to the pest-response banner."
+    }
+  ],
+  "provenance": "Existing bundled Pexels property and warehouse-fogging photographs; source provenance retained in assets/pexels/sources.json."
+}

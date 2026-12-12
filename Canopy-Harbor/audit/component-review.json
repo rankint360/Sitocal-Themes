@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Canopy Harbor",
+        "html": "<a class=\"flex items-center gap-2 group/logo\" href=\"/\">\n<svg class=\"w-6 h-6 text-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n<path d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path>\n</svg>\n<span class=\"text-lg font-bold text-foreground group-hover/logo:text-primary transition-colors\">Canopy Harbor</span>\n</a>"
+      },
+      {
+        "text": "Canopy Harbor",
+        "html": "<a aria-label=\"go home\" class=\"block size-fit\" href=\"/\">\n<div class=\"flex items-center gap-2 group\">\n<svg class=\"w-6 h-6 text-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n<path d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path>\n</svg>\n<span class=\"text-lg font-bold text-foreground group-hover:opacity-80 transition-opacity\">Canopy Harbor</span>\n</div>\n</a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "testimonials",
+        "class": "relative py-20 md:py-32 bg-background overflow-hidden",
+        "text": "Sample testimonials for this demonstration. TESTIMONIALS What Our Customers Say We take pride in our customer satisfaction. Here's what some of our clients have to say about our pest control services. \"Canopy Harbor provided exceptional service and eliminated my bed bug problem quickly!\" Maria L. Homeowner \"I highly recommend Canopy Harbor for their eco-friendly pest control solutions.\" John D. Restaurant Owner \"Their team was professional and very thorough in handling our termite issue.\" Lisa R. Property Manager \"Fast response and great service! They really care about their customers.\" Chris H. Homeowner \"Canopy Harbor is the best pest control in Miami! They solved my rodent problem in no t",
+        "headings": 1
+      }
+    ],
+    "forms": 0
+  }
+]

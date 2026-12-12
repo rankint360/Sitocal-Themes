@@ -1,0 +1,2420 @@
+{
+  "theme": "cedarspan-plumbing",
+  "pages": 53,
+  "checks": 106,
+  "menu": "none",
+  "results": [
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Where are you located?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are you licensed and insured?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer emergency service?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work on both residential and commercial plumbing?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "backflow-prevention-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "backflow-prevention-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need backflow testing in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is backflow, and why is it dangerous?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How often does a backflow assembly need testing?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my irrigation system need a backflow device?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does backflow testing cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "bathroom-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "bathroom-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle full bathroom remodels?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is my bathroom sink or shower draining slowly?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does bathroom plumbing cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you find a leak behind my bathroom wall?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do bathroom remodels need a permit?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "burst-pipe-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "burst-pipe-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the first thing to do when a pipe bursts?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can a burst pipe be repaired, or does it need to be replaced",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why did my pipe burst in winter?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does burst pipe repair cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer 24/7 burst pipe repair?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "clogged-drain-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "clogged-drain-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my drain keep clogging after I clear it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is it safe to use a plunger or should I call a plumber?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do chemical drain cleaners work?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What does it mean when more than one drain is clogged?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you come out the same day for a clogged drain?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "commercial-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "commercial-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer emergency commercial plumbing?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you service restaurants and commercial kitchens?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle backflow testing for businesses?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you schedule work after hours to avoid disrupting my bus",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does commercial plumbing cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is your phone number?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How fast can you get here?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are you open on weekends and holidays?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What areas do you serve?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "downtown-hickory-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "downtown-hickory-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "drain-cleaning-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "drain-cleaning-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does drain cleaning cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are chemical drain cleaners safe to use?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my drain keep clogging?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you clean a main sewer line?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer emergency drain cleaning?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "emergency-plumber-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "emergency-plumber-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you really answer 24/7?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is considered a plumbing emergency?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I shut off my water in an emergency?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will I pay more for an after-hours call?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What should I do about the water damage?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle gas emergencies?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "faucet-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "faucet-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my faucet keep dripping even after I tighten it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is it cheaper to repair or replace a faucet?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does faucet repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you install a faucet I bought myself?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is the water pressure low at just one faucet?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "financing/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "financing/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "frozen-pipe-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "frozen-pipe-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can frozen pipes thaw on their own?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I safely thaw a frozen pipe?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "At what temperature do pipes freeze?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do frozen pipes always burst?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How can I prevent my pipes from freezing?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "garbage-disposal-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "garbage-disposal-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is my garbage disposal humming but not spinning?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is my garbage disposal leaking?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does garbage disposal repair or installation cost i",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I repair or replace my garbage disposal?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What should I not put down my garbage disposal?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "gas-leak-detection-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "gas-leak-detection-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What should I do if I smell gas in my home?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What does a gas leak smell like?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you detect a gas leak I cannot smell?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a gas leak an emergency?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does gas leak detection and repair cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "gas-line-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "gas-line-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for gas line work in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I install a gas line myself?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What should I do if I smell gas?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does gas line installation cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work with propane as well as natural gas?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "hydro-jetting-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "hydro-jetting-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the difference between hydro jetting and snaking?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is hydro jetting safe for older pipes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does hydro jetting cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How often should I have my lines hydro jetted?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will hydro jetting get rid of tree roots?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are you available 24/7 for plumbing emergencies in Hickory?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a plumber cost in Hickory, NC?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Hickory have hard water?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are your plumbers licensed and insured?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work on well water homes?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why do pipes freeze and burst in Hickory?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if I have a sewer line problem?",
+          "right": 394
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a water heater last?",
+          "right": 394
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "kenworth-hickory-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "kenworth-hickory-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "kitchen-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "kitchen-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my kitchen sink keep clogging?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you connect dishwashers and refrigerator water lines?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does kitchen plumbing cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle kitchen remodel plumbing?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you install a water filter at my kitchen sink?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "lake-hickory-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "lake-hickory-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "leak-detection-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "leak-detection-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if I have a hidden water leak?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you find a leak without cutting into my walls?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does leak detection cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is my water bill so high all of a sudden?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a hidden leak an emergency?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "mountain-view-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "mountain-view-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "new-construction-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "new-construction-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you do plumbing for new custom homes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work with builders and contractors?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle plumbing for additions and remodels?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle the permits and inspections?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does new construction plumbing cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "oakwood-hickory-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "oakwood-hickory-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "pipe-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "pipe-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I repair or replace my pipes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does pipe repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why do I have low water pressure throughout my house?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you repair polybutylene pipe?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you repair pipes inside walls?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "plumbing-service-areas-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "plumbing-service-areas-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "plumbing-services-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "plumbing-services-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "property-manager-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "property-manager-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work with property managers and landlords?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you coordinate directly with my tenants?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer sewer inspections for home sales?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer maintenance plans for rental properties?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How fast can you respond to a plumbing emergency at a rental",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "repiping-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "repiping-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if my home needs repiping?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a repipe take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does repiping cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the best pipe for repiping?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is repiping worth it, or should I keep repairing?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "residential-plumbing-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "residential-plumbing-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you handle both small repairs and big projects?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you offer emergency plumbing for homes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a home plumber cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are you licensed and insured?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work on older homes?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "reviews/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "reviews/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are your reviews real?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I see examples of your work?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What if I am not happy with the work?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work in my neighborhood?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "septic-to-sewer-conversion-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "septic-to-sewer-conversion-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why would I convert from septic to city sewer?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I have to connect to city sewer if it becomes available?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What happens to my old septic tank?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does septic to sewer conversion cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you connect the sewer line without digging up my whole y",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-camera-inspection-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-camera-inspection-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a sewer camera inspection cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I get a sewer inspection before buying a house?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What can a sewer camera find?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does a camera inspection damage my pipes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a cleanout for a camera inspection?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-line-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-line-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if my sewer line is broken?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you have to dig up my yard to repair a sewer line?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does sewer line repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What causes sewer line problems in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a sewer backup an emergency?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-line-replacement-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-line-replacement-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I repair or replace my sewer line?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you replace a sewer line without digging up my whole yar",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does sewer line replacement cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to replace a sewer line?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a new sewer line last?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-root-removal-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sewer-root-removal-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if I have roots in my sewer line?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you remove tree roots without digging?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will the roots grow back after removal?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does root treatment hurt my trees?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does sewer root removal cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "slab-leak-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "slab-leak-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What are the signs of a slab leak?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do you fix a slab leak without tearing up my whole floor",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does slab leak repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are slab leaks dangerous?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What causes a slab leak?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "st-stephens-hickory-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "st-stephens-hickory-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sump-pump-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sump-pump-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if my sump pump is failing?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long do sump pumps last?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a battery backup sump pump?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a sump pump cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my sump pump run constantly?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "tankless-water-heater-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "tankless-water-heater-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a tankless water heater worth it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do tankless water heaters really never run out of hot water?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long do tankless water heaters last?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do tankless water heaters need maintenance?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a tankless water heater cost to install in Hic",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "terms/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "terms/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "toilet-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "toilet-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my toilet keep running?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is water leaking around the base of my toilet?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does toilet repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I repair or replace my toilet?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my toilet keep clogging?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "trenchless-sewer-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "trenchless-sewer-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How does trenchless sewer repair work?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is trenchless sewer repair cheaper than digging?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is trenchless as durable as a traditional replacement?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can any sewer line be repaired trenchless?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you inspect the line before trenchless work?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "viewmont-plumber/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "viewmont-plumber/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-heater-installation-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-heater-installation-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a water heater last?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to replace a water heater in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to replace a water heater in Catawba Coun",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What size water heater do I need?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I switch to tankless when I replace my water heater?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-heater-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-heater-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why do I have no hot water?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is it worth repairing a water heater or should I replace it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a water heater last?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why is my water heater making a rumbling noise?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does water heater repair cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-line-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-line-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if my main water line is leaking?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you replace a water line without digging up my yard?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Who is responsible for the water line, me or the city?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does water line repair cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a leaking water line an emergency?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-softener-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-softener-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a water softener in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the difference between a water softener and a filter",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Salt-based or salt-free, which is better?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a water softener cost in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will a water softener fix my well water problems?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-treatment-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "water-treatment-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Hickory city water need treatment?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need water treatment for my well?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my well water smell like rotten eggs?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will treating acidic well water protect my pipes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does water treatment cost in Hickory?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "well-pump-repair-hickory-nc/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "well-pump-repair-hickory-nc/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why do I suddenly have no water from my well?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a well pump last?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my well pump keep turning on and off rapidly?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to replace a well pump in Hickory?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I treat my well water?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/insulation-contractor-apopka-fl/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/insulation-contractor-kissimmee-fl/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/insulation-contractor-sanford-fl/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/insulation-contractor-winter-garden-fl/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/insulation-contractor-winter-park-fl/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "privacy/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "reviews/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/commercial-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/dense-pack-cellulose-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/energy-efficiency-upgrades/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/fiberglass-batt-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/home-energy-audit/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/insulation-rebates-and-utility-incentives/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/insulation-removal/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/loft-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/metal-building-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/new-construction-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/radiant-barrier-installation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/rodent-damaged-insulation-cleanup/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roof-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/solid-wall-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/spray-foam-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/storm-damaged-insulation-replacement/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/thermal-imaging-inspection/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/warehouse-insulation/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/water-damaged-insulation-replacement/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/whole-home-air-sealing/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "tos/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    }
+  ]
+}

@@ -1,69 +1,347 @@
 {
   "id": "emberwell-water-heating",
   "name": "Emberwell Water Heating",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "Water heater repair & installation",
   "demo": true,
   "pages": [
     {
+      "file": "index.html",
       "route": "/",
-      "file": "index.html"
+      "title": "Water Heater Repair & Installation in Boise, ID",
+      "description": "Water Heater Repair & Installation in Boise done right the first time. Best water heater repair in Boise, same-day service and upfront pricing.",
+      "label": "Hot water restored. Clear answers first.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/images/heater-6b654594b1.webp",
+      "imageAlt": "Hands adjusting controls on a water-heating appliance",
+      "fieldCount": 65
     },
     {
+      "file": "about/index.html",
       "route": "/about/",
-      "file": "about/index.html"
+      "title": "About Water Heater Boise ID",
+      "description": "Learn about Water Heater Boise ID with Emberwell Water Heating. Local, licensed water heater repair and replacement in Boise.",
+      "label": "About Emberwell Water Heating: Water Heater Boise ID",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Emberwell Water Heating: Water Heater Boise ID",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/images/heater-d2f48b3326.webp",
+      "imageAlt": "Emberwell Water Heating",
+      "fieldCount": 93
     },
     {
+      "file": "blog/index.html",
       "route": "/blog/",
-      "file": "blog/index.html"
+      "title": "Practical guides from the local team.",
+      "description": "Straightforward advice for planning service, spotting problems early and understanding the options.",
+      "label": "Practical guides from the local team.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/images/heater-539176ad8e.webp",
+      "imageAlt": "",
+      "fieldCount": 32
     },
     {
-      "route": "/contact/",
-      "file": "contact/index.html"
-    },
-    {
-      "route": "/locations/",
-      "file": "locations/index.html"
-    },
-    {
-      "route": "/plumbing-water-heater-downtown-boise/",
-      "file": "plumbing-water-heater-downtown-boise/index.html"
-    },
-    {
-      "route": "/plumbing-water-heater-north-end-boise/",
-      "file": "plumbing-water-heater-north-end-boise/index.html"
-    },
-    {
-      "route": "/services/",
-      "file": "services/index.html"
-    },
-    {
-      "route": "/tankless-water-heater-installation/",
-      "file": "tankless-water-heater-installation/index.html"
-    },
-    {
-      "route": "/tankless-water-heater-repair/",
-      "file": "tankless-water-heater-repair/index.html"
-    },
-    {
-      "route": "/water-heater-installation/",
-      "file": "water-heater-installation/index.html"
-    },
-    {
-      "route": "/water-heater-leak-repair/",
-      "file": "water-heater-leak-repair/index.html"
-    },
-    {
-      "route": "/water-heater-repair/",
-      "file": "water-heater-repair/index.html"
-    },
-    {
-      "route": "/privacy-policy/",
-      "file": "privacy-policy/index.html"
-    },
-    {
+      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html",
       "route": "/blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/",
-      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html"
+      "title": "Water Heater Leaking From Bottom in Boise? Causes & Fixes",
+      "description": "Why is your water heater leaking from the bottom in Boise ID? Learn the real causes, repair costs, and when to replace. Call Emberwell Water Heating today.",
+      "label": "Why is my water heater leaking from the bottom in Boise",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        },
+        {
+          "name": "Why is my water heater leaking from the bottom in Boise",
+          "route": "/blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/"
+        }
+      ],
+      "image": "/assets/images/heater-539176ad8e.webp",
+      "imageAlt": "Portrait of a female construction worker in safety gear holding a wrench indoors.",
+      "fieldCount": 92
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Water Heater Boise ID",
+      "description": "Contact Water Heater Boise ID for fast, licensed help. Water Heater Repair & Installation in Boise, same-day service, 24/7.",
+      "label": "Contact Water Heater Boise ID",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Water Heater Boise ID",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/images/heater-6b654594b1.webp",
+      "imageAlt": "Hands adjusting controls on a water-heating appliance",
+      "fieldCount": 46
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | Boise & Surrounding Areas",
+      "description": "Emberwell Water Heating proudly serve Boise & Surrounding Areas. See every area we cover for plumbing (water heater) services.",
+      "label": "Water Heater Service Across Boise and Ada County",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Service Across Boise and Ada County",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/images/heater-377fcdeb92.webp",
+      "imageAlt": "",
+      "fieldCount": 51
+    },
+    {
+      "file": "plumbing-water-heater-downtown-boise/index.html",
+      "route": "/plumbing-water-heater-downtown-boise/",
+      "title": "Water Heater in Downtown Boise | Leak Repair",
+      "description": "Water Heater in Downtown Boise done right. Emergency water heater plumber Downtown Boise for leak repair, tankless installs, same-day service.",
+      "label": "Water Heater in Downtown Boise Done Right",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater in Downtown Boise Done Right",
+          "route": "/plumbing-water-heater-downtown-boise/"
+        }
+      ],
+      "image": "/assets/images/heater-32c3ca6089.webp",
+      "imageAlt": "Water running from a dark kitchen faucet",
+      "fieldCount": 117
+    },
+    {
+      "file": "plumbing-water-heater-north-end-boise/index.html",
+      "route": "/plumbing-water-heater-north-end-boise/",
+      "title": "Water Heater in North End Boise",
+      "description": "Water Heater in North End Boise, ID. Emergency water heater plumber for leak repair, tankless service, and same-day installation. Call now.",
+      "label": "Water Heater in North End Boise Done Right",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater in North End Boise Done Right",
+          "route": "/plumbing-water-heater-north-end-boise/"
+        }
+      ],
+      "image": "/assets/images/heater-1293a8831c.webp",
+      "imageAlt": "",
+      "fieldCount": 115
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | Emberwell Water Heating",
+      "description": "Learn how Emberwell Water Heating collects, uses, and protects your personal information when you visit our website or book water heater services in…",
+      "label": "Privacy Policy",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/images/heater-6b654594b1.webp",
+      "imageAlt": "Hands adjusting controls on a water-heating appliance",
+      "fieldCount": 55
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Water Heater Boise | Repair and Installation",
+      "description": "Water Heater Repair & Installation in Boise for gas, electric, and tankless units.",
+      "label": "Water Heater Services in Boise",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Services in Boise",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/images/heater-29a8142b56.webp",
+      "imageAlt": "",
+      "fieldCount": 66
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Emberwell Water Heating",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 8
+    },
+    {
+      "file": "tankless-water-heater-installation/index.html",
+      "route": "/tankless-water-heater-installation/",
+      "title": "Tankless Water Heater Installation Boise",
+      "description": "Tankless Water Heater Installation Boise ID done code-correct by local plumbers. On-demand water heater installation Boise, same-day quotes, tidy work.",
+      "label": "Tankless Water Heater Installation Boise ID for endless hot water",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Tankless Water Heater Installation Boise ID for endless hot water",
+          "route": "/tankless-water-heater-installation/"
+        }
+      ],
+      "image": "/assets/images/heater-8dcf8c08fb.webp",
+      "imageAlt": "A technician inspecting the internal components of a wall-mounted heating unit",
+      "fieldCount": 172
+    },
+    {
+      "file": "tankless-water-heater-repair/index.html",
+      "route": "/tankless-water-heater-repair/",
+      "title": "Tankless Water Heater Repair Boise",
+      "description": "Tankless Water Heater Repair Boise ID you can count on. Our on-demand water heater repair Boise techs fix error codes, scale, and no-hot-water fast.",
+      "label": "Tankless Water Heater Repair Boise ID done right the first time",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Tankless Water Heater Repair Boise ID done right the first time",
+          "route": "/tankless-water-heater-repair/"
+        }
+      ],
+      "image": "/assets/images/heater-8dcf8c08fb.webp",
+      "imageAlt": "A technician inspecting the internal components of a wall-mounted heating unit",
+      "fieldCount": 174
+    },
+    {
+      "file": "water-heater-installation/index.html",
+      "route": "/water-heater-installation/",
+      "title": "Water Heater Installation Boise",
+      "description": "Water Heater Installation Boise ID done right the first time. Same-day water heater replacement in Boise ID, code-correct, haul-away included. Call today.",
+      "label": "Water Heater Installation Boise ID done right the first time",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Installation Boise ID done right the first time",
+          "route": "/water-heater-installation/"
+        }
+      ],
+      "image": "/assets/images/heater-8dcf8c08fb.webp",
+      "imageAlt": "A technician inspecting the internal components of a wall-mounted heating unit",
+      "fieldCount": 172
+    },
+    {
+      "file": "water-heater-leak-repair/index.html",
+      "route": "/water-heater-leak-repair/",
+      "title": "Water Heater Leak Repair Boise",
+      "description": "Water Heater Leak Repair Boise ID you can call today. We trace the source, stop the leak, and restore hot water fast. Same-day water heater leak fix Boise.",
+      "label": "Water Heater Leak Repair Boise ID that stops the puddle fast",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Leak Repair Boise ID that stops the puddle fast",
+          "route": "/water-heater-leak-repair/"
+        }
+      ],
+      "image": "/assets/images/heater-9fc32e9772.webp",
+      "imageAlt": "Water spraying from an exterior pipe connection",
+      "fieldCount": 174
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "route": "/water-heater-repair/",
+      "title": "Water Heater Repair Boise | Water Heater Fix in Boise",
+      "description": "Water Heater Repair Boise ID done right the first time. From emergency water heater repair Boise ID to same-day fixes, our plumbers restore hot water fast.",
+      "label": "Water Heater Repair Boise ID: hot water back the same day",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Repair Boise ID: hot water back the same day",
+          "route": "/water-heater-repair/"
+        }
+      ],
+      "image": "/assets/images/heater-6b654594b1.webp",
+      "imageAlt": "Hands adjusting controls on a water-heating appliance",
+      "fieldCount": 172
     }
-  ]
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
 }

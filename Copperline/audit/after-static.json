@@ -1,0 +1,237 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Copperline",
+      "description": "The requested page could not be found.",
+      "label": "Page not found.",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "Our inspection-first approach | Copperline",
+      "description": "How Copperline approaches drain and sewer care.",
+      "label": "Good work startswith good questions.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Request an inspection | Copperline",
+      "description": "Try a demonstration inspection request.",
+      "label": "Tell us aboutthe drain problem.",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Drain care starts with a closer look | Copperline",
+      "description": "Inspection-led drain cleaning and sewer care in Jupiter and Palm Beach County.",
+      "label": "The right fixstarts witha closer look.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "route": "/locations/belle-glade/",
+      "title": "Drain care in Belle Glade | Copperline",
+      "description": "Inspection-led drain care for Belle Glade.",
+      "label": "A closer look.For Belle Glade.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "route": "/locations/boca-raton/",
+      "title": "Drain care in Boca Raton | Copperline",
+      "description": "Inspection-led drain care for Boca Raton.",
+      "label": "A closer look.For Boca Raton.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "route": "/locations/boynton-beach/",
+      "title": "Drain care in Boynton Beach | Copperline",
+      "description": "Inspection-led drain care for Boynton Beach.",
+      "label": "A closer look.For Boynton Beach.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "route": "/locations/briny-breezes/",
+      "title": "Drain care in Briny Breezes | Copperline",
+      "description": "Inspection-led drain care for Briny Breezes.",
+      "label": "A closer look.For Briny Breezes.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "route": "/locations/cloud-lake/",
+      "title": "Drain care in Cloud Lake | Copperline",
+      "description": "Inspection-led drain care for Cloud Lake.",
+      "label": "A closer look.For Cloud Lake.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service areas | Copperline",
+      "description": "Drain-care information for Jupiter and neighboring Palm Beach County communities.",
+      "label": "Jupiter.And the places around it.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "title": "Privacy information | Copperline",
+      "description": "Information about this demonstration website.",
+      "label": "Your detailsstay in your browser.",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "route": "/services/commercial-drain-cleaning/",
+      "title": "Commercial Drain Cleaning | Copperline",
+      "description": "Drain care for busy kitchens, offices, and commercial properties.",
+      "label": "Keep business flowing.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "route": "/services/drain-repair-and-replacement/",
+      "title": "Drain Repair and Replacement | Copperline",
+      "description": "Practical repair options for damaged or deteriorating drainage pipes.",
+      "label": "Restore the flow. Protect your home.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "route": "/services/drain-snaking/",
+      "title": "Drain Snaking | Copperline",
+      "description": "Targeted clearing for everyday blockages in household drains.",
+      "label": "A clear path through stubborn clogs.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "route": "/services/grease-trap-cleaning/",
+      "title": "Grease Trap Cleaning | Copperline",
+      "description": "Routine grease-trap care for commercial kitchens and food businesses.",
+      "label": "Cleaner kitchens start below the surface.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "route": "/services/hydro-jetting/",
+      "title": "Hydro Jetting | Copperline",
+      "description": "High-pressure water clears stubborn buildup when the pipe condition allows.",
+      "label": "A deeper clean for your pipes.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Drain & sewer services | Copperline",
+      "description": "Drain cleaning, inspection and repair services.",
+      "label": "Understand the problem.Choose the right treatment.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "route": "/services/kitchen-sink-drain-cleaning/",
+      "title": "Kitchen Sink Drain Cleaning | Copperline",
+      "description": "Clear food residue and buildup from hardworking kitchen drains.",
+      "label": "A fresh start for your kitchen.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "route": "/services/sewer-line-cleaning/",
+      "title": "Sewer Line Cleaning | Copperline",
+      "description": "Inspection-led solutions for backed-up or slow main sewer lines.",
+      "label": "Get to the root of the problem.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "route": "/services/toilet-drain-cleaning/",
+      "title": "Toilet Drain Cleaning | Copperline",
+      "description": "Careful troubleshooting and clearing for blocked toilet drains.",
+      "label": "Leave the blockage behind.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "route": "/services/tub-and-shower-drain-cleaning/",
+      "title": "Tub and Shower Drain Cleaning | Copperline",
+      "description": "Remove hair and soap buildup from bath and shower drains.",
+      "label": "Make slow showers a thing of the past.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "route": "/services/video-camera-drain-inspection/",
+      "title": "Video Camera Drain Inspection | Copperline",
+      "description": "A closer look inside accessible pipes to help guide the right solution.",
+      "label": "See the problem. Know the next step.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Copperline",
+      "description": "Find every Copperline service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "terms/index.html",
+      "route": "/terms/",
+      "title": "Demo terms | Copperline",
+      "description": "Terms for this demonstration.",
+      "label": "A demonstration.No service booking.",
+      "images": 2,
+      "issues": []
+    }
+  ],
+  "htmlCount": 24,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

@@ -1,13 +1,20 @@
-# Saguaro Bath & Remodel — 1.0.0
+# Saguaro Bath & Remodel 1.1.0
 
-Reference-layout bathroom-remodeling theme with 48 editable static pages. Extract the deployment ZIP with index.html at the root for Cloudflare Pages or Netlify. No WordPress server, build command or runtime dependencies required. Source ZIP includes source/, artwork and this guide.
+Desert-sage and travertine bathroom studio: warm editorial headings, generous project photo plates and clear native planning FAQs.
 
-Sitocal imports the deployment ZIP through its HTML library adapter. Headings, copy, metadata and image descriptions are editable; saved content appears in draft preview and exported ZIP. All CSS, photographs and fonts are local. Native disclosures replace script-based accordions and mobile navigation. Source lazy-loaded photos and parallax backgrounds work statically. Third-party lead embeds are replaced with local demo forms. Forms, calls, bookings and payments are disconnected. The cost estimator retains its complete options in native disclosures with an illustrative sample result; it does not calculate or collect enquiries.
+## Deployment
 
-All 48 reachable source pages are retained. The source XML sitemap is excluded from the HTML page inventory; its navigation link is redirected to the included contact page and recorded in SOURCE-LINK-REPAIRS.json. All 48 HTML pages are retained. No nonexistent city pages are claimed. Replace sample business details, reviews, qualifications, badges, prices and contact details before publishing a real business website.
+Extract `saguaro-bath-remodel-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
-Edit source/assets/theme.css for portable enhancements; hashed style files preserve original page-specific layout styles. Edit source/*/index.html for content; theme.json lists all routes. The shared library workflow prefixes paths and automatically deploys versioned deployment ZIPs.
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a forest-green and ivory bathroom-remodeling variation with an editorial project-photo hero, material selection boards and a waterproofing inspection checklist. Preserve the complete editable service/location page inventory and disconnected forms.
-2. Create a charcoal and brushed-brass bathroom-remodeling variation with a gallery-led hero, before/after project panels and a design consultation timeline. Keep local assets, native accordions, responsive menus and portable exports.
+
+1. Create a desert-sage and travertine bathroom studio with project photographs, curved tile-detail frames and native consultation FAQs. Preserve all editable service pages.
+2. Create a walnut-and-ivory bathroom planning theme with accessible shower comparisons, fixture photo plates and a clear renovation timeline. Keep SEO and portable exports.

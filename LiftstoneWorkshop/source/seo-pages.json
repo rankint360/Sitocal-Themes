@@ -1,0 +1,53 @@
+[
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Liftstone Workshop — Garage Door Care",
+    "description": "A considered garage door service theme for repairs, installation and overhead systems.",
+    "label": "Built to open.Ready forevery day.",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/pexels/residential-hero.webp",
+    "imageAlt": "Contemporary home with a garage and landscaped driveway"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Liftstone Workshop",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Liftstone Workshop",
+    "description": "Use the complete directory to find a service or information page.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

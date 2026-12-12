@@ -1,0 +1,3100 @@
+{
+  "theme": "rillstead-restoration",
+  "pages": 23,
+  "checks": 69,
+  "menu": true,
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "sourceSha256": "35afc661024e772736413d4c03e7eaddfcc480a866515088e36431e651631e5e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "sourceSha256": "35afc661024e772736413d4c03e7eaddfcc480a866515088e36431e651631e5e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 320,
+      "sourceSha256": "35afc661024e772736413d4c03e7eaddfcc480a866515088e36431e651631e5e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "62bf67a47be3f2bb8704f3ffe85ea8c986aedf6d1957e2f7932f1af638aada1f",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "62bf67a47be3f2bb8704f3ffe85ea8c986aedf6d1957e2f7932f1af638aada1f",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 656
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 450
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 656
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1023
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 320,
+      "sourceSha256": "62bf67a47be3f2bb8704f3ffe85ea8c986aedf6d1957e2f7932f1af638aada1f",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 541
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 392
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 541
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 851
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/first-hour-after-a-leak/index.html",
+      "width": 1366,
+      "sourceSha256": "709e28ed6e85059478546e074f52a7cf1bd9f5317dd06813c0a9da1fa0bbc5d0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/first-hour-after-a-leak/index.html",
+      "width": 390,
+      "sourceSha256": "709e28ed6e85059478546e074f52a7cf1bd9f5317dd06813c0a9da1fa0bbc5d0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/first-hour-after-a-leak/index.html",
+      "width": 320,
+      "sourceSha256": "709e28ed6e85059478546e074f52a7cf1bd9f5317dd06813c0a9da1fa0bbc5d0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 326
+        },
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 323
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "e60c99a28b20ac6687273537cb00a85f09c5c6d324254cdf67bb6bca2e2a1e1d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "e60c99a28b20ac6687273537cb00a85f09c5c6d324254cdf67bb6bca2e2a1e1d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 320,
+      "sourceSha256": "e60c99a28b20ac6687273537cb00a85f09c5c6d324254cdf67bb6bca2e2a1e1d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 326
+        },
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 323
+        },
+        {
+          "tag": "DIV",
+          "class": "contact__info",
+          "text": "Tell us what happened\n        Share a few details and we'll ",
+          "right": 334
+        },
+        {
+          "tag": "H2",
+          "class": "t-h2",
+          "text": "Tell us what happened",
+          "right": 334
+        },
+        {
+          "tag": "P",
+          "class": "t-lead",
+          "text": "Share a few details and we'll get back to you. For active le",
+          "right": 334
+        },
+        {
+          "tag": "UL",
+          "class": "sep-list contact__list",
+          "text": "Phone(217) 555-0142Emailcontact@example.comAddress123 Exampl",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Phone(217) 555-0142",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Emailcontact@example.com",
+          "right": 334
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "6c109722aa0cc337ae38bf4f503f97311ab66a18b4f1b1f53a673ce8e46c33d4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "6c109722aa0cc337ae38bf4f503f97311ab66a18b4f1b1f53a673ce8e46c33d4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 320,
+      "sourceSha256": "6c109722aa0cc337ae38bf4f503f97311ab66a18b4f1b1f53a673ce8e46c33d4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "contact__info",
+          "text": "Tell us what happened\n        Share a few details and we'll ",
+          "right": 334
+        },
+        {
+          "tag": "H2",
+          "class": "t-h2",
+          "text": "Tell us what happened",
+          "right": 334
+        },
+        {
+          "tag": "P",
+          "class": "t-lead",
+          "text": "Share a few details and we'll get back to you. For active le",
+          "right": 334
+        },
+        {
+          "tag": "UL",
+          "class": "sep-list contact__list",
+          "text": "Phone(217) 555-0142Emailcontact@example.comAddress123 Exampl",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Phone(217) 555-0142",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Emailcontact@example.com",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Address123 Example Street, Springfield, IL",
+          "right": 334
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Address123 Example Street, Springfield, IL",
+          "right": 324
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "width": 1366,
+      "sourceSha256": "af2e9342b5f2bbf5655094c11a52df2130d947551b4a995a05e3f7eeeeb26edc",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "width": 390,
+      "sourceSha256": "af2e9342b5f2bbf5655094c11a52df2130d947551b4a995a05e3f7eeeeb26edc",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "width": 320,
+      "sourceSha256": "af2e9342b5f2bbf5655094c11a52df2130d947551b4a995a05e3f7eeeeb26edc",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "248288bf7023a1015b0d5b839d59c10451ef1942aa02e1d128f42a81c68580e8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "248288bf7023a1015b0d5b839d59c10451ef1942aa02e1d128f42a81c68580e8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 656
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 450
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 656
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1023
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "248288bf7023a1015b0d5b839d59c10451ef1942aa02e1d128f42a81c68580e8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 541
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 392
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 541
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 851
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "width": 1366,
+      "sourceSha256": "879bb4078fb04d4edc75b3ebb53c132826f20f90e842bde7dd8b374932f37f41",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "width": 390,
+      "sourceSha256": "879bb4078fb04d4edc75b3ebb53c132826f20f90e842bde7dd8b374932f37f41",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "width": 320,
+      "sourceSha256": "879bb4078fb04d4edc75b3ebb53c132826f20f90e842bde7dd8b374932f37f41",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "sourceSha256": "98768bd831ede446d7e56470497ddc9d2e7d294e07e64b12493d596dca7ab9c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "sourceSha256": "98768bd831ede446d7e56470497ddc9d2e7d294e07e64b12493d596dca7ab9c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 320,
+      "sourceSha256": "98768bd831ede446d7e56470497ddc9d2e7d294e07e64b12493d596dca7ab9c0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 326
+        },
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 323
+        },
+        {
+          "tag": "DIV",
+          "class": "contact__info",
+          "text": "Tell us what happened\n        Share a few details and we'll ",
+          "right": 334
+        },
+        {
+          "tag": "H2",
+          "class": "t-h2",
+          "text": "Tell us what happened",
+          "right": 334
+        },
+        {
+          "tag": "P",
+          "class": "t-lead",
+          "text": "Share a few details and we'll get back to you. For active le",
+          "right": 334
+        },
+        {
+          "tag": "UL",
+          "class": "sep-list contact__list",
+          "text": "Phone(217) 555-0142Emailcontact@example.comAddress123 Exampl",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Phone(217) 555-0142",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Emailcontact@example.com",
+          "right": 334
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "width": 1366,
+      "sourceSha256": "9048f1195d7bce0e4fced656cf5e6e4d8043c578fde15ddf1863a8c9a3ecbdda",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "width": 390,
+      "sourceSha256": "9048f1195d7bce0e4fced656cf5e6e4d8043c578fde15ddf1863a8c9a3ecbdda",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "width": 320,
+      "sourceSha256": "9048f1195d7bce0e4fced656cf5e6e4d8043c578fde15ddf1863a8c9a3ecbdda",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "d0f1a734d605f1e35907d0761a35caccb477a224e3a73478463cb4ae521cc528",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "d0f1a734d605f1e35907d0761a35caccb477a224e3a73478463cb4ae521cc528",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 320,
+      "sourceSha256": "d0f1a734d605f1e35907d0761a35caccb477a224e3a73478463cb4ae521cc528",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "width": 1366,
+      "sourceSha256": "e807e30c0d2471b0d7bc1d2b77cb593ff90469a1f4865856556be5832bad9d87",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "width": 390,
+      "sourceSha256": "e807e30c0d2471b0d7bc1d2b77cb593ff90469a1f4865856556be5832bad9d87",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "width": 320,
+      "sourceSha256": "e807e30c0d2471b0d7bc1d2b77cb593ff90469a1f4865856556be5832bad9d87",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "sourceSha256": "822363c2dbe5ce5f40b8467f93124cfba99b10c74060e71c04fd8a4882ba6de4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "sourceSha256": "822363c2dbe5ce5f40b8467f93124cfba99b10c74060e71c04fd8a4882ba6de4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 320,
+      "sourceSha256": "822363c2dbe5ce5f40b8467f93124cfba99b10c74060e71c04fd8a4882ba6de4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 326
+        },
+        {
+          "tag": "SPAN",
+          "class": "cta__bead",
+          "text": "",
+          "right": 323
+        },
+        {
+          "tag": "DIV",
+          "class": "contact__info",
+          "text": "Tell us what happened\n        Share a few details and we'll ",
+          "right": 334
+        },
+        {
+          "tag": "H2",
+          "class": "t-h2",
+          "text": "Tell us what happened",
+          "right": 334
+        },
+        {
+          "tag": "P",
+          "class": "t-lead",
+          "text": "Share a few details and we'll get back to you. For active le",
+          "right": 334
+        },
+        {
+          "tag": "UL",
+          "class": "sep-list contact__list",
+          "text": "Phone(217) 555-0142Emailcontact@example.comAddress123 Exampl",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Phone(217) 555-0142",
+          "right": 334
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Emailcontact@example.com",
+          "right": 334
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 1366,
+      "sourceSha256": "84878c0bc417765fa41d6ec063a2f7c5e854d314d164c507722b285ab4ed4dd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 390,
+      "sourceSha256": "84878c0bc417765fa41d6ec063a2f7c5e854d314d164c507722b285ab4ed4dd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 320,
+      "sourceSha256": "84878c0bc417765fa41d6ec063a2f7c5e854d314d164c507722b285ab4ed4dd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "sitemap.html",
+      "width": 1366,
+      "sourceSha256": "1616f1e15329ed65a37d61433b3c0046c35962dd7a077a1671b1b6872e6ea204",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "sitemap.html",
+      "width": 390,
+      "sourceSha256": "1616f1e15329ed65a37d61433b3c0046c35962dd7a077a1671b1b6872e6ea204",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "sitemap.html",
+      "width": 320,
+      "sourceSha256": "1616f1e15329ed65a37d61433b3c0046c35962dd7a077a1671b1b6872e6ea204",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "structural-drying/index.html",
+      "width": 1366,
+      "sourceSha256": "113672808a71e3fa0ff76298ba8d2f2928d298a4eb2a33a179186f329da703c8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "structural-drying/index.html",
+      "width": 390,
+      "sourceSha256": "113672808a71e3fa0ff76298ba8d2f2928d298a4eb2a33a179186f329da703c8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "structural-drying/index.html",
+      "width": 320,
+      "sourceSha256": "113672808a71e3fa0ff76298ba8d2f2928d298a4eb2a33a179186f329da703c8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-auburn/index.html",
+      "width": 1366,
+      "sourceSha256": "3609c8b4a06e542ff62ca8e19c15ce720725af3de1bfc9a63d176d1135ac53ec",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-auburn/index.html",
+      "width": 390,
+      "sourceSha256": "3609c8b4a06e542ff62ca8e19c15ce720725af3de1bfc9a63d176d1135ac53ec",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-auburn/index.html",
+      "width": 320,
+      "sourceSha256": "3609c8b4a06e542ff62ca8e19c15ce720725af3de1bfc9a63d176d1135ac53ec",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-chatham/index.html",
+      "width": 1366,
+      "sourceSha256": "8df5ddf82f1b9202b93d640ec6f0d381448bd40396e2db6a979e14f418bb145c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-chatham/index.html",
+      "width": 390,
+      "sourceSha256": "8df5ddf82f1b9202b93d640ec6f0d381448bd40396e2db6a979e14f418bb145c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-chatham/index.html",
+      "width": 320,
+      "sourceSha256": "8df5ddf82f1b9202b93d640ec6f0d381448bd40396e2db6a979e14f418bb145c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-riverton/index.html",
+      "width": 1366,
+      "sourceSha256": "95c8072ee0ac9c469cd964467405b91634f24daf1151af77924bc0addf41fab3",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-riverton/index.html",
+      "width": 390,
+      "sourceSha256": "95c8072ee0ac9c469cd964467405b91634f24daf1151af77924bc0addf41fab3",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-riverton/index.html",
+      "width": 320,
+      "sourceSha256": "95c8072ee0ac9c469cd964467405b91634f24daf1151af77924bc0addf41fab3",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-rochester/index.html",
+      "width": 1366,
+      "sourceSha256": "83bdcc49122d840bc117a53f18404cbd6995a9e5fd24a26540e3448596327037",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-rochester/index.html",
+      "width": 390,
+      "sourceSha256": "83bdcc49122d840bc117a53f18404cbd6995a9e5fd24a26540e3448596327037",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-rochester/index.html",
+      "width": 320,
+      "sourceSha256": "83bdcc49122d840bc117a53f18404cbd6995a9e5fd24a26540e3448596327037",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-sherman/index.html",
+      "width": 1366,
+      "sourceSha256": "834f1a08be350981975ac23b14fa11e33282463e838e1cba651c43e4aadb3598",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-sherman/index.html",
+      "width": 390,
+      "sourceSha256": "834f1a08be350981975ac23b14fa11e33282463e838e1cba651c43e4aadb3598",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-sherman/index.html",
+      "width": 320,
+      "sourceSha256": "834f1a08be350981975ac23b14fa11e33282463e838e1cba651c43e4aadb3598",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-springfield/index.html",
+      "width": 1366,
+      "sourceSha256": "24587d71c95f27cded95fcf546b23a702231e7deb487b4e5ed5a7fae06f74c23",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Old Chatham",
+          "right": 1383
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-springfield/index.html",
+      "width": 390,
+      "sourceSha256": "24587d71c95f27cded95fcf546b23a702231e7deb487b4e5ed5a7fae06f74c23",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 656
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-damage-restoration-springfield/index.html",
+      "width": 320,
+      "sourceSha256": "24587d71c95f27cded95fcf546b23a702231e7deb487b4e5ed5a7fae06f74c23",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "landmarks__track",
+          "text": "Chatham Community ParkCentral reference point for nearby str",
+          "right": 844
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--b",
+          "text": "Main StreetOlder commercial buildings with basements.",
+          "right": 552
+        },
+        {
+          "tag": "LI",
+          "class": "landmarks__card landmarks__card--c",
+          "text": "Lake Springfield shoreHomes near the water table.",
+          "right": 828
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Fast and careful after our water heater failed.Ray P.Old Cha",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Fast and careful after our water heater failed.",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Ray P.Old Chatham",
+          "right": 541
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-extraction/index.html",
+      "width": 1366,
+      "sourceSha256": "e8259ecd61626d1ce490fd16a64b2eb41aec93c65a65feb74d2a73179a15bb38",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 2072
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Lift what can't be savedPad, baseboards or drywall come out ",
+          "right": 1626
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 1614
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Lift what can't be saved",
+          "right": 1614
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Pad, baseboards or drywall come out only where needed.",
+          "right": 1614
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Set up dryingAir movers and dehumidifiers placed from the mo",
+          "right": 2024
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 2012
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Set up drying",
+          "right": 2012
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-extraction/index.html",
+      "width": 390,
+      "sourceSha256": "e8259ecd61626d1ce490fd16a64b2eb41aec93c65a65feb74d2a73179a15bb38",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "water-extraction/index.html",
+      "width": 320,
+      "sourceSha256": "e8259ecd61626d1ce490fd16a64b2eb41aec93c65a65feb74d2a73179a15bb38",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "OL",
+          "class": "s-timeline__track",
+          "text": "Arrive and walk throughWe look at the source, the rooms affe",
+          "right": 1446
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Check how far it spreadMeters show where water went beyond t",
+          "right": 572
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 560
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Check how far it spread",
+          "right": 560
+        },
+        {
+          "tag": "P",
+          "class": "t-small",
+          "text": "Meters show where water went beyond the visible stain.",
+          "right": 560
+        },
+        {
+          "tag": "LI",
+          "class": "tl-card",
+          "text": "Remove standing waterExtraction until no more water can be p",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "tl-card__media frame",
+          "text": "",
+          "right": 846
+        },
+        {
+          "tag": "H3",
+          "class": "t-h4",
+          "text": "Remove standing water",
+          "right": 846
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

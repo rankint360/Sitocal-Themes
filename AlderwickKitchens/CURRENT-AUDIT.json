@@ -1,0 +1,32 @@
+{
+  "id": "alderwick-kitchens",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 62,
+  "currentPages": 64,
+  "responsiveChecks": 192,
+  "editablePages": 63,
+  "profile": {
+    "direction": "Forest-and-brass kitchen design studio: generous project photographs, quiet warm-white reading surfaces, rounded joinery-inspired frames and practical renovation planning links.",
+    "accent": "#9a6c26",
+    "ink": "#173b2a",
+    "muted": "#47594d",
+    "surface": "#f2f1e8",
+    "card": "#fffef9",
+    "line": "#cad3c5",
+    "radius": "22px 22px 4px 4px",
+    "shadow": "0 10px 30px #173b2a12",
+    "layout": "studio",
+    "heading": "inherit",
+    "breakpoint": 1024,
+    "relatedHeading": "Plan the details of your kitchen",
+    "relatedIntro": "Explore renovation choices, practical planning advice and local service information.",
+    "extraCss": "main p:not(.has-text-color),main .has-small-font-size{font-size:1rem!important;line-height:1.75!important}.theme-wordmark{background:#fffef9;padding:7px 12px;border-radius:6px}.theme-note{font-size:.875rem}.premium-related--studio{border-radius:20px;background:#f2f1e8!important}.premium-related--studio .premium-related-grid>a{border-radius:12px;border-bottom:3px solid #bc8a3f}.entry-content table{border-collapse:collapse}.entry-content th,.entry-content td{padding:1rem;line-height:1.6}main .wp-block-cover .has-small-font-size{font-size:.9375rem!important}.wp-block-cover .theme-wordmark{filter:none!important}.site-main-header-inner-wrap{gap:1rem}@media(max-width:1024px){.site-branding .theme-wordmark{width:225px}.theme-mobile{position:relative;z-index:100}.entry-content{padding-inline:0}} main p.has-text-color,main .has-small-font-size{font-size:1rem!important;line-height:1.75!important}.wp-block-cover p[style*=\"255,255,255,0.48\"]{color:#e0e6dc!important}\n/* Keep source photography and editorial excerpts readable. */\n.theme-wordmark{filter:none!important}.entry-summary,.entry-footer{display:block!important}.entry-summary p{color:#405047!important}.entry-footer p{color:#405047!important}\n.wp-block-cover{background-color:#183e35!important}.wp-block-cover p{color:#edf0e7!important}.wp-block-cover h1,.wp-block-cover h2{color:#fff!important}\nmain .wp-block-button__link{background:#8a6220!important;color:#fff!important;border-color:#8a6220!important}\nmain p[style*=\"#C9933A\"],main p[style*=\"#c9933a\"]{color:#856022!important}.wp-block-cover p[style*=\"#C9933A\"]{color:#f5d798!important}\n.inspection-card small{color:#58625e!important}[data-site-brand]{min-width:0;flex-shrink:1}[data-site-brand-name]{white-space:normal!important;overflow-wrap:anywhere;max-width:240px;min-width:0;line-height:1.2}\n\nmain .has-text-color a:not(.wp-element-button),main a:not(.wp-element-button)[style*=\"#C9933A\"]{color:#856022!important}.wp-block-cover .has-text-color a:not(.wp-element-button){color:#fff!important}\nmain p[style*=\"255,255,255,0.45\"]{color:#dfe7df!important}\n",
+    "variationPrompts": [
+      "Create a walnut-and-cream kitchen remodeling studio with full-width project photography, material samples and a consultation-first layout. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a warm-grey and brass kitchen design journal with before-and-after project plates, cabinet details and an accessible planning FAQ. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 9579303,
+  "sourceBytes": 14340521
+}

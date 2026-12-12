@@ -1,0 +1,48 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Liftstone Workshop",
+      "description": "Use the complete directory to find a service or information page.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Liftstone Workshop — Garage Door Care",
+      "description": "A considered garage door service theme for repairs, installation and overhead systems.",
+      "label": "Built to open. Ready for every day.",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Liftstone Workshop",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    }
+  ],
+  "htmlCount": 3,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

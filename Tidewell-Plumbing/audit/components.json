@@ -1,0 +1,245 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/5-tips-for-finding-reliable-commercial-plumbing-services-in-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/common-plumbing-issues-in-aqualane-shores-and-solutions/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/how-to-maintain-your-plumbing-system-in-old-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/the-top-3-signs-you-need-sewer-line-services-in-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/why-is-my-drain-making-gurgling-sounds-in-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/why-is-my-toilet-continuously-running-in-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/why-regular-drain-cleaning-is-important-for-your-home/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-aqualane-shores/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-coquina-sands/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-east-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-golden-gate/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-moorings/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-naples-park/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-north-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-old-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-pelican-bay/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/plumbing-services-in-vanderbilt-beach/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/commercial-plumbing/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/drain-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/emergency-plumbing-services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/residential-plumbing/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/sewer-line-services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/water-heater-installation-and-repair/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

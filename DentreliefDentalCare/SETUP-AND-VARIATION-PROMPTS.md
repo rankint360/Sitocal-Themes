@@ -1,15 +1,20 @@
-# Dentrelief Dental Care — 1.1.0
+# Dentrelief Dental Care 1.2.0
 
-Faithful reference-layout theme with 4,406 static HTML pages. Extract the deployment ZIP so index.html is at the root for Cloudflare Pages or Netlify. No build command, WordPress server or runtime dependencies required.
+Teal-and-porcelain dental care directory: a calm clinical palette, restrained rounded photo mats, clear treatment guides and searchable nationwide city/ZIP navigation.
 
-Sitocal's shared HTML library adapter imports the deployment ZIP. Headings, body copy, metadata and image descriptions are editable. Saved edits appear in draft preview and exported ZIP. Local fonts, photographs, illustrations and CSS preserve each original page layout. Native disclosures/scrolling replace source runtime controls. Forms, calls, bookings, directory lookup and payments are disconnected demonstrations.
+## Deployment
 
-Edit source/assets/theme.css for portable enhancements; hashed styles retain original page layouts. Edit source HTML for content; theme.json lists every included route. The public workflow deploys the versioned ZIP automatically. Replace all sample business details, pricing, reviews, qualifications and contact details before business publication. Refer to SOURCE-LINK-REPAIRS.json for source links that were unavailable or required local repair.
+Extract `dentrelief-dental-care-netlify-deploy-v1.2.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a deep-teal and warm-white dental care variation with a calm photographic hero, treatment cards and an accessible city directory. Preserve complete editable page layouts, local assets and portable exports.
-2. Create an ink-blue and coral dental referral variation with a map-led directory, clear opening-hours cards and a patient preparation checklist. Keep responsive navigation, native disclosures and disconnected enquiries.
 
-
-## Complete directory and editor
-Includes the complete 4,406-page source sitemap. The SiteLocal editor loads one page’s fields at a time, offers city/ZIP/path search, saves sparse page overrides and streams a complete compressed export. Legacy 1.0.0 drafts keep their original package. All pages are static HTML in both ZIPs and can deploy without runtime services. SOURCE-ROUTE-INVENTORY.json is the coverage checklist. DIRECTORY-SCOPE.md records exact counts.
+1. Create a cobalt-and-porcelain emergency dental directory with a prominent city/ZIP finder, clear treatment navigation, carefully framed clinical photography and accessible mobile controls. Preserve all state, city and ZIP routes, complete page editing, configurable SEO and portable exports. Keep appointments and calls disconnected and make no unverified provider-availability claims.
+2. Create a warm ivory-and-coral family dental care directory with a calm editorial layout, treatment explanation cards, preparation checklists and reassuring photography. Retain the complete nationwide source directory, local search, accessible FAQs, saved-edit previews and ZIP exports. Use a distinct composition and keep demonstration contact actions disconnected.

@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "What are the signs of a rodent infestation in NYC?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much does rodent control cost in NYC?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What is the best way to get rid of mice in NYC?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How long does rodent extermination take?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Are your pest control methods safe for pets and children?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

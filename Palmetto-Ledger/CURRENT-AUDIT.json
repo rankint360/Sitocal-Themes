@@ -1,0 +1,52 @@
+{
+  "id": "palmetto-ledger",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 20,
+  "profile": {
+    "direction": "Ink-blue and muted-olive pest-service ledger: documentary property photographs, a leafy line mark, readable service notes and a restrained estimate band.",
+    "accent": "#6c7558",
+    "ink": "#253c4d",
+    "muted": "#465b6a",
+    "surface": "#edf0e8",
+    "card": "#fffef8",
+    "line": "#c9d1c4",
+    "radius": "6px 30px 6px 6px",
+    "shadow": "0 12px 26px #253c4d12",
+    "layout": "pest-ledger",
+    "heading": "inherit",
+    "breakpoint": 1100,
+    "relatedHeading": "Continue your pest-service notes",
+    "relatedIntro": "Compare service approaches, look through property guidance and find the relevant local information.",
+    "extraCss": "body{background:#fffef8}:root{--navy:#253c4d;--navy-deep:#1c3040;--navy-soft:#355366;--blue:#d9dfc7;--soft:#edf0e8;--accent:#d9dfc7;--accent-text:#4e613e;--paper:#f4f3eb;--ink:#253c4d;--muted:#465b6a;--line:#c9d1c4;--gold:#d8bb7d;--gold-text:#785722}.navbar{background:#fffef8;border-radius:6px;box-shadow:none;backdrop-filter:none}.brand-mark{border-radius:4px 14px 4px 4px}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.8rem,5vw,4.5rem);line-height:1.1;max-width:16ch}.hero-copy{max-width:680px}.hero-copy>p{font-size:1.0625rem;line-height:1.75;max-width:51ch}.hero-badges{display:none}.request-bar,.quick-form{border-radius:6px 28px 6px 6px}.service-card,.info-card{border-radius:6px 26px 6px 6px}.price-card{border-radius:6px}.premium-photo-notes--pest-ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--pest-ledger img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--pest-ledger figcaption{font-size:.875rem;padding:1rem 0;color:#465b6a;border-bottom:1px solid #c9d1c4}.premium-related--pest-ledger .premium-related-grid>a{border-radius:4px;border-top:3px solid #6c7558}.nav-dropdown>summary{list-style:none;cursor:pointer;font-size:.9rem;font-weight:700;padding:.75rem 0}.nav-dropdown>summary:after{content:' +';padding-left:.3rem}.nav-dropdown[open]>.nav-dropdown-panel{display:block!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important}.premium-mobile-nav{padding:0;border:0}.premium-mobile-nav summary{background:#fffef8;color:#253c4d}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}.sticky-call{display:none!important}.inner-hero h1{font-family:Georgia,serif;font-weight:400;line-height:1.12}.article-hero h1{font-size:clamp(2.3rem,5vw,3.6rem)}@media(max-width:1100px){.navbar .nav-links,.navbar .nav-toggle,.navbar .nav-cta{display:none!important}.navbar{gap:.6rem}.brand{min-width:0}.brand-copy strong{font-size:1rem}.brand-copy>span{font-size:.7rem}.hero h1{font-size:clamp(2.5rem,9vw,3.5rem)}.hero-copy>p{max-width:100%}}",
+    "photoNotes": {
+      "label": "Property and pest details",
+      "items": [
+        {
+          "src": "/assets/pexels/36583708.webp",
+          "alt": "Close-up of an ant on a timber surface",
+          "caption": "Small details can help describe the activity"
+        },
+        {
+          "src": "/assets/pexels/8031873.webp",
+          "alt": "A landscaped home with planting beside the frontage",
+          "caption": "Look at the property and its surroundings"
+        },
+        {
+          "src": "/assets/pexels/36302077.webp",
+          "alt": "A worker carrying out fogging in a warehouse",
+          "caption": "Illustrative commercial treatment context"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create an ink-and-olive pest-inspection theme with close-up pest photographs, property-preparation notes and a clear service ledger. Preserve every editable page and complete SEO exports.",
+      "Create a porcelain-and-brass property pest-care variation for managers, with observation logs, restrained commercial treatment photography and an accessible preparation guide. Keep all demo enquiries offline."
+    ]
+  },
+  "deployBytes": 2773424,
+  "sourceBytes": 9136600
+}

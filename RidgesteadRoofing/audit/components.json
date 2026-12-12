@@ -1,0 +1,140 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "cities/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "commercial/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "emergency/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "how-it-works/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "residential/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/hail-damage/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/insurance-claims/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roof-inspection/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roof-maintenance/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roof-repair/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roof-replacement/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/roofing-systems/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/storm-damage/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    }
+  ]
+}

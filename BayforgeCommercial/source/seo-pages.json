@@ -1,0 +1,125 @@
+[
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Prepare a site enquiry | Bayforge Commercial",
+    "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Start with a clear site brief.",
+        "route": "/contact/"
+      }
+    ]
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Commercial overhead-door systems | Bayforge Commercial",
+    "description": "KEEP THE OPENING WORKING. A loading bay is part of a working site. Give the door, drive and maintenance plan the same attention as the operation around them.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      }
+    ],
+    "image": "/assets/commercial-hero.webp",
+    "imageAlt": "Industrial loading dock with closed overhead bay doors and vehicle approach markings"
+  },
+  {
+    "file": "loading-bays/index.html",
+    "route": "/loading-bays/",
+    "title": "Loading bays & overhead doors | Bayforge Commercial",
+    "description": "Loading bays & overhead doors. Understand the opening as part of the loading operation.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Loading bays & overhead doors",
+        "route": "/loading-bays/"
+      }
+    ],
+    "image": "/assets/commercial-hero.webp",
+    "imageAlt": "Commercial overhead door operating environment"
+  },
+  {
+    "file": "maintenance/index.html",
+    "route": "/maintenance/",
+    "title": "Planned maintenance | Bayforge Commercial",
+    "description": "Planned maintenance. Start with door and operator identification, available product instructions, site use and previously reported issues.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Planned maintenance",
+        "route": "/maintenance/"
+      }
+    ],
+    "image": "/assets/commercial-forklift.webp",
+    "imageAlt": "Commercial overhead door operating environment"
+  },
+  {
+    "file": "operators/index.html",
+    "route": "/operators/",
+    "title": "Operators & controls | Bayforge Commercial",
+    "description": "Operators & controls. Provide the operator model, available instructions, controls and the fault reported by the site team. Avoid assuming that an operator…",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Operators & controls",
+        "route": "/operators/"
+      }
+    ],
+    "image": "/assets/commercial-interior.webp",
+    "imageAlt": "Commercial overhead door operating environment"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Bayforge Commercial",
+    "description": "Find every Bayforge Commercial service, service area and information page in one clear website directory.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ]
+  },
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Bayforge Commercial",
+    "description": "Find the right service or information page using the website directory.",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ]
+  }
+]

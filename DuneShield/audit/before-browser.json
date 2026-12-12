@@ -1,0 +1,659 @@
+{
+  "theme": "duneshield",
+  "pages": 21,
+  "checks": 42,
+  "menu": "none",
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "sourceSha256": "b7bf82cb0a7515446d0b8b11a614ca98fd3e2aed312d87066d15737dea5a67e9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "sourceSha256": "b7bf82cb0a7515446d0b8b11a614ca98fd3e2aed312d87066d15737dea5a67e9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "6fbcd782225ce468b433339692a43ead7cdb54f2371665217784ad95f6f1babf",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 3
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "6fbcd782225ce468b433339692a43ead7cdb54f2371665217784ad95f6f1babf",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 3
+    },
+    {
+      "file": "blog/how-to-get-rid-of-bed-bugs-in-naples/index.html",
+      "width": 1366,
+      "sourceSha256": "af77e4973c57182f581656ec3acdb925af09ddcce3633f1205c26254b0d01b14",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "blog/how-to-get-rid-of-bed-bugs-in-naples/index.html",
+      "width": 390,
+      "sourceSha256": "af77e4973c57182f581656ec3acdb925af09ddcce3633f1205c26254b0d01b14",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "e5580fa2528d2db8d9ca9b0682c70a9c40bb200be31a13aec4ab4cb468b3e8df",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "e5580fa2528d2db8d9ca9b0682c70a9c40bb200be31a13aec4ab4cb468b3e8df",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "blog/why-are-there-ants-in-my-naples-home/index.html",
+      "width": 1366,
+      "sourceSha256": "c8dcb8234f838a07907d68d2689346d5ec2395ca569464e86333c0d8b461deee",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "blog/why-are-there-ants-in-my-naples-home/index.html",
+      "width": 390,
+      "sourceSha256": "c8dcb8234f838a07907d68d2689346d5ec2395ca569464e86333c0d8b461deee",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 427
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-close",
+          "text": "",
+          "right": 405
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 403
+        },
+        {
+          "tag": "SPAN",
+          "class": "nav-dd",
+          "text": "Services ▾\n        \n          Termite ControlBed Bug Extermi",
+          "right": 403
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services ▾",
+          "right": 403
+        },
+        {
+          "tag": "SPAN",
+          "class": "nav-dd-caret",
+          "text": "▾",
+          "right": 399
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dd-panel",
+          "text": "Termite ControlBed Bug ExterminationRodent ControlAnt Contro",
+          "right": 403
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "b415252648d92b76ae3833101cc01887b0a8c3be2f6cf416e47cc7d84e0de839",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "b415252648d92b76ae3833101cc01887b0a8c3be2f6cf416e47cc7d84e0de839",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "dccc9ea9c069d15cbe4d9a562c174e5879a462b72f484dec06c7847991828c64",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 11
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "dccc9ea9c069d15cbe4d9a562c174e5879a462b72f484dec06c7847991828c64",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 11
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "sourceSha256": "64f04a47f702edf534eced7f2dda0a44cf20743334ad0a422d5e875783b45133",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 4
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "sourceSha256": "64f04a47f702edf534eced7f2dda0a44cf20743334ad0a422d5e875783b45133",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 4
+    },
+    {
+      "file": "locations/pest-control-in-old-naples/index.html",
+      "width": 1366,
+      "sourceSha256": "eefd5312b139972501cdbfdcd037926c66911ab977b596c0bb41b84204ed1839",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 14
+    },
+    {
+      "file": "locations/pest-control-in-old-naples/index.html",
+      "width": 390,
+      "sourceSha256": "eefd5312b139972501cdbfdcd037926c66911ab977b596c0bb41b84204ed1839",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 14
+    },
+    {
+      "file": "locations/pest-control-in-pelican-bay/index.html",
+      "width": 1366,
+      "sourceSha256": "22f229998c0a0ed59dd2e4ed81f1211a7e01c335489c4feeed43c1b1ec1693b9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 15
+    },
+    {
+      "file": "locations/pest-control-in-pelican-bay/index.html",
+      "width": 390,
+      "sourceSha256": "22f229998c0a0ed59dd2e4ed81f1211a7e01c335489c4feeed43c1b1ec1693b9",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 15
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "3254621a4458ff3044b4cad3cf606166a344760512bbdefc18f78ac60b351131",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "3254621a4458ff3044b4cad3cf606166a344760512bbdefc18f78ac60b351131",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "width": 1366,
+      "sourceSha256": "64f41292d8d6aa7d54c887dfdd747e3f7833242bd89bd4d3c00d7cf5c66e1770",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 26
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "width": 390,
+      "sourceSha256": "64f41292d8d6aa7d54c887dfdd747e3f7833242bd89bd4d3c00d7cf5c66e1770",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 26
+    },
+    {
+      "file": "services/bed-bug-extermination/index.html",
+      "width": 1366,
+      "sourceSha256": "f01cc337450f9ee0a69486c75ba2e4166ca5b6c8eb39a88e5d26bc3f2788003e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "services/bed-bug-extermination/index.html",
+      "width": 390,
+      "sourceSha256": "f01cc337450f9ee0a69486c75ba2e4166ca5b6c8eb39a88e5d26bc3f2788003e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "width": 1366,
+      "sourceSha256": "6a2fed9a41811edab92e2e6786ce9ae746bb2d23b1a7653f43c4e9719863957d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "width": 390,
+      "sourceSha256": "6a2fed9a41811edab92e2e6786ce9ae746bb2d23b1a7653f43c4e9719863957d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "width": 1366,
+      "sourceSha256": "8f89e825caca0dff60c27f08985d15109a73df8f49c335e7fdfae3777a6f99c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "width": 390,
+      "sourceSha256": "8f89e825caca0dff60c27f08985d15109a73df8f49c335e7fdfae3777a6f99c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "sourceSha256": "30730485557bca8bb76fc85b6c1d5eb9ec727056cfbc30c8d00f1d03ad5eb27e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 5
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "sourceSha256": "30730485557bca8bb76fc85b6c1d5eb9ec727056cfbc30c8d00f1d03ad5eb27e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 5
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "width": 1366,
+      "sourceSha256": "8576d3ebfec7041d398ccc4e74a3f80c5dcf7db0197201665597c017a65fff06",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "width": 390,
+      "sourceSha256": "8576d3ebfec7041d398ccc4e74a3f80c5dcf7db0197201665597c017a65fff06",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 27
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "width": 1366,
+      "sourceSha256": "85e6d8b9d37264c47499d039023926cea295d91f3893fa9f509afa218c42dac9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "width": 390,
+      "sourceSha256": "85e6d8b9d37264c47499d039023926cea295d91f3893fa9f509afa218c42dac9",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "width": 1366,
+      "sourceSha256": "40821a24965ffd8c882eaea38da6be5eaf928d14f7e112bd2bd72498ccc21369",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 26
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "width": 390,
+      "sourceSha256": "40821a24965ffd8c882eaea38da6be5eaf928d14f7e112bd2bd72498ccc21369",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 26
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "width": 1366,
+      "sourceSha256": "e9396dde7e28de6e6b9644704ec20c54d129a33751a41de580ddc29bb7a350a7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "width": 390,
+      "sourceSha256": "e9396dde7e28de6e6b9644704ec20c54d129a33751a41de580ddc29bb7a350a7",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n        \n        Services ▾\n        \n          Termite ",
+          "right": 427
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-close",
+          "text": "",
+          "right": 405
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 403
+        },
+        {
+          "tag": "SPAN",
+          "class": "nav-dd",
+          "text": "Services ▾\n        \n          Termite ControlBed Bug Extermi",
+          "right": 403
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services ▾",
+          "right": 403
+        },
+        {
+          "tag": "SPAN",
+          "class": "nav-dd-caret",
+          "text": "▾",
+          "right": 399
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dd-panel",
+          "text": "Termite ControlBed Bug ExterminationRodent ControlAnt Contro",
+          "right": 403
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 403
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 28
+    },
+    {
+      "file": "sitemap.html",
+      "width": 1366,
+      "sourceSha256": "a08e03bf453b79ce3be310fbe669b3d862cba3e707b527fd2bc30cbde0a1a242",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sitemap.html",
+      "width": 390,
+      "sourceSha256": "a08e03bf453b79ce3be310fbe669b3d862cba3e707b527fd2bc30cbde0a1a242",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    }
+  ]
+}

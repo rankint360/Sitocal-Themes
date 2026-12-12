@@ -1,0 +1,624 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "category/contractor-tips/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "category/costs-budgeting/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "category/costs-budgeting/page/2/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "category/kitchen-design-trends/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "category/kitchen-remodeling-guides/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "gallery/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-countertops-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-design-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-flooring-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-cascade-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-grandville-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-kentwood-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-walker-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodel-wyoming-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-window-door-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "tag/grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "tag/kitchen-remodeling-cost/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "terms-conditions/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html",
+      "brandNames": 3,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "404.html",
+      "brandNames": 3,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    }
+  ]
+}

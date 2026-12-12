@@ -1,0 +1,40 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Liftstone Workshop — Garage Door Care",
+      "description": "A considered garage door service theme for repairs, installation and overhead systems.",
+      "label": "Built to open.Ready forevery day.",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 1,
+  "issueCount": 3,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": false,
+    "SEO-GUIDE.md": false
+  }
+}

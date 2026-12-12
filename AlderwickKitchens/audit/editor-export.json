@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "alderwick-kitchens",
+  "editablePages": 63,
+  "editableFields": 7052,
+  "savedPreviews": 63,
+  "exportedEditedPages": 63,
+  "exportBytes": 9575783,
+  "exportSha256": "d1160d902ead9770315daeda7759e80c2b1f8090e1415986d502e73867d8d786",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "backflow-prevention-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "bathroom-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "burst-pipe-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "clogged-drain-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "commercial-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "disclaimer/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "downtown-hickory-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "drain-cleaning-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "emergency-plumber-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "faucet-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "financing/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "frozen-pipe-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "garbage-disposal-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "gas-leak-detection-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "gas-line-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "hydro-jetting-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kenworth-hickory-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "kitchen-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "lake-hickory-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "leak-detection-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "mountain-view-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "new-construction-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "oakwood-hickory-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "pipe-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "plumbing-service-areas-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "plumbing-services-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "property-manager-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "repiping-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "residential-plumbing-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "reviews/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "septic-to-sewer-conversion-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "sewer-camera-inspection-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "sewer-line-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "sewer-line-replacement-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "sewer-root-removal-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "slab-leak-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "st-stephens-hickory-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "sump-pump-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "tankless-water-heater-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "terms/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "toilet-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "trenchless-sewer-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "viewmont-plumber/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "water-heater-installation-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "water-heater-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "water-line-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "water-softener-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "water-treatment-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "well-pump-repair-hickory-nc/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    }
+  ]
+}

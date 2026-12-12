@@ -1,0 +1,32 @@
+{
+  "id": "duneshield",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 20,
+  "profile": {
+    "direction": "Pine-and-apricot property pest journal: a photographic inspection masthead, warm paper panels, small numbered planning notes and asymmetric documentary photo frames.",
+    "accent": "#a54825",
+    "ink": "#203d37",
+    "muted": "#536a61",
+    "surface": "#f2eee4",
+    "card": "#fffcf5",
+    "line": "#cad1c2",
+    "radius": "26px 4px 26px 4px",
+    "shadow": "0 12px 28px #173b2c12",
+    "layout": "property-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 980,
+    "relatedHeading": "Continue your property pest plan",
+    "relatedIntro": "Explore the relevant pest information, read the preparation notes and check the areas covered before arranging an inspection.",
+    "extraCss": ":root{--accent:#f2a47d;--accent-rgb:242,164,125;--accent-dark:#a54825;--accent-bright:#ffc59f;--accent-soft:#ffd1b4;--accent-tint:#fbe9dc;--teal-900:#183b33;--teal-800:#20473c;--teal-700:#285347;--teal-600:#315e51;--ink:#203d37;--ink-soft:#425b51;--muted:#536a61;--cream:#fbf7ef;--cream-2:#f1ece2}.hero-copy>p{max-width:54ch;line-height:1.7}.hero-proof h3{font:400 2rem/1 Georgia,serif;margin:0;color:#ffc59f}.hero-proof p{font-size:.9rem;line-height:1.4;margin:0;color:#dce9e4}.hero-proof>div{align-items:center;gap:.7rem}.request-card{border-radius:24px 4px 24px 4px}.button{border-radius:8px}.service-card,.benefit-card{border-radius:20px 4px 20px 4px}.premium-related--property-journal{border-top:3px solid #a54825}.premium-related--property-journal .premium-related-grid>a{border-radius:18px 4px 18px 4px}.nav-dd:focus-within .nav-dd-panel{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}.emergency-banner>img{object-position:50% 55%}.premium-photo{outline-color:#c2cbbb}.brand-mark{font-family:Georgia,serif}.main-nav{gap:1rem}@media(max-width:980px){.site-header .nav-links,.site-header .nav-call,.site-header .nav-toggle,.site-header .nav-close{display:none!important}.brand{min-width:0;flex:1}.main-nav{padding-block:1rem;height:auto;min-height:80px}.brand>span:last-child{white-space:normal}.premium-mobile-nav{flex:none}.hero-layout{grid-template-columns:1fr}.hero h1{font-size:clamp(2rem,8vw,3.2rem)}.hero-copy>p{font-size:1rem}.hero-proof{gap:1.2rem}.hero-proof h3{font-size:1.6rem}}\nmain p{font-size:max(1rem,1em)!important}.hero-copy>p{font-size:1.0625rem!important}.hero-proof p{font-size:.9375rem!important}.sc-photo-kicker{font-size:.875rem!important}\nbody{background:#fbf7ef;background-attachment:scroll}\n.hero-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.hero-proof>div{display:block;min-width:0}.hero-proof h3{margin-bottom:.45rem}@media(max-width:980px){.sticky-call{display:none!important}}\n.circle-link,.price-featured small,.newsletter small{color:#203d37!important}\n.newsletter-inner small{color:#203d37!important}",
+    "variationPrompts": [
+      "Create a lighter coastal pest-inspection theme with ivory, clay and deep pine, close-up pest photography and a property-preparation journal. Preserve all editable pages, accessible navigation, configurable SEO and disconnected enquiries.",
+      "Create a dark olive-and-cream pest-management variation focused on building managers, observation logs and follow-up visits. Use a distinct split-photo layout and restrained motion; retain complete page editing and portable ZIP exports."
+    ]
+  },
+  "deployBytes": 2368030,
+  "sourceBytes": 6793325
+}

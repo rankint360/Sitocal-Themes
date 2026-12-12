@@ -1,0 +1,29 @@
+{
+  "contract": "sitocal.portable-theme/1",
+  "sourceOfTruth": "Project-owned page documents after import",
+  "controls": [
+    "text",
+    "url",
+    "color",
+    "section-order",
+    "section-visible",
+    "section-duplicate",
+    "preset"
+  ],
+  "metadataControls": [
+    "title",
+    "description"
+  ],
+  "persistence": "Implemented by Sitocal; never write changes back to the theme origin",
+  "assetPolicy": "Copy into project storage and rewrite URLs",
+  "runtime": {
+    "mode": "demo-only",
+    "source": "assets/app.js",
+    "instruction": "Review and bundle as trusted builder code; never dynamically execute downloaded modules."
+  },
+  "limits": {
+    "images": "Stock images and their captions are preserved with their bundled assets.",
+    "collections": "Services and locations are materialized pages/cards, not live synchronized collections.",
+    "globalContent": "Header/footer copies must be promoted to shared components by the Sitocal adapter."
+  }
+}

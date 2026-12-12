@@ -1,0 +1,277 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "about-us/index.html",
+      "route": "/about-us/",
+      "title": "About Overcrest Garage Doors | Garage Door Experts",
+      "description": "Get to know Pro Garage Door USA, your local source for garage door repair, installation, opener service, and spring replacement across New York and surrounding areas.",
+      "label": "About Overcrest Garage Doors",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "What we handle",
+            "We work on garage doors. We also understand what happens when they stop working.",
+            "Our job goes beyond replacing a broken part and moving on.",
+            "A garage door is part of your home, your business, your routine, and sometimes your securi",
+            "That's how we approach every job."
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Overcrest Garage Doors | Garage Door Experts",
+      "description": "Get to know Pro Garage Door USA, your local source for garage door repair, installation, opener service, and spring replacement across New York and surrounding areas.",
+      "label": "About Overcrest Garage Doors",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "What we handle",
+            "We work on garage doors. We also understand what happens when they stop working.",
+            "Our job goes beyond replacing a broken part and moving on.",
+            "A garage door is part of your home, your business, your routine, and sometimes your securi",
+            "That's how we approach every job."
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "How to Fix a Garage Door Sensor: Step-by-Step Guide",
+      "description": "Garage door won't close? Learn how to fix a garage door sensor with simple troubleshooting, alignment and cleaning steps, plus when to call a professional.",
+      "label": "Garage Door Guides & Advice",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "Garage Door Guides & Advice",
+            "Practical articles on garage door repair, installation, openers, springs, maintenance, and"
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "route": "/category/garage-door-repair/",
+      "title": "Garage Door Repair - progaragedoorusa.com",
+      "description": "",
+      "label": "Category: Garage Door Repair",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "contact-us/index.html",
+      "route": "/contact-us/",
+      "title": "Contact Overcrest Garage Doors | Garage Door Service",
+      "description": "Need garage door repair in New York, NYC, Long Island, or North Jersey? Contact Pro Garage Door USA for repairs, installation, opener service, spring replacement, and emergency help.",
+      "label": "Contact Overcrest Garage Doors",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "Fastest ways to reach us",
+            "Prefer to write it out? Send the details and we'll follow up.",
+            "Garage door stuck? Broken spring? Door won't close? Something feels unsafe?",
+            "Our 24/7 emergency garage door service is available for urgent situations.",
+            "Get Emergency Service"
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Overcrest Garage Doors | Garage Door Service",
+      "description": "Need garage door repair in New York, NYC, Long Island, or North Jersey? Contact Pro Garage Door USA for repairs, installation, opener service, spring replacement, and emergency help.",
+      "label": "Contact Overcrest Garage Doors",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "Fastest ways to reach us",
+            "Prefer to write it out? Send the details and we'll follow up.",
+            "Garage door stuck? Broken spring? Door won't close? Something feels unsafe?",
+            "Our 24/7 emergency garage door service is available for urgent situations.",
+            "Get Emergency Service"
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "route": "/garage-doors-with-windows-7-things-to-know/",
+      "title": "Garage Doors With Windows: 7 Things to Know Before You Buy",
+      "description": "Thinking about garage doors with windows? Compare glass types, privacy, insulation, security, and cost before you buy, replace, or upgrade your garage door.",
+      "label": "Garage Doors With Windows: 7 Things to Know Before You Buy in 2026",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "route": "/how-to-fix-garage-door-sensor/",
+      "title": "Garage Door Sensor Repair: How to Fix It Yourself",
+      "description": "Garage door sensor repair made easy: step-by-step alignment, cleaning and wiring fixes for a door that won't close, plus when to call a professional.",
+      "label": "Garage Door Sensor Repair: How to Fix, Align, and Troubleshoot It Yourself",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage Door Repair in New York | Overcrest Garage Doors",
+      "description": "Pro Garage Door USA provides garage door repair, installation, opener service, spring replacement, and emergency service across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "When your garage door stops working, everything feels a little more complicated.",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "route": "/residential-garage-door-fishers-island-ny/",
+      "title": "Residential Garage Door Fishers Island NY | Overcrest Garage Doors",
+      "description": "Residential garage door Fishers Island NY guide: compare materials and styles, know when to replace, and understand cost factors before you request a quote.",
+      "label": "Residential Garage Door Fishers Island NY: A Complete Guide by Overcrest Garage Doors",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Garage Door Repair & Installation Services | Overcrest Garage Doors",
+      "description": "Explore garage door repair, installation, opener repair, spring replacement, and 24/7 emergency services for homes and businesses across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "Garage Door Services",
+      "images": 0,
+      "issues": [
+        {
+          "code": "content-outside-main",
+          "detail": [
+            "We inspect the door and its components to find what's actually failing. Then we repair the",
+            "Residential and commercial properties across New York, NYC, Long Island, Westchester, the ",
+            "A garage door that isn't working properly can become inconvenient, unsafe, or both. Gettin",
+            "Looking for garage door repair New York, garage door repair NYC, garage door repair in New",
+            "We consider the opening, property, usage, door requirements, and supporting hardware befor"
+          ]
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 11,
+  "issueCount": 29,
+  "cssIssues": [],
+  "duplicateTitles": {
+    "About Overcrest Garage Doors | Garage Door Experts": [
+      "about-us/index.html",
+      "about/index.html"
+    ],
+    "Contact Overcrest Garage Doors | Garage Door Service": [
+      "contact-us/index.html",
+      "contact/index.html"
+    ]
+  },
+  "duplicateDescriptions": {
+    "Get to know Pro Garage Door USA, your local source for garage door repair, installation, opener service, and spring replacement across New York and surrounding areas.": [
+      "about-us/index.html",
+      "about/index.html"
+    ],
+    "Need garage door repair in New York, NYC, Long Island, or North Jersey? Contact Pro Garage Door USA for repairs, installation, opener service, spring replacement, and emergency help.": [
+      "contact-us/index.html",
+      "contact/index.html"
+    ]
+  },
+  "orphanPages": [
+    "category/garage-door-repair/index.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": false,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": false,
+    "SEO-GUIDE.md": false
+  }
+}

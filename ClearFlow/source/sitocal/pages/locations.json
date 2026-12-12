@@ -1,0 +1,2312 @@
+{
+  "contract": "sitocal.portable-theme/1",
+  "id": "locations",
+  "path": "/locations/",
+  "title": "Our local service areas | ClearFlow",
+  "nodes": [
+    {
+      "id": "locations-n1",
+      "type": "element",
+      "tag": "html",
+      "attrs": {
+        "lang": "en"
+      },
+      "children": [
+        {
+          "id": "locations-n2",
+          "type": "element",
+          "tag": "head",
+          "attrs": {},
+          "children": [
+            {
+              "id": "locations-n3",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "charset": "utf-8"
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n4",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "viewport",
+                "content": "width=device-width,initial-scale=1"
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n5",
+              "type": "element",
+              "tag": "title",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "locations-n6",
+                  "type": "text",
+                  "value": "Our local service areas | ClearFlow"
+                }
+              ]
+            },
+            {
+              "id": "locations-n7",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "description",
+                "content": "Drain-care information for Palm Beach County communities."
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n8",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/styles.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n9",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-gallery.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n10",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-presentation.css"
+              },
+              "children": []
+            },
+            {
+              "id": "locations-n11",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "icon",
+                "href": "/assets/favicon.svg"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "locations-n12",
+          "type": "element",
+          "tag": "body",
+          "attrs": {
+            "class": "variant-default variant-default variant-default variant-default"
+          },
+          "children": [
+            {
+              "id": "locations-n13",
+              "type": "element",
+              "tag": "a",
+              "attrs": {
+                "class": "skip",
+                "href": "#main"
+              },
+              "children": [
+                {
+                  "id": "locations-n14",
+                  "type": "text",
+                  "value": "Skip to content"
+                }
+              ]
+            },
+            {
+              "id": "locations-n15",
+              "type": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "topbar"
+              },
+              "children": [
+                {
+                  "id": "locations-n16",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n17",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n18",
+                          "type": "text",
+                          "value": "Local drain & sewer care · Jupiter, Florida"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n19",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {
+                        "class": "secondary"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n20",
+                          "type": "text",
+                          "value": "Residential & commercial · "
+                        },
+                        {
+                          "id": "locations-n21",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n22",
+                              "type": "text",
+                              "value": "Drain & sewer services "
+                            },
+                            {
+                              "id": "locations-n23",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "aria-hidden": "true"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n24",
+                                  "type": "text",
+                                  "value": "↗"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations-n25",
+              "type": "element",
+              "tag": "header",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "locations-n26",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap header"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n27",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "aria-label": "ClearFlow home",
+                        "class": "brand",
+                        "href": "/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n28",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true",
+                            "class": "mark"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n29",
+                              "type": "text",
+                              "value": "≈"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n30",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n31",
+                              "type": "text",
+                              "value": "ClearFlow"
+                            },
+                            {
+                              "id": "locations-n32",
+                              "type": "element",
+                              "tag": "small",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n33",
+                                  "type": "text",
+                                  "value": "DRAIN & SEWER SPECIALISTS"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n34",
+                      "type": "element",
+                      "tag": "button",
+                      "attrs": {
+                        "aria-controls": "navigation",
+                        "aria-expanded": "false",
+                        "class": "menu"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n35",
+                          "type": "text",
+                          "value": "Menu ☰"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n36",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Main navigation",
+                        "class": "nav",
+                        "id": "navigation"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n37",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n38",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n39",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n40",
+                              "type": "text",
+                              "value": "Services"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n41",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/about/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n42",
+                              "type": "text",
+                              "value": "About us"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n43",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "aria-current": "page",
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n44",
+                              "type": "text",
+                              "value": "Service areas"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n45",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n46",
+                              "type": "text",
+                              "value": "Contact"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n47",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "class": "btn",
+                        "href": "/contact/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n48",
+                          "type": "text",
+                          "value": "Get an estimate "
+                        },
+                        {
+                          "id": "locations-n49",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n50",
+                      "type": "element",
+                      "tag": "details",
+                      "attrs": {
+                        "class": "premium-mobile-nav"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n51",
+                          "type": "element",
+                          "tag": "summary",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n52",
+                              "type": "text",
+                              "value": "Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n53",
+                          "type": "element",
+                          "tag": "nav",
+                          "attrs": {
+                            "aria-label": "Mobile navigation"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n54",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n55",
+                                  "type": "text",
+                                  "value": "Home"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n56",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n57",
+                                  "type": "text",
+                                  "value": "Services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n58",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n59",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n60",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n61",
+                                  "type": "text",
+                                  "value": "About"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n62",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n63",
+                                  "type": "text",
+                                  "value": "Contact"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n64",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/site-map/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n65",
+                                  "type": "text",
+                                  "value": "All pages"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations-n66",
+              "type": "element",
+              "tag": "main",
+              "attrs": {
+                "id": "main"
+              },
+              "children": [
+                {
+                  "id": "locations-n67",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-breadcrumb",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n68",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Breadcrumb"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n69",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n70",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n71",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n72",
+                              "type": "text",
+                              "value": "/"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n73",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-current": "page"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n74",
+                              "type": "text",
+                              "value": "Close to home. Ready for your neighborhood."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n75",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap page-intro",
+                    "data-section": "hero"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n76",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "crumb"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n77",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n78",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n79",
+                          "type": "text",
+                          "value": " / Service areas"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n80",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "eyebrow"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n81",
+                          "type": "text",
+                          "value": "Service areas"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n82",
+                      "type": "element",
+                      "tag": "h1",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n83",
+                          "type": "text",
+                          "value": "Close to home."
+                        },
+                        {
+                          "id": "locations-n84",
+                          "type": "element",
+                          "tag": "br",
+                          "attrs": {},
+                          "children": []
+                        },
+                        {
+                          "id": "locations-n85",
+                          "type": "text",
+                          "value": "Ready for your neighborhood."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n86",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n87",
+                          "type": "text",
+                          "value": "Find local drain-care information and services by community."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n88",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "sc-photo sc-photo--place",
+                    "data-section": "photo-guide"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n89",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n90",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Home exterior framed by a leafy garden",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1620",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/32803122.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n91",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n92",
+                          "type": "element",
+                          "tag": "p",
+                          "attrs": {
+                            "class": "sc-photo-kicker"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n93",
+                              "type": "text",
+                              "value": "Service area notes"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n94",
+                          "type": "element",
+                          "tag": "h2",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n95",
+                              "type": "text",
+                              "value": "Make access part of the plan"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n96",
+                          "type": "element",
+                          "tag": "p",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n97",
+                              "type": "text",
+                              "value": "Mention parking, building access and any site restrictions when describing the job."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n98",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "aria-label": "Illustrative service photographs",
+                    "class": "sc-photo-gallery"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n99",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n100",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "House entrance with a garden gate",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1440",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/39743618.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n101",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n102",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Tiled floor and windows in an interior",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "721",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/8146198.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n103",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "section locations",
+                    "data-section": "locations"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n104",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "wrap area-layout"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n105",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n106",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "eyebrow"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n107",
+                                  "type": "text",
+                                  "value": "Close to home"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n108",
+                              "type": "element",
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n109",
+                                  "type": "text",
+                                  "value": "Local service."
+                                },
+                                {
+                                  "id": "locations-n110",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations-n111",
+                                  "type": "text",
+                                  "value": "Across Palm Beach County."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n112",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n113",
+                                  "type": "text",
+                                  "value": "Find drain-care information for Jupiter and the Palm Beach County communities below."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n114",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "class": "btn outline",
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n115",
+                                  "type": "text",
+                                  "value": "Explore service areas "
+                                },
+                                {
+                                  "id": "locations-n116",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n117",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {
+                            "class": "area-list"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n118",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/belle-glade/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n119",
+                                  "type": "text",
+                                  "value": "Belle Glade "
+                                },
+                                {
+                                  "id": "locations-n120",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n121",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n122",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/boca-raton/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n123",
+                                  "type": "text",
+                                  "value": "Boca Raton "
+                                },
+                                {
+                                  "id": "locations-n124",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n125",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n126",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/boynton-beach/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n127",
+                                  "type": "text",
+                                  "value": "Boynton Beach "
+                                },
+                                {
+                                  "id": "locations-n128",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n129",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n130",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/briny-breezes/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n131",
+                                  "type": "text",
+                                  "value": "Briny Breezes "
+                                },
+                                {
+                                  "id": "locations-n132",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n133",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n134",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/cloud-lake/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n135",
+                                  "type": "text",
+                                  "value": "Cloud Lake "
+                                },
+                                {
+                                  "id": "locations-n136",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n137",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n138",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n139",
+                                  "type": "text",
+                                  "value": "Your neighborhood? "
+                                },
+                                {
+                                  "id": "locations-n140",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n141",
+                                      "type": "text",
+                                      "value": "↗"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n142",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap",
+                    "data-section": "quote",
+                    "id": "quote"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n143",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "quote"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n144",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n145",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "eyebrow"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n146",
+                                  "type": "text",
+                                  "value": "Let’s clear things up"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n147",
+                              "type": "element",
+                              "tag": "h2",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n148",
+                                  "type": "text",
+                                  "value": "Tell us about"
+                                },
+                                {
+                                  "id": "locations-n149",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations-n150",
+                                  "type": "text",
+                                  "value": "the blockage."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n151",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n152",
+                                  "type": "text",
+                                  "value": "Which fixture is affected? How long has it been happening? Include anything you’ve already tried."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n153",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {
+                                "class": "notice"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n154",
+                                  "type": "text",
+                                  "value": "Demo form — please use sample details. Nothing is sent or saved."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n155",
+                          "type": "element",
+                          "tag": "form",
+                          "attrs": {
+                            "data-demo": ""
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n156",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n157",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "name"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n158",
+                                      "type": "text",
+                                      "value": "Your name"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations-n159",
+                                  "type": "element",
+                                  "tag": "input",
+                                  "attrs": {
+                                    "autocomplete": "off",
+                                    "id": "name",
+                                    "maxlength": "100",
+                                    "name": "name",
+                                    "placeholder": "Alex Sample",
+                                    "required": ""
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n160",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n161",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "email"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n162",
+                                      "type": "text",
+                                      "value": "Email address"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations-n163",
+                                  "type": "element",
+                                  "tag": "input",
+                                  "attrs": {
+                                    "autocomplete": "off",
+                                    "id": "email",
+                                    "name": "email",
+                                    "placeholder": "alex@example.com",
+                                    "required": "",
+                                    "type": "email"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n164",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field full"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n165",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "service"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n166",
+                                      "type": "text",
+                                      "value": "What can we help with?"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations-n167",
+                                  "type": "element",
+                                  "tag": "select",
+                                  "attrs": {
+                                    "id": "service",
+                                    "name": "service",
+                                    "required": ""
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n168",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {
+                                        "value": ""
+                                      },
+                                      "children": [
+                                        {
+                                          "id": "locations-n169",
+                                          "type": "text",
+                                          "value": "Choose a service"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n170",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n171",
+                                          "type": "text",
+                                          "value": "Commercial Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n172",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n173",
+                                          "type": "text",
+                                          "value": "Drain Snaking"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n174",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n175",
+                                          "type": "text",
+                                          "value": "Hydro Jetting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n176",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n177",
+                                          "type": "text",
+                                          "value": "Sewer Line Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n178",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n179",
+                                          "type": "text",
+                                          "value": "Drain Repair and Replacement"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n180",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n181",
+                                          "type": "text",
+                                          "value": "Grease Trap Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n182",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n183",
+                                          "type": "text",
+                                          "value": "Toilet Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n184",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n185",
+                                          "type": "text",
+                                          "value": "Kitchen Sink Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n186",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n187",
+                                          "type": "text",
+                                          "value": "Tub and Shower Drain Cleaning"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n188",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n189",
+                                          "type": "text",
+                                          "value": "Video Camera Drain Inspection"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "locations-n190",
+                                      "type": "element",
+                                      "tag": "option",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n191",
+                                          "type": "text",
+                                          "value": "I’m not sure yet"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n192",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "field full"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n193",
+                                  "type": "element",
+                                  "tag": "label",
+                                  "attrs": {
+                                    "for": "message"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n194",
+                                      "type": "text",
+                                      "value": "Tell us what’s happening"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations-n195",
+                                  "type": "element",
+                                  "tag": "textarea",
+                                  "attrs": {
+                                    "id": "message",
+                                    "maxlength": "2000",
+                                    "name": "message",
+                                    "placeholder": "For example: the kitchen sink is draining slowly."
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n196",
+                              "type": "element",
+                              "tag": "button",
+                              "attrs": {
+                                "class": "btn",
+                                "type": "submit"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n197",
+                                  "type": "text",
+                                  "value": "Try estimate form "
+                                },
+                                {
+                                  "id": "locations-n198",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n199",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {
+                                "class": "form-note"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n200",
+                                  "type": "text",
+                                  "value": "Demo only. No booking, payment, or service connection."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n201",
+                              "type": "element",
+                              "tag": "div",
+                              "attrs": {
+                                "class": "status",
+                                "role": "status",
+                                "tabindex": "-1"
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n202",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-related premium-related--journal",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n203",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n204",
+                          "type": "text",
+                          "value": "Plan your drain care"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n205",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "locations-n206",
+                          "type": "text",
+                          "value": "Compare inspection and cleaning options, or check the areas our team serves."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n207",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "premium-related-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n208",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/belle-glade/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n209",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n210",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Belle Glade."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n211",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n212",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Belle Glade."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n213",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n214",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n215",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/boca-raton/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n216",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n217",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Boca Raton."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n218",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n219",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Boca Raton."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n220",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n221",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n222",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/boynton-beach/"
+                          },
+                          "children": [
+                            {
+                              "id": "locations-n223",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n224",
+                                  "type": "text",
+                                  "value": "Clear drains. Closer to Boynton Beach."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n225",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n226",
+                                  "type": "text",
+                                  "value": "Explore drain-service options for Boynton Beach."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n227",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n228",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "locations-n229",
+              "type": "element",
+              "tag": "footer",
+              "attrs": {
+                "class": "footer"
+              },
+              "children": [
+                {
+                  "id": "locations-n230",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n231",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "footer-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n232",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n233",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "aria-label": "ClearFlow home",
+                                "class": "brand",
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n234",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true",
+                                    "class": "mark"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "locations-n235",
+                                      "type": "text",
+                                      "value": "≈"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "locations-n236",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {},
+                                  "children": [
+                                    {
+                                      "id": "locations-n237",
+                                      "type": "text",
+                                      "value": "ClearFlow"
+                                    },
+                                    {
+                                      "id": "locations-n238",
+                                      "type": "element",
+                                      "tag": "small",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "locations-n239",
+                                          "type": "text",
+                                          "value": "DRAIN & SEWER SPECIALISTS"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n240",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n241",
+                                  "type": "text",
+                                  "value": "Clear drains. Clear answers."
+                                },
+                                {
+                                  "id": "locations-n242",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations-n243",
+                                  "type": "text",
+                                  "value": "Drain cleaning, inspection and repair."
+                                },
+                                {
+                                  "id": "locations-n244",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations-n245",
+                                  "type": "text",
+                                  "value": "Jupiter & Palm Beach County, Florida."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n246",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n247",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n248",
+                                  "type": "text",
+                                  "value": "Explore"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n249",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n250",
+                                  "type": "text",
+                                  "value": "About us"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n251",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n252",
+                                  "type": "text",
+                                  "value": "Our services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n253",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n254",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n255",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n256",
+                                  "type": "text",
+                                  "value": "Get an estimate"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n257",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n258",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n259",
+                                  "type": "text",
+                                  "value": "Drain care"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n260",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/commercial-drain-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n261",
+                                  "type": "text",
+                                  "value": "Commercial Drain Cleaning"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n262",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/drain-snaking/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n263",
+                                  "type": "text",
+                                  "value": "Drain Snaking"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n264",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/hydro-jetting/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n265",
+                                  "type": "text",
+                                  "value": "Hydro Jetting"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n266",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/sewer-line-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n267",
+                                  "type": "text",
+                                  "value": "Sewer Line Cleaning"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n268",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n269",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n270",
+                                  "type": "text",
+                                  "value": "Based in Jupiter"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n271",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "locations-n272",
+                                  "type": "text",
+                                  "value": "Palm Beach County"
+                                },
+                                {
+                                  "id": "locations-n273",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "locations-n274",
+                                  "type": "text",
+                                  "value": "Florida"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n275",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/privacy/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n276",
+                                  "type": "text",
+                                  "value": "Privacy information"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "locations-n277",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/terms/"
+                              },
+                              "children": [
+                                {
+                                  "id": "locations-n278",
+                                  "type": "text",
+                                  "value": "Demo terms"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "locations-n279",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "bottom"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n280",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n281",
+                              "type": "text",
+                              "value": "© 2026 ClearFlow"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "locations-n282",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "locations-n283",
+                              "type": "text",
+                              "value": "Demonstration website · No live bookings."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "locations-n284",
+                  "type": "element",
+                  "tag": "nav",
+                  "attrs": {
+                    "aria-label": "Website directory",
+                    "class": "premium-footer-nav"
+                  },
+                  "children": [
+                    {
+                      "id": "locations-n285",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/site-map/"
+                      },
+                      "children": [
+                        {
+                          "id": "locations-n286",
+                          "type": "text",
+                          "value": "Browse all pages"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "locations-n67",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n75",
+      "type": "hero",
+      "label": "hero",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n88",
+      "type": "photo-guide",
+      "label": "photo-guide",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n98",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n103",
+      "type": "locations",
+      "label": "locations",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n142",
+      "type": "quote",
+      "label": "quote",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "locations-n202",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    }
+  ],
+  "metadata": [
+    {
+      "kind": "title",
+      "nodeId": "locations-n6",
+      "property": "value"
+    },
+    {
+      "kind": "description",
+      "nodeId": "locations-n7",
+      "property": "attrs.content"
+    }
+  ]
+}

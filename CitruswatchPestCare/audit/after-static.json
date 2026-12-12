@@ -1,0 +1,327 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Citruswatch Pest Care",
+      "description": "Find the right service or information page using the website directory.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Citruswatch Pest Care | Local Pest Control DeLand FL",
+      "description": "Learn how Citruswatch Pest Care approaches local pest-control calls in DeLand, Florida with inspection, identification, targeted control and prevention.",
+      "label": "Local pest-control information built around DeLand properties",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/ants-and-cockroaches-florida-homes/index.html",
+      "route": "/blog/ants-and-cockroaches-florida-homes/",
+      "title": "Ants and Cockroaches in Florida Homes: What the Activity Tells You | Citruswatch Pest Care",
+      "description": "Learn how ant trails, roach species, moisture, food and entry points help explain pest activity in DeLand and other Central Florida homes.",
+      "label": "Ants and Cockroaches in Florida Homes: What the Activity Tells You",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/bed-bug-prevention-travel-used-furniture/index.html",
+      "route": "/blog/bed-bug-prevention-travel-used-furniture/",
+      "title": "Bed Bug Prevention After Travel or Used Furniture: A Practical Inspection Guide | Citruswatch Pest Care",
+      "description": "Learn how to reduce bed bug introduction risk from luggage, hotels, overnight travel and secondhand furniture without relying on panic or unnecessary pesticide use.",
+      "label": "Bed Bug Prevention After Travel or Used Furniture: A Practical Inspection Guide",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/florida-pest-season-calendar-deland/index.html",
+      "route": "/blog/florida-pest-season-calendar-deland/",
+      "title": "Florida Pest Season Calendar for DeLand Homeowners | Citruswatch Pest Care",
+      "description": "A practical DeLand pest season calendar explaining how rain, heat, humidity and cooler weather influence ants, roaches, mosquitoes, rodents, fleas and wasps.",
+      "label": "Florida Pest Season Calendar for DeLand Homeowners",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Pest Control Blog & Florida Pest Guides | Citruswatch Pest Care",
+      "description": "In-depth pest-control guides for DeLand and Central Florida homeowners covering seasonal pests, ants, roaches, rodents, mosquitoes and bed bugs.",
+      "label": "DeLand Pest Control Blog",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/mosquito-prevention-deland-volusia/index.html",
+      "route": "/blog/mosquito-prevention-deland-volusia/",
+      "title": "Mosquito Prevention in DeLand: Standing Water, Rainfall and Volusia County Resources | Citruswatch Pest Care",
+      "description": "A DeLand mosquito prevention guide covering breeding water, yard inspections, vegetation, repellents and how Volusia County Mosquito Control serves the area.",
+      "label": "Mosquito Prevention in DeLand: Standing Water, Rainfall and Volusia County Resources",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/rodent-proofing-deland-homes/index.html",
+      "route": "/blog/rodent-proofing-deland-homes/",
+      "title": "Rodent-Proofing DeLand Homes: Entry Points, Attics, Garages and Exclusion | Citruswatch Pest Care",
+      "description": "A detailed rodent-proofing guide for DeLand homeowners covering roof rats, mice, entry points, exclusion, traps, sanitation and safe cleanup.",
+      "label": "Rodent-Proofing DeLand Homes: Entry Points, Attics, Garages and Exclusion",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Citruswatch Pest Care | Call (555) 010-0191",
+      "description": "Call Citruswatch Pest Care at (555) 010-0191 for pest-control help in DeLand, FL. Open daily 7 AM–11 PM.",
+      "label": "Call Citruswatch Pest Care",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "faq/index.html",
+      "route": "/faq/",
+      "title": "Pest Control FAQ DeLand FL | Citruswatch Pest Care",
+      "description": "Answers to common DeLand pest-control questions about ants, roaches, bed bugs, rodents, mosquitoes, wasps, fleas, treatment and prevention.",
+      "label": "DeLand pest control FAQ",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control DeLand FL | Same-Week Service | Citruswatch Pest Care",
+      "description": "Local pest control in DeLand, FL. Ants, roaches, spiders, bed bugs, fleas, rodents, mosquitoes, and stinging insects. Call (555) 010-0191 for fast, honest service.",
+      "label": "Pest control for DeLand homes and businesses",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/beresford-woods/index.html",
+      "route": "/locations/beresford-woods/",
+      "title": "Pest Control Beresford Woods DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Beresford Woods, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Beresford Woods",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/cresswind-deland/index.html",
+      "route": "/locations/cresswind-deland/",
+      "title": "Pest Control Cresswind DeLand DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Cresswind DeLand, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Cresswind DeLand",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/delaney-reserve/index.html",
+      "route": "/locations/delaney-reserve/",
+      "title": "Pest Control Delaney Reserve DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Delaney Reserve, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Delaney Reserve",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/historic-downtown-stetson/index.html",
+      "route": "/locations/historic-downtown-stetson/",
+      "title": "Pest Control Historic Downtown / Stetson University Area DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Historic Downtown / Stetson University Area, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Historic Downtown / Stetson University Area",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Pest Control Service Areas in DeLand FL | Citruswatch Pest Care",
+      "description": "Explore Citruswatch Pest Care service areas across Victoria Park, Cresswind, Historic Downtown/Stetson, North DeLand, South DeLand and more.",
+      "label": "Local pest control across DeLand neighborhoods",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/north-deland/index.html",
+      "route": "/locations/north-deland/",
+      "title": "Pest Control North DeLand DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in North DeLand, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in North DeLand",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/pelham-park/index.html",
+      "route": "/locations/pelham-park/",
+      "title": "Pest Control Pelham Park DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Pelham Park, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Pelham Park",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/seasons-at-grandview-gardens/index.html",
+      "route": "/locations/seasons-at-grandview-gardens/",
+      "title": "Pest Control Seasons at Grandview Gardens DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Seasons at Grandview Gardens, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Seasons at Grandview Gardens",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/south-deland-lake-beresford/index.html",
+      "route": "/locations/south-deland-lake-beresford/",
+      "title": "Pest Control South DeLand / Lake Beresford Area DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in South DeLand / Lake Beresford Area, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in South DeLand / Lake Beresford Area",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/trinity-gardens/index.html",
+      "route": "/locations/trinity-gardens/",
+      "title": "Pest Control Trinity Gardens DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Trinity Gardens, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Trinity Gardens",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/victoria-park/index.html",
+      "route": "/locations/victoria-park/",
+      "title": "Pest Control Victoria Park DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Victoria Park, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Victoria Park",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/woodland-village/index.html",
+      "route": "/locations/woodland-village/",
+      "title": "Pest Control Woodland Village DeLand FL | Citruswatch Pest Care",
+      "description": "Pest control in Woodland Village, DeLand, FL for ants, roaches, spiders, rodents, bed bugs, fleas, mosquitoes, wasps and more. Call (555) 010-0191.",
+      "label": "Pest control in Woodland Village",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "title": "Privacy Policy | Citruswatch Pest Care",
+      "description": "Privacy policy for Citruswatch Pest Care.",
+      "label": "Privacy Policy",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "services/bed-bug-treatment/index.html",
+      "route": "/services/bed-bug-treatment/",
+      "title": "Bed Bug Treatment DeLand FL | Citruswatch Pest Care",
+      "description": "Bed Bug Treatment in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Bed Bug Treatment in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/flea-treatment/index.html",
+      "route": "/services/flea-treatment/",
+      "title": "Flea Treatment DeLand FL | Citruswatch Pest Care",
+      "description": "Flea Treatment in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Flea Treatment in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/fly-control/index.html",
+      "route": "/services/fly-control/",
+      "title": "Fly Control DeLand FL | Citruswatch Pest Care",
+      "description": "Fly Control in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Fly Control in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/general-pest-control/index.html",
+      "route": "/services/general-pest-control/",
+      "title": "General Pest Control DeLand FL | Citruswatch Pest Care",
+      "description": "General Pest Control in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "General Pest Control in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Services DeLand FL | Citruswatch Pest Care",
+      "description": "Explore pest control services in DeLand, FL for ants, roaches, spiders, bed bugs, rodents, mosquitoes, wasps, fleas and flies. Call (555) 010-0191.",
+      "label": "Pest control services for DeLand homes and businesses",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "route": "/services/mosquito-control/",
+      "title": "Mosquito Control DeLand FL | Citruswatch Pest Care",
+      "description": "Mosquito Control in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Mosquito Control in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "route": "/services/rodent-control/",
+      "title": "Rodent Control DeLand FL | Citruswatch Pest Care",
+      "description": "Rodent Control in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Rodent Control in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/wasp-and-stinging-insect-control/index.html",
+      "route": "/services/wasp-and-stinging-insect-control/",
+      "title": "Wasp & Yellow Jacket Control DeLand FL | Citruswatch Pest Care",
+      "description": "Wasp & Yellow Jacket Control in DeLand, FL. Learn common signs, treatment approach, prevention steps and FAQs. Call (555) 010-0191 daily 7 AM–11 PM.",
+      "label": "Wasp & Yellow Jacket Control in DeLand, FL",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Citruswatch Pest Care",
+      "description": "Find every Citruswatch Pest Care service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "terms/index.html",
+      "route": "/terms/",
+      "title": "Terms of Service | Citruswatch Pest Care",
+      "description": "Website terms for Citruswatch Pest Care.",
+      "label": "Terms of Service",
+      "images": 0,
+      "issues": []
+    }
+  ],
+  "htmlCount": 34,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

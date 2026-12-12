@@ -1,0 +1,936 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | SlabTrace Survey",
+      "description": "",
+      "label": "Page not found",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About SlabTrace Survey | about slab leak detection baltimore",
+      "description": "Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs.",
+      "label": "About slab leak detection in baltimore",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1f09f2bc07.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": ""
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": ""
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": ""
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": ""
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Blog | SlabTrace Survey",
+      "description": "Practical guides and local trade tips for slab leak detection  in baltimore.",
+      "label": "Slab leak detection  insights for baltimore",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/842dc68e87.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/842dc68e87.jpg"
+        }
+      ]
+    },
+    {
+      "file": "blog/price-of-slab-leak-detection-in-baltimore/index.html",
+      "route": "/blog/price-of-slab-leak-detection-in-baltimore/",
+      "title": "Price of Slab Leak Detection in Baltimore",
+      "description": "Discover the price of slab leak detection in Baltimore and what factors influence the cost.",
+      "label": "price of slab leak detection in baltimore",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/842dc68e87.jpg"
+        }
+      ]
+    },
+    {
+      "file": "blog/slab-leak-diy/index.html",
+      "route": "/blog/slab-leak-diy/",
+      "title": "Slab Leak DIY Tips for Homeowners in Baltimore",
+      "description": "Explore expert slab leak DIY techniques and tips for effective detection and repair in Baltimore with our comprehensive guide.",
+      "label": "slab leak DIY",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/842dc68e87.jpg"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact SlabTrace Survey | Slab Leak Detection in baltimore",
+      "description": "Get in touch with slab leak detection baltimore. Call us for immediate assistance or to inquire about slab leak detection services today!",
+      "label": "Contact Slab Leak Detection Baltimore",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Slab leak detection in baltimore | baltimore | SlabTrace Survey",
+      "description": "For reliable slab leak detection in baltimore, choose SlabTrace Survey. Our expert team offers the best slab leak detection services in the area.",
+      "label": "Locate the evidence before opening the floor.",
+      "images": 11,
+      "issues": [
+        {
+          "code": "duplicate-dom-ids"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/0c5529c300.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "",
+      "description": "",
+      "label": "Proudly serving the baltimore area",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-title"
+        },
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/slab-leak-detection-in-canton/index.html",
+      "route": "/locations/slab-leak-detection-in-canton/",
+      "title": "slab leak detection in Canton | emergency slab leak detection Canton",
+      "description": "slab leak detection in Canton is essential for homeowners. Get emergency slab leak detection services today. Call us for a free estimate!",
+      "label": "Reliable Slab Leak Detection in Canton",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1f09f2bc07.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/53b69e4b1c.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b4d79259ff.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1bb19fbdc9.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "locations/slab-leak-detection-in-fells-point/index.html",
+      "route": "/locations/slab-leak-detection-in-fells-point/",
+      "title": "slab leak detection in Fells Point | emergency slab leak detection Fells Point",
+      "description": "slab leak detection in Fells Point ensures your home stays safe. Get emergency slab leak detection services from our expert team today!",
+      "label": "Expert Slab Leak Detection in Fells Point",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ef235a067b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b4d79259ff.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/51fb667ba3.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "locations/slab-leak-detection-in-inner-harbor/index.html",
+      "route": "/locations/slab-leak-detection-in-inner-harbor/",
+      "title": "slab leak detection in Inner Harbor | emergency services",
+      "description": "For slab leak detection in Inner Harbor, trust our emergency services for quick response and expert solutions. Call us today for immediate assistance!",
+      "label": "Expert Slab Leak Detection in Inner Harbor",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2090b19094.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1bb19fbdc9.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ef235a067b.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "locations/slab-leak-detection-in-mount-vernon/index.html",
+      "route": "/locations/slab-leak-detection-in-mount-vernon/",
+      "title": "slab leak detection in Mount Vernon | emergency slab leak detection Mount Vernon",
+      "description": "Get reliable slab leak detection in Mount Vernon. Our emergency slab leak detection services are available for prompt assistance. Call us today!",
+      "label": "Reliable Slab Leak Detection in Mount Vernon",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b4d79259ff.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/51fb667ba3.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/53b69e4b1c.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | SlabTrace Survey",
+      "description": "Read our Privacy Policy to understand how SlabTrace Survey collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Slab leak detection services in baltimore",
+      "description": "Explore our comprehensive slab leak detection services in baltimore. We provide expert solutions for all your slab leak needs.",
+      "label": "Our slab leak detection services",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/0c5529c300.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "services/leak-location-services/index.html",
+      "route": "/services/leak-location-services/",
+      "title": "Leak Location Services in Baltimore | Baltimore Leak Detection Services",
+      "description": "Leak location services in Baltimore are essential for preventing costly water damage. Contact us for professional leak detection solutions today!",
+      "label": "Leak Location Services in Baltimore for Your Peace of Mind",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1f09f2bc07.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "services/slab-leak-detection/index.html",
+      "route": "/services/slab-leak-detection/",
+      "title": "slab leak detection in baltimore | baltimore slab leak detection services",
+      "description": "slab leak detection in baltimore is crucial for homeowners. Our baltimore slab leak detection services ensure your home stays safe and dry.",
+      "label": "Expert slab leak detection in baltimore",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1f09f2bc07.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "services/slab-leak-repair/index.html",
+      "route": "/services/slab-leak-repair/",
+      "title": "Slab Leak Repair in Baltimore | Affordable Solutions",
+      "description": "Slab leak repair in Baltimore is crucial for homeowners. Get professional and affordable slab leak repair services today. Call for a free estimate!",
+      "label": "Expert Slab Leak Repair in Baltimore You Can Trust",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7e66af20d0.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1f09f2bc07.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ec3f0a13c2.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "services/water-line-inspection/index.html",
+      "route": "/services/water-line-inspection/",
+      "title": "Water Line Inspection in Baltimore | Local Water Line Inspection in Baltimore",
+      "description": "Water line inspection in Baltimore is crucial for identifying leaks early. Our local water line inspection in Baltimore ensures your pipes are secure. Call now!",
+      "label": "Water Line Inspection in Baltimore for Secure Pipes",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7851550777.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/2840978f9a.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/6493cc384d.jpeg"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "name"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "phone"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "email"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "service"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "message"
+        }
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | SlabTrace Survey",
+      "description": "",
+      "label": "Page index",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 19,
+  "issueCount": 195,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [
+    "sitemap.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "width": 1366,
+    "checked": 138,
+    "skipped": 3,
+    "findings": [
+      {
+        "text": "Explore all pest guides",
+        "tag": "A",
+        "classes": "btn btn-outline",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 1,
+        "minimum": 4.5
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "checked": 138,
+    "skipped": 3,
+    "findings": [
+      {
+        "text": "Explore all pest guides",
+        "tag": "A",
+        "classes": "btn btn-outline",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 1,
+        "minimum": 4.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "liftstone-workshop",
+  "editablePages": 2,
+  "editableFields": 60,
+  "savedPreviews": 2,
+  "exportedEditedPages": 2,
+  "exportBytes": 2593534,
+  "exportSha256": "aab7731587895ad8d038232c8d513b8616f6f64cd172fcbee7f707de32cdef5a",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

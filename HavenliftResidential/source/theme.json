@@ -1,0 +1,176 @@
+{
+  "id": "havenlift-residential",
+  "name": "Havenlift Residential",
+  "version": "1.1.0",
+  "category": "Residential garage door services",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage door care for everyday life | Havenlift Residential",
+      "description": "Explore For the dooryou count on.Every day.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "For the dooryou count on.Every day.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/residential-hero.webp",
+      "imageAlt": "Contemporary home with a garage, landscaped driveway and greenery",
+      "fieldCount": 72
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Request a service visit | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Let’s start with the symptom.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Let’s start with the symptom.",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 21
+    },
+    {
+      "file": "door-installation/index.html",
+      "route": "/door-installation/",
+      "title": "A new door, properly considered | Havenlift Residential",
+      "description": "Explore A new door, properly considered. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "A new door, properly considered",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "A new door, properly considered",
+          "route": "/door-installation/"
+        }
+      ],
+      "image": "/assets/residential-hero.webp",
+      "imageAlt": "Residential home and garage",
+      "fieldCount": 23
+    },
+    {
+      "file": "opener-service/index.html",
+      "route": "/opener-service/",
+      "title": "Openers & everyday access | Havenlift Residential",
+      "description": "Explore Openers & everyday access. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Openers & everyday access",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Openers & everyday access",
+          "route": "/opener-service/"
+        }
+      ],
+      "image": "/assets/residential-hero.webp",
+      "imageAlt": "Residential home and garage",
+      "fieldCount": 23
+    },
+    {
+      "file": "projects/index.html",
+      "route": "/projects/",
+      "title": "Project photography | Havenlift Residential",
+      "description": "Explore Look at the whole frontage.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Look at the whole frontage.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Look at the whole frontage.",
+          "route": "/projects/"
+        }
+      ],
+      "image": "/assets/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 17
+    },
+    {
+      "file": "safety-inspection/index.html",
+      "route": "/safety-inspection/",
+      "title": "Visual safety-inspection checklist | Havenlift Residential",
+      "description": "Explore Notice a change.Know when to pause.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Notice a change.Know when to pause.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Notice a change.Know when to pause.",
+          "route": "/safety-inspection/"
+        }
+      ],
+      "image": "/assets/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 33
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Havenlift Residential",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 7
+    },
+    {
+      "file": "spring-repair/index.html",
+      "route": "/spring-repair/",
+      "title": "Springs, cables & balance | Havenlift Residential",
+      "description": "Explore Springs, cables & balance. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Springs, cables & balance",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Springs, cables & balance",
+          "route": "/spring-repair/"
+        }
+      ],
+      "image": "/assets/residential-hero.webp",
+      "imageAlt": "Residential home and garage",
+      "fieldCount": 23
+    }
+  ],
+  "editorCompatibility": "sitocal.library-project/1 HTML adapter; editable copy, FAQs and metadata",
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
+}

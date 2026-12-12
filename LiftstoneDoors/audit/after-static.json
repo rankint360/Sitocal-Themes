@@ -1,0 +1,48 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Liftstone Doors",
+      "description": "Use the complete directory to find a service or information page.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Liftstone Doors — Garage Door Repair Theme",
+      "description": "Editable garage door repair theme with service, project, location and quote sections.",
+      "label": "Garage door care, with a clear plan.",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Liftstone Doors",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    }
+  ],
+  "htmlCount": 3,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

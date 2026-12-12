@@ -1,0 +1,52 @@
+{
+  "id": "ridgestead-roofing",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 16,
+  "currentPages": 18,
+  "responsiveChecks": 54,
+  "editablePages": 17,
+  "profile": {
+    "direction": "Claret-and-limestone roofing service journal: broad documentary hero, warm inspection callouts and concise service cards.",
+    "accent": "#7e3e42",
+    "ink": "#392d32",
+    "muted": "#655359",
+    "surface": "#f0ebe3",
+    "card": "#fffaf3",
+    "line": "#d8cbc6",
+    "radius": "24px 6px 24px 6px",
+    "shadow": "0 12px 28px #2037410c",
+    "layout": "roof-service-journal",
+    "heading": "Arial,sans-serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Plan the next stage of roof care",
+    "relatedIntro": "Compare repair, replacement and inspection guidance, then find the right contact details.",
+    "extraCss": "body{background:#fffaf3}.atelier-photo{overflow:hidden;border-radius:90px 0 0 0}.atelier-photo img{outline:0;box-shadow:none;border-radius:0!important}.atelier-copy h1{font-weight:400}.roof-drop{position:relative}.roof-drop>summary{color:white;cursor:pointer;padding:.75rem 0}.roof-drop[open]>.roof-drop-panel{opacity:1!important;visibility:visible!important;display:block!important;z-index:100;color:#392d32}.roof-drop-panel a{color:#392d32!important}.roof-faq{border:1px solid #d5cbbb;border-radius:12px;margin:.75rem 0;background:#fffaf3}.roof-faq summary{padding:1.25rem;font-weight:600;cursor:pointer;font-size:1.05rem}.roof-faq p{padding:0 1.25rem 1.25rem;line-height:1.75}.premium-photo-notes--roof-atelier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--roof-atelier img{height:270px;width:100%;object-fit:cover}.premium-photo-notes--roof-atelier figcaption{padding:1rem 0;border-bottom:1px solid #7e3e42;color:#52616a}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{color:#fff;background:#392d32}.premium-mobile-nav nav a{color:#392d32!important}.demo-note{color:white}header a[data-site-brand]>div>span:first-child{font-size:1.3rem}@media(max-width:1100px){header nav,header button{display:none!important}.atelier-copy{padding:4rem 1.5rem}.atelier-photo{border-radius:60px 0 0 0}}@media(max-width:1100px){header nav:not(.premium-mobile-nav nav){display:none!important}.premium-mobile-nav[open] nav{display:flex!important;flex-direction:column;align-items:stretch}.premium-mobile-nav nav a{color:#392d32!important}.premium-mobile-nav{position:relative}.premium-mobile-nav nav{position:absolute;right:0;top:100%;min-width:230px;background:#fffaf3;border:1px solid #d5cbbb;padding:1rem;z-index:150}header a[data-site-brand]>div>span:first-child{font-size:1.1rem}}.bg-secondary p{color:#392d32!important}.bg-secondary h2{color:#392d32!important}.bg-secondary p,.bg-secondary h2{color:#10252e!important}:root{--primary:354 34% 33%;--secondary:340 14% 20%;--accent:32 45% 83%}.bg-primary{background:#7e3e42!important}.bg-secondary{background:#392d32!important;color:white}.bg-secondary p,.bg-secondary h2{color:white!important}header{background:#392d32!important}main>section.h-screen{min-height:680px;height:auto;padding:7rem 0;isolation:isolate}main>section.h-screen>div:first-child:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#24191fe8,#24191f9c)}main>section.h-screen h1{max-width:20ch;margin-left:auto;margin-right:auto;line-height:1.08}main>section.h-screen .bg-primary{background:#f1d8b8!important;color:#392d32!important}.text-primary{color:#7e3e42!important}.premium-photo-notes--roof-service-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--roof-service-journal img{height:270px;width:100%;object-fit:cover}.premium-photo-notes--roof-service-journal figcaption{padding:1rem 0;color:#655359;border-bottom:2px solid #7e3e42}@media(max-width:700px){main>section.h-screen{padding:4rem 0;min-height:610px}}main>section.h-screen{background:#392d32}header a.bg-primary{color:#392d32!important;background:#f1d8b8!important}",
+    "photoNotes": {
+      "label": "Roofing and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/38749884.jpg",
+          "alt": "Roofing crew laying a membrane on a flat roof",
+          "caption": "Flat-roof membrane installation context"
+        },
+        {
+          "src": "/assets/pexels/38749885.jpg",
+          "alt": "Roofing workers preparing a flat roof membrane",
+          "caption": "Material preparation and roof detailing"
+        },
+        {
+          "src": "/assets/pexels/residential-hero.webp",
+          "alt": "Residential home with landscaped driveway and garage",
+          "caption": "Roof care is part of maintaining the whole property"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a claret-and-limestone residential roofing theme with a documentary roof hero, practical inspection notes and bold service cards. Preserve all editable routes.",
+      "Create a charcoal-and-tan roofing contractor theme with storm assessment photographs, material comparison cards and clear native FAQs. Keep portable SEO exports."
+    ]
+  },
+  "deployBytes": 3567820,
+  "sourceBytes": 7806904
+}

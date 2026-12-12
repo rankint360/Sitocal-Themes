@@ -1,0 +1,172 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "blog/5-best-neighborhoods-in-naples-for-effective-pest-management/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/why-is-my-pest-control-not-working-in-old-naples/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 3,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "integrated-pest-management-ipm/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-for-restaurants/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-for-schools/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-for-warehouses/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-golden-gate/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-lely-resort/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-old-naples/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-park-shore/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "pest-control-pelican-bay/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "residential-pest-control/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

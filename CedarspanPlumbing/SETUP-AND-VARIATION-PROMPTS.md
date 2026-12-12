@@ -1,13 +1,20 @@
-# Cedarspan Plumbing — 1.0.0
+# Cedarspan Plumbing 1.1.0
 
-Reference-layout plumbing theme with 53 editable static pages. Extract the deployment ZIP with index.html at the root for Cloudflare Pages or Netlify. No WordPress server, build command or runtime dependencies required. Source ZIP includes source/, artwork and this guide.
+Navy-and-burnished-orange neighborhood plumbing firm: branded crew and vehicle photography, clear local service guidance, warm white reading cards and restrained rounded frames.
 
-Sitocal imports the deployment ZIP through its HTML library adapter. Headings, copy, metadata and image descriptions are editable; saved content appears in draft preview and exported ZIP. All CSS, photographs and fonts are local. Native disclosures replace script-based accordions and mobile navigation. Source lazy-loaded photos and parallax backgrounds work statically. Third-party lead embeds are replaced with local demo forms. Forms, calls, bookings and payments are disconnected.
+## Deployment
 
-All 53 reachable source pages are retained. The original has 16 unavailable internal targets; SOURCE-LINK-REPAIRS.json records their replacements with existing related service, coverage or homepage pricing content. No nonexistent city pages are claimed. Replace sample business details, reviews, qualifications, badges, prices and contact details before publishing a real business website.
+Extract `cedarspan-plumbing-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
-Edit source/assets/theme.css for portable enhancements; hashed style files preserve original page-specific layout styles. Edit source/*/index.html for content; theme.json lists all routes. The shared library workflow prefixes paths and automatically deploys versioned deployment ZIPs.
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a deep-navy and limestone plumbing variation with a split technician-photo hero, inspection checklist and repair-versus-replacement guide. Preserve the complete editable service/location page inventory and disconnected forms.
-2. Create a warm-clay and charcoal plumbing variation with a numbered job timeline, before/after project panels and a service-area directory. Keep local assets, native accordions, responsive menus and portable exports.
+
+1. Create a navy-and-warm-white local plumbing theme with technician photography, emergency preparation notes and a clear repair timeline. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.
+2. Create a forest-and-brass residential plumbing journal with fixture photo plates, accessible service FAQs and neighborhood service cards. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.

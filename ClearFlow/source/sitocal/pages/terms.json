@@ -1,0 +1,1534 @@
+{
+  "contract": "sitocal.portable-theme/1",
+  "id": "terms",
+  "path": "/terms/",
+  "title": "Demo terms | ClearFlow",
+  "nodes": [
+    {
+      "id": "terms-n1",
+      "type": "element",
+      "tag": "html",
+      "attrs": {
+        "lang": "en"
+      },
+      "children": [
+        {
+          "id": "terms-n2",
+          "type": "element",
+          "tag": "head",
+          "attrs": {},
+          "children": [
+            {
+              "id": "terms-n3",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "charset": "utf-8"
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n4",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "viewport",
+                "content": "width=device-width,initial-scale=1"
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n5",
+              "type": "element",
+              "tag": "title",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "terms-n6",
+                  "type": "text",
+                  "value": "Demo terms | ClearFlow"
+                }
+              ]
+            },
+            {
+              "id": "terms-n7",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "description",
+                "content": "Usage information for this demonstration."
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n8",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/styles.css"
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n9",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-gallery.css"
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n10",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-presentation.css"
+              },
+              "children": []
+            },
+            {
+              "id": "terms-n11",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "icon",
+                "href": "/assets/favicon.svg"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "terms-n12",
+          "type": "element",
+          "tag": "body",
+          "attrs": {
+            "class": "variant-default variant-default variant-default variant-default"
+          },
+          "children": [
+            {
+              "id": "terms-n13",
+              "type": "element",
+              "tag": "a",
+              "attrs": {
+                "class": "skip",
+                "href": "#main"
+              },
+              "children": [
+                {
+                  "id": "terms-n14",
+                  "type": "text",
+                  "value": "Skip to content"
+                }
+              ]
+            },
+            {
+              "id": "terms-n15",
+              "type": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "topbar"
+              },
+              "children": [
+                {
+                  "id": "terms-n16",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n17",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n18",
+                          "type": "text",
+                          "value": "Local drain & sewer care · Jupiter, Florida"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n19",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {
+                        "class": "secondary"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n20",
+                          "type": "text",
+                          "value": "Residential & commercial · "
+                        },
+                        {
+                          "id": "terms-n21",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n22",
+                              "type": "text",
+                              "value": "Drain & sewer services "
+                            },
+                            {
+                              "id": "terms-n23",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "aria-hidden": "true"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n24",
+                                  "type": "text",
+                                  "value": "↗"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "terms-n25",
+              "type": "element",
+              "tag": "header",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "terms-n26",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap header"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n27",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "aria-label": "ClearFlow home",
+                        "class": "brand",
+                        "href": "/"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n28",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true",
+                            "class": "mark"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n29",
+                              "type": "text",
+                              "value": "≈"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n30",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n31",
+                              "type": "text",
+                              "value": "ClearFlow"
+                            },
+                            {
+                              "id": "terms-n32",
+                              "type": "element",
+                              "tag": "small",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n33",
+                                  "type": "text",
+                                  "value": "DRAIN & SEWER SPECIALISTS"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n34",
+                      "type": "element",
+                      "tag": "button",
+                      "attrs": {
+                        "aria-controls": "navigation",
+                        "aria-expanded": "false",
+                        "class": "menu"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n35",
+                          "type": "text",
+                          "value": "Menu ☰"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n36",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Main navigation",
+                        "class": "nav",
+                        "id": "navigation"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n37",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n38",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n39",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n40",
+                              "type": "text",
+                              "value": "Services"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n41",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/about/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n42",
+                              "type": "text",
+                              "value": "About us"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n43",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n44",
+                              "type": "text",
+                              "value": "Service areas"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n45",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n46",
+                              "type": "text",
+                              "value": "Contact"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n47",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "class": "btn",
+                        "href": "/contact/"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n48",
+                          "type": "text",
+                          "value": "Get an estimate "
+                        },
+                        {
+                          "id": "terms-n49",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n50",
+                      "type": "element",
+                      "tag": "details",
+                      "attrs": {
+                        "class": "premium-mobile-nav"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n51",
+                          "type": "element",
+                          "tag": "summary",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n52",
+                              "type": "text",
+                              "value": "Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n53",
+                          "type": "element",
+                          "tag": "nav",
+                          "attrs": {
+                            "aria-label": "Mobile navigation"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n54",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n55",
+                                  "type": "text",
+                                  "value": "Home"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n56",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n57",
+                                  "type": "text",
+                                  "value": "Services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n58",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n59",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n60",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n61",
+                                  "type": "text",
+                                  "value": "About"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n62",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n63",
+                                  "type": "text",
+                                  "value": "Contact"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n64",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/site-map/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n65",
+                                  "type": "text",
+                                  "value": "All pages"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "terms-n66",
+              "type": "element",
+              "tag": "main",
+              "attrs": {
+                "id": "main"
+              },
+              "children": [
+                {
+                  "id": "terms-n67",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-breadcrumb",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n68",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Breadcrumb"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n69",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n70",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n71",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n72",
+                              "type": "text",
+                              "value": "/"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n73",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-current": "page"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n74",
+                              "type": "text",
+                              "value": "A preview. Not a service agreement."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "terms-n75",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap page-intro",
+                    "data-section": "hero"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n76",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "crumb"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n77",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n78",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n79",
+                          "type": "text",
+                          "value": " / Demo terms"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n80",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "eyebrow"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n81",
+                          "type": "text",
+                          "value": "Demo terms"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n82",
+                      "type": "element",
+                      "tag": "h1",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n83",
+                          "type": "text",
+                          "value": "A preview."
+                        },
+                        {
+                          "id": "terms-n84",
+                          "type": "element",
+                          "tag": "br",
+                          "attrs": {},
+                          "children": []
+                        },
+                        {
+                          "id": "terms-n85",
+                          "type": "text",
+                          "value": "Not a service agreement."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n86",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n87",
+                          "type": "text",
+                          "value": "This website demonstrates a reusable local-service design."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "terms-n88",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "section wrap legal"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n89",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n90",
+                          "type": "text",
+                          "value": "Illustrative content"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n91",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n92",
+                          "type": "text",
+                          "value": "Business copy and service areas are sample theme content. They do not establish service availability, prices, credentials, or guarantees."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n93",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n94",
+                          "type": "text",
+                          "value": "No transactions"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n95",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n96",
+                          "type": "text",
+                          "value": "This preview accepts no payments, sends no requests, and creates no appointments. Form confirmations only demonstrate an interface."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n97",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n98",
+                          "type": "text",
+                          "value": "Before deployment for customers"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n99",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n100",
+                          "type": "text",
+                          "value": "Replace sample content with verified business information and appropriate terms for the actual services offered."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "terms-n101",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "aria-label": "Illustrative service photographs",
+                    "class": "sc-photo-gallery sc-photo-gallery--compact"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n102",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n103",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "House entrance with a garden gate",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "1440",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/39743618.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n104",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n105",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Tiled floor and windows in an interior",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "721",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/8146198.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "terms-n106",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-related premium-related--journal",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n107",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n108",
+                          "type": "text",
+                          "value": "Plan your drain care"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n109",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "terms-n110",
+                          "type": "text",
+                          "value": "Compare inspection and cleaning options, or check the areas our team serves."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n111",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "premium-related-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n112",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/about/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n113",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n114",
+                                  "type": "text",
+                                  "value": "Good neighbors. Great attention to detail."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n115",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n116",
+                                  "type": "text",
+                                  "value": "How ClearFlow approaches drain inspection and cleaning."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n117",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n118",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n119",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n120",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n121",
+                                  "type": "text",
+                                  "value": "Let’s get things flowing again."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n122",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n123",
+                                  "type": "text",
+                                  "value": "Try the demo contact form; no requests are transmitted."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n124",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n125",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n126",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "terms-n127",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n128",
+                                  "type": "text",
+                                  "value": "Close to home. Ready for your neighborhood."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n129",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n130",
+                                  "type": "text",
+                                  "value": "Drain-care information for Palm Beach County communities."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n131",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n132",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "terms-n133",
+              "type": "element",
+              "tag": "footer",
+              "attrs": {
+                "class": "footer"
+              },
+              "children": [
+                {
+                  "id": "terms-n134",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n135",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "footer-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n136",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n137",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "aria-label": "ClearFlow home",
+                                "class": "brand",
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n138",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true",
+                                    "class": "mark"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "terms-n139",
+                                      "type": "text",
+                                      "value": "≈"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "terms-n140",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {},
+                                  "children": [
+                                    {
+                                      "id": "terms-n141",
+                                      "type": "text",
+                                      "value": "ClearFlow"
+                                    },
+                                    {
+                                      "id": "terms-n142",
+                                      "type": "element",
+                                      "tag": "small",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "terms-n143",
+                                          "type": "text",
+                                          "value": "DRAIN & SEWER SPECIALISTS"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n144",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n145",
+                                  "type": "text",
+                                  "value": "Clear drains. Clear answers."
+                                },
+                                {
+                                  "id": "terms-n146",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "terms-n147",
+                                  "type": "text",
+                                  "value": "Drain cleaning, inspection and repair."
+                                },
+                                {
+                                  "id": "terms-n148",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "terms-n149",
+                                  "type": "text",
+                                  "value": "Jupiter & Palm Beach County, Florida."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n150",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n151",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n152",
+                                  "type": "text",
+                                  "value": "Explore"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n153",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n154",
+                                  "type": "text",
+                                  "value": "About us"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n155",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n156",
+                                  "type": "text",
+                                  "value": "Our services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n157",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n158",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n159",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n160",
+                                  "type": "text",
+                                  "value": "Get an estimate"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n161",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n162",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n163",
+                                  "type": "text",
+                                  "value": "Drain care"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n164",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/commercial-drain-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n165",
+                                  "type": "text",
+                                  "value": "Commercial Drain Cleaning"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n166",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/drain-snaking/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n167",
+                                  "type": "text",
+                                  "value": "Drain Snaking"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n168",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/hydro-jetting/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n169",
+                                  "type": "text",
+                                  "value": "Hydro Jetting"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n170",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/sewer-line-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n171",
+                                  "type": "text",
+                                  "value": "Sewer Line Cleaning"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n172",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n173",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n174",
+                                  "type": "text",
+                                  "value": "Based in Jupiter"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n175",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "terms-n176",
+                                  "type": "text",
+                                  "value": "Palm Beach County"
+                                },
+                                {
+                                  "id": "terms-n177",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "terms-n178",
+                                  "type": "text",
+                                  "value": "Florida"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n179",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/privacy/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n180",
+                                  "type": "text",
+                                  "value": "Privacy information"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "terms-n181",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/terms/"
+                              },
+                              "children": [
+                                {
+                                  "id": "terms-n182",
+                                  "type": "text",
+                                  "value": "Demo terms"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "terms-n183",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "bottom"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n184",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n185",
+                              "type": "text",
+                              "value": "© 2026 ClearFlow"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "terms-n186",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "terms-n187",
+                              "type": "text",
+                              "value": "Demonstration website · No live bookings."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "terms-n188",
+                  "type": "element",
+                  "tag": "nav",
+                  "attrs": {
+                    "aria-label": "Website directory",
+                    "class": "premium-footer-nav"
+                  },
+                  "children": [
+                    {
+                      "id": "terms-n189",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/site-map/"
+                      },
+                      "children": [
+                        {
+                          "id": "terms-n190",
+                          "type": "text",
+                          "value": "Browse all pages"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "terms-n67",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "terms-n75",
+      "type": "hero",
+      "label": "hero",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "terms-n88",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "terms-n101",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "terms-n106",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    }
+  ],
+  "metadata": [
+    {
+      "kind": "title",
+      "nodeId": "terms-n6",
+      "property": "value"
+    },
+    {
+      "kind": "description",
+      "nodeId": "terms-n7",
+      "property": "attrs.content"
+    }
+  ]
+}

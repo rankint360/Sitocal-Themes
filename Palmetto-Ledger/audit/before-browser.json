@@ -1,0 +1,1485 @@
+{
+  "theme": "palmetto-ledger",
+  "pages": 21,
+  "checks": 42,
+  "menu": "none",
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "sourceSha256": "4c71ed567a419da9af526f29ffa20af4903b7b18b4e355284b7c07599ad1821a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "sourceSha256": "4c71ed567a419da9af526f29ffa20af4903b7b18b4e355284b7c07599ad1821a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "67331ab591774a23d908ed29ee6cfbebdb4613f47edfd22a7d26a992e816aa69",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "67331ab591774a23d908ed29ee6cfbebdb4613f47edfd22a7d26a992e816aa69",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/5-best-neighborhoods-in-naples-for-effective-pest-management/index.html",
+      "width": 1366,
+      "sourceSha256": "9b671f0f6a87defdae0d4c97637e527176739846bce99fa1dc31c818f07f7b39",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/5-best-neighborhoods-in-naples-for-effective-pest-management/index.html",
+      "width": 390,
+      "sourceSha256": "9b671f0f6a87defdae0d4c97637e527176739846bce99fa1dc31c818f07f7b39",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "bdb6706991ac5195db9911024b5f012a2917a1cde5236eb772f6c9e35440d566",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "bdb6706991ac5195db9911024b5f012a2917a1cde5236eb772f6c9e35440d566",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/why-is-my-pest-control-not-working-in-old-naples/index.html",
+      "width": 1366,
+      "sourceSha256": "fad8d15f1c38f7d196ae8d899ec1a9f39bd691ff0f03b5d6476bd3e1a745b825",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/why-is-my-pest-control-not-working-in-old-naples/index.html",
+      "width": 390,
+      "sourceSha256": "fad8d15f1c38f7d196ae8d899ec1a9f39bd691ff0f03b5d6476bd3e1a745b825",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "c792740c8e1e71fc24c59a08dd35596d0e3a487a4fac608b08fce77fc15b2e67",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "c792740c8e1e71fc24c59a08dd35596d0e3a487a4fac608b08fce77fc15b2e67",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 4,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "eada695b3794560f4aeb10189674c488018354190f0ff5c0ba1ab30bb37a4e56",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 6,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "eada695b3794560f4aeb10189674c488018354190f0ff5c0ba1ab30bb37a4e56",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 6,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "integrated-pest-management-ipm/index.html",
+      "width": 1366,
+      "sourceSha256": "3434866a52b154d229d896b50d6c96096d02e56d5c02f5b1720c360626f5177d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "integrated-pest-management-ipm/index.html",
+      "width": 390,
+      "sourceSha256": "3434866a52b154d229d896b50d6c96096d02e56d5c02f5b1720c360626f5177d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "sourceSha256": "37c87fe7aae8707798c191623996101dba51ba23c9cebdb889e6b9c7d564a89e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "sourceSha256": "37c87fe7aae8707798c191623996101dba51ba23c9cebdb889e6b9c7d564a89e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-restaurants/index.html",
+      "width": 1366,
+      "sourceSha256": "7c906327a3bb61e1b7a7d5b42215e99525b5d792fa91911ce00d84bbe7d864a4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-restaurants/index.html",
+      "width": 390,
+      "sourceSha256": "7c906327a3bb61e1b7a7d5b42215e99525b5d792fa91911ce00d84bbe7d864a4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-schools/index.html",
+      "width": 1366,
+      "sourceSha256": "7f9567bfdda0ede5651d5d0b0a40ac214fee897a76afbc102261f901b1b9cb18",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-schools/index.html",
+      "width": 390,
+      "sourceSha256": "7f9567bfdda0ede5651d5d0b0a40ac214fee897a76afbc102261f901b1b9cb18",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-warehouses/index.html",
+      "width": 1366,
+      "sourceSha256": "76e11171bf5ac27ad81245032a3fd1d3f992f4e6f8a6bce3c77673a0f12eee17",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-for-warehouses/index.html",
+      "width": 390,
+      "sourceSha256": "76e11171bf5ac27ad81245032a3fd1d3f992f4e6f8a6bce3c77673a0f12eee17",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-golden-gate/index.html",
+      "width": 1366,
+      "sourceSha256": "6866bdd8ee8c74795203677cfc71d6a9459faf29975b14500769f804c7abeb45",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-golden-gate/index.html",
+      "width": 390,
+      "sourceSha256": "6866bdd8ee8c74795203677cfc71d6a9459faf29975b14500769f804c7abeb45",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-lely-resort/index.html",
+      "width": 1366,
+      "sourceSha256": "e3c5a226308a39aaca4418896fa9a57bde166d4af0c153e444083b5976ee2278",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-lely-resort/index.html",
+      "width": 390,
+      "sourceSha256": "e3c5a226308a39aaca4418896fa9a57bde166d4af0c153e444083b5976ee2278",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-old-naples/index.html",
+      "width": 1366,
+      "sourceSha256": "0efdf0e44e409f2b383a0a43baf5fe9bfe0f32c0d0c4dc3dde024f84c8238e14",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-old-naples/index.html",
+      "width": 390,
+      "sourceSha256": "0efdf0e44e409f2b383a0a43baf5fe9bfe0f32c0d0c4dc3dde024f84c8238e14",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-park-shore/index.html",
+      "width": 1366,
+      "sourceSha256": "045fe0b424b6911b6dd80d89b1367c5c13ca76b66b91c0a61b8a86ec8ab4f23d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-park-shore/index.html",
+      "width": 390,
+      "sourceSha256": "045fe0b424b6911b6dd80d89b1367c5c13ca76b66b91c0a61b8a86ec8ab4f23d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-pelican-bay/index.html",
+      "width": 1366,
+      "sourceSha256": "ef6ea3d9db8566cea9328ed388b7a33f082adc8dcbafb838c3885150421d2153",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "pest-control-pelican-bay/index.html",
+      "width": 390,
+      "sourceSha256": "ef6ea3d9db8566cea9328ed388b7a33f082adc8dcbafb838c3885150421d2153",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "5f075061ce5e949b1a18c62cd2392c48e3cb5f1b82873c14ba47db9b9b6bec9a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "5f075061ce5e949b1a18c62cd2392c48e3cb5f1b82873c14ba47db9b9b6bec9a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "residential-pest-control/index.html",
+      "width": 1366,
+      "sourceSha256": "af4019b5c5e9be538de8df9642fe288d3300f6a9c797ac6ea2b526b306c8df9b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "residential-pest-control/index.html",
+      "width": 390,
+      "sourceSha256": "af4019b5c5e9be538de8df9642fe288d3300f6a9c797ac6ea2b526b306c8df9b",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "sourceSha256": "8e4849684c2e3443c6618fce076de992a3866bb12d794e5af864093cd7e83c05",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "sourceSha256": "8e4849684c2e3443c6618fce076de992a3866bb12d794e5af864093cd7e83c05",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "nav-links",
+          "text": "Home\n          About\n          \n\n      \n        Services\n   ",
+          "right": 819
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Home",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "About",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown",
+          "text": "Services\n        Open Menu\n      \n      \n        \n          ",
+          "right": 797
+        },
+        {
+          "tag": "DIV",
+          "class": "nav-dropdown-trigger",
+          "text": "Services\n        Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "Services",
+          "right": 747
+        },
+        {
+          "tag": "BUTTON",
+          "class": "nav-dropdown-toggle",
+          "text": "Open Menu",
+          "right": 797
+        },
+        {
+          "tag": "SPAN",
+          "class": "sr-only",
+          "text": "Open Menu",
+          "right": 774
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 2,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "sitemap.html",
+      "width": 1366,
+      "sourceSha256": "75a6fcfa53e79d78c81ad6de0a91b06aa16bf46b3cb443cfef327ff132a3d6d8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "sitemap.html",
+      "width": 390,
+      "sourceSha256": "75a6fcfa53e79d78c81ad6de0a91b06aa16bf46b3cb443cfef327ff132a3d6d8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

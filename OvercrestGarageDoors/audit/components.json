@@ -1,0 +1,105 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about-us/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact-us/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    }
+  ]
+}

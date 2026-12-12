@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": 4,
+  "results": [
+    {
+      "route": "/",
+      "width": 1366,
+      "overflow": false,
+      "broken": [],
+      "title": "Edited liftstone-doors /",
+      "h1": "Saved liftstone-doors / <safe>",
+      "brokenBackgrounds": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "title": "Edited liftstone-doors /",
+      "h1": "Saved liftstone-doors / <safe>",
+      "brokenBackgrounds": []
+    },
+    {
+      "route": "/site-map/",
+      "width": 1366,
+      "overflow": false,
+      "broken": [],
+      "title": "Edited liftstone-doors /site-map/",
+      "h1": "Saved liftstone-doors /site-map/ <safe>",
+      "brokenBackgrounds": []
+    },
+    {
+      "route": "/site-map/",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "title": "Edited liftstone-doors /site-map/",
+      "h1": "Saved liftstone-doors /site-map/ <safe>",
+      "brokenBackgrounds": []
+    }
+  ]
+}

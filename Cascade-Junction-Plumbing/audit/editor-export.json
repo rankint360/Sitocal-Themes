@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "cascade-junction-plumbing",
+  "editablePages": 22,
+  "editableFields": 2521,
+  "savedPreviews": 22,
+  "exportedEditedPages": 22,
+  "exportBytes": 3811788,
+  "exportSha256": "0a78f802b63215c4b6de4e58ce3176d5d80d73fa653708c12f895cabfeebd2c2",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

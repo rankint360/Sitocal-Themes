@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "redbank-incident-desk",
+  "editablePages": 19,
+  "editableFields": 2273,
+  "savedPreviews": 19,
+  "exportedEditedPages": 19,
+  "exportBytes": 2926872,
+  "exportSha256": "959c3c90befeadcfb9471332005c5ceff6f15cf7bcf53bd4c9ef10d7ea6079d7",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

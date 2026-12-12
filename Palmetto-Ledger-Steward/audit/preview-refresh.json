@@ -1,0 +1,47 @@
+{
+  "theme": "palmetto-ledger-steward",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "e61505d32914d644f7f3b923c6edcd2d028b7dee8cd2eea0227115afe4446170",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "e61505d32914d644f7f3b923c6edcd2d028b7dee8cd2eea0227115afe4446170",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "e61505d32914d644f7f3b923c6edcd2d028b7dee8cd2eea0227115afe4446170",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

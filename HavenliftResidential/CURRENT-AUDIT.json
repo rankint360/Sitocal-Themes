@@ -1,0 +1,32 @@
+{
+  "id": "havenlift-residential",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 7,
+  "currentPages": 9,
+  "responsiveChecks": 27,
+  "editablePages": 8,
+  "profile": {
+    "direction": "Navy-and-burnished-orange residential project book: broad home photography, softly cut photo corners, legible inspection notes and an interactive visual checklist.",
+    "accent": "#a84118",
+    "ink": "#18344a",
+    "muted": "#4e6372",
+    "surface": "#edf2f5",
+    "card": "#ffffff",
+    "line": "#c7d4de",
+    "radius": "6px 32px 6px 6px",
+    "shadow": "0 12px 28px #17334b14",
+    "layout": "home-project",
+    "heading": "inherit",
+    "breakpoint": 950,
+    "relatedHeading": "Plan the next step for your door",
+    "relatedIntro": "Compare repair information, explore residential projects and keep the visual inspection guide handy.",
+    "extraCss": "main p{font-size:max(1rem,1em)}.fine{font-size:.875rem!important}.photo-label span{font-size:.8rem}.button{background:#a84118;border-color:#a84118}.button:hover{background:#813113}.hero-photo img{border-radius:0!important;outline:0;box-shadow:none}.project-grid img{border-radius:6px 34px 6px 6px}.project-wide img{border-radius:6px 64px 6px 6px}.project-grid figcaption span,.inner-content figcaption{font-size:.875rem}.safety-note{border-radius:4px 20px 4px 4px}.checklist article:has(input:checked){background:#edf3f5;border-left:3px solid #a84118;padding-inline:1rem}.premium-related--home-project .premium-related-grid>a{border-radius:6px;border-top:3px solid #a84118}.haven-photo-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1200px,calc(100% - 2rem));margin:3rem auto}.haven-photo-notes img{width:100%;height:270px;object-fit:cover}.haven-photo-notes figcaption{font-size:.875rem;padding:1rem 0;color:#4e6372}.premium-mobile-nav nav{display:flex;align-items:stretch;flex-direction:column;gap:0}.premium-mobile-nav{margin-left:auto;padding:0}.header-row{flex-wrap:nowrap}.hero-copy .eyebrow{font-size:.875rem}.check-progress{font-size:.875rem}@media(max-width:950px){#theme-nav,.menu-toggle{display:none!important}.header-row{gap:.5rem}.brand{font-size:22px}.brand small{letter-spacing:.1em}.brand>svg{width:30px;height:30px}}@media(max-width:400px){.wrap{width:calc(100% - 2rem)}.brand{font-size:20px}.brand small{font-size:8px}.brand>svg{width:26px}.hero h1{font-size:2.65rem}.hero-copy{padding-top:3rem}}",
+    "variationPrompts": [
+      "Create a warm navy-and-rust residential garage-door theme with full-width architectural photographs, a homeowner preparation checklist and a project comparison gallery. Preserve every editable page, SEO settings and portable exports.",
+      "Create a chalk-and-slate garage-door renovation variation with split project photographs, brass hardware details and a clear service-visit timeline. Keep accessible native controls and disconnected demonstration forms."
+    ]
+  },
+  "deployBytes": 2157458,
+  "sourceBytes": 7853032
+}

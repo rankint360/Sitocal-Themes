@@ -1,0 +1,2642 @@
+{
+  "theme": "saguaro-bath-remodel",
+  "pages": 48,
+  "checks": 96,
+  "menu": true,
+  "results": [
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "d71dd19e871832972ce66b7cce994b998a04dc93b766affaaee2faf479027422",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "d71dd19e871832972ce66b7cce994b998a04dc93b766affaaee2faf479027422",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "6f8afec45d6f70d65538a53bbb7eebce7762804ecb3ce1e3849d860f583d6c2d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "6f8afec45d6f70d65538a53bbb7eebce7762804ecb3ce1e3849d860f583d6c2d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does an accessible bathroom remodel cost in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a doctor’s prescription or documentation to get ac",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between ADA compliance and aging-in-pl",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can accessible features be added without making the bathroom",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for accessible bathroom remodeling in Gil",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How wide does a bathroom doorway need to be for wheelchair a",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is it worth remodeling for accessibility before it’s actuall",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "e83948686c663ca23269c73c93489ea97f97825e837027781a4e14cf055143b0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "e83948686c663ca23269c73c93489ea97f97825e837027781a4e14cf055143b0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does an accessible walk-in shower cost in Gilbert, ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What makes a shower genuinely wheelchair accessible, not jus",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a curbless shower conversion in Gilbe",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is an ASSE 1016 valve and why does it matter?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can an accessible shower still look modern and stylish?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How is an accessible walk-in shower different from a standar",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I build an accessible shower before I actually need o",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "4c827d0cb48f210317402602d5e7bce36fd3492200cc595ad7d732bdac9d507c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "4c827d0cb48f210317402602d5e7bce36fd3492200cc595ad7d732bdac9d507c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does an acrylic shower remodel cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is acrylic better than tile for a Gilbert shower?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does an acrylic shower installation take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is acrylic the same as a one-day shower liner?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does acrylic resist Gilbert’s hard water?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can acrylic panels be repaired if scratched or chipped?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for an acrylic shower remodel in Gilbert?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "97d3362eb556e745c6155cb73303737623a4730dd00746bfb5bbbfa4aff53525",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "97d3362eb556e745c6155cb73303737623a4730dd00746bfb5bbbfa4aff53525",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does an aging-in-place bathroom remodel cost in Gil",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between aging-in-place remodeling and ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is aging-in-place design only for older homeowners?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the NAHB CAPS program?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a full aging-in-place remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for an aging-in-place bathroom remodel in",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I do an aging-in-place remodel in stages instead of all ",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "b15d9345e2307bb06584bf93886bd5ad94a97104b58817d7536f2fa087891d97",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "b15d9345e2307bb06584bf93886bd5ad94a97104b58817d7536f2fa087891d97",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I have to pay for a design consultation before deciding t",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What if I don’t know what style I want yet?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does the design and planning phase take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I make changes to the design after I approve it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will the 3D rendering look like my actual finished bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does the design phase account for Gilbert’s permit requireme",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What professional standards do you follow during layout plan",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-flooring-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "1b93ca245a97932482b01c242641b027a79658bc8629f72147d8b9c53dbacf28",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-flooring-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "1b93ca245a97932482b01c242641b027a79658bc8629f72147d8b9c53dbacf28",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is vinyl flooring actually waterproof, or just water-resista",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is vinyl or tile better for a Gilbert bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does bathroom vinyl flooring cost in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to install new bathroom flooring in Gilbe",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can vinyl flooring work with heated floors?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does bathroom flooring installation take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What certifications should I look for in bathroom flooring?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
+      "width": 1366,
+      "sourceSha256": "b6124700b6bb57e8d4c105db709c7e5e89a744ddda6e57212b5ce55effa3cc03",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
+      "width": 390,
+      "sourceSha256": "b6124700b6bb57e8d4c105db709c7e5e89a744ddda6e57212b5ce55effa3cc03",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to remodel a bathroom in Gilbert, Ariz",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is the cheapest way to remodel a bathroom in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why did my bathroom remodel quote come in higher than I expe",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does a bathroom remodel add value to a home in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much should I budget as a contingency for a Gilbert bath",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
+      "width": 1366,
+      "sourceSha256": "400814ba6805992f50628f94c09119bedd22bda81d57d22d75fba1542ad8dca5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
+      "width": 390,
+      "sourceSha256": "400814ba6805992f50628f94c09119bedd22bda81d57d22d75fba1542ad8dca5",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a tub-to-shower conversion in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does a cosmetic bathroom refresh need a permit in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What code does the Town of Gilbert use for bathroom remodels",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will unpermitted bathroom work cause problems when I sell my",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need HOA approval to remodel my bathroom in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Saguaro Bath & Remodel handle the permit for me?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does it take to get a bathroom remodel permit in Gi",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "54f393bb0154a63a6049e9c1f4097f059917820aea7d9592acd67b785e7a7fd8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "54f393bb0154a63a6049e9c1f4097f059917820aea7d9592acd67b785e7a7fd8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "d3db8c7e8f6180306bfaf2a592be75af6dd227505eea31865c24fba1be7e8d81",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "d3db8c7e8f6180306bfaf2a592be75af6dd227505eea31865c24fba1be7e8d81",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are most homes in Agritopia?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you match the Craftsman style when remodeling an Agritopi",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How big are Agritopia homes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Agritopia have an HOA that reviews bathroom remodels?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel in Agritopia?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work throughout all of Agritopia, or just certain sec",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "c04e7b32b914cff1b4ef714fa8e7b3a2c1401f9b1e510d33e7448ebeb1fbbc88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "c04e7b32b914cff1b4ef714fa8e7b3a2c1401f9b1e510d33e7448ebeb1fbbc88",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are homes near the Heritage District?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are homes in San Tan Village?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does remodeling a bathroom in a historic Heritage District h",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel near the Heritage ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between the Heritage District and San ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work throughout both areas?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "01d06677d9939d19a839c23417b155a053f3aac214cc7182bf04b9db7ee0a4ab",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "01d06677d9939d19a839c23417b155a053f3aac214cc7182bf04b9db7ee0a4ab",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are most homes in Morrison Ranch?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Morrison Ranch’s HOA need to approve my bathroom remode",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What architectural styles are common in Morrison Ranch?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How big are Morrison Ranch homes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel in Morrison Ranch?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work throughout all of Morrison Ranch’s neighborhoods",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "814fecb7badf17f3e07fca0ecbbfd3e627ca1bb7b9967f4b9f156204286ad92d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "814fecb7badf17f3e07fca0ecbbfd3e627ca1bb7b9967f4b9f156204286ad92d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Power Ranch’s HOA need to approve my bathroom remodel?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are most Power Ranch homes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why do so many Power Ranch primary bathrooms have an unused ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work throughout all of Power Ranch, or just certain p",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a bathroom remodel cost in Power Ranch?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel in Power Ranch?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "209e125a0d01672d6794d70d554e204f9741c5dc0052f789e869014424e9d94b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "209e125a0d01672d6794d70d554e204f9741c5dc0052f789e869014424e9d94b",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are most homes in Seville?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Seville’s HOA need to approve my bathroom remodel?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are Seville bathroom remodels typically higher-end than else",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is golf club membership required to live in Seville?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work throughout all of Seville’s subcommunities?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel in Seville?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "c5ff4c0f13f79ba59f009947ff913b09e2ec03177630aa059409398c73631406",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "c5ff4c0f13f79ba59f009947ff913b09e2ec03177630aa059409398c73631406",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How old are most homes in Val Vista Lakes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does Val Vista Lakes’ HOA need to approve my bathroom remode",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are Val Vista Lakes bathroom remodels more expensive than el",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you work on waterfront homes in Val Vista Lakes?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What should I expect if my bathroom is original to a 1980s o",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a bathroom remodel in Val Vista Lakes",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "dd105e7205d3b7e2ecb181c1ac9f208964f8634f77f8e5622a1fe21e2fa26da5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "dd105e7205d3b7e2ecb181c1ac9f208964f8634f77f8e5622a1fe21e2fa26da5",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best tile for a Gilbert bathroom floor?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is bathroom floor tile different from shower tile?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does bathroom floor tile cost in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to install bathroom floor tile in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the DCOF rating and why does it matter for a bathroom",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I add a tile backsplash without a full bathroom remodel?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does bathroom floor tile installation take?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "631f22303d2ee34db9bb5a4bac43642b73c525b601fb4bf98a2afb7f4edb29f8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "631f22303d2ee34db9bb5a4bac43642b73c525b601fb4bf98a2afb7f4edb29f8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to install a new bathroom vanity in Gi",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best countertop material for a Gilbert vanity?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How tall should a bathroom vanity be?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much space should be between two sinks on a double vanit",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to install a new vanity in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can a floating vanity work in a small bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does vanity installation take?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "51f3f7a08011421ed75200d4b1a5c7b15ffac7741ca50eacf2fe46c4ad5bb532",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "51f3f7a08011421ed75200d4b1a5c7b15ffac7741ca50eacf2fe46c4ad5bb532",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to replace a bathtub in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a vanity replacement cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to replace a toilet, faucet, or vanity in",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What toilets are the most water-efficient?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best flooring for a Gilbert bathroom given the ha",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I replace my tub or convert it to a shower instead?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I update just my vanity and tile without a full bathroom",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "2e659f2c18324ad9ff81fd787b64df6a1b8955763a3f924bca30b6fbb8bf00b8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "2e659f2c18324ad9ff81fd787b64df6a1b8955763a3f924bca30b6fbb8bf00b8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to replace a bathtub in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best bathtub material for Gilbert’s hard water?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I refinish my tub instead of replacing it?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to replace a bathtub in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does bathtub replacement take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is cast iron worth the extra weight and cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I replace just the tub without touching the surrounding ",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/areas/index.html",
+      "width": 1366,
+      "sourceSha256": "b173752b323d22c825c4f60d3ffe25fee30bc35c60c493a85b789ecb2214fae6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/areas/index.html",
+      "width": 390,
+      "sourceSha256": "b173752b323d22c825c4f60d3ffe25fee30bc35c60c493a85b789ecb2214fae6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/blog/index.html",
+      "width": 1366,
+      "sourceSha256": "ac63f3f546cf0c4b765ac6ec71af0bb68093cf862fe051016e524024f06b7c57",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/blog/index.html",
+      "width": 390,
+      "sourceSha256": "ac63f3f546cf0c4b765ac6ec71af0bb68093cf862fe051016e524024f06b7c57",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/services/index.html",
+      "width": 1366,
+      "sourceSha256": "a3b06d115b3abdd3b60c2f184b09a24add372918fc15671e5bc2591240bef6d8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/services/index.html",
+      "width": 390,
+      "sourceSha256": "a3b06d115b3abdd3b60c2f184b09a24add372918fc15671e5bc2591240bef6d8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "fe35ff231f2069a4cba330e4bb25d3d013c8bddc0f6e72c80a3457a1a87042ac",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "fe35ff231f2069a4cba330e4bb25d3d013c8bddc0f6e72c80a3457a1a87042ac",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "110543a17d9d7061c19509f4b9c4e3f4b0789ced4bc81593f19ffd1be3df19c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "110543a17d9d7061c19509f4b9c4e3f4b0789ced4bc81593f19ffd1be3df19c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "width": 1366,
+      "sourceSha256": "db11f345723b9596b7d7b740b68ae7acbc8d9e32200e0e359459a269bed713a4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 5,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "width": 390,
+      "sourceSha256": "db11f345723b9596b7d7b740b68ae7acbc8d9e32200e0e359459a269bed713a4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 5,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 1366,
+      "sourceSha256": "e7f29e5db66f4a4342262824826baa0855392d966ec42444d6a9a56dce3e4ad8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 390,
+      "sourceSha256": "e7f29e5db66f4a4342262824826baa0855392d966ec42444d6a9a56dce3e4ad8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 1366,
+      "sourceSha256": "0eb99af2498e193aa30625a51157a731eac136fb35de1d1791fe2e265547ed4d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 390,
+      "sourceSha256": "0eb99af2498e193aa30625a51157a731eac136fb35de1d1791fe2e265547ed4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What does a bathroom remodel include in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between a bathroom renovation and a ba",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why are so many Gilbert homeowners remodeling their bathroom",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a bathroom remodel worth it if my bathroom still works?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if I need a renovation or a full remodel?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a bathroom remodel cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a small bathroom remodel cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a master bathroom remodel cost?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "785b04f0ec2b2bce8195e3586d372812bc0576d92220322f8f4a5fb556672124",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "785b04f0ec2b2bce8195e3586d372812bc0576d92220322f8f4a5fb556672124",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a full bathroom remodel cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a full bathroom remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a full bathroom remodel in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between a full remodel and a renovatio",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will you help me design the new layout, or do I need my own ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you remodel my bathroom around Gilbert’s hard water?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "width": 1366,
+      "sourceSha256": "cc6bbc2470f8c2f2e549e62b32df84f815f6b01f330ac06d9d9d4ab0ee5d7745",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "width": 390,
+      "sourceSha256": "cc6bbc2470f8c2f2e549e62b32df84f815f6b01f330ac06d9d9d4ab0ee5d7745",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How hard is the water in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my shower glass get cloudy so fast in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What are the best bathroom materials for Gilbert’s hard wate",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will a water softener protect my new bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does hard water cause mold or water damage behind bathroom w",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is Gilbert’s water the hardest in the Phoenix metro area?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "c6490fda60313f3a245b7fca7b5dbcd4593e34fb6c4e29ef49be5c9b78db1c14",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "c6490fda60313f3a245b7fca7b5dbcd4593e34fb6c4e29ef49be5c9b78db1c14",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does grab bar installation cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What height should grab bars be installed at?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much weight should a grab bar support?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can grab bars be installed into existing tile without damagi",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do grab bars have to look institutional or medical?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to install grab bars in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are towel bars a safe substitute for grab bars?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "8f92c652c38f2421845516aa448cada99dde1b4dcd969ed5b5ce7af36c127fc7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "8f92c652c38f2421845516aa448cada99dde1b4dcd969ed5b5ce7af36c127fc7",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to remodel a guest bathroom in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should a guest bathroom match my primary bathroom’s style?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is it worth converting the tub in a guest bathroom to a show",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I make a guest bathroom easy for visitors to use?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to remodel a guest bathroom in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the most durable, low-maintenance finish for a guest ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I add accessibility features to a guest bathroom for vis",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "debf58c9656d7eea59ef079c1af7f8e546d6c9a9ea270269025fbbcc958a8ab7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "debf58c9656d7eea59ef079c1af7f8e546d6c9a9ea270269025fbbcc958a8ab7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "707370a91fa9ae86ce7f6b06558addde498daaa0a5a18b82c171cca929064108",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "707370a91fa9ae86ce7f6b06558addde498daaa0a5a18b82c171cca929064108",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "00834f05f73e8700a1821d563d3bbb93fd183a81210f01442642b767b5b16f61",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "00834f05f73e8700a1821d563d3bbb93fd183a81210f01442642b767b5b16f61",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 623
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 623
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "One-day “bathliner” outfit",
+          "right": 484
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Saguaro Bath & Remodel",
+          "right": 623
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 623
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 623
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "⟡ Limited scope only",
+          "right": 484
+        },
+        {
+          "tag": "SPAN",
+          "class": "status-badge limited",
+          "text": "⟡ Limited scope only",
+          "right": 448
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "9be17fe88d4fe0b8018ad09d4a83dc5b9ae5fa781ead619d4a562c2b19c19c50",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "9be17fe88d4fe0b8018ad09d4a83dc5b9ae5fa781ead619d4a562c2b19c19c50",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a luxury bathroom remodel cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What makes a bathroom remodel “luxury” instead of just “mast",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is natural stone a good choice for a Gilbert bathroom given ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a luxury bathroom remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a luxury bathroom remodel in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I include a freestanding tub and a large walk-in shower ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Does a luxury bathroom remodel pay for itself at resale?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "cbddfc2df9bd40d0afb76b31f59846ae9c5294d674a3203df3b55035c5d3c61f",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "cbddfc2df9bd40d0afb76b31f59846ae9c5294d674a3203df3b55035c5d3c61f",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a master bathroom remodel cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I remove my garden tub for a bigger shower?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a master bathroom remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a master bathroom remodel in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I add a dual vanity if my master bathroom currently only",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best shower glass for a Gilbert master bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a master bathroom remodel worth it for resale?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "portfolio/index.html",
+      "width": 1366,
+      "sourceSha256": "6bc432bb651d99e27fcd2aa003c9ed501b3cf01bc671682c9f7b915e7079a33e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "portfolio/index.html",
+      "width": 390,
+      "sourceSha256": "6bc432bb651d99e27fcd2aa003c9ed501b3cf01bc671682c9f7b915e7079a33e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "kb-gallery-ul kb-gallery-non-static kb-gallery-type-grid kb-gallery-id-934_25ff8f-de kb-gallery-caption-style-bottom-hover kb-gallery-filter-none",
+          "text": "",
+          "right": 398
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Are these actually your projects, or stock photos?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do you have more photos from my specific neighborhood?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I see a bathroom similar to what I’m picturing for my ow",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "e99f252322a28cbea4abb824ac28eb2660e415aaaa63d73b381a1e7641a24268",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "e99f252322a28cbea4abb824ac28eb2660e415aaaa63d73b381a1e7641a24268",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "ee6097a171ca8e214e1fefd73ce6ae32b75be24bea6a56918290603c1eed7030",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "ee6097a171ca8e214e1fefd73ce6ae32b75be24bea6a56918290603c1eed7030",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to remodel a shower in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a shower remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my shower glass get cloudy so fast in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to remodel a shower in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I choose tile or acrylic for my shower remodel?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can you fix water damage found behind my shower during demol",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best shower layout for a small Gilbert bathroom?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "03041cfa1542800350bf2cd85de193a507c95f240989310593b24f668a4fdb2d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "kb-row-layout-wrap kb-row-layout-id1154_de8fe8-63 alignfull has-theme-palette9-background-color kt-row-has-bg wp-block-kadence-rowlayout",
+          "text": "Demolition and Honest Inspection\nWe remove the existing show",
+          "right": 1391
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "03041cfa1542800350bf2cd85de193a507c95f240989310593b24f668a4fdb2d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to replace a shower in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do I know if my shower needs replacing instead of just r",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is reglazing a good alternative to full replacement?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What happens if you find damage behind my shower during repl",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a shower replacement take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to replace a shower in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Why does my shower keep growing mold even though I clean it ",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "93364a0acc54a59b8e29178f1717972378ab0f58ca85ef1be846f68db9881d30",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "93364a0acc54a59b8e29178f1717972378ab0f58ca85ef1be846f68db9881d30",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "UL",
+          "class": "kb-gallery-ul kb-gallery-non-static kb-gallery-type-grid kb-gallery-id-1167_f33ad8-74 kb-gallery-caption-style-bottom-hover kb-gallery-filter-none",
+          "text": "",
+          "right": 398
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best tile for a Gilbert shower given the hard wat",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I use the same tile on the shower floor and walls?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What is DCOF and why does it matter for shower tile?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is epoxy grout worth the extra cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I use natural stone in my Gilbert shower?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How often does shower grout need to be resealed in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What tile pattern is timeless versus trendy?",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "458d36196ca08a0f35f4faa758f9e265b1219d4752813c41907c5eddf122bfc4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "kb-row-layout-wrap kb-row-layout-id1027_4dd462-fd alignfull has-theme-palette9-background-color kt-row-has-bg wp-block-kadence-rowlayout",
+          "text": "Large-Format Tile With Minimal Grout Lines\nBigger tiles mean",
+          "right": 1391
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "458d36196ca08a0f35f4faa758f9e265b1219d4752813c41907c5eddf122bfc4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does it cost to remodel a small bathroom in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How can I make my small bathroom look bigger without expandi",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a small bathroom remodel take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit to remodel a small bathroom in Gilbert?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the best flooring for a small Gilbert bathroom?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Should I keep my small bathroom’s tub, or convert it to a sh",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can a small bathroom remodel include an accessible or curble",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 1366,
+      "sourceSha256": "323fb2f683fdbc0e57a3c5bad057f9b6584cf47caae60c69ecf349b9531786a7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 390,
+      "sourceSha256": "323fb2f683fdbc0e57a3c5bad057f9b6584cf47caae60c69ecf349b9531786a7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "testimonials/index.html",
+      "width": 1366,
+      "sourceSha256": "703597f0c044d1a280a17bcd4694ffccd1e0c146491020be8956ac7014087acb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "testimonials/index.html",
+      "width": 390,
+      "sourceSha256": "703597f0c044d1a280a17bcd4694ffccd1e0c146491020be8956ac7014087acb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "be02462cd0bb5dc7e984f34cb154849279632ef57c3e3175e5bd1ed9203cf9d0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "be02462cd0bb5dc7e984f34cb154849279632ef57c3e3175e5bd1ed9203cf9d0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a tub-to-shower conversion cost in Gilbert, AZ",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How long does a tub-to-shower conversion take?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a tub-to-shower conversion a good idea for resale?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Acrylic or tile — which is better for a conversion?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a tub-to-shower conversion in Gilbert",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Will you find damage behind my tub when it’s removed?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can I add a bench or grab bars during a tub-to-shower conver",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "2096910c6e92cbb83fcd1d9f532b0410ace84c175502cef364f3c610b445f40d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "kb-row-layout-wrap kb-row-layout-id1122_8631e9-8b alignfull has-theme-palette9-background-color kt-row-has-bg wp-block-kadence-rowlayout",
+          "text": "Curbed Walk-In Shower\nA low curb, typically two to four inch",
+          "right": 1391
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "2096910c6e92cbb83fcd1d9f532b0410ace84c175502cef364f3c610b445f40d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How much does a walk-in shower cost in Gilbert, AZ?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between a walk-in shower and a regular",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do walk-in showers need a door?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Is a curbless walk-in shower worth the extra cost?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Do I need a permit for a walk-in shower installation in Gilb",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "How do you prevent hard-water damage on a new walk-in shower",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "Can a small bathroom fit a walk-in shower?",
+          "right": 402
+        },
+        {
+          "tag": "SUMMARY",
+          "class": "kt-blocks-accordion-header kt-acccordion-button-label-show",
+          "text": "What’s the difference between a walk-in shower and an access",
+          "right": 402
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "width": 1366,
+      "sourceSha256": "4d596c3143c9fc3b9645e721f39b7f58ee2ad45142be90965e9df7078065b45c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "width": 390,
+      "sourceSha256": "4d596c3143c9fc3b9645e721f39b7f58ee2ad45142be90965e9df7078065b45c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 8,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    }
+  ]
+}

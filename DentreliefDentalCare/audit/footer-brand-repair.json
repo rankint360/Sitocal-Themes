@@ -1,0 +1,12 @@
+{
+  "action": "Replaced the inherited Dental Emergency USA raster with the existing Dentrelief vector wordmark rendered in white for the dark footer.",
+  "source": "assets/brand.svg",
+  "target": "assets/photo-8430b93b408cd3.webp",
+  "dimensions": [
+    640,
+    198
+  ],
+  "oldSha256": "16da24489dddbed307ac41ef6ffe34ac84b1cef9091ebf95ce40aef3a27f8392",
+  "sha256": "96401a8a677ddb6bf56b8e60e671e7bcbe04cbc59191e13f340450aa53a024c6",
+  "verification": "Native browser decoded the replacement successfully; original intrinsic dimensions retained. Photo-frame styling is disabled for this wordmark."
+}

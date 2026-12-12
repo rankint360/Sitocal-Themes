@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "brand": "The Neighborhood Residential Service and Inspection Company",
+  "features": {
+    "referralDisclaimer": true,
+    "includeContactForm": false
+  },
+  "results": [
+    {
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl",
+          "right": 495,
+          "text": ""
+        }
+      ],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl",
+          "right": 460,
+          "text": ""
+        }
+      ],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "emberwell-water-heating",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 15,
+  "currentPages": 17,
+  "responsiveChecks": 51,
+  "editablePages": 16,
+  "profile": {
+    "direction": "Ink-and-copper heating service manual: real equipment close-ups, calm paper reading panels, crisp service rows and native inspection notes.",
+    "accent": "#ab4e20",
+    "ink": "#192b34",
+    "muted": "#52616a",
+    "surface": "#ece8df",
+    "card": "#faf8f2",
+    "line": "#c7c5ba",
+    "radius": "6px 26px 6px 6px",
+    "shadow": "0 14px 30px #16232d18",
+    "layout": "equipment",
+    "heading": "inherit",
+    "breakpoint": 1023,
+    "relatedHeading": "Understand the next step for your hot water",
+    "relatedIntro": "Compare equipment, repair information and local service options before planning an inspection.",
+    "extraCss": "body{background:#f5f2e9}.hero__stage{border-radius:0 0 36px 36px}.hero__img{border-radius:0!important;outline:0;box-shadow:none;object-position:30% 45%}.hero__title{max-width:13ch}.hero__lead{font-size:1.125rem;line-height:1.6}.about__media img{border-radius:4px 38px 4px 4px}.ember-step{border-radius:4px 4px 24px 4px}.premium-related--equipment{border-top:3px solid #ab4e20}.premium-related--equipment .premium-related-grid>a{border-radius:4px;border-top:2px solid #ab4e20}.service-list__item{padding-block:1.5rem}.hero__actions .btn--ghost{border-color:#eee8dc}.premium-footer-nav a{color:#f2d3bd}.p-legal__copy p{font-size:1rem}.service-list__title{font-size:clamp(1.6rem,2.7vw,2.6rem)}@media(max-width:600px){.hero__stage,.hero__content{min-height:42rem}.hero__content{padding-top:5rem;padding-bottom:4rem}.hero__title{font-size:clamp(2.5rem,10vw,3.4rem)}.hero__copy{max-width:100%}.site-header__tools{display:none}.site-header__bar{border-radius:12px}.hero__status{top:1.2rem}.service-list__item{grid-template-columns:4.5rem minmax(0,1fr) 1.5rem}.service-list__preview{width:4.5rem}.service-list__title{font-size:1.4rem}}\n.ember-photo-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.ember-photo-notes img{width:100%;height:260px;object-fit:cover}.ember-photo-notes figcaption{padding:.9rem 0;border-bottom:2px solid #ab4e20;font-size:.9rem;color:#192b34}\n.hero__lead{order:0}.hero__actions{order:0}.hero__content{height:auto;min-height:48rem;padding-bottom:7rem}.hero__copy{align-self:center}.hero__lead{margin-bottom:.5rem}@media(max-width:600px){.hero__content{height:auto;min-height:44rem;padding-top:7rem;padding-bottom:7rem;align-items:center}.hero__stage{height:auto;min-height:44rem}.hero__copy{gap:1.1rem}.hero__lead{font-size:1rem}.hero__title{font-size:2.5rem}}",
+    "variationPrompts": [
+      "Create a copper-and-cream water-heating inspection theme with equipment close-ups, numbered diagnostic notes and an uncluttered repair-versus-replacement comparison. Preserve complete editable pages and portable SEO exports.",
+      "Create a slate-and-ochre tankless water-heater theme with a compact service catalogue, maintenance journal and large technician photography. Retain native accessible navigation, editable SEO and disconnected demo enquiries."
+    ]
+  },
+  "deployBytes": 1847586,
+  "sourceBytes": 8164660
+}

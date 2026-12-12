@@ -1,0 +1,52 @@
+{
+  "id": "terraline-fieldworks",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 194,
+  "currentPages": 196,
+  "responsiveChecks": 588,
+  "editablePages": 195,
+  "profile": {
+    "direction": "Forest-and-ochre sewer field journal: offset trench photography, clear property notes and native symptom expanders.",
+    "accent": "#745c38",
+    "ink": "#243825",
+    "muted": "#52634d",
+    "surface": "#edf0e5",
+    "card": "#fcfaf3",
+    "line": "#d0d8c8",
+    "radius": "24px 6px 24px 6px",
+    "shadow": "0 14px 28px #24382510",
+    "layout": "sewer-field-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Plan the sewer investigation",
+    "relatedIntro": "Review camera inspections and repair options, explore service areas and keep the preparation guidance handy.",
+    "extraCss": "body{background:#fcfaf3}.brand__text{font-size:1.05rem;white-space:normal;line-height:1.2;max-width:220px}.brand__text small{font-size:.75rem}.nav-native{position:relative}.nav-native>summary{cursor:pointer;list-style:none;font-weight:600;padding:.75rem .5rem}.nav-native>summary:after{content:' +'}.nav-native[open]>.dropdown{opacity:1!important;visibility:visible!important;transform:translate(-50%,0)!important;pointer-events:auto}.field-portrait figcaption{font-size:1rem}.field-gallery img{border-radius:24px 6px 24px 6px}.symptom-native{padding:0;border:1px solid #d0d8c8;border-radius:12px;margin:.75rem 0;background:#fcfaf3;box-shadow:none}.symptom-native summary{padding:1.2rem;font-size:1.05rem;cursor:pointer;font-weight:600}.symptom-native .symptom-copy{padding:0 1.2rem 1.2rem}.symptom-native p{font-size:1rem;line-height:1.75}.symptom-native dl{margin-bottom:0}.symptom-native dt{font-weight:700}.symptom-native dd{margin-left:0;margin-bottom:.75rem}.symptom-grid{grid-template-columns:1fr!important}.site-header .menu-toggle,#mobile-menu{display:none!important}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{color:#243825;background:#edf0e5}.premium-mobile-nav nav{background:#fcfaf3}.premium-photo-notes--sewer-field-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--sewer-field-journal img{height:280px;width:100%;object-fit:cover}.premium-photo-notes--sewer-field-journal figcaption{padding:1rem 0;border-bottom:1px solid #745c38;color:#52634d}@media(max-width:1100px){.site-header .nav{display:none!important}.site-header>.container{gap:.75rem;justify-content:space-between}.brand__text{max-width:210px}}@media(max-width:390px){.brand__mark{width:32px;height:32px}.brand__text{font-size:1rem;max-width:190px}}main table{display:block;max-width:100%;overflow-x:auto}@media(max-width:1000px){.call-card{display:block!important;position:static!important;width:100%;margin:1.5rem 0}.article-layout{grid-template-columns:1fr!important}}.card.bento__big{background:#243825!important;padding:2rem!important}.card.bento__big h3{color:#fff}.card.bento__big p,.card.bento__big li{color:#d3dbc9}.card.bento__big .card__link{color:#f1d29c}.area-item__tag,.hero__note{font-size:14px!important;line-height:1.6}",
+    "photoNotes": {
+      "label": "Sewer and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/12880833.webp",
+          "alt": "Workers around exposed pipework beside a building",
+          "caption": "Plan safe access to buried and exposed connections"
+        },
+        {
+          "src": "/assets/pexels/16509869.webp",
+          "alt": "Worker using a spanner on pipework",
+          "caption": "Inspect accessible fittings and explain the findings"
+        },
+        {
+          "src": "/assets/pexels/32803122.webp",
+          "alt": "Home exterior framed by a leafy garden",
+          "caption": "Discuss how repairs may affect the surrounding property"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a forest-and-ochre sewer field journal with trench photographs, symptom expanders and clear camera-inspection guidance. Keep every city and service route editable.",
+      "Create a warm-grey and rust sewer maintenance theme with numbered preparation notes, pipework photo plates and a searchable service directory. Preserve SEO packs and portable exports."
+    ]
+  },
+  "deployBytes": 3730764,
+  "sourceBytes": 8500725
+}

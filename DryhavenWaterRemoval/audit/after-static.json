@@ -1,0 +1,156 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Dryhaven Water Removal",
+      "description": "Use the complete directory to find a service or information page.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Dryhaven Water Removal: How It Works",
+      "description": "Dryhaven Water Removal connects callers with independent providers. Learn how calls work and what to ask a local water damage provider before work",
+      "label": "About Dryhaven Water Removal",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "alpine/index.html",
+      "route": "/alpine/",
+      "title": "Water Damage in Alpine, Utah | Emergency Help",
+      "description": "Water damage in Alpine? Spring floods, burst pipes and foundation cracks hit older homes hard. Local pros respond fast. Call now.",
+      "label": "Water Damage Cleanup in Alpine, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "eagle-mountain/index.html",
+      "route": "/eagle-mountain/",
+      "title": "Water Damage Removal in Eagle Mountain, Utah",
+      "description": "Eagle Mountain water damage cleanup after floods, burst pipes & basement flooding. Local pros handle extraction, drying & mold prevention.",
+      "label": "Water Damage Removal in Eagle Mountain, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Dryhaven Water Removal – Local Help Fast",
+      "description": "Water in your Provo basement, burst pipe, or flood? Connect with local water-damage pros. Serving Provo, Orem, Lehi, American Fork and nearby cities.",
+      "label": "Water Damage Removal in Provo, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "lehi/index.html",
+      "route": "/lehi/",
+      "title": "Water Damage in Lehi, Utah | Emergency Cleanup",
+      "description": "Water damage in Lehi? Spring runoff, burst pipes, and basement floods need fast removal. Find local water damage pros near you.",
+      "label": "Water Damage in Lehi, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "lindon/index.html",
+      "route": "/lindon/",
+      "title": "Water Damage Cleanup in Lindon, Utah — Fast Help",
+      "description": "Water damage in Lindon? Spring runoff and burst pipes flood basements fast. Local pros extract water, dry your home, prevent mold. Call now.",
+      "label": "Water Damage Cleanup in Lindon, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "orem/index.html",
+      "route": "/orem/",
+      "title": "Water Damage in Orem, Utah | Emergency Cleanup",
+      "description": "Water damage in Orem? Spring runoff, burst pipes, and basement flooding are common. Learn what to do first and find a local specialist.",
+      "label": "Water Damage in Orem, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "title": "Privacy Policy | Dryhaven Water Removal",
+      "description": "How this referral website handles calls, form submissions, helper chat messages and basic website usage information.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/basement-flooding-cleanup/index.html",
+      "route": "/services/basement-flooding-cleanup/",
+      "title": "Basement Flooding Cleanup Provo UT | Emergency Water Removal",
+      "description": "Flooded basement in Provo? Emergency water extraction, drying and sanitizing. Serves 84601, 84602, 84604, 84606. Call now.",
+      "label": "What to Do RIGHT NOW If Your Provo Basement Is Flooded",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/burst-pipe-water-removal/index.html",
+      "route": "/services/burst-pipe-water-removal/",
+      "title": "Burst Pipe Water Removal Provo UT | Fast Cleanup",
+      "description": "Burst pipe flooding your Provo home? Local water removal pros extract standing water, dry subfloors and insulation, and prevent mold after freeze damage.",
+      "label": "Burst Pipe Water Removal in Provo",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/emergency-water-extraction/index.html",
+      "route": "/services/emergency-water-extraction/",
+      "title": "Emergency Water Extraction Provo UT | Fast Response",
+      "description": "Provo basements flood from spring snowmelt and burst pipes. Emergency water extraction in the first day prevents mold. Local pros respond fast.",
+      "label": "Emergency Water Extraction in Provo, Utah",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/mold-inspection-after-water-damage/index.html",
+      "route": "/services/mold-inspection-after-water-damage/",
+      "title": "Mold Inspection After Water Damage – Provo, UT",
+      "description": "Need a mold inspection after water damage in Provo, UT? We connect you with local certified inspectors fast. Free referral service — call now for same-day ",
+      "label": "Mold Inspection After Water Damage in Provo",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Dryhaven Water Removal",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "water-damage-marketing-provo-ut/index.html",
+      "route": "/water-damage-marketing-provo-ut/",
+      "title": "Water Damage Marketing & Pay Per Call Leads in Provo, UT",
+      "description": "Water Damage pay per call leads in Provo, UT: live phone calls from local homeowners. Pay for qualified calls, not clicks. Get started today.",
+      "label": "Water Damage Marketing & Pay Per Call Leads in Provo, Utah",
+      "images": 3,
+      "issues": []
+    }
+  ],
+  "htmlCount": 15,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

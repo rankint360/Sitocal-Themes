@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "Why does my garage door stop halfway?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I use a door with a broken spring?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Should I repair or replace the opener?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What should I prepare before a visit?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

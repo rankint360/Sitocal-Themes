@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01 · Drains and fixtures",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02 · Hot water",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03 · Supply and pressure",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

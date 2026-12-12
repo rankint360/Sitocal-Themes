@@ -1,0 +1,4604 @@
+{
+  "theme": "saguaro-bath-remodel",
+  "pages": 50,
+  "checks": 150,
+  "menu": true,
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "sourceSha256": "5f0d960f2e8f605b379ffb243a4663bb09784aa91c76ff4059a1de228948b160",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "sourceSha256": "5f0d960f2e8f605b379ffb243a4663bb09784aa91c76ff4059a1de228948b160",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 320,
+      "sourceSha256": "5f0d960f2e8f605b379ffb243a4663bb09784aa91c76ff4059a1de228948b160",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "e45bf37737eb502ec7925e66c65ed0bf9296df0b1c47c5db997fafa21cd2732c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "e45bf37737eb502ec7925e66c65ed0bf9296df0b1c47c5db997fafa21cd2732c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 320,
+      "sourceSha256": "e45bf37737eb502ec7925e66c65ed0bf9296df0b1c47c5db997fafa21cd2732c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "57865d6d19a7e26316e343ffb3e78f69868c4dc35912af270fe3e998a9216c04",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "57865d6d19a7e26316e343ffb3e78f69868c4dc35912af270fe3e998a9216c04",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standalone grab bar installation$200 – $600 per barIncludes ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standalone grab bar installation$200 – $600 per barIncludes ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Includes proper blocking and anchoring",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Comfort-height toilet installation$400 – $1,200Standard inst",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard installation",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "57865d6d19a7e26316e343ffb3e78f69868c4dc35912af270fe3e998a9216c04",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standalone grab bar installation$200 – $600 per barIncludes ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standalone grab bar installation$200 – $600 per barIncludes ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Includes proper blocking and anchoring",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Comfort-height toilet installation$400 – $1,200Standard inst",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard installation",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "921dad3fc5fe68041f8d00ae9d8b21eec970c18d13732274a717a2c3b521b208",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "921dad3fc5fe68041f8d00ae9d8b21eec970c18d13732274a717a2c3b521b208",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Curbless shower, existing footprint$10,000 – $16,000Drainage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless shower, existing footprint$10,000 – $16,000Drainage",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Drainage engineering within current space",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless shower with expanded footprint$16,000 – $25,000Requ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Requires layout changes for roll-in clearance",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "921dad3fc5fe68041f8d00ae9d8b21eec970c18d13732274a717a2c3b521b208",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Curbless shower, existing footprint$10,000 – $16,000Drainage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless shower, existing footprint$10,000 – $16,000Drainage",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Drainage engineering within current space",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless shower with expanded footprint$16,000 – $25,000Requ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Requires layout changes for roll-in clearance",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "5fd189a74705c30368b9ffc3e4c70a55519c0bc53e56638a02c3de61aad2f4a0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "5fd189a74705c30368b9ffc3e4c70a55519c0bc53e56638a02c3de61aad2f4a0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "FactorAcrylicTile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "FactorAcrylicTile",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Tile",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Grout maintenanceNone — no grout linesRequires ongoing grout",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Grout maintenanceNone — no grout linesRequires ongoing grout",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Requires ongoing grout care, more so in hard water",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Installation timeTypically fasterTypically longer, especiall",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Typically longer, especially with custom patterns",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "5fd189a74705c30368b9ffc3e4c70a55519c0bc53e56638a02c3de61aad2f4a0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "FactorAcrylicTile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "FactorAcrylicTile",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Tile",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Grout maintenanceNone — no grout linesRequires ongoing grout",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Grout maintenanceNone — no grout linesRequires ongoing grout",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Requires ongoing grout care, more so in hard water",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Installation timeTypically fasterTypically longer, especiall",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Typically longer, especially with custom patterns",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "84fab19acf47fc3bb886e8b499dc8514f8556f1dfa1e2019a3b29d344089701d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "84fab19acf47fc3bb886e8b499dc8514f8556f1dfa1e2019a3b29d344089701d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeWhat’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeWhat’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Focused aging-in-place update$12,000 – $20,000Curbless showe",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Focused aging-in-place update$12,000 – $20,000Curbless showe",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Curbless shower, key grab bar blocking, comfort-height toile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full aging-in-place remodel$18,000 – $35,000Complete layout,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Complete layout, lighting, storage, and all accessibility el",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "84fab19acf47fc3bb886e8b499dc8514f8556f1dfa1e2019a3b29d344089701d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeWhat’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost RangeWhat’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Focused aging-in-place update$12,000 – $20,000Curbless showe",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Focused aging-in-place update$12,000 – $20,000Curbless showe",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Curbless shower, key grab bar blocking, comfort-height toile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full aging-in-place remodel$18,000 – $35,000Complete layout,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Complete layout, lighting, storage, and all accessibility el",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "637311be4523da34eac7d607ac50849abdbc915375ccd47698624456a7aff93c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "637311be4523da34eac7d607ac50849abdbc915375ccd47698624456a7aff93c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "637311be4523da34eac7d607ac50849abdbc915375ccd47698624456a7aff93c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-flooring-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "74aa453203ee61ae6e67c2b482b657b6e27bd7cf689ac89723919706a9fd6acf",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-flooring-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "74aa453203ee61ae6e67c2b482b657b6e27bd7cf689ac89723919706a9fd6acf",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Flooring TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Flooring TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard luxury vinyl plank$1,200 – $2,500Based on average b",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard luxury vinyl plank$1,200 – $2,500Based on average b",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Based on average bathroom square footage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Premium rigid-core vinyl (SPC/WPC)$1,800 – $3,500More durabl",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "More durable, stable underfoot feel",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-flooring-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "74aa453203ee61ae6e67c2b482b657b6e27bd7cf689ac89723919706a9fd6acf",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Flooring TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Flooring TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard luxury vinyl plank$1,200 – $2,500Based on average b",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard luxury vinyl plank$1,200 – $2,500Based on average b",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Based on average bathroom square footage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Premium rigid-core vinyl (SPC/WPC)$1,800 – $3,500More durabl",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "More durable, stable underfoot feel",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
+      "width": 1366,
+      "sourceSha256": "7e164f2d787e4120b7aee54f01c3153eaa8222b5a8b1f8e6788a22e0d982d4ed",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
+      "width": 390,
+      "sourceSha256": "7e164f2d787e4120b7aee54f01c3153eaa8222b5a8b1f8e6788a22e0d982d4ed",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeWhat’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeWhat’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, full sh",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, full sh",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub removal, full shower remodel, walk-in shower build, new ",
+          "right": 438
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "full shower remodel",
+          "right": 426
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "walk-in shower",
+          "right": 415
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
+      "width": 320,
+      "sourceSha256": "7e164f2d787e4120b7aee54f01c3153eaa8222b5a8b1f8e6788a22e0d982d4ed",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeWhat’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeWhat’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, full sh",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, full sh",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub removal, full shower remodel, walk-in shower build, new ",
+          "right": 438
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "full shower remodel",
+          "right": 426
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "walk-in shower",
+          "right": 415
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
+      "width": 1366,
+      "sourceSha256": "1565d5aae8348e2da85f574c7723f0f64980328006d20c6db2ff060e7c0aadba",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
+      "width": 390,
+      "sourceSha256": "1565d5aae8348e2da85f574c7723f0f64980328006d20c6db2ff060e7c0aadba",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
+      "width": 320,
+      "sourceSha256": "1565d5aae8348e2da85f574c7723f0f64980328006d20c6db2ff060e7c0aadba",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "e117618f4edcbed399ee1540bbc721bb959cd099063ee8ddd5df47bc6cce65f9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "e117618f4edcbed399ee1540bbc721bb959cd099063ee8ddd5df47bc6cce65f9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "e117618f4edcbed399ee1540bbc721bb959cd099063ee8ddd5df47bc6cce65f9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "511d5edf9a039aaad8519631669d65a582f61f53c4a933d1f4b685184c51b1dd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "511d5edf9a039aaad8519631669d65a582f61f53c4a933d1f4b685184c51b1dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Agritopia’s ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Agritopia’s ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Agritopia’s more compact home sizes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "511d5edf9a039aaad8519631669d65a582f61f53c4a933d1f4b685184c51b1dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Agritopia’s ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Agritopia’s ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Agritopia’s more compact home sizes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "14db54505767709318d884e3a34368bb84668363d3949615e127836c5304bad5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "14db54505767709318d884e3a34368bb84668363d3949615e127836c5304bad5",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Heritage Dis",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Heritage Dis",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Heritage District’s older, smaller homes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "14db54505767709318d884e3a34368bb84668363d3949615e127836c5304bad5",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Heritage Dis",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Heritage Dis",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Heritage District’s older, smaller homes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "b3380bb5bb99f3478b1dd2d17b8bcb247aaab46b7d9bd0f96eb811ccd8e535dd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "b3380bb5bb99f3478b1dd2d17b8bcb247aaab46b7d9bd0f96eb811ccd8e535dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Morrison Ran",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Morrison Ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Morrison Ranch’s more compact floor plans",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "b3380bb5bb99f3478b1dd2d17b8bcb247aaab46b7d9bd0f96eb811ccd8e535dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Morrison Ran",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bathroom remodel$9,000 – $18,000Common in Morrison Ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Common in Morrison Ranch’s more compact floor plans",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Standard Gilbert ran",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Standard Gilbert range",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "873fb81eef20b795f813022056373e6abf1e213caa699b652a25d3fc89452cd8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "873fb81eef20b795f813022056373e6abf1e213caa699b652a25d3fc89452cd8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "873fb81eef20b795f813022056373e6abf1e213caa699b652a25d3fc89452cd8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "d73adefaa6d145a851900049e2b1ef4bd0587b83de8aafa602a117ced51418dd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "d73adefaa6d145a851900049e2b1ef4bd0587b83de8aafa602a117ced51418dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Same as standard Gil",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Same as standard Gil",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Same as standard Gilbert range",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full master bathroom remodel$18,000 – $40,000Often trends hi",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Often trends higher given finish expectations",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "d73adefaa6d145a851900049e2b1ef4bd0587b83de8aafa602a117ced51418dd",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Same as standard Gil",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Same as standard Gil",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Same as standard Gilbert range",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full master bathroom remodel$18,000 – $40,000Often trends hi",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Often trends higher given finish expectations",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "cd4af048282407eed90bc788d6de40a48aa31b7fe742e1675549659fc6e39c41",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "cd4af048282407eed90bc788d6de40a48aa31b7fe742e1675549659fc6e39c41",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000May run higher if or",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000May run higher if or",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "May run higher if original plumbing needs updating",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full bathroom remodel, older home$18,000 – $40,000Often incl",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Often includes plumbing/electrical updates beyond finishes",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "cd4af048282407eed90bc788d6de40a48aa31b7fe742e1675549659fc6e39c41",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project TypeTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000May run higher if or",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000May run higher if or",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "May run higher if original plumbing needs updating",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full bathroom remodel, older home$18,000 – $40,000Often incl",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Often includes plumbing/electrical updates beyond finishes",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "3d89a78393c36785721e13c980d95b5b918fec9aa0705629b907a48519aa0988",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "3d89a78393c36785721e13c980d95b5b918fec9aa0705629b907a48519aa0988",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tile ProjectTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tile ProjectTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard porcelain floor tile$1,500 – $3,500Based on average",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard porcelain floor tile$1,500 – $3,500Based on average",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Based on average bathroom square footage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural stone or premium tile floor$3,000 – $6,000Higher mat",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Higher material and installation cost",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "3d89a78393c36785721e13c980d95b5b918fec9aa0705629b907a48519aa0988",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tile ProjectTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tile ProjectTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard porcelain floor tile$1,500 – $3,500Based on average",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard porcelain floor tile$1,500 – $3,500Based on average",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Based on average bathroom square footage",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural stone or premium tile floor$3,000 – $6,000Higher mat",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Higher material and installation cost",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "e79903ca60f41544d409fededaaa56e617e2594dc7ef22d5f2c628b44be3c30c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "e79903ca60f41544d409fededaaa56e617e2594dc7ef22d5f2c628b44be3c30c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Vanity ConfigurationTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Vanity ConfigurationTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Single vanity, laminate or solid surface top$1,500 – $2,800B",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single vanity, laminate or solid surface top$1,500 – $2,800B",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Budget-friendly refresh",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single vanity, quartz top$2,200 – $4,000Most frequently reco",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most frequently recommended for hard water",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "e79903ca60f41544d409fededaaa56e617e2594dc7ef22d5f2c628b44be3c30c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Vanity ConfigurationTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Vanity ConfigurationTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Single vanity, laminate or solid surface top$1,500 – $2,800B",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single vanity, laminate or solid surface top$1,500 – $2,800B",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Budget-friendly refresh",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single vanity, quartz top$2,200 – $4,000Most frequently reco",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most frequently recommended for hard water",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "495f0137b00146d4115b6cc9c9567f8acc9f52a0efca1f8aed7ec116771be1fe",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "495f0137b00146d4115b6cc9c9567f8acc9f52a0efca1f8aed7ec116771be1fe",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "ProjectTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ProjectTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard tub replacement, same footprint$2,500 – $6,000Direc",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard tub replacement, same footprint$2,500 – $6,000Direc",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Direct swap, no layout change",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Freestanding soaking tub$4,000 – $10,000+Tub, fill valve, an",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub, fill valve, and surrounding finish work",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "495f0137b00146d4115b6cc9c9567f8acc9f52a0efca1f8aed7ec116771be1fe",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "ProjectTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ProjectTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Standard tub replacement, same footprint$2,500 – $6,000Direc",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard tub replacement, same footprint$2,500 – $6,000Direc",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Direct swap, no layout change",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Freestanding soaking tub$4,000 – $10,000+Tub, fill valve, an",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub, fill valve, and surrounding finish work",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "5892433e5233bff87d36ff3aa0f809f69241e210d8691ded00ea3a6874ac0ea8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "5892433e5233bff87d36ff3aa0f809f69241e210d8691ded00ea3a6874ac0ea8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tub Type & MaterialTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub Type & MaterialTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Alcove tub, acrylic or fiberglass$2,500 – $5,000Same footpri",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Alcove tub, acrylic or fiberglass$2,500 – $5,000Same footpri",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Same footprint, fastest installation",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Alcove tub, enameled cast iron$4,000 – $7,000Heavier materia",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Heavier material, longer installation",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "5892433e5233bff87d36ff3aa0f809f69241e210d8691ded00ea3a6874ac0ea8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tub Type & MaterialTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub Type & MaterialTypical Cost RangeNotes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Alcove tub, acrylic or fiberglass$2,500 – $5,000Same footpri",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Alcove tub, acrylic or fiberglass$2,500 – $5,000Same footpri",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Same footprint, fastest installation",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Alcove tub, enameled cast iron$4,000 – $7,000Heavier materia",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Heavier material, longer installation",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/areas/index.html",
+      "width": 1366,
+      "sourceSha256": "f78627873f154d8ad57da1dcadb5e5c0b07cd0c6187b9113928625552928f44c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/areas/index.html",
+      "width": 390,
+      "sourceSha256": "f78627873f154d8ad57da1dcadb5e5c0b07cd0c6187b9113928625552928f44c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/areas/index.html",
+      "width": 320,
+      "sourceSha256": "f78627873f154d8ad57da1dcadb5e5c0b07cd0c6187b9113928625552928f44c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/blog/index.html",
+      "width": 1366,
+      "sourceSha256": "80b5a1ba169da4b297f7389abe440bca24b4e429b8975d71cb6600e86efba06b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/blog/index.html",
+      "width": 390,
+      "sourceSha256": "80b5a1ba169da4b297f7389abe440bca24b4e429b8975d71cb6600e86efba06b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/blog/index.html",
+      "width": 320,
+      "sourceSha256": "80b5a1ba169da4b297f7389abe440bca24b4e429b8975d71cb6600e86efba06b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/services/index.html",
+      "width": 1366,
+      "sourceSha256": "eed88e1f1f8a68c4e2702b2e406915a28cd35687d86fdddfaf9290ae08058359",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/services/index.html",
+      "width": 390,
+      "sourceSha256": "eed88e1f1f8a68c4e2702b2e406915a28cd35687d86fdddfaf9290ae08058359",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/services/index.html",
+      "width": 320,
+      "sourceSha256": "eed88e1f1f8a68c4e2702b2e406915a28cd35687d86fdddfaf9290ae08058359",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "acfa1758b988a260153ef4c4f6905ed7e4f980c372bb09d0ca3938fce4da6ca6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "acfa1758b988a260153ef4c4f6905ed7e4f980c372bb09d0ca3938fce4da6ca6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "acfa1758b988a260153ef4c4f6905ed7e4f980c372bb09d0ca3938fce4da6ca6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "c302ba6357ab2cf783396fb4a71f8f7360876c1aaaa6666ad5cbd0657d7ee366",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "c302ba6357ab2cf783396fb4a71f8f7360876c1aaaa6666ad5cbd0657d7ee366",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 320,
+      "sourceSha256": "c302ba6357ab2cf783396fb4a71f8f7360876c1aaaa6666ad5cbd0657d7ee366",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "width": 1366,
+      "sourceSha256": "20ed9ed40f4cdb4e302d36d9f79cd3ff1c780640d4c6daf4bccc5d89f67ecb0f",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "width": 390,
+      "sourceSha256": "20ed9ed40f4cdb4e302d36d9f79cd3ff1c780640d4c6daf4bccc5d89f67ecb0f",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "width": 320,
+      "sourceSha256": "20ed9ed40f4cdb4e302d36d9f79cd3ff1c780640d4c6daf4bccc5d89f67ecb0f",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 1366,
+      "sourceSha256": "b6d5a929080fe5457f0f63c7717f2b9153de94c1004f79756a48508b04a3b42b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 390,
+      "sourceSha256": "b6d5a929080fe5457f0f63c7717f2b9153de94c1004f79756a48508b04a3b42b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "width": 320,
+      "sourceSha256": "b6d5a929080fe5457f0f63c7717f2b9153de94c1004f79756a48508b04a3b42b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 1366,
+      "sourceSha256": "febbc6e4f693946fd243de9cf11de7ea567ecb065a93fed3addcb4e432bdaadd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 390,
+      "sourceSha256": "febbc6e4f693946fd243de9cf11de7ea567ecb065a93fed3addcb4e432bdaadd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 320,
+      "sourceSha256": "febbc6e4f693946fd243de9cf11de7ea567ecb065a93fed3addcb4e432bdaadd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "8025183c04d9153a686735fc510ad3176584a9383046202149f5d94f728e49ac",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "8025183c04d9153a686735fc510ad3176584a9383046202149f5d94f728e49ac",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Full Remodel TierTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full Remodel TierTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bath / guest full remodel$9,000 – $18,000~40–50 sq ft,",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bath / guest full remodel$9,000 – $18,000~40–50 sq ft,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~40–50 sq ft, full refresh, same footprint",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full gut, new shower remodel, vanity, tile, fixtures",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "8025183c04d9153a686735fc510ad3176584a9383046202149f5d94f728e49ac",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Full Remodel TierTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full Remodel TierTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Small bath / guest full remodel$9,000 – $18,000~40–50 sq ft,",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small bath / guest full remodel$9,000 – $18,000~40–50 sq ft,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~40–50 sq ft, full refresh, same footprint",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full gut, new shower remodel, vanity, tile, fixtures",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "width": 1366,
+      "sourceSha256": "33edf450b256c5fee12221cd6b1956ebe825305bcc1959b9ad6a85d80ad15ec5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "width": 390,
+      "sourceSha256": "33edf450b256c5fee12221cd6b1956ebe825305bcc1959b9ad6a85d80ad15ec5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "width": 320,
+      "sourceSha256": "33edf450b256c5fee12221cd6b1956ebe825305bcc1959b9ad6a85d80ad15ec5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "507089f97907a14285207f2fbdef2be331f22c1a1f0a1bf2ea6beff56490263a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "507089f97907a14285207f2fbdef2be331f22c1a1f0a1bf2ea6beff56490263a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Single grab bar, existing stud location$200 – $350Fastest, l",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single grab bar, existing stud location$200 – $350Fastest, l",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest, lowest-cost installation",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single grab bar, requires new blocking$350 – $600Wall opened",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Wall opened to install solid blocking",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "507089f97907a14285207f2fbdef2be331f22c1a1f0a1bf2ea6beff56490263a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Project ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Project ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Single grab bar, existing stud location$200 – $350Fastest, l",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single grab bar, existing stud location$200 – $350Fastest, l",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest, lowest-cost installation",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single grab bar, requires new blocking$350 – $600Wall opened",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Wall opened to install solid blocking",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "2c0df8ba1500999f96a51841cfda53388869268f0708bca1c162d3f0820ec785",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "2c0df8ba1500999f96a51841cfda53388869268f0708bca1c162d3f0820ec785",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Guest Bathroom ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Guest Bathroom ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Cosmetic refresh (vanity, fixtures, paint)$5,000 – $9,000No ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cosmetic refresh (vanity, fixtures, paint)$5,000 – $9,000No ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "No plumbing relocation, existing layout kept",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard guest bath remodel, same footprint$9,000 – $16,000N",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "New shower or tub, vanity, tile, fixtures",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "2c0df8ba1500999f96a51841cfda53388869268f0708bca1c162d3f0820ec785",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Guest Bathroom ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Guest Bathroom ScopeTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Cosmetic refresh (vanity, fixtures, paint)$5,000 – $9,000No ",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cosmetic refresh (vanity, fixtures, paint)$5,000 – $9,000No ",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "No plumbing relocation, existing layout kept",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard guest bath remodel, same footprint$9,000 – $16,000N",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "New shower or tub, vanity, tile, fixtures",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "c5a456f128b2fd81904197df615592ed929018f54edad435c3bdaaf704802ab8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "c5a456f128b2fd81904197df615592ed929018f54edad435c3bdaaf704802ab8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "c5a456f128b2fd81904197df615592ed929018f54edad435c3bdaaf704802ab8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "9ec62137a979bad7ac1358835724bed5799b9e55dacabf1be84d57f0d296ed0b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "9ec62137a979bad7ac1358835724bed5799b9e55dacabf1be84d57f0d296ed0b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "9ec62137a979bad7ac1358835724bed5799b9e55dacabf1be84d57f0d296ed0b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Cheap generalcontractor",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "One-day “bathliner” outfit",
+          "right": 582
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Saguaro Bath & Remodel",
+          "right": 721
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "⟡ Rarely",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Cheap generalcontractor",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "One-day “bathliner” outfit",
+          "right": 582
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Saguaro Bath & Remodel",
+          "right": 721
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "⟡ Rarely",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "3b98cc97cfb36fc31d62a581fb7dd322e0882d5668a9cc95286125a3a5c4fad0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "3b98cc97cfb36fc31d62a581fb7dd322e0882d5668a9cc95286125a3a5c4fad0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Luxury Remodel ScopeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Luxury Remodel ScopeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Entry luxury master remodel$35,000 – $45,000Premium tile, qu",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Entry luxury master remodel$35,000 – $45,000Premium tile, qu",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Premium tile, quartz surfaces, curbless shower remodeling, u",
+          "right": 430
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "shower remodeling",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full custom luxury remodel$45,000 – $60,000Freestanding tub,",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "3b98cc97cfb36fc31d62a581fb7dd322e0882d5668a9cc95286125a3a5c4fad0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Luxury Remodel ScopeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Luxury Remodel ScopeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Entry luxury master remodel$35,000 – $45,000Premium tile, qu",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Entry luxury master remodel$35,000 – $45,000Premium tile, qu",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Premium tile, quartz surfaces, curbless shower remodeling, u",
+          "right": 430
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "shower remodeling",
+          "right": 416
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "bathtub & fixtures",
+          "right": 371
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "d619e89545ee0ca1fac379dd8dbd4effce8accf90ddc659aeb2a49ebd28fafce",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "d619e89545ee0ca1fac379dd8dbd4effce8accf90ddc659aeb2a49ebd28fafce",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Master Bathroom TierTypical Cost Range†What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Master Bathroom TierTypical Cost Range†What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full gut, new shower, single or dual vanity, tile, fixtures",
+          "right": 438
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "new shower",
+          "right": 399
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Master remodel with layout change$25,000 – $45,000Tub remova",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "d619e89545ee0ca1fac379dd8dbd4effce8accf90ddc659aeb2a49ebd28fafce",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Master Bathroom TierTypical Cost Range†What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Master Bathroom TierTypical Cost Range†What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Mid-range master remodel$15,000 – $35,000Full gut, new showe",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full gut, new shower, single or dual vanity, tile, fixtures",
+          "right": 438
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "new shower",
+          "right": 399
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Master remodel with layout change$25,000 – $45,000Tub remova",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "portfolio/index.html",
+      "width": 1366,
+      "sourceSha256": "2e2ebd130574e077dea9f67b81b12c5fa8e3c34c26c81b035f2f9045db7fe03b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "portfolio/index.html",
+      "width": 390,
+      "sourceSha256": "2e2ebd130574e077dea9f67b81b12c5fa8e3c34c26c81b035f2f9045db7fe03b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "portfolio/index.html",
+      "width": 320,
+      "sourceSha256": "2e2ebd130574e077dea9f67b81b12c5fa8e3c34c26c81b035f2f9045db7fe03b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "564ae2d5a367cfb17a3b24f407dd2e41ea58382d6d3f80ab4d019aa0535d01f0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "564ae2d5a367cfb17a3b24f407dd2e41ea58382d6d3f80ab4d019aa0535d01f0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 320,
+      "sourceSha256": "564ae2d5a367cfb17a3b24f407dd2e41ea58382d6d3f80ab4d019aa0535d01f0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "8f4571a4aaef7062458f61be4a302f7506df6074cbcf274c3756abc90d5fa208",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "8f4571a4aaef7062458f61be4a302f7506df6074cbcf274c3756abc90d5fa208",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Shower ProjectTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Shower ProjectTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, walk-in",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, walk-in",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub removal, walk-in shower build, new valve, glass, tile",
+          "right": 430
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "walk-in shower",
+          "right": 407
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard shower replacement$8,000 – $18,000Full tear-out and",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "8f4571a4aaef7062458f61be4a302f7506df6074cbcf274c3756abc90d5fa208",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Shower ProjectTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Shower ProjectTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, walk-in",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tub-to-shower conversion$6,000 – $14,000Tub removal, walk-in",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Tub removal, walk-in shower build, new valve, glass, tile",
+          "right": 430
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "walk-in shower",
+          "right": 407
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Standard shower replacement$8,000 – $18,000Full tear-out and",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "a8498e6792f03a6f02182cb4bc3c063692e9a6a971604bde88cdec4cd0941a4d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "a8498e6792f03a6f02182cb4bc3c063692e9a6a971604bde88cdec4cd0941a4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Replacement TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Replacement TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Prefab insert replacement, same footprint$6,000 – $10,000Fas",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Prefab insert replacement, same footprint$6,000 – $10,000Fas",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest option, least design flexibility",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Acrylic wall panel replacement$7,000 – $13,000Seamless, lowe",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Seamless, lower-maintenance middle ground",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "a8498e6792f03a6f02182cb4bc3c063692e9a6a971604bde88cdec4cd0941a4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Replacement TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Replacement TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Prefab insert replacement, same footprint$6,000 – $10,000Fas",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Prefab insert replacement, same footprint$6,000 – $10,000Fas",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest option, least design flexibility",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Acrylic wall panel replacement$7,000 – $13,000Seamless, lowe",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Seamless, lower-maintenance middle ground",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "045f6feeb0d8bb0726c61457f31cc5495b8eaabf231e307fb1b368965685b110",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "045f6feeb0d8bb0726c61457f31cc5495b8eaabf231e307fb1b368965685b110",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tile ComponentTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tile ComponentTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Porcelain tile, standard installationIncluded in $8,000–$18,",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Porcelain tile, standard installationIncluded in $8,000–$18,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most common recommendation for Gilbert",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural stone accent+$1,000 – $3,000Used selectively given m",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Used selectively given maintenance needs",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "045f6feeb0d8bb0726c61457f31cc5495b8eaabf231e307fb1b368965685b110",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Tile ComponentTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Tile ComponentTypical Cost Range†Notes",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Porcelain tile, standard installationIncluded in $8,000–$18,",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Porcelain tile, standard installationIncluded in $8,000–$18,",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most common recommendation for Gilbert",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural stone accent+$1,000 – $3,000Used selectively given m",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Used selectively given maintenance needs",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 1366,
+      "sourceSha256": "ea38b7b5b38f61f695bc4a94fac9886f79d2853e6d1f8389bc7b1ce03540d019",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 390,
+      "sourceSha256": "ea38b7b5b38f61f695bc4a94fac9886f79d2853e6d1f8389bc7b1ce03540d019",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 320,
+      "sourceSha256": "ea38b7b5b38f61f695bc4a94fac9886f79d2853e6d1f8389bc7b1ce03540d019",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "9f17a24d1312d405c658b4566aceba71a07628247e6aa807c049fb9a925ad5fb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "9f17a24d1312d405c658b4566aceba71a07628247e6aa807c049fb9a925ad5fb",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Small Bathroom TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small Bathroom TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Powder room refresh$5,000 – $12,000No tub/shower, smaller sc",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Powder room refresh$5,000 – $12,000No tub/shower, smaller sc",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "No tub/shower, smaller scope",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Guest or secondary bath, same footprint$9,000 – $15,000Keeps",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Keeps existing plumbing locations",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "9f17a24d1312d405c658b4566aceba71a07628247e6aa807c049fb9a925ad5fb",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Small Bathroom TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Small Bathroom TypeTypical Cost Range†Notes",
+          "right": 438
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 438
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Powder room refresh$5,000 – $12,000No tub/shower, smaller sc",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Powder room refresh$5,000 – $12,000No tub/shower, smaller sc",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "No tub/shower, smaller scope",
+          "right": 438
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Guest or secondary bath, same footprint$9,000 – $15,000Keeps",
+          "right": 438
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Keeps existing plumbing locations",
+          "right": 438
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 1366,
+      "sourceSha256": "13d3e27ae316fd7217036ab396253af1164370b3d0bf9ff2f36a50655a4da894",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 390,
+      "sourceSha256": "13d3e27ae316fd7217036ab396253af1164370b3d0bf9ff2f36a50655a4da894",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 320,
+      "sourceSha256": "13d3e27ae316fd7217036ab396253af1164370b3d0bf9ff2f36a50655a4da894",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "testimonials/index.html",
+      "width": 1366,
+      "sourceSha256": "cdb1ac71d07cf7574429bdbe71fde03833655a97df38b2a47096eb186de9f0f2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "testimonials/index.html",
+      "width": 390,
+      "sourceSha256": "cdb1ac71d07cf7574429bdbe71fde03833655a97df38b2a47096eb186de9f0f2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "testimonials/index.html",
+      "width": 320,
+      "sourceSha256": "cdb1ac71d07cf7574429bdbe71fde03833655a97df38b2a47096eb186de9f0f2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "7d1b46af42ebff0c47e2173c274f24cf4ffac57ded821b902c6e667c12453ee2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "7d1b46af42ebff0c47e2173c274f24cf4ffac57ded821b902c6e667c12453ee2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Conversion TypeTypical Cost Range†Notes",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Conversion TypeTypical Cost Range†Notes",
+          "right": 406
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 406
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Acrylic conversion, same footprint$6,000 – $9,000Fastest, lo",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Acrylic conversion, same footprint$6,000 – $9,000Fastest, lo",
+          "right": 406
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest, lowest-maintenance option",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Custom tile conversion, same footprint$8,000 – $12,000Full d",
+          "right": 406
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full design flexibility, requires grout maintenance",
+          "right": 406
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "7d1b46af42ebff0c47e2173c274f24cf4ffac57ded821b902c6e667c12453ee2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Conversion TypeTypical Cost Range†Notes",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Conversion TypeTypical Cost Range†Notes",
+          "right": 406
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Notes",
+          "right": 406
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Acrylic conversion, same footprint$6,000 – $9,000Fastest, lo",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Acrylic conversion, same footprint$6,000 – $9,000Fastest, lo",
+          "right": 406
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fastest, lowest-maintenance option",
+          "right": 406
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Custom tile conversion, same footprint$8,000 – $12,000Full d",
+          "right": 406
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Full design flexibility, requires grout maintenance",
+          "right": 406
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "width": 1366,
+      "sourceSha256": "7ad735172b8ae2ff8027af1249b2e22a8a1fea5d3f9111abb822a80b0c12639e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "width": 390,
+      "sourceSha256": "7ad735172b8ae2ff8027af1249b2e22a8a1fea5d3f9111abb822a80b0c12639e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Walk-In Shower TypeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Walk-In Shower TypeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Curbed walk-in, same footprint$8,000 – $14,000Low curb entry",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbed walk-in, same footprint$8,000 – $14,000Low curb entry",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Low curb entry, standard glass and tile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless / zero-entry walk-in$14,000 – $22,000Flush floor, l",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Flush floor, linear drain, more involved waterproofing",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "width": 320,
+      "sourceSha256": "7ad735172b8ae2ff8027af1249b2e22a8a1fea5d3f9111abb822a80b0c12639e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Walk-In Shower TypeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Walk-In Shower TypeTypical Cost Range†What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 430
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Curbed walk-in, same footprint$8,000 – $14,000Low curb entry",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbed walk-in, same footprint$8,000 – $14,000Low curb entry",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Low curb entry, standard glass and tile",
+          "right": 430
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Curbless / zero-entry walk-in$14,000 – $22,000Flush floor, l",
+          "right": 430
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Flush floor, linear drain, more involved waterproofing",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "width": 1366,
+      "sourceSha256": "f3fd39de63f1e615a74c1acbfbe1197bbdb000be916bdc609afd5e17e300be31",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "width": 390,
+      "sourceSha256": "f3fd39de63f1e615a74c1acbfbe1197bbdb000be916bdc609afd5e17e300be31",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "width": 320,
+      "sourceSha256": "f3fd39de63f1e615a74c1acbfbe1197bbdb000be916bdc609afd5e17e300be31",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

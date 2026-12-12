@@ -1,0 +1,228 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Carrygrove Moving",
+      "description": "Page not found.",
+      "label": "Page not found",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Carrygrove Moving | Austin Movers",
+      "description": "Meet the Austin moving team behind the careful plan — insured, experienced and accountable from first walkthrough to final room.",
+      "label": "About Carrygrove Moving: trusted Austin movers",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "apartment-moving/index.html",
+      "route": "/apartment-moving/",
+      "title": "Local Moving in Austin | Carrygrove Moving",
+      "description": "Careful local moving in Austin with a written plan.",
+      "label": "Apartment Moving built around a clear plan.",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "blog/calm-moving-day-checklist/index.html",
+      "route": "/blog/calm-moving-day-checklist/",
+      "title": "A calm moving-day checklist",
+      "description": "The useful decisions to make before the crew arrives.",
+      "label": "A calm moving-day checklist",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Practical guides from the local team.",
+      "description": "Practical local service guides.",
+      "label": "Practical guides from the local team.",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Carrygrove Moving",
+      "description": "Plan an Austin move with the local Carrygrove Moving team.",
+      "label": "Contact Carrygrove Moving",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Carrygrove Moving | Careful Movers in Austin, TX",
+      "description": "Calm, careful moving in Austin with a clear plan from first box to final walkthrough.",
+      "label": "A better move starts with a better crew.",
+      "images": 10,
+      "issues": []
+    },
+    {
+      "file": "local-moving/index.html",
+      "route": "/local-moving/",
+      "title": "Local Moving built around a clear plan. | Carrygrove Moving",
+      "description": "Local Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "label": "Local Moving built around a clear plan.",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Austin Service Areas | Carrygrove Moving",
+      "description": "Moving service across Austin and nearby communities.",
+      "label": "Austin routes, familiar buildings, local crews.",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "long-distance-moving/index.html",
+      "route": "/long-distance-moving/",
+      "title": "Long-Distance Moving built around a clear plan. | Carrygrove Moving",
+      "description": "Long-Distance Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "label": "Long-Distance Moving built around a clear plan.",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "moving-austin/index.html",
+      "route": "/moving-austin/",
+      "title": "Austin Movers | Carrygrove Moving",
+      "description": "Careful moving service across Austin.",
+      "label": "Austin movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "moving-buda/index.html",
+      "route": "/moving-buda/",
+      "title": "Buda Movers | Carrygrove Moving",
+      "description": "Buda movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "label": "Buda movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "moving-cedar-park/index.html",
+      "route": "/moving-cedar-park/",
+      "title": "Cedar Park Movers | Carrygrove Moving",
+      "description": "Cedar Park movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "label": "Cedar Park movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "moving-georgetown/index.html",
+      "route": "/moving-georgetown/",
+      "title": "Georgetown Movers | Carrygrove Moving",
+      "description": "Georgetown movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "label": "Georgetown movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "moving-pflugerville/index.html",
+      "route": "/moving-pflugerville/",
+      "title": "Pflugerville Movers | Carrygrove Moving",
+      "description": "Pflugerville movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "label": "Pflugerville movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "moving-round-rock/index.html",
+      "route": "/moving-round-rock/",
+      "title": "Round Rock Movers | Carrygrove Moving",
+      "description": "Round Rock movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "label": "Round Rock movers who know the route.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "office-moving/index.html",
+      "route": "/office-moving/",
+      "title": "Office Moving built around a clear plan. | Carrygrove Moving",
+      "description": "Office Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "label": "Office Moving built around a clear plan.",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "packing-and-unpacking/index.html",
+      "route": "/packing-and-unpacking/",
+      "title": "Packing & Unpacking built around a clear plan. | Carrygrove Moving",
+      "description": "Packing & Unpacking built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "label": "Packing & Unpacking built around a clear plan.",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | Carrygrove Moving",
+      "description": "How Carrygrove Moving handles website information.",
+      "label": "Privacy policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Moving Services | Carrygrove Moving",
+      "description": "Austin moving services built around a clear plan.",
+      "label": "Moving help for the whole day, not just the heavy parts.",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Carrygrove Moving",
+      "description": "Find every Carrygrove Moving service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Carrygrove Moving",
+      "description": "Page index.",
+      "label": "Page index",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "specialty-items/index.html",
+      "route": "/specialty-items/",
+      "title": "Specialty Items built around a clear plan. | Carrygrove Moving",
+      "description": "Specialty Items built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "label": "Specialty Items built around a clear plan.",
+      "images": 6,
+      "issues": []
+    }
+  ],
+  "htmlCount": 23,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "D DuneShield CourtyardPEST CONTROL",
+        "html": "<a class=\"brand\" href=\"/\" aria-label=\"DuneShield Courtyard home\" data-site-brand=\"\">\n        <span class=\"brand-mark\">D</span>\n        <span>DuneShield Courtyard<small>PEST CONTROL</small></span>\n      </a>"
+      },
+      {
+        "text": "DDuneShield CourtyardPEST CONTROL",
+        "html": "<a class=\"brand brand-light\" href=\"/\" data-site-brand=\"\"><span class=\"brand-mark\">D</span><span>DuneShield Courtyard<small>PEST CONTROL</small></span></a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "pricing",
+        "title": "Transparent Pricing for Pest Control",
+        "tag": "SECTION",
+        "id": "pricing",
+        "class": "section pricing-section",
+        "text": "Simple service options Transparent Pricing for Pest Control We believe in clear, upfront pricing for our Pest Control services in Naples. No hidden fees, just honest estimates. Not sure? Tell us what you see → 01 · Basic Pest Controlstarting · per visit$129Basic Pest ControlInitial inspectionBasic treatmentFollow-up serviceSatisfaction guaranteeBook →02 · Comprehensive Pest Managementaverage job$249Comprehensive Pest ManagementThorough inspectionCustomized treatment planFollow-up visits24/7 supportBook →03 · Annual Pest Protection Planannual plan$499Annual Pest Protection PlanYear-round protectionPriority serviceFree emergency visitsComprehensive pest controlBook →",
+        "headings": 1
+      },
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "reviews",
+        "class": "section review-section",
+        "text": "Neighbors recommend usWhat Our Customers Say4.8★★★★★Based on verified reviews ★★★★★“I had a serious ant problem in my kitchen. After just one visit from their team, the issue was resolved! Highly recommend.”MRMaria R.Homeowner, Old Naples✓ Verified“★★★★★“They provided excellent service for my bed bug issue. The staff was friendly and professional. Thank you!”JWJames W.Resident, Pelican Bay✓ Verified★★★★★“I called them for a rodent issue, and they responded quickly. Very satisfied with the service!”LTLisa T.Homeowner, Naples✓ Verified",
+        "headings": 1
+      }
+    ],
+    "forms": 2
+  }
+]

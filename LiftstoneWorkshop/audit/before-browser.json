@@ -1,0 +1,34 @@
+{
+  "theme": "liftstone-workshop",
+  "pages": 1,
+  "checks": 2,
+  "menu": "none",
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "127029ea488d80b8e27918042dab503eb81f4c92334788363ad6303a669d5c58",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "127029ea488d80b8e27918042dab503eb81f4c92334788363ad6303a669d5c58",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

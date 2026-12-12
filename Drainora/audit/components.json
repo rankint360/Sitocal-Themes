@@ -1,0 +1,144 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ]
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": []
+    }
+  ]
+}

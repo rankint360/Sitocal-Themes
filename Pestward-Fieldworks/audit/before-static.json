@@ -1,0 +1,656 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Pestward Fieldworks",
+      "description": "",
+      "label": "Page not found",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Pestward Fieldworks - Your Trusted NYC Rodent Control Experts",
+      "description": "Pestward Fieldworks is dedicated to providing top-notch rodent control services in NYC. With years of experience, we ensure your home and business are rodent-free.",
+      "label": "Welcome to Pestward Fieldworks",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Pestward Fieldworks for Expert Rodent Control",
+      "description": "Get in touch with Pestward Fieldworks for reliable rodent control services in NYC. Contact us today!",
+      "label": "We're Here to Help!",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Expert Rodent Control NYC - Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers top-notch rodent control services in NYC, including rodent extermination, mice control, and emergency rodent solutions. Your trusted local experts.",
+      "label": "Find how they’re getting in.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "main-landmark-count",
+          "detail": 2
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/brooklyn/index.html",
+      "route": "/locations/brooklyn/",
+      "title": "Expert Rodent Control Services in Brooklyn | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers reliable rodent control services in Brooklyn, including rodent inspection, extermination, and emergency solutions. Trust us to keep your home and business pest-free.",
+      "label": "Brooklyn's Trusted Rodent Control Experts",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "",
+      "description": "",
+      "label": "Proudly Serving NYC",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-title"
+        },
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/manhattan/index.html",
+      "route": "/locations/manhattan/",
+      "title": "Expert Rodent Control Services in Manhattan - Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers comprehensive rodent control services in Manhattan, including inspection, extermination, and damage repair. Contact us for reliable pest management.",
+      "label": "Top-Rated Rodent Control in Manhattan",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/queens/index.html",
+      "route": "/locations/queens/",
+      "title": "Expert Rodent Control Services in Queens | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers comprehensive rodent control solutions in Queens, including inspection, extermination, and emergency services. Trust our local experts for effective pest management.",
+      "label": "Reliable Rodent Control in Queens",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/staten-island/index.html",
+      "route": "/locations/staten-island/",
+      "title": "Expert Rodent Control Services in Staten Island | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers top-notch rodent control services in Staten Island, including inspection, extermination, and prevention solutions tailored to local needs.",
+      "label": "Reliable Rodent Control in Staten Island",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/the-bronx/index.html",
+      "route": "/locations/the-bronx/",
+      "title": "Expert Rodent Control Services in The Bronx | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers reliable rodent control services in The Bronx. From inspection to extermination, our local experts are here to help keep your home and business rodent-free.",
+      "label": "Top-Rated Rodent Control in The Bronx",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/commercial-rodent-control/index.html",
+      "route": "/services/commercial-rodent-control/",
+      "title": "Commercial Rodent Control Services in NYC | Pestward Fieldworks",
+      "description": "Expert commercial rodent control services in NYC. Protect your business from rodents with Pestward Fieldworks' trusted solutions.",
+      "label": "Expert Commercial Rodent Control in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/emergency-rodent-control/index.html",
+      "route": "/services/emergency-rodent-control/",
+      "title": "Emergency Rodent Control in NYC - Pestward Fieldworks",
+      "description": "Get immediate help with emergency rodent control in NYC. Our experienced team provides fast, effective solutions to keep your home or business rodent-free.",
+      "label": "Emergency Rodent Control Services in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Comprehensive Rodent Control Services in NYC",
+      "description": "Explore Pestward Fieldworks' range of rodent control services designed to meet the unique needs of New York City residents and businesses.",
+      "label": "Our Rodent Control Services",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/mice-control/index.html",
+      "route": "/services/mice-control/",
+      "title": "Mice Control Services in NYC | Pestward Fieldworks",
+      "description": "Expert Mice Control services in NYC. Trust Pestward Fieldworks for effective rodent management, ensuring a safe and healthy environment.",
+      "label": "Effective Mice Control in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/odor-control-and-removal/index.html",
+      "route": "/services/odor-control-and-removal/",
+      "title": "Expert Odor Control and Removal Services in NYC | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers specialized odor control and removal services in NYC. Eliminate unpleasant odors caused by rodent infestations and ensure a fresh, clean environment.",
+      "label": "Comprehensive Odor Control and Removal in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rat-control/index.html",
+      "route": "/services/rat-control/",
+      "title": "Expert Rat Control Services in NYC | Pestward Fieldworks",
+      "description": "Ensure a rat-free environment with Pestward Fieldworks' professional rat control services in NYC. Trust our experienced team for effective solutions.",
+      "label": "Effective Rat Control in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/residential-rodent-control/index.html",
+      "route": "/services/residential-rodent-control/",
+      "title": "Expert Residential Rodent Control in NYC | Pestward Fieldworks",
+      "description": "Reliable and professional residential rodent control services in NYC. Protect your home from mice and rats with Pestward Fieldworks.",
+      "label": "Professional Residential Rodent Control",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35512159.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rodent-baiting-and-trapping/index.html",
+      "route": "/services/rodent-baiting-and-trapping/",
+      "title": "Expert Rodent Baiting and Trapping Services in NYC | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers professional rodent baiting and trapping services in NYC. Ensure your home or business is rodent-free with our expert solutions.",
+      "label": "Rodent Baiting and Trapping Services",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rodent-damage-repair/index.html",
+      "route": "/services/rodent-damage-repair/",
+      "title": "Rodent Damage Repair in NYC | Pestward Fieldworks",
+      "description": "Expert rodent damage repair services in NYC. Restore your home or business with Pestward Fieldworks, your trusted local rodent control experts.",
+      "label": "Professional Rodent Damage Repair",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-31220429.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rodent-extermination/index.html",
+      "route": "/services/rodent-extermination/",
+      "title": "Expert Rodent Extermination Services in NYC | Pestward Fieldworks",
+      "description": "Pestward Fieldworks offers reliable rodent extermination services in NYC. Our experienced team ensures safe and effective rodent control for homes and businesses.",
+      "label": "Effective Rodent Extermination in NYC",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27130401.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-27501105.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rodent-inspection/index.html",
+      "route": "/services/rodent-inspection/",
+      "title": "Professional Rodent Inspection Services in NYC | Pestward Fieldworks",
+      "description": "Ensure a rodent-free environment with our expert rodent inspection services in NYC. Trust Pestward Fieldworks for thorough inspections and effective solutions.",
+      "label": "Comprehensive Rodent Inspection Services",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-35303785.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-32638925.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/pexels-photo-28168759.jpeg"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 21,
+  "issueCount": 122,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

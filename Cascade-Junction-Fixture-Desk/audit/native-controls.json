@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01 · Drains",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02 · Supply",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03 · Visible leaks",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Ceiling stains",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Slow drains",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "No hot water",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Low pressure",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Rusty water",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Sewer smell",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What should I do right now if a pipe bursts?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How can I tell if I have a hidden leak?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you work on commercial properties?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What happens when I call?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Will you explain the work before starting?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": {
+    "moved": true,
+    "position": 745
+  },
+  "mobileCarousel": {
+    "moved": true,
+    "position": 359
+  },
+  "keyboardMenu": true
+}

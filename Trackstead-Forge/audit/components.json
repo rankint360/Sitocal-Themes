@@ -1,0 +1,166 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/bessemer/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/boone/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/downtown-pueblo/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/pueblo-west/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/university-park/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/cable-replacement/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/commercial-garage-door-services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-installation/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-insulation/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-opener-installation/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-opener-repair/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/garage-door-repair/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/panel-replacement/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/tilt-up-garage-doors/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

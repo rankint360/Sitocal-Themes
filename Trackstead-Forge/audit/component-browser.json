@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "brand": "The Neighborhood Residential Service and Inspection Company",
+  "features": {
+    "referralDisclaimer": true,
+    "includeContactForm": false
+  },
+  "results": [
+    {
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl",
+          "right": 384,
+          "text": ""
+        }
+      ],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    }
+  ]
+}

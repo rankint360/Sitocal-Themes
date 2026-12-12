@@ -1,0 +1,459 @@
+{
+  "name": "Cascade Junction Fixture Desk",
+  "id": "cascade-junction-fixture-desk",
+  "version": "1.4.0",
+  "category": "Plumbing services",
+  "variant": "companion",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Plumber in Seattle, WA | Cascade Junction Fixture Desk",
+      "description": "Leak detection, drain clearing, water heaters and repiping in Seattle, WA, from a local crew that finds the cause first.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        }
+      ],
+      "image": "/assets/images/pool/copper-tee-dark-1200.webp",
+      "imageAlt": "Copper pipe and a tee fitting on a dark background",
+      "fieldCount": 164
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Cascade Junction Fixture Desk",
+      "description": "A local plumbing crew in Seattle, WA that finds the cause first. Cascade Junction Fixture Desk â€“ Plumbing in Seattle",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "A crew that looks before it cuts.",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/images/pool/emergency-night-1200.webp",
+      "imageAlt": "Illustrative plumbing service vehicle and technicians at dusk",
+      "fieldCount": 93
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Practical guides from the local team.",
+      "description": "Straightforward advice for planning service, spotting problems early and understanding the options.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/images/pool/diagnostics-gauge-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 36
+    },
+    {
+      "file": "blog/find-a-hidden-leak/index.html",
+      "route": "/blog/find-a-hidden-leak/",
+      "title": "How to find a hidden water leak before it finds your ceiling",
+      "description": "A ten-minute meter test, three places to look and the signs that mean it is time to call a technician with acoustic and thermal gear.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        },
+        {
+          "name": "How to find a hidden water leak before it finds your ceiling",
+          "route": "/blog/find-a-hidden-leak/"
+        }
+      ],
+      "image": "/assets/images/pool/diagnostics-gauge-1200.webp",
+      "imageAlt": "Technician checking pipework with a pressure gauge",
+      "fieldCount": 45
+    },
+    {
+      "file": "blog/when-a-drain-needs-a-camera/index.html",
+      "route": "/blog/when-a-drain-needs-a-camera/",
+      "title": "When a slow drain needs a camera",
+      "description": "Why a plunger fixes the symptom, and what a camera shows about the line behind the wall.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        },
+        {
+          "name": "When a slow drain needs a camera",
+          "route": "/blog/when-a-drain-needs-a-camera/"
+        }
+      ],
+      "image": "/assets/images/pool/emergency-night-1200.webp",
+      "imageAlt": "Illustrative plumbing service vehicle and technicians at dusk",
+      "fieldCount": 45
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Cascade Junction Fixture Desk",
+      "description": "Contact â€“ Cascade Junction Fixture Desk, Plumbing in Seattle. See how the work is done and get in touch about your job.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Talk to the crew",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/39743618.webp",
+      "imageAlt": "House entrance with a garden gate",
+      "fieldCount": 44
+    },
+    {
+      "file": "drain-clearing/index.html",
+      "route": "/drain-clearing/",
+      "title": "Drain Clearing in Seattle",
+      "description": "Drain Clearing for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and underâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Drain Clearing",
+          "route": "/drain-clearing/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Worker using a spanner on pipework",
+      "fieldCount": 178
+    },
+    {
+      "file": "fixture-installation/index.html",
+      "route": "/fixture-installation/",
+      "title": "Fixture Installation in Seattle",
+      "description": "Fixture Installation for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls andâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Fixture Installation",
+          "route": "/fixture-installation/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Worker using a spanner on pipework",
+      "fieldCount": 178
+    },
+    {
+      "file": "leak-detection/index.html",
+      "route": "/leak-detection/",
+      "title": "Leak Detection in Seattle",
+      "description": "Leak Detection for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and underâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Leak Detection",
+          "route": "/leak-detection/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Worker using a spanner on pipework",
+      "fieldCount": 178
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | Seattle & Surrounding Areas",
+      "description": "Cascade Junction Fixture Desk proudly serve Seattle & Surrounding Areas. See every area we cover for plumbing services.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas we cover, one number to call.",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/images/pool/diagnostics-gauge-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 58
+    },
+    {
+      "file": "plumbing-ballard/index.html",
+      "route": "/plumbing-ballard/",
+      "title": "Plumbing in Ballard",
+      "description": "Plumbing for homes and businesses in Ballard, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in Ballard",
+          "route": "/plumbing-ballard/"
+        }
+      ],
+      "image": "/assets/images/pool/copper-couplings-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 141
+    },
+    {
+      "file": "plumbing-capitol-hill/index.html",
+      "route": "/plumbing-capitol-hill/",
+      "title": "Plumbing in Capitol Hill",
+      "description": "Plumbing for homes and businesses in Capitol Hill, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in Capitol Hill",
+          "route": "/plumbing-capitol-hill/"
+        }
+      ],
+      "image": "/assets/images/pool/copper-tee-dark-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 141
+    },
+    {
+      "file": "plumbing-fremont/index.html",
+      "route": "/plumbing-fremont/",
+      "title": "Plumbing in Fremont",
+      "description": "Plumbing for homes and businesses in Fremont, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in Fremont",
+          "route": "/plumbing-fremont/"
+        }
+      ],
+      "image": "/assets/images/pool/sink-trap-blue-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 141
+    },
+    {
+      "file": "plumbing-queen-anne/index.html",
+      "route": "/plumbing-queen-anne/",
+      "title": "Plumbing in Queen Anne",
+      "description": "Plumbing for homes and businesses in Queen Anne, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in Queen Anne",
+          "route": "/plumbing-queen-anne/"
+        }
+      ],
+      "image": "/assets/images/pool/diagnostics-gauge-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 141
+    },
+    {
+      "file": "plumbing-seatac/index.html",
+      "route": "/plumbing-seatac/",
+      "title": "Plumbing in SeaTac",
+      "description": "Plumbing for homes and businesses in SeaTac, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in SeaTac",
+          "route": "/plumbing-seatac/"
+        }
+      ],
+      "image": "/assets/images/pool/boiler-service-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 145
+    },
+    {
+      "file": "plumbing-tukwila/index.html",
+      "route": "/plumbing-tukwila/",
+      "title": "Plumbing in Tukwila",
+      "description": "Plumbing for homes and businesses in Tukwila, near Seattle. Findings explained and a written plan before work starts.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Plumbing in Tukwila",
+          "route": "/plumbing-tukwila/"
+        }
+      ],
+      "image": "/assets/images/pool/emergency-night-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 145
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy policy",
+      "description": "Privacy Policy â€“ Cascade Junction Fixture Desk, Plumbing in Seattle. See how the work is done and get in touch about your job.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 33
+    },
+    {
+      "file": "repiping/index.html",
+      "route": "/repiping/",
+      "title": "Repiping in Seattle",
+      "description": "Repiping for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls and under slabsâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Repiping",
+          "route": "/repiping/"
+        }
+      ],
+      "image": "/assets/pexels/12880833.webp",
+      "imageAlt": "Workers examining an exposed water pipe",
+      "fieldCount": 178
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Plumbing Services | Cascade Junction Fixture Desk",
+      "description": "Explore the full range of plumbing services from Cascade Junction Fixture Desk in Seattle.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "What we fix, and how we find it.",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/images/pool/faucet-dark-1200.webp",
+      "imageAlt": "",
+      "fieldCount": 72
+    },
+    {
+      "file": "sewer-line-repair/index.html",
+      "route": "/sewer-line-repair/",
+      "title": "Sewer Line Repair in Seattle",
+      "description": "Sewer Line Repair for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls andâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Sewer Line Repair",
+          "route": "/sewer-line-repair/"
+        }
+      ],
+      "image": "/assets/pexels/34295403.webp",
+      "imageAlt": "Stainless steel sink and faucet",
+      "fieldCount": 178
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Cascade Junction Fixture Desk",
+      "description": "Find every Cascade Junction Fixture Desk service, service area and information page in one clear website directory.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "fieldCount": 18
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "route": "/water-heater-repair/",
+      "title": "Water Heater Repair in Seattle",
+      "description": "Water Heater Repair for homes and businesses in Seattle. Acoustic line tests, thermal checks and camera inspections find hidden leaks behind walls andâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Water Heater Repair",
+          "route": "/water-heater-repair/"
+        }
+      ],
+      "image": "/assets/pexels/12880833.webp",
+      "imageAlt": "Workers examining an exposed water pipe",
+      "fieldCount": 178
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
+}

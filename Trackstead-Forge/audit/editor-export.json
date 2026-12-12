@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "trackstead-forge",
+  "editablePages": 20,
+  "editableFields": 2211,
+  "savedPreviews": 20,
+  "exportedEditedPages": 20,
+  "exportBytes": 3609185,
+  "exportSha256": "a02c7422455fe7a816597ee2fb9ff9bfdb4f757c8ce23784d2cd55f90171f76f",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

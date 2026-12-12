@@ -1,201 +1,1036 @@
 {
   "id": "saguaro-bath-remodel",
   "name": "Saguaro Bath & Remodel",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "Bathroom remodeling",
   "demo": true,
   "pages": [
     {
+      "file": "index.html",
       "route": "/",
-      "file": "index.html"
+      "title": "Bathroom Remodeling Gilbert, AZ | Fixed Price, No Surprises",
+      "description": "Licensed Gilbert bathroom remodeler. Written warranty, fixed price before demo, and materials built for Gilbert's hard water. Free in-home quotes.",
+      "label": "Bathroom Remodeling in Gilbert, AZ — Done Right the First Time",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/photo-e8c8ed24dc5703.webp",
+      "imageAlt": "Bathroom layout, shower and fixture design reference",
+      "fieldCount": 109
     },
     {
+      "file": "about/index.html",
       "route": "/about/",
-      "file": "about/index.html"
+      "title": "About - Saguaro Bath & Remodel",
+      "description": "We do bathrooms, full remodels, tub-to-shower conversions, walk-in and accessible showers, vanities, and tile, in Gilbert and the surrounding East Valley.",
+      "label": "About Saguaro Bath & Remodel",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Saguaro Bath & Remodel",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/photo-753a7f5144022e.webp",
+      "imageAlt": "Bathroom layout, shower and fixture design reference",
+      "fieldCount": 39
     },
     {
-      "route": "/portfolio/",
-      "file": "portfolio/index.html"
-    },
-    {
-      "route": "/category/services/",
-      "file": "category/services/index.html"
-    },
-    {
-      "route": "/full-bathroom-remodel-gilbert/",
-      "file": "full-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/small-bathroom-remodel-gilbert/",
-      "file": "small-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/master-bathroom-remodel-gilbert/",
-      "file": "master-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/luxury-bathroom-remodel-gilbert/",
-      "file": "luxury-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/guest-bathroom-remodel-gilbert/",
-      "file": "guest-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-design-planning-gilbert/",
-      "file": "bathroom-design-planning-gilbert/index.html"
-    },
-    {
-      "route": "/shower-remodeling-gilbert/",
-      "file": "shower-remodeling-gilbert/index.html"
-    },
-    {
-      "route": "/walk-in-shower-gilbert/",
-      "file": "walk-in-shower-gilbert/index.html"
-    },
-    {
-      "route": "/tub-to-shower-conversion-gilbert/",
-      "file": "tub-to-shower-conversion-gilbert/index.html"
-    },
-    {
-      "route": "/shower-replacement-gilbert/",
-      "file": "shower-replacement-gilbert/index.html"
-    },
-    {
-      "route": "/shower-tile-gilbert/",
-      "file": "shower-tile-gilbert/index.html"
-    },
-    {
-      "route": "/acrylic-shower-remodel-gilbert/",
-      "file": "acrylic-shower-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/bathtub-fixtures-gilbert/",
-      "file": "bathtub-fixtures-gilbert/index.html"
-    },
-    {
-      "route": "/bathtub-replacement-gilbert/",
-      "file": "bathtub-replacement-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-vanity-installation-gilbert/",
-      "file": "bathroom-vanity-installation-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-tile-gilbert/",
-      "file": "bathroom-tile-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-flooring-gilbert/",
-      "file": "bathroom-flooring-gilbert/index.html"
-    },
-    {
+      "file": "accessible-bathroom-remodeling-gilbert/index.html",
       "route": "/accessible-bathroom-remodeling-gilbert/",
-      "file": "accessible-bathroom-remodeling-gilbert/index.html"
+      "title": "Accessible Bathroom Remodeling Gilbert, AZ - Call Now",
+      "description": "Accessible and aging-in-place bathroom remodeling in Gilbert, AZ — curbless showers, grab bars, real safety. Fixed pricing: (555) 010-0190.",
+      "label": "Accessible & ADA Bathroom Remodeling in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Accessible & ADA Bathroom Remodeling in Gilbert, AZ",
+          "route": "/accessible-bathroom-remodeling-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-9c1f790002b3f8.webp",
+      "imageAlt": "accessible bathroom remodel gilbert",
+      "fieldCount": 90
     },
     {
+      "file": "accessible-walk-in-shower-gilbert/index.html",
       "route": "/accessible-walk-in-shower-gilbert/",
-      "file": "accessible-walk-in-shower-gilbert/index.html"
+      "title": "Accessible Walk-In Shower Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Curbless, wheelchair-friendly walk-in showers in Gilbert, AZ, built for genuine safety and Gilbert's hard water. Fixed pricing: Call Now.",
+      "label": "Accessible Walk-In Shower in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Accessible Walk-In Shower in Gilbert, AZ",
+          "route": "/accessible-walk-in-shower-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-00803ab592d6cf.webp",
+      "imageAlt": "Shower-Remodeling gilbert arizona",
+      "fieldCount": 76
     },
     {
-      "route": "/grab-bar-installation-gilbert/",
-      "file": "grab-bar-installation-gilbert/index.html"
+      "file": "acrylic-shower-remodel-gilbert/index.html",
+      "route": "/acrylic-shower-remodel-gilbert/",
+      "title": "Acrylic Shower Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Acrylic shower remodeling in Gilbert, AZ — seamless, no grout, built to beat hard water. Real installation, not a quick liner. Call (555) 010-0190.",
+      "label": "Acrylic Shower Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Acrylic Shower Remodel in Gilbert, AZ",
+          "route": "/acrylic-shower-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 78
     },
     {
+      "file": "aging-in-place-bathroom-remodel-gilbert/index.html",
       "route": "/aging-in-place-bathroom-remodel-gilbert/",
-      "file": "aging-in-place-bathroom-remodel-gilbert/index.html"
+      "title": "Aging-in-Place Bathroom Remodel Gilbert, AZ - Fixed Prices",
+      "description": "Aging-in-place bathroom remodeling in Gilbert, AZ — a full-scope plan, not just fixtures. Design for the next 20 years. Call (555) 010-0190.",
+      "label": "Aging-in-Place Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Aging-in-Place Bathroom Remodel in Gilbert, AZ",
+          "route": "/aging-in-place-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-00803ab592d6cf.webp",
+      "imageAlt": "Shower-Remodeling gilbert arizona",
+      "fieldCount": 90
     },
     {
-      "route": "/category/areas/",
-      "file": "category/areas/index.html"
+      "file": "bathroom-design-planning-gilbert/index.html",
+      "route": "/bathroom-design-planning-gilbert/",
+      "title": "Bathroom Design & Planning Gilbert, AZ - (555) 010-0190",
+      "description": "Bathroom design and 3D planning in Gilbert, AZ, before you commit to a remodel. See your space first. Free consultation: (555) 010-0190.",
+      "label": "Bathroom Design & Planning in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Design & Planning in Gilbert, AZ",
+          "route": "/bathroom-design-planning-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5c9e2d23195988.webp",
+      "imageAlt": "full bath remodel gilbert",
+      "fieldCount": 87
     },
     {
-      "route": "/bathroom-remodeling-power-ranch-gilbert/",
-      "file": "bathroom-remodeling-power-ranch-gilbert/index.html"
+      "file": "bathroom-flooring-gilbert/index.html",
+      "route": "/bathroom-flooring-gilbert/",
+      "title": "Bathroom Flooring Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Waterproof bathroom flooring in Gilbert, AZ — vinyl and beyond, installed right. A real alternative to tile. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Flooring in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Flooring in Gilbert, AZ",
+          "route": "/bathroom-flooring-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-00803ab592d6cf.webp",
+      "imageAlt": "Shower-Remodeling gilbert arizona",
+      "fieldCount": 78
     },
     {
-      "route": "/bathroom-remodeling-val-vista-lakes-gilbert/",
-      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-remodeling-seville-gilbert/",
-      "file": "bathroom-remodeling-seville-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-remodeling-agritopia-gilbert/",
-      "file": "bathroom-remodeling-agritopia-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-remodeling-morrison-ranch-gilbert/",
-      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html"
-    },
-    {
-      "route": "/bathroom-remodeling-heritage-district-san-tan-village-gilbert/",
-      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html"
-    },
-    {
+      "file": "bathroom-remodel-cost-gilbert-az/index.html",
       "route": "/bathroom-remodel-cost-gilbert-az/",
-      "file": "bathroom-remodel-cost-gilbert-az/index.html"
+      "title": "Bathroom Remodel Cost Gilbert, AZ | 2026 Pricing Guide",
+      "description": "See real 2026 bathroom remodel costs in Gilbert, AZ — by project type, with a full price breakdown. Get a fixed quote from Saguaro Bath & Remodel.",
+      "label": "Bathroom Remodel Cost in Gilbert, AZ: The Complete 2026 Pricing Guide",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodel Cost in Gilbert, AZ: The Complete 2026 Pricing Guide",
+          "route": "/bathroom-remodel-cost-gilbert-az/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 71
     },
     {
+      "file": "bathroom-remodel-permits-gilbert-az/index.html",
       "route": "/bathroom-remodel-permits-gilbert-az/",
-      "file": "bathroom-remodel-permits-gilbert-az/index.html"
+      "title": "Bathroom Remodel Permits in Gilbert, AZ | Full 2026 Guide",
+      "description": "Do you need a permit to remodel a bathroom in Gilbert, AZ? Here's exactly when, plus HOA rules. Saguaro Bath & Remodel handles it all for you.",
+      "label": "Do You Need a Permit to Remodel a Bathroom in Gilbert, AZ?",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Do You Need a Permit to Remodel a Bathroom in Gilbert, AZ?",
+          "route": "/bathroom-remodel-permits-gilbert-az/"
+        }
+      ],
+      "image": "/assets/photo-c950e68ae4886f.webp",
+      "imageAlt": "bathroom remodeling after",
+      "fieldCount": 77
     },
     {
-      "route": "/gilbert-hard-water-bathroom-materials/",
-      "file": "gilbert-hard-water-bathroom-materials/index.html"
-    },
-    {
-      "route": "/contact/",
-      "file": "contact/index.html"
-    },
-    {
-      "route": "/faq/",
-      "file": "faq/index.html"
-    },
-    {
-      "route": "/cost-estimator/",
-      "file": "cost-estimator/index.html"
-    },
-    {
-      "route": "/testimonials/",
-      "file": "testimonials/index.html"
-    },
-    {
-      "route": "/category/blog/",
-      "file": "category/blog/index.html"
-    },
-    {
-      "route": "/privacy-policy/",
-      "file": "privacy-policy/index.html"
-    },
-    {
-      "route": "/terms/",
-      "file": "terms/index.html"
-    },
-    {
-      "route": "/disclaimer/",
-      "file": "disclaimer/index.html"
-    },
-    {
-      "route": "/how-to-budget-bathroom-remodel-gilbert/",
-      "file": "how-to-budget-bathroom-remodel-gilbert/index.html"
-    },
-    {
-      "route": "/change-orders-explained-gilbert/",
-      "file": "change-orders-explained-gilbert/index.html"
-    },
-    {
+      "file": "bathroom-remodel-timeline-gilbert/index.html",
       "route": "/bathroom-remodel-timeline-gilbert/",
-      "file": "bathroom-remodel-timeline-gilbert/index.html"
+      "title": "Bathroom Remodel Timeline in Gilbert, AZ - Quick Guide",
+      "description": "A real week-by-week bathroom remodel timeline for Gilbert homeowners — what happens, in what order, and why. Read this before your project starts.",
+      "label": "Bathroom Remodel Timeline: What to Expect Week by Week in Gilbert",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodel Timeline: What to Expect Week by Week in Gilbert",
+          "route": "/bathroom-remodel-timeline-gilbert/"
+        }
+      ],
+      "image": "/assets/asset-02ff29f41b4eb9.png",
+      "imageAlt": "bathroom remodel timeline",
+      "fieldCount": 94
     },
     {
-      "route": "/what-we-find-in-older-gilbert-bathrooms/",
-      "file": "what-we-find-in-older-gilbert-bathrooms/index.html"
+      "file": "bathroom-remodeling-agritopia-gilbert/index.html",
+      "route": "/bathroom-remodeling-agritopia-gilbert/",
+      "title": "Bathroom Remodeling in Agritopia, Gilbert, AZ",
+      "description": "Bathroom remodeling for Agritopia homes in Gilbert, AZ — Craftsman style honored, built for our hard water. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Remodeling in Agritopia, Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling in Agritopia, Gilbert, AZ",
+          "route": "/bathroom-remodeling-agritopia-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 73
     },
     {
+      "file": "bathroom-remodeling-heritage-district-san-tan-village-gilbert/index.html",
+      "route": "/bathroom-remodeling-heritage-district-san-tan-village-gilbert/",
+      "title": "Bathroom Remodeling Near Heritage District, Gilbert, AZ",
+      "description": "Bathroom remodeling near Downtown Gilbert's Heritage District and San Tan Village — historic homes to newer builds. Call (555) 010-0190.",
+      "label": "Bathroom Remodeling Near Downtown Gilbert’s Heritage District & San Tan Village",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling Near Downtown Gilbert’s Heritage District & San Tan Village",
+          "route": "/bathroom-remodeling-heritage-district-san-tan-village-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 74
+    },
+    {
+      "file": "bathroom-remodeling-morrison-ranch-gilbert/index.html",
+      "route": "/bathroom-remodeling-morrison-ranch-gilbert/",
+      "title": "Bathroom Remodeling in Morrison Ranch, Gilbert, AZ",
+      "description": "Bathroom remodeling for Morrison Ranch homes in Gilbert, AZ — family-oriented layouts, built for our hard water. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Remodeling in Morrison Ranch, Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling in Morrison Ranch, Gilbert, AZ",
+          "route": "/bathroom-remodeling-morrison-ranch-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 75
+    },
+    {
+      "file": "bathroom-remodeling-power-ranch-gilbert/index.html",
+      "route": "/bathroom-remodeling-power-ranch-gilbert/",
+      "title": "Bathroom Remodeling in Power Ranch, Gilbert, AZ",
+      "description": "Bathroom remodeling for Power Ranch homes in Gilbert, AZ — built for our hard water and 2000s-era layouts. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Remodeling in Power Ranch, Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling in Power Ranch, Gilbert, AZ",
+          "route": "/bathroom-remodeling-power-ranch-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 76
+    },
+    {
+      "file": "bathroom-remodeling-seville-gilbert/index.html",
+      "route": "/bathroom-remodeling-seville-gilbert/",
+      "title": "Bathroom Remodeling in Seville, Gilbert, AZ",
+      "description": "Bathroom remodeling for Seville homes in Gilbert, AZ — luxury finishes matched to golf-community living. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Remodeling in Seville, Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling in Seville, Gilbert, AZ",
+          "route": "/bathroom-remodeling-seville-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 75
+    },
+    {
+      "file": "bathroom-remodeling-val-vista-lakes-gilbert/index.html",
+      "route": "/bathroom-remodeling-val-vista-lakes-gilbert/",
+      "title": "Bathroom Remodeling in Val Vista Lakes, Gilbert, AZ",
+      "description": "Bathroom remodeling for Val Vista Lakes homes in Gilbert, AZ — built for older housing stock and hard water. Fixed pricing: (555) 010-0190.",
+      "label": "Bathroom Remodeling in Val Vista Lakes, Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Remodeling in Val Vista Lakes, Gilbert, AZ",
+          "route": "/bathroom-remodeling-val-vista-lakes-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 75
+    },
+    {
+      "file": "bathroom-tile-gilbert/index.html",
+      "route": "/bathroom-tile-gilbert/",
+      "title": "Bathroom Tile Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Bathroom floor and wall tile in Gilbert, AZ, selected for hard water and everyday durability. Fixed pricing, real craftsmanship: (555) 010-0190.",
+      "label": "Bathroom Tile in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Tile in Gilbert, AZ",
+          "route": "/bathroom-tile-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-00803ab592d6cf.webp",
+      "imageAlt": "Shower-Remodeling gilbert arizona",
+      "fieldCount": 85
+    },
+    {
+      "file": "bathroom-vanity-installation-gilbert/index.html",
+      "route": "/bathroom-vanity-installation-gilbert/",
+      "title": "Bathroom Vanity Installation Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Bathroom vanity installation in Gilbert, AZ — quartz tops, real cabinetry, built for our water. Fixed pricing, fast install: (555) 010-0190.",
+      "label": "Bathroom Vanity Installation in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathroom Vanity Installation in Gilbert, AZ",
+          "route": "/bathroom-vanity-installation-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 91
+    },
+    {
+      "file": "bathtub-fixtures-gilbert/index.html",
+      "route": "/bathtub-fixtures-gilbert/",
+      "title": "Bathtub & Fixtures Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Bathtub replacement, vanities, tile, and flooring in Gilbert, AZ, chosen to beat hard water. Fixed pricing, real craftsmanship: (555) 010-0190.",
+      "label": "Bathtub & Fixtures in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathtub & Fixtures in Gilbert, AZ",
+          "route": "/bathtub-fixtures-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-3b23ddab8a610e.webp",
+      "imageAlt": "premium vanity installation gilbert",
+      "fieldCount": 99
+    },
+    {
+      "file": "bathtub-replacement-gilbert/index.html",
+      "route": "/bathtub-replacement-gilbert/",
+      "title": "Bathtub Replacement Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Bathtub replacement in Gilbert, AZ — the right material for our hard water, installed right. Fixed pricing, no surprises. Call (555) 010-0190.",
+      "label": "Bathtub Replacement in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Bathtub Replacement in Gilbert, AZ",
+          "route": "/bathtub-replacement-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 91
+    },
+    {
+      "file": "category/areas/index.html",
+      "route": "/category/areas/",
+      "title": "Areas We Serve Archives - Saguaro Bath & Remodel",
+      "description": "Explore Areas We Serve. Find service details, preparation guidance and related information from Saguaro Bath & Remodel.",
+      "label": "Areas We Serve",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve",
+          "route": "/category/areas/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 23
+    },
+    {
+      "file": "category/blog/index.html",
+      "route": "/category/blog/",
+      "title": "Blog Archives - Saguaro Bath & Remodel",
+      "description": "Explore Blog. Find service details, preparation guidance and related information from Saguaro Bath & Remodel.",
+      "label": "Blog",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Blog",
+          "route": "/category/blog/"
+        }
+      ],
+      "image": "/assets/asset-0a54a7b4ca390c.png",
+      "imageAlt": "change order explained",
+      "fieldCount": 34
+    },
+    {
+      "file": "category/services/index.html",
+      "route": "/category/services/",
+      "title": "Services Archives - Saguaro Bath & Remodel",
+      "description": "Explore Services. Find service details, preparation guidance and related information from Saguaro Bath & Remodel.",
+      "label": "Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Services",
+          "route": "/category/services/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 23
+    },
+    {
+      "file": "change-orders-explained-gilbert/index.html",
+      "route": "/change-orders-explained-gilbert/",
+      "title": "Change Orders Explained for Gilbert Remodels - Quick Guide",
+      "description": "What a change order actually is, why legitimate ones happen, and how to spot the ones designed to inflate your price. Read before you sign.",
+      "label": "Change Orders Explained: Why They Happen and How to Avoid Getting Burned",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Change Orders Explained: Why They Happen and How to Avoid Getting Burned",
+          "route": "/change-orders-explained-gilbert/"
+        }
+      ],
+      "image": "/assets/asset-0a54a7b4ca390c.png",
+      "imageAlt": "change order explained",
+      "fieldCount": 89
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact - Saguaro Bath & Remodel",
+      "description": "Contact saguaro bathroom remodeling … fixed prices, real 3D designs, Call (555) 010-0190 to get instant response.",
+      "label": "Contact Us",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Us",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 31
+    },
+    {
+      "file": "cost-estimator/index.html",
+      "route": "/cost-estimator/",
+      "title": "Bathroom Remodel Cost Estimator - Gilbert, AZ",
+      "description": "Free interactive bathroom remodel cost estimator for Gilbert, AZ homeowners. Get an instant price range for a full remodel.",
+      "label": "Gilbert Bathroom RemodelCost & ROI Estimator",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Gilbert Bathroom RemodelCost & ROI Estimator",
+          "route": "/cost-estimator/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 94
+    },
+    {
+      "file": "disclaimer/index.html",
+      "route": "/disclaimer/",
+      "title": "Disclaimer - Saguaro Bath & Remodel",
+      "description": "Photos on this site show actual bathrooms Saguaro Bath & Remodel has built in Gilbert, not stock photography or staged renderings.",
+      "label": "Disclaimer",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Disclaimer",
+          "route": "/disclaimer/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 38
+    },
+    {
+      "file": "faq/index.html",
+      "route": "/faq/",
+      "title": "Gilbert Bathroom Remodel FAQ | Honest Local Contractor",
+      "description": "Straight answers from a Gilbert bathroom contractor who's on-site daily. Learn about our small crew, change order process, and budget tracking.",
+      "label": "FAQ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "FAQ",
+          "route": "/faq/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 140
+    },
+    {
+      "file": "full-bathroom-remodel-gilbert/index.html",
+      "route": "/full-bathroom-remodel-gilbert/",
+      "title": "Full Bathroom Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Full bathroom remodeling in Gilbert, AZ — fixed pricing, 3D design, and materials built for our hard water. Call (555) 010-0190.",
+      "label": "Full Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Full Bathroom Remodel in Gilbert, AZ",
+          "route": "/full-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-5b3479ad6b25f9.webp",
+      "imageAlt": "full-bathroom-remodeling",
+      "fieldCount": 86
+    },
+    {
+      "file": "gilbert-hard-water-bathroom-materials/index.html",
+      "route": "/gilbert-hard-water-bathroom-materials/",
+      "title": "Gilbert's Hard Water & Your Bathroom Remodel | 2026 Guide",
+      "description": "Gilbert's water runs 8-10 grains per gallon per the Town's own data. See how it affects your bathroom and which materials hold up, from Saguaro.",
+      "label": "Gilbert’s Hard Water and Your Bathroom Remodel: What Every Homeowner Should Know",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Gilbert’s Hard Water and Your Bathroom Remodel: What Every Homeowner Should Know",
+          "route": "/gilbert-hard-water-bathroom-materials/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 77
+    },
+    {
+      "file": "grab-bar-installation-gilbert/index.html",
+      "route": "/grab-bar-installation-gilbert/",
+      "title": "Grab Bar Installation Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Grab bar installation in Gilbert, AZ, anchored into real blocking, placed correctly, rated for real weight. Call (555) 010-0190.",
+      "label": "Grab Bar Installation in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Grab Bar Installation in Gilbert, AZ",
+          "route": "/grab-bar-installation-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-00803ab592d6cf.webp",
+      "imageAlt": "Shower-Remodeling gilbert arizona",
+      "fieldCount": 94
+    },
+    {
+      "file": "guest-bathroom-remodel-gilbert/index.html",
+      "route": "/guest-bathroom-remodel-gilbert/",
+      "title": "Guest Bathroom Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Guest bathroom remodeling in Gilbert, AZ, built for visitors and resale alike. Fixed pricing, durable finishes. Call (555) 010-0190.",
+      "label": "Guest Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Guest Bathroom Remodel in Gilbert, AZ",
+          "route": "/guest-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-87a1c98d095538.webp",
+      "imageAlt": "tub to shower remodeling before",
+      "fieldCount": 86
+    },
+    {
+      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html",
       "route": "/how-to-avoid-a-bad-contractor-gilbert/",
-      "file": "how-to-avoid-a-bad-contractor-gilbert/index.html"
+      "title": "How to Avoid a Bad Contractor in Gilbert, AZ - Quick Guide",
+      "description": "Real warning signs and questions to ask before hiring a Gilbert remodeling contractor, based on FTC guidance and licensing verification. Read this first.",
+      "label": "How to Avoid a Bad Contractor Experience in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "How to Avoid a Bad Contractor Experience in Gilbert, AZ",
+          "route": "/how-to-avoid-a-bad-contractor-gilbert/"
+        }
+      ],
+      "image": "/assets/asset-be1339548cca8b.png",
+      "imageAlt": "how to avoid bad contractor",
+      "fieldCount": 100
+    },
+    {
+      "file": "how-to-budget-bathroom-remodel-gilbert/index.html",
+      "route": "/how-to-budget-bathroom-remodel-gilbert/",
+      "title": "How to Budget for a Bathroom Remodel in Gilbert - Quick Guide",
+      "description": "A real budgeting process for a Gilbert bathroom remodel — priorities, contingency, financing, and comparing quotes the right way. Read this first.",
+      "label": "How to Budget for a Bathroom Remodel in Gilbert, Without Getting Blindsided",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "How to Budget for a Bathroom Remodel in Gilbert, Without Getting Blindsided",
+          "route": "/how-to-budget-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/asset-0b6611d2749860.png",
+      "imageAlt": "how to budget for a bathroom remodel",
+      "fieldCount": 89
+    },
+    {
+      "file": "luxury-bathroom-remodel-gilbert/index.html",
+      "route": "/luxury-bathroom-remodel-gilbert/",
+      "title": "Luxury Bathroom Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Luxury bathroom remodeling in Gilbert, AZ — freestanding tubs, curbless showers, premium materials built for our water. Call (555) 010-0190.",
+      "label": "Luxury Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Luxury Bathroom Remodel in Gilbert, AZ",
+          "route": "/luxury-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 84
+    },
+    {
+      "file": "master-bathroom-remodel-gilbert/index.html",
+      "route": "/master-bathroom-remodel-gilbert/",
+      "title": "Master Bathroom Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Master bathroom remodeling in Gilbert, AZ — dual vanities, curbless showers, and finishes built for our hard water. Fixed pricing: (555) 010-0190.",
+      "label": "Master Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Master Bathroom Remodel in Gilbert, AZ",
+          "route": "/master-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-c950e68ae4886f.webp",
+      "imageAlt": "bathroom remodeling after",
+      "fieldCount": 83
+    },
+    {
+      "file": "portfolio/index.html",
+      "route": "/portfolio/",
+      "title": "Gilbert Bathroom Remodel Photos | Real Before & After",
+      "description": "Browse real before and after bathroom remodels in Power Ranch, Val Vista Lakes, Seville, and across Gilbert. No stock photos, every project is our own work.",
+      "label": "Our Work, Real Gilbert Bathroom Remodels",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Work, Real Gilbert Bathroom Remodels",
+          "route": "/portfolio/"
+        }
+      ],
+      "image": "/assets/photo-9710a406d32fd2.webp",
+      "imageAlt": "bathroom remodeling before",
+      "fieldCount": 40
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - Saguaro Bath & Remodel",
+      "description": "Transform your bathroom with expert remodeling services in Gilbert, AZ. Quality craftsmanship, stylish designs, and reliable service.",
+      "label": "Privacy Policy",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 45
+    },
+    {
+      "file": "shower-remodeling-gilbert/index.html",
+      "route": "/shower-remodeling-gilbert/",
+      "title": "Shower Remodeling Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Shower remodeling in Gilbert, AZ built to beat our hard water. Walk-in showers, conversions, and custom tile. Fixed pricing: (555) 010-0190.",
+      "label": "Shower Remodeling in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Shower Remodeling in Gilbert, AZ",
+          "route": "/shower-remodeling-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-2e5b2e0df1545c.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 86
+    },
+    {
+      "file": "shower-replacement-gilbert/index.html",
+      "route": "/shower-replacement-gilbert/",
+      "title": "Shower Replacement Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Full shower replacement in Gilbert, AZ, when repair isn't enough. We rebuild what's failing, not just what shows. Call (555) 010-0190.",
+      "label": "Shower Replacement in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Shower Replacement in Gilbert, AZ",
+          "route": "/shower-replacement-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 87
+    },
+    {
+      "file": "shower-tile-gilbert/index.html",
+      "route": "/shower-tile-gilbert/",
+      "title": "Shower Tile Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Custom shower tile in Gilbert, AZ, selected for hard water and slip safety, not just looks. Real craftsmanship, fixed pricing: (555) 010-0190.",
+      "label": "Shower Tile in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Shower Tile in Gilbert, AZ",
+          "route": "/shower-tile-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 85
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Saguaro Bath & Remodel",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 14
+    },
+    {
+      "file": "small-bathroom-remodel-gilbert/index.html",
+      "route": "/small-bathroom-remodel-gilbert/",
+      "title": "Small Bathroom Remodel Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Small bathroom remodeling in Gilbert, AZ that makes every square foot work harder. Fixed pricing, smart layouts. Call (555) 010-0190.",
+      "label": "Small Bathroom Remodel in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Small Bathroom Remodel in Gilbert, AZ",
+          "route": "/small-bathroom-remodel-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-e8c8ed24dc5703.webp",
+      "imageAlt": "Bathroom layout, shower and fixture design reference",
+      "fieldCount": 88
+    },
+    {
+      "file": "terms/index.html",
+      "route": "/terms/",
+      "title": "Terms - Saguaro Bath & Remodel",
+      "description": "These Terms of Service govern your use of the Saguaro Bath & Remodel website located at example.invalid, operated by Saguaro.",
+      "label": "Terms of Service",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Terms of Service",
+          "route": "/terms/"
+        }
+      ],
+      "image": "/assets/pexels/6316060.jpg",
+      "imageAlt": "Dark tiled bathroom with glass shower and white vanity",
+      "fieldCount": 48
+    },
+    {
+      "file": "testimonials/index.html",
+      "route": "/testimonials/",
+      "title": "Saguaro Bath & Remodel - Reviews & Testimonials",
+      "description": "Real reviews from Gilbert homeowners who trusted Saguaro for their bathroom remodel. Hard-water solutions, fixed prices, and 5-star service in Power Ranch, Val Vista Lakes & more. See why East Valley homeowners choose us.",
+      "label": "What Gilbert Homeowners Say About Saguaro Bath & Remodel",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "What Gilbert Homeowners Say About Saguaro Bath & Remodel",
+          "route": "/testimonials/"
+        }
+      ],
+      "image": "/assets/photo-b7027c0a257d3f.webp",
+      "imageAlt": "shower-renovation",
+      "fieldCount": 31
+    },
+    {
+      "file": "tub-to-shower-conversion-gilbert/index.html",
+      "route": "/tub-to-shower-conversion-gilbert/",
+      "title": "Tub-to-Shower Conversion Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Tub-to-shower conversion in Gilbert, AZ, from a company that builds for our hard water. Fixed pricing, 1-2 week timeline. Call (555) 010-0190.",
+      "label": "Tub-to-Shower Conversion in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Tub-to-Shower Conversion in Gilbert, AZ",
+          "route": "/tub-to-shower-conversion-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-add9d0c7f3f335.webp",
+      "imageAlt": "tub to shower remodeling after",
+      "fieldCount": 72
+    },
+    {
+      "file": "walk-in-shower-gilbert/index.html",
+      "route": "/walk-in-shower-gilbert/",
+      "title": "Walk-In Shower Gilbert, AZ | Saguaro Bath & Remodel",
+      "description": "Custom walk-in shower installation in Gilbert, AZ, built for our hard water and desert climate. Fixed pricing, real craftsmanship: (555) 010-0190.",
+      "label": "Walk-In Shower Installation in Gilbert, AZ",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Walk-In Shower Installation in Gilbert, AZ",
+          "route": "/walk-in-shower-gilbert/"
+        }
+      ],
+      "image": "/assets/photo-37a62d1ab2d857.webp",
+      "imageAlt": "walk in shower remodel in gilbert",
+      "fieldCount": 101
+    },
+    {
+      "file": "what-we-find-in-older-gilbert-bathrooms/index.html",
+      "route": "/what-we-find-in-older-gilbert-bathrooms/",
+      "title": "What's Behind Your Old Gilbert Bathroom Wall? - Quick Guide",
+      "description": "The honest truth about what demolition reveals in 20-plus-year-old Gilbert bathrooms — and how we handle it when it happens. Read before you remodel.",
+      "label": "What We Actually Find When We Open Up a 20-Year-Old Gilbert Bathroom",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "What We Actually Find When We Open Up a 20-Year-Old Gilbert Bathroom",
+          "route": "/what-we-find-in-older-gilbert-bathrooms/"
+        }
+      ],
+      "image": "/assets/asset-f49c49e4f274be.png",
+      "imageAlt": "what we find when we open a 20-year old bathroom",
+      "fieldCount": 99
     }
-  ]
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
 }

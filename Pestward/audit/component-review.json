@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Pestward",
+        "html": "<a class=\"flex items-center gap-2 group\" href=\"/\" data-site-brand=\"\">\n            <svg class=\"w-6 h-6 text-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n              <path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\"></path>\n            </svg>\n            <span class=\"text-lg font-bold text-foreground group-hover:opacity-80 transition-opacity max-w-[170px] leading-none\">Pestward</span>\n          </a>"
+      },
+      {
+        "text": "Pestward",
+        "html": "<a aria-label=\"go home\" class=\"block size-fit mb-6\" href=\"/\">\n          <div class=\"flex items-center gap-2 group\">\n            <svg class=\"w-6 h-6 text-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n              <path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\"></path>\n            </svg>\n            <span class=\"text-lg font-bold text-foreground group-hover:opacity-80 transition-opacity\">Pestward</span>\n          </div>\n        </a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "testimonials",
+        "class": "py-12 md:py-20 bg-section-bg-3",
+        "text": "Sample testimonials for this demonstration. What Our Customers Say Hear from our satisfied clients who trust Pestward for their rodent control needs. Demonstration feedback Pestward solved my rodent problem quickly and efficiently. Highly recommend! JD Jane D.Homeowner Their team was professional and thorough. No more mice in my apartment! MT Mark T.Tenant Excellent service and great results. I'm very pleased with the rodent control. SL Susan L.Business Owner Pestward really knows their stuff. I trust them completely for pest management. TH Tom H.Property Manager Quick response and effective treatment. I'm really grateful for their help. ER Emily R.Homeowner I appreciate their prompt service",
+        "headings": 1
+      }
+    ],
+    "forms": 1
+  }
+]

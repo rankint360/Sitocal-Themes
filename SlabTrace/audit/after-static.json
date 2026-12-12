@@ -1,0 +1,201 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | SlabTrace",
+      "description": "Explore Page not found. Find service details, preparation guidance and related information from SlabTrace.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About SlabTrace | about slab leak detection Baltimore",
+      "description": "Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs.",
+      "label": "About slab leak detection in Baltimore",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Blog | SlabTrace",
+      "description": "Practical guides and local trade tips for slab leak detection  in Baltimore.",
+      "label": "Slab leak detection  insights for Baltimore",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "blog/price-of-slab-leak-detection-in-baltimore/index.html",
+      "route": "/blog/price-of-slab-leak-detection-in-baltimore/",
+      "title": "Price of Slab Leak Detection in Baltimore",
+      "description": "Discover the price of slab leak detection in Baltimore and what factors influence the cost.",
+      "label": "price of slab leak detection in Baltimore",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/slab-leak-diy/index.html",
+      "route": "/blog/slab-leak-diy/",
+      "title": "Slab Leak DIY Tips for Homeowners in Baltimore",
+      "description": "Explore expert slab leak DIY techniques and tips for effective detection and repair in Baltimore with our comprehensive guide.",
+      "label": "slab leak DIY",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact SlabTrace | Slab Leak Detection in Baltimore",
+      "description": "Get in touch with slab leak detection Baltimore. Call us for immediate assistance or to inquire about slab leak detection services today!",
+      "label": "Contact Slab Leak Detection Baltimore",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Slab leak detection in Baltimore | Baltimore | SlabTrace",
+      "description": "For reliable slab leak detection in Baltimore, choose SlabTrace. Our expert team offers the best slab leak detection services in the area.",
+      "label": "Find the leak. Protect the home.",
+      "images": 17,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Proudly serving the Baltimore area — locations | SlabTrace",
+      "description": "Explore Proudly serving the Baltimore area. Find service details, preparation guidance and related information from SlabTrace.",
+      "label": "Proudly serving the Baltimore area",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "locations/slab-leak-detection-in-canton/index.html",
+      "route": "/locations/slab-leak-detection-in-canton/",
+      "title": "slab leak detection in Canton | emergency slab leak detection Canton",
+      "description": "slab leak detection in Canton is essential for homeowners. Get emergency slab leak detection services today. Call us for a free estimate!",
+      "label": "Reliable Slab Leak Detection in Canton",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "locations/slab-leak-detection-in-fells-point/index.html",
+      "route": "/locations/slab-leak-detection-in-fells-point/",
+      "title": "slab leak detection in Fells Point | emergency slab leak detection Fells Point",
+      "description": "slab leak detection in Fells Point ensures your home stays safe. Get emergency slab leak detection services from our expert team today!",
+      "label": "Expert Slab Leak Detection in Fells Point",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "locations/slab-leak-detection-in-inner-harbor/index.html",
+      "route": "/locations/slab-leak-detection-in-inner-harbor/",
+      "title": "slab leak detection in Inner Harbor | emergency services",
+      "description": "For slab leak detection in Inner Harbor, trust our emergency services for quick response and expert solutions. Call us today for immediate assistance!",
+      "label": "Expert Slab Leak Detection in Inner Harbor",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "locations/slab-leak-detection-in-mount-vernon/index.html",
+      "route": "/locations/slab-leak-detection-in-mount-vernon/",
+      "title": "slab leak detection in Mount Vernon | emergency slab leak detection Mount Vernon",
+      "description": "Get reliable slab leak detection in Mount Vernon. Our emergency slab leak detection services are available for prompt assistance. Call us today!",
+      "label": "Reliable Slab Leak Detection in Mount Vernon",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | SlabTrace",
+      "description": "Read our Privacy Policy to understand how SlabTrace collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Slab leak detection services in Baltimore",
+      "description": "Explore our comprehensive slab leak detection services in Baltimore. We provide expert solutions for all your slab leak needs.",
+      "label": "Our slab leak detection services",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "services/leak-location-services/index.html",
+      "route": "/services/leak-location-services/",
+      "title": "Leak Location Services in Baltimore | Baltimore Leak Detection Services",
+      "description": "Leak location services in Baltimore are essential for preventing costly water damage. Contact us for professional leak detection solutions today!",
+      "label": "Leak Location Services in Baltimore for Your Peace of Mind",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "services/slab-leak-detection/index.html",
+      "route": "/services/slab-leak-detection/",
+      "title": "slab leak detection in Baltimore | Baltimore slab leak detection services",
+      "description": "slab leak detection in Baltimore is crucial for homeowners. Our Baltimore slab leak detection services ensure your home stays safe and dry.",
+      "label": "Expert slab leak detection in Baltimore",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "services/slab-leak-repair/index.html",
+      "route": "/services/slab-leak-repair/",
+      "title": "Slab Leak Repair in Baltimore | Affordable Solutions",
+      "description": "Slab leak repair in Baltimore is crucial for homeowners. Get professional and affordable slab leak repair services today. Call for a free estimate!",
+      "label": "Expert Slab Leak Repair in Baltimore You Can Trust",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "services/water-line-inspection/index.html",
+      "route": "/services/water-line-inspection/",
+      "title": "Water Line Inspection in Baltimore | Local Water Line Inspection in Baltimore",
+      "description": "Water line inspection in Baltimore is crucial for identifying leaks early. Our local water line inspection in Baltimore ensures your pipes are secure. Call now!",
+      "label": "Water Line Inspection in Baltimore for Secure Pipes",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | SlabTrace",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | SlabTrace",
+      "description": "Explore Page index. Find service details, preparation guidance and related information from SlabTrace.",
+      "label": "Page index",
+      "images": 3,
+      "issues": []
+    }
+  ],
+  "htmlCount": 20,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

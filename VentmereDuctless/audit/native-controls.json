@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "What is mini-split repair?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much does mini-split repair cost in Kyle?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How long does a mini-split repair take?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can a mini-split be repaired instead of replaced?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What should I have ready when I call?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "When should I call a technician instead of troubleshooting myself?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

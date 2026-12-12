@@ -1,0 +1,640 @@
+[
+  {
+    "width": 1366,
+    "checked": 137,
+    "skipped": 0,
+    "findings": [
+      {
+        "text": "Get a Free Quote",
+        "tag": "A",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Send request",
+        "tag": "BUTTON",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "The local standard",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Complete service support",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "We offer a range of Pest Control Services in Los Angeles tailored to meet diverse needs. Our experts are avail",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Urgent response",
+        "tag": "SMALL",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Current service offers",
+        "tag": "P",
+        "classes": "eyebrow eyebrow-light",
+        "color": "rgb(255, 126, 142)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 1.74,
+        "minimum": 4.5
+      },
+      {
+        "text": "One offer per completed visit. Show the code when scheduling.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Why homeowners choose us",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Built around the property",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "The principles stay the same, but access, scheduling, documentation, and load change with the property.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Start with what you notice",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Real local feedback",
+        "tag": "P",
+        "classes": "eyebrow eyebrow-light",
+        "color": "rgb(255, 126, 142)",
+        "background": [
+          12,
+          96,
+          150
+        ],
+        "ratio": 2.76,
+        "minimum": 4.5
+      },
+      {
+        "text": "The whole local area",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "We proudly serve various neighborhoods in Los Angeles, providing reliable pest control services tailored to lo",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "How every visit runs",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Questions before we arrive",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "Still unsure? A dispatcher can help identify the safest immediate step and the right appointment type.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Contact Us Now",
+        "tag": "A",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Talk with the local team",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Request an appointment",
+        "tag": "BUTTON",
+        "classes": "button wide",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Occasional seasonal checklists, maintenance reminders, and service offers.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(255, 213, 217)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 3.19,
+        "minimum": 4.5
+      },
+      {
+        "text": "Demo form. Use sample details. Nothing is sent or saved.",
+        "tag": "P",
+        "classes": "text-sm",
+        "color": "rgb(255, 213, 217)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 3.19,
+        "minimum": 4.5
+      },
+      {
+        "text": "Email address",
+        "tag": "LABEL",
+        "classes": "sr-only",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "checked": 132,
+    "skipped": 4,
+    "findings": [
+      {
+        "text": "Get a Free Quote",
+        "tag": "A",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Send request",
+        "tag": "BUTTON",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "The local standard",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Complete service support",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "We offer a range of Pest Control Services in Los Angeles tailored to meet diverse needs. Our experts are avail",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Urgent response",
+        "tag": "SMALL",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Current service offers",
+        "tag": "P",
+        "classes": "eyebrow eyebrow-light",
+        "color": "rgb(255, 126, 142)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 1.74,
+        "minimum": 4.5
+      },
+      {
+        "text": "One offer per completed visit. Show the code when scheduling.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Why homeowners choose us",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Built around the property",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "The principles stay the same, but access, scheduling, documentation, and load change with the property.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Start with what you notice",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Real local feedback",
+        "tag": "P",
+        "classes": "eyebrow eyebrow-light",
+        "color": "rgb(255, 126, 142)",
+        "background": [
+          12,
+          96,
+          150
+        ],
+        "ratio": 2.76,
+        "minimum": 4.5
+      },
+      {
+        "text": "The whole local area",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "We proudly serve various neighborhoods in Los Angeles, providing reliable pest control services tailored to lo",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "How every visit runs",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Questions before we arrive",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 3.82,
+        "minimum": 4.5
+      },
+      {
+        "text": "Still unsure? A dispatcher can help identify the safest immediate step and the right appointment type.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(102, 113, 132)",
+        "background": [
+          244,
+          243,
+          237
+        ],
+        "ratio": 4.43,
+        "minimum": 4.5
+      },
+      {
+        "text": "Contact Us Now",
+        "tag": "A",
+        "classes": "button",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Talk with the local team",
+        "tag": "P",
+        "classes": "eyebrow",
+        "color": "rgb(238, 36, 57)",
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Request an appointment",
+        "tag": "BUTTON",
+        "classes": "button wide",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      },
+      {
+        "text": "Occasional seasonal checklists, maintenance reminders, and service offers.",
+        "tag": "P",
+        "classes": "",
+        "color": "rgb(255, 213, 217)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 3.19,
+        "minimum": 4.5
+      },
+      {
+        "text": "Demo form. Use sample details. Nothing is sent or saved.",
+        "tag": "P",
+        "classes": "text-sm",
+        "color": "rgb(255, 213, 217)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 3.19,
+        "minimum": 4.5
+      },
+      {
+        "text": "Email address",
+        "tag": "LABEL",
+        "classes": "sr-only",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          238,
+          36,
+          57
+        ],
+        "ratio": 4.25,
+        "minimum": 4.5
+      }
+    ]
+  }
+]

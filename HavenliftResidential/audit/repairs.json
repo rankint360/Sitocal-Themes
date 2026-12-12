@@ -1,0 +1,18 @@
+{
+  "engine": "Native Chrome DOMParser; no third-party HTML or imaging libraries",
+  "baselineIssues": 21,
+  "direction": "Navy-and-burnished-orange residential project book: broad home photography, softly cut photo corners, legible inspection notes and an interactive visual checklist.",
+  "changes": [
+    "Complete searchable visitor directory and internal page links",
+    "Theme-specific photographic presentation and responsive layout",
+    "Domain-configurable canonical/social/structured metadata, sitemap, robots and llms files",
+    "Reviewed offline controls and accessible form status messages"
+  ],
+  "evidence": [
+    "after-static.json",
+    "after-browser.json",
+    "native-controls.json",
+    "editor-export.json",
+    "saved-export-browser.json"
+  ]
+}

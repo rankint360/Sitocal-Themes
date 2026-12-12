@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "Which drain service do I need?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much does drain cleaning cost?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Is hydro jetting right for every drain?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I book a service through this website?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Demo complete. Your request was not sent, and no appointment has been booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

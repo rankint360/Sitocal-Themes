@@ -1,0 +1,272 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "blog/find-a-hidden-leak/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "blog/when-a-drain-needs-a-camera/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer",
+        "Moved directory navigation to global footer"
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "drain-clearing/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "fixture-installation/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "leak-detection/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-ballard/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-capitol-hill/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-fremont/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-queen-anne/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-seatac/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "plumbing-tukwila/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "repiping/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "sewer-line-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide",
+        "Cleared stale form response",
+        "Cleared stale form response",
+        "Cleared stale form response"
+      ]
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

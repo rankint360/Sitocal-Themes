@@ -1,0 +1,1023 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Palmetto Ledger",
+      "description": "",
+      "label": "Page not found",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Palmetto Ledger | About Pest Control Naples FL",
+      "description": "Learn about Pest Control Naples FL with our licensed team. Serving Naples since 2014, we ensure your home is pest-free and safe.",
+      "label": "About Pest Control Naples FL Experts",
+      "images": 9,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "blog/5-best-neighborhoods-in-naples-for-effective-pest-management/index.html",
+      "route": "/blog/5-best-neighborhoods-in-naples-for-effective-pest-management/",
+      "title": "5 Best Neighborhoods in Naples for Pest Management",
+      "description": "Discover the 5 best neighborhoods in Naples for effective pest management and how to keep your home pest-free.",
+      "label": "5 best neighborhoods in Naples for effective pest management",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/5-best-neighborhoods-in-naples-for-effective-pes-505ab2bf.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        }
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Resources | Palmetto Ledger",
+      "description": "Practical local guides for Pest Control in Naples.",
+      "label": "Useful guidance from the local service team.",
+      "images": 5,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/5-best-neighborhoods-in-naples-for-effective-pes-505ab2bf.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/why-is-my-pest-control-not-working-in-old-naples-09047e04.webp"
+        }
+      ]
+    },
+    {
+      "file": "blog/why-is-my-pest-control-not-working-in-old-naples/index.html",
+      "route": "/blog/why-is-my-pest-control-not-working-in-old-naples/",
+      "title": "Why is my pest control not working in Old Naples?",
+      "description": "Discover common reasons why pest control is not working in Old Naples and how to troubleshoot these issues effectively.",
+      "label": "Why is my pest control not working in Old Naples?",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/why-is-my-pest-control-not-working-in-old-naples-09047e04.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Palmetto Ledger | Contact Pest Control Naples",
+      "description": "Reach out to Pest Control Naples FL for prompt service. Call us at +(239) 555-0142 or visit our office in Naples for inquiries.",
+      "label": "Contact Pest Control Naples FL",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control Naples FL | Naples | Palmetto Ledger",
+      "description": "For effective Pest Control Naples FL, trust our local experts in Naples. We provide comprehensive pest management solutions for homes and businesses.",
+      "label": "Pest Control Naples FL for Your Home and Business",
+      "images": 19,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/5-best-neighborhoods-in-naples-for-effective-pes-505ab2bf.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/why-is-my-pest-control-not-working-in-old-naples-09047e04.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "integrated-pest-management-ipm/index.html",
+      "route": "/integrated-pest-management-ipm/",
+      "title": "Integrated Pest Management Naples FL | IPM pest control",
+      "description": "Integrated Pest Management Naples FL is essential for effective pest control. Our eco-friendly pest control Naples FL services protect your home. Call today!",
+      "label": "Integrated Pest Management Naples FL for Effective Pest Control",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas — Naples & Surrounding Areas | Palmetto Ledger",
+      "description": "Palmetto Ledger proudly serve Naples & Surrounding Areas. See every area we cover for pest control services.",
+      "label": "Serving Naples",
+      "images": 10,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-for-restaurants/index.html",
+      "route": "/pest-control-for-restaurants/",
+      "title": "Pest Control for Restaurants Naples FL | Restaurant Pest",
+      "description": "Pest Control for Restaurants Naples FL ensures a pest-free dining experience. Trust our restaurant Palmetto Ledger for effective solutions.",
+      "label": "Pest Control for Restaurants Naples FL: Keep Your Dining Safe",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-for-schools/index.html",
+      "route": "/pest-control-for-schools/",
+      "title": "Pest Control for Schools Naples FL | School Pest Control",
+      "description": "Pest Control for Schools Naples FL ensures a safe learning environment. We offer affordable pest control for schools. Call now for a consultation!",
+      "label": "Pest Control for Schools Naples FL: Safe Learning Spaces",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-for-warehouses/index.html",
+      "route": "/pest-control-for-warehouses/",
+      "title": "Pest Control for Warehouses Naples FL | Commercial Solutions",
+      "description": "Pest Control for Warehouses Naples FL ensures your facility remains pest-free. Trust our experts for effective warehouse pest control in Naples.",
+      "label": "Pest Control for Warehouses Naples FL",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-golden-gate/index.html",
+      "route": "/pest-control-golden-gate/",
+      "title": "Pest Control in Golden Gate | Affordable Pest Control in",
+      "description": "Pest Control in Golden Gate is essential for maintaining a pest-free environment. Get affordable pest control in Golden Gate. Call today!",
+      "label": "Expert Pest Control in Golden Gate",
+      "images": 12,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-lely-resort/index.html",
+      "route": "/pest-control-lely-resort/",
+      "title": "Pest Control in Lely Resort | Affordable Pest Control in",
+      "description": "Pest Control in Lely Resort is essential for maintaining a pest-free home. Our affordable pest control in Lely Resort ensures effective solutions.",
+      "label": "Expert Pest Control in Lely Resort for Your Home",
+      "images": 12,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-old-naples/index.html",
+      "route": "/pest-control-old-naples/",
+      "title": "Pest Control in Old Naples | Affordable Pest Control in Old",
+      "description": "Pest Control in Old Naples is essential for maintaining a pest-free environment. Discover affordable pest control in Old Naples FL. Call today!",
+      "label": "Reliable Pest Control in Old Naples for Your Home",
+      "images": 12,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-park-shore-3759362a.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-park-shore/index.html",
+      "route": "/pest-control-park-shore/",
+      "title": "Pest Control in Park Shore | Affordable Pest Control in",
+      "description": "Pest Control in Park Shore is crucial for maintaining your home. Discover affordable pest control in Park Shore FL today and protect your property.",
+      "label": "Expert Pest Control in Park Shore for Your Home",
+      "images": 12,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "pest-control-pelican-bay/index.html",
+      "route": "/pest-control-pelican-bay/",
+      "title": "Pest Control in Pelican Bay | Affordable Pest Control in",
+      "description": "Pest Control in Pelican Bay is essential for protecting your home. Discover affordable pest control in Pelican Bay FL today!",
+      "label": "Pest Control in Pelican Bay: Your Local Solution",
+      "images": 12,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/professional-reviewing-completed-work-75494c59.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/about-6b2cd40e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - Palmetto Ledger",
+      "description": "Learn how Palmetto Ledger in Naples, Florida, collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        }
+      ]
+    },
+    {
+      "file": "residential-pest-control/index.html",
+      "route": "/residential-pest-control/",
+      "title": "Residential Pest Control Naples FL | Home Pest Control",
+      "description": "Residential Pest Control Naples FL provides effective solutions for pests in your home. Trust our experts for reliable service and protection.",
+      "label": "Residential Pest Control Naples FL: Protect Your Home Today",
+      "images": 14,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/locations-26de4c0f.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-46d40f11.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Services Naples FL | Palmetto Ledger",
+      "description": "Discover effective pest control services in Naples FL with Palmetto Ledger. We provide tailored solutions for homes and businesses.",
+      "label": "Comprehensive Pest Control Services",
+      "images": 10,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-d865f10e.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/residential-pest-control-b2fecce1.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-restaurants-8677a0e3.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/pest-control-for-schools-160915bd.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-professional-preparing-equipment-236493ca.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/service-in-lely-resort-4906d308.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/gen/index-6e86d7cc.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Palmetto Ledger",
+      "description": "",
+      "label": "Page index",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 21,
+  "issueCount": 209,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [
+    "sitemap.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

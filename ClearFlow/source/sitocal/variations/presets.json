@@ -1,0 +1,41 @@
+[
+  {
+    "id": "clearflow",
+    "name": "ClearFlow",
+    "layout": "default",
+    "tokens": {
+      "--green": "#173f35",
+      "--lime": "#d8ed8c",
+      "--paper": "#f7f8f2",
+      "--ink": "#172b2a",
+      "--muted": "#5d6f6b",
+      "--line": "#dce3d8"
+    }
+  },
+  {
+    "id": "harbor-pro",
+    "name": "Harbor Pro",
+    "layout": "reversed",
+    "tokens": {
+      "--green": "#18334f",
+      "--lime": "#f2c293",
+      "--paper": "#f7f6f2",
+      "--ink": "#182d43",
+      "--muted": "#586b7d",
+      "--line": "#d8dfe6"
+    }
+  },
+  {
+    "id": "clearwater-local",
+    "name": "Clearwater Local",
+    "layout": "compact",
+    "tokens": {
+      "--green": "#16556a",
+      "--lime": "#bce9f2",
+      "--paper": "#f5fafb",
+      "--ink": "#163c4b",
+      "--muted": "#526e78",
+      "--line": "#d1e5ea"
+    }
+  }
+]

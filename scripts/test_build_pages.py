@@ -3,6 +3,21 @@ from pathlib import Path
 spec=importlib.util.spec_from_file_location('build_pages',Path(__file__).with_name('build_pages.py'))
 builder=importlib.util.module_from_spec(spec);spec.loader.exec_module(builder)
 class AssetValidation(unittest.TestCase):
+ def test_encoded_inline_background_paths_are_prefixed_once(self):
+  for quote in ['"', "'", '&quot;', '&#34;', '&#39;', '&#x22;', '&apos;', '']:
+   original='url('+quote+'/assets/photo.webp'+quote+')'
+   result=builder.prefix_css(original,'fixture',True)
+   self.assertIn('/fixture/assets/photo.webp',result)
+   self.assertEqual(builder.prefix_css(result,'fixture',True),result)
+  self.assertEqual(builder.prefix_css('url(assets/photo.webp)','fixture',True),'url(/fixture/assets/photo.webp)')
+  self.assertEqual(builder.prefix_css('url(images/photo.webp)','fixture',False),'url(images/photo.webp)')
+ def test_missing_encoded_inline_background_is_rejected(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);(root/'fixture/assets').mkdir(parents=True)
+   (root/'fixture/index.html').write_text('<div style="background-image:url(&quot;/fixture/assets/photo.webp&quot;)"></div>')
+   with self.assertRaisesRegex(ValueError,'Missing paths'):builder.validate_assets(root)
+   (root/'fixture/assets/photo.webp').write_bytes(b'fixture')
+   self.assertEqual(builder.validate_assets(root),2)
  def test_missing_css_background_is_rejected(self):
   with tempfile.TemporaryDirectory() as directory:
    root=Path(directory);(root/'assets').mkdir();(root/'assets/style.css').write_text('body{background:url("missing.jpg")}')

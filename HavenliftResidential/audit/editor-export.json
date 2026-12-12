@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "havenlift-residential",
+  "editablePages": 8,
+  "editableFields": 219,
+  "savedPreviews": 8,
+  "exportedEditedPages": 8,
+  "exportBytes": 2163406,
+  "exportSha256": "228dfe19c91545f8a28f638817e521595c9b54cafd7ed56486eebebbdf0dc484",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

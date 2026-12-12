@@ -1,0 +1,102 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Havenlift Residential",
+      "description": "Use the complete directory to find a service or information page.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Request a service visit | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Let’s start with the symptom.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "door-installation/index.html",
+      "route": "/door-installation/",
+      "title": "A new door, properly considered | Havenlift Residential",
+      "description": "Explore A new door, properly considered. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "A new door, properly considered",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage door care for everyday life | Havenlift Residential",
+      "description": "Explore For the dooryou count on.Every day.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "For the dooryou count on.Every day.",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "opener-service/index.html",
+      "route": "/opener-service/",
+      "title": "Openers & everyday access | Havenlift Residential",
+      "description": "Explore Openers & everyday access. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Openers & everyday access",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "projects/index.html",
+      "route": "/projects/",
+      "title": "Project photography | Havenlift Residential",
+      "description": "Explore Look at the whole frontage.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Look at the whole frontage.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "safety-inspection/index.html",
+      "route": "/safety-inspection/",
+      "title": "Visual safety-inspection checklist | Havenlift Residential",
+      "description": "Explore Notice a change.Know when to pause.. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Notice a change.Know when to pause.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Havenlift Residential",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "spring-repair/index.html",
+      "route": "/spring-repair/",
+      "title": "Springs, cables & balance | Havenlift Residential",
+      "description": "Explore Springs, cables & balance. Find service details, preparation guidance and related information from Havenlift Residential.",
+      "label": "Springs, cables & balance",
+      "images": 3,
+      "issues": []
+    }
+  ],
+  "htmlCount": 9,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

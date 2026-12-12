@@ -1,0 +1,52 @@
+{
+  "id": "pestward",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Slate-and-ochre rodent inspection journal: accurate wildlife photographs, quiet paper backgrounds, restrained serif headlines and clear prevention links.",
+    "accent": "#8c6a2d",
+    "ink": "#223c4d",
+    "muted": "#4d6270",
+    "surface": "#edf1f1",
+    "card": "#fffdf7",
+    "line": "#c6d0d4",
+    "radius": "6px 40px 6px 6px",
+    "shadow": "0 12px 28px #223c4d12",
+    "layout": "rodent-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 1023,
+    "relatedHeading": "Understand the next step for rodent activity",
+    "relatedIntro": "Compare inspection and prevention approaches, read property guidance and find the relevant service information.",
+    "extraCss": "body{background:#fffdf7}:root{--background:#fffdf7;--foreground:#223c4d;--card:#fffdf7;--card-foreground:#223c4d;--popover:#fffdf7;--popover-foreground:#223c4d;--primary:#36576a;--primary-foreground:#fff;--secondary:#e8dec7;--secondary-foreground:#223c4d;--muted:#edf1f1;--muted-foreground:#4d6270;--accent:#dac594;--accent-foreground:#223c4d;--border:#c6d0d4;--input:#b0bfc7;--ring:#8c6a2d}header>nav{background:#fffdf7f5;border-bottom:1px solid #c6d0d4}header a[data-site-brand]>span{display:inline!important;font-size:1.1rem}.pestward-hero{padding:9rem 0 4rem!important;background:#edf1f1}.pestward-hero>.relative>.container{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}.pestward-hero-copy{text-align:left!important;min-width:0}.pestward-hero h1{font:400 clamp(2.7rem,4.6vw,4.2rem)/1.08 Georgia,serif!important;max-width:17ch;margin-left:0!important;text-wrap:initial}.pestward-hero-copy p{margin-left:0!important;text-align:left!important;max-width:43ch;font-size:1.0625rem;line-height:1.75;text-wrap:initial}.pestward-hero-copy>div:last-child{justify-content:flex-start!important}.pestward-hero-photo{margin:0;padding:.6rem;background:#fffdf7;border:1px solid #c6d0d4;border-radius:8px 48px 8px 8px}.pestward-hero-photo img{width:100%;height:420px;object-fit:cover;border-radius:4px 40px 4px 4px;outline:none;box-shadow:none}.pestward-hero-photo figcaption{padding:1rem .5rem .5rem;font-size:.875rem;color:#4d6270;line-height:1.6}.premium-photo-notes--rodent-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--rodent-journal img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--rodent-journal figcaption{font-size:.875rem;padding:1rem 0;border-bottom:2px solid #8c6a2d;color:#4d6270}.premium-related--rodent-journal .premium-related-grid>a{border-radius:4px;border-left:3px solid #8c6a2d}main p{font-size:max(1rem,1em)!important}.premium-mobile-nav{padding:0;border:0}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}header li:focus-within>div{visibility:visible!important;opacity:1!important;transform:translateX(-50%)!important}@media(max-width:1023px){.pestward-hero>.relative>.container{grid-template-columns:1fr;gap:2rem}.pestward-hero{padding-top:7rem!important}.pestward-hero h1{font-size:clamp(2.5rem,10vw,3.3rem)!important}.pestward-hero-photo img{height:300px}header .premium-mobile-nav{margin-top:.5rem;margin-bottom:.5rem}}",
+    "photoNotes": {
+      "label": "Rodent and property details",
+      "items": [
+        {
+          "src": "/assets/pexels/19029037.webp",
+          "alt": "A brown rat on a pebbled surface outdoors",
+          "caption": "Illustrative rodent detail"
+        },
+        {
+          "src": "/assets/pexels/37116606.webp",
+          "alt": "A small brown rodent among outdoor plants",
+          "caption": "Observe the activity and the surroundings"
+        },
+        {
+          "src": "/assets/pexels/39743618.webp",
+          "alt": "A home entrance with a garden gate and planting",
+          "caption": "Look at access routes around the property"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a slate-and-ochre rodent-inspection theme with accurate rodent close-ups, prevention notes and a clean property journal. Preserve all editable pages and configurable SEO exports.",
+      "Create an ivory-and-charcoal urban pest-prevention variation with architectural photographs, shared-space preparation cards and a practical inspection checklist. Keep native accessible controls and offline demo enquiries."
+    ]
+  },
+  "deployBytes": 2124940,
+  "sourceBytes": 5471514
+}

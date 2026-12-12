@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "loftmark-studio",
+  "editablePages": 37,
+  "editableFields": 2249,
+  "savedPreviews": 37,
+  "exportedEditedPages": 37,
+  "exportBytes": 4311966,
+  "exportSha256": "ce1de12bdfc97dfceadf4ab99d468c21f585185aa66fa8105467fa3b1d2700f3",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

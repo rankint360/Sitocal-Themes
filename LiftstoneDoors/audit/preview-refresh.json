@@ -1,0 +1,145 @@
+{
+  "theme": "liftstone-doors",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "ff94cc70a62b05f45537ce84455ec08ae6637daefafab9eec2640e6e197e0e4d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "ff94cc70a62b05f45537ce84455ec08ae6637daefafab9eec2640e6e197e0e4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "swiper-wrapper",
+          "text": "“Fast response and excellent service! My garage door was stu",
+          "right": 1037
+        },
+        {
+          "tag": "DIV",
+          "class": "swiper-slide",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 689
+        },
+        {
+          "tag": "DIV",
+          "class": "elementor-testimonial__content",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 669
+        },
+        {
+          "tag": "DIV",
+          "class": "elementor-testimonial__text",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 669
+        },
+        {
+          "tag": "CITE",
+          "class": "elementor-testimonial__cite",
+          "text": "HomeownerGarage Owner, Yuma AZ",
+          "right": 638
+        },
+        {
+          "tag": "SPAN",
+          "class": "elementor-testimonial__name",
+          "text": "Homeowner",
+          "right": 566
+        },
+        {
+          "tag": "SPAN",
+          "class": "elementor-testimonial__title",
+          "text": "Garage Owner, Yuma AZ",
+          "right": 638
+        },
+        {
+          "tag": "DIV",
+          "class": "swiper-slide",
+          "text": "“I’m really happy with the service. They arrived on time, re",
+          "right": 1037
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "ff94cc70a62b05f45537ce84455ec08ae6637daefafab9eec2640e6e197e0e4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "swiper-wrapper",
+          "text": "“Fast response and excellent service! My garage door was stu",
+          "right": 858
+        },
+        {
+          "tag": "DIV",
+          "class": "swiper-slide",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 570
+        },
+        {
+          "tag": "DIV",
+          "class": "elementor-testimonial__content",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 550
+        },
+        {
+          "tag": "DIV",
+          "class": "elementor-testimonial__text",
+          "text": "“Honest pricing and great workmanship. The technician explai",
+          "right": 550
+        },
+        {
+          "tag": "CITE",
+          "class": "elementor-testimonial__cite",
+          "text": "HomeownerGarage Owner, Yuma AZ",
+          "right": 549
+        },
+        {
+          "tag": "SPAN",
+          "class": "elementor-testimonial__name",
+          "text": "Homeowner",
+          "right": 477
+        },
+        {
+          "tag": "SPAN",
+          "class": "elementor-testimonial__title",
+          "text": "Garage Owner, Yuma AZ",
+          "right": 549
+        },
+        {
+          "tag": "DIV",
+          "class": "swiper-slide",
+          "text": "“I’m really happy with the service. They arrived on time, re",
+          "right": 858
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

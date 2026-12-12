@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "emberwell-water-heating",
+  "editablePages": 16,
+  "editableFields": 1604,
+  "savedPreviews": 16,
+  "exportedEditedPages": 16,
+  "exportBytes": 1848244,
+  "exportSha256": "fcc664507dc61d17d93c163f91dfa4cc0468ac090e73cefc7aa681ceafcf2032",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

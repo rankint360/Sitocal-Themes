@@ -1,0 +1,18 @@
+{
+  "engine": "Native Chrome DOMParser; no third-party HTML or imaging libraries",
+  "baselineIssues": 56,
+  "direction": "Deep-navy and soft-sage ductless fieldbook: real indoor and outdoor equipment photographs, a retained system diagram and clear maintenance notes.",
+  "changes": [
+    "Complete searchable visitor directory and internal page links",
+    "Theme-specific photographic presentation and responsive layout",
+    "Domain-configurable canonical/social/structured metadata, sitemap, robots and llms files",
+    "Reviewed offline controls and accessible form status messages"
+  ],
+  "evidence": [
+    "after-static.json",
+    "after-browser.json",
+    "native-controls.json",
+    "editor-export.json",
+    "saved-export-browser.json"
+  ]
+}

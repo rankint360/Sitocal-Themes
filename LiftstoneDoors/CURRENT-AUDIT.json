@@ -1,0 +1,42 @@
+{
+  "id": "liftstone-doors",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 1,
+  "currentPages": 3,
+  "responsiveChecks": 9,
+  "editablePages": 2,
+  "profile": {
+    "direction": "Deep-ink and fired-clay garage-door project guide: condensed trade headings, readable service copy, real residential photographs and quietly rounded quote panels.",
+    "accent": "#a7411b",
+    "ink": "#23384a",
+    "muted": "#526573",
+    "surface": "#eef1f3",
+    "card": "#fdfbf6",
+    "line": "#c4cdd3",
+    "radius": "8px 28px 8px 8px",
+    "shadow": "0 14px 26px #152b3c18",
+    "layout": "door-projects",
+    "heading": "inherit",
+    "breakpoint": 950,
+    "relatedHeading": "Explore the website directory",
+    "relatedIntro": "Find the service sections and planning information for your garage door.",
+    "extraCss": "body{font-family:Arial,sans-serif}main p{font-family:Arial,sans-serif;font-size:1rem!important;line-height:1.75!important}main .elementor-heading-title{letter-spacing:-.015em}.theme-header{background:#142c40!important}.theme-header .quote-link{background:#a7411b!important}.theme-header .bar{gap:1rem}.theme-header .theme-logo{font-size:1.4rem}.theme-header nav{gap:1.5rem}.liftstone-hero h1{font-size:clamp(2.6rem,4.4vw,4.2rem)!important;line-height:1.08!important;max-width:17ch}.liftstone-hero .elementor-button{background:#a7411b!important;color:#fff!important;border-radius:6px}.liftstone-quote-panel{background:#fdfbf6!important;border-radius:10px 30px 10px 10px!important;padding:2rem!important;color:#23384a!important}.liftstone-quote-panel h2{color:#23384a!important}.liftstone-quote-panel input,.liftstone-quote-panel textarea,.liftstone-quote-panel select{font-family:Arial,sans-serif!important;background:#fff!important;color:#23384a!important;border:1px solid #aab9c2!important;border-radius:4px!important;font-size:1rem!important}.liftstone-quote-panel button{background:#a7411b!important;color:#fff!important;opacity:1}.elementor-button{border-radius:6px!important}.liftstone-project-photo{border-radius:8px 30px 8px 8px!important}.premium-mobile-nav summary{background:#142c40;color:#fff;border-color:#658196}.premium-mobile-nav nav{color:#23384a}.premium-related--door-projects{border-top:3px solid #a7411b}.premium-site-map,.premium-error-page{color:#23384a;background:#fdfbf6;max-width:1100px;margin:3rem auto;padding:2rem}.premium-demo-note,.demo-note{font-family:Arial,sans-serif;font-size:.875rem!important}.premium-footer-nav a{color:inherit}footer .elementor-heading-title{font-size:1.3rem!important;line-height:1.4!important}.liftstone-hero .elementor-widget-text-editor p{max-width:58ch}.theme-header .premium-mobile-nav{padding:0;border:0}.theme-header .bar{flex-wrap:nowrap}@media(max-width:950px){.theme-header #theme-nav,.theme-header .menu-toggle{display:none!important}.theme-header .bar{display:flex;align-items:center}.theme-header .theme-logo{font-size:1.2rem}.liftstone-quote-panel{padding:1.25rem!important}.liftstone-hero h1{font-size:2.7rem!important}}\nhtml{font-size:16px!important}.theme-header .theme-logo>span:last-child{font-size:1.5rem!important}.theme-header .theme-logo small{font-size:.65rem!important}.liftstone-hero h1{font-size:clamp(2.7rem,4vw,4rem)!important}.liftstone-quote-panel input,.liftstone-quote-panel select,.liftstone-quote-panel textarea{font-size:1rem!important}\n.elementor-widget-icon-box .elementor-icon-box-wrapper{background:#fdfbf6;border-top:3px solid #a7411b;border-radius:8px;padding:1.25rem}.elementor-widget-icon-box .elementor-icon-box-title,.elementor-widget-icon-box .elementor-icon-box-title a,.elementor-widget-icon-box .elementor-icon-box-description{color:#23384a!important}.elementor-widget-icon-box .elementor-icon-box-icon{color:#a7411b!important}.elementor-widget-icon-box svg{fill:#a7411b!important}.liftstone-hero .elementor-widget-text-editor p{color:#fff!important}.liftstone-hero{row-gap:1.5rem}\n.liftstone-reviews [data-carousel]{overflow-x:auto!important;scroll-snap-type:x mandatory}.liftstone-reviews .swiper-wrapper{display:flex!important;transform:none!important;height:auto!important;align-items:stretch}.liftstone-reviews .swiper-slide{flex:0 0 min(380px,85vw)!important;width:min(380px,85vw)!important;scroll-snap-align:start;white-space:normal}.liftstone-review-controls{display:flex;justify-content:flex-end;gap:.75rem;margin-top:1rem}.liftstone-review-controls button{background:#142c40;color:#fff;border:1px solid #142c40;border-radius:6px;padding:.65rem 1rem;min-height:44px;font-size:1rem}.liftstone-hero .elementor-widget-form{margin-top:1rem}\n:root{--e-global-color-primary:#23384a;--e-global-color-text:#526573;--e-global-color-secondary:#23384a;--e-global-color-accent:#a7411b}.elementor-widget-text-editor p{color:#526573}.liftstone-hero .elementor-widget-text-editor p{color:#fff!important}.liftstone-reviews .swiper-wrapper{width:max-content!important;gap:1rem}.liftstone-reviews .swiper-slide{max-width:380px!important}.liftstone-reviews .swiper-slide-duplicate{display:none!important}\nbody.elementor-kit-6{--e-global-color-primary:#23384a;--e-global-color-secondary:#23384a;--e-global-color-text:#465b6a;--e-global-color-accent:#a7411b}.elementor-widget-text-editor p{color:#465b6a}.liftstone-reviews .elementor-testimonial__text{font-family:Arial,sans-serif;font-size:1rem;line-height:1.7}.elementor .elementor-widget-heading .elementor-heading-title{color:#23384a}.liftstone-hero .elementor-widget-heading .elementor-heading-title{color:#fff}.liftstone-quote-panel .elementor-widget-heading .elementor-heading-title{color:#23384a!important}footer .elementor-widget-heading .elementor-heading-title{color:#fff}\n.liftstone-reviews .swiper-wrapper{flex-direction:row!important;flex-wrap:nowrap!important}.liftstone-reviews .swiper-slide{height:auto!important}@media(min-width:900px){.liftstone-review-controls{display:none}}",
+    "photoNotes": {
+      "label": "Residential garage inspiration",
+      "items": [
+        {
+          "src": "/assets/pexels/residential-brick.webp",
+          "alt": "Brick home with a double garage and paved driveway",
+          "caption": "Residential garage inspiration"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a slate-and-clay garage-door service theme with broad residential photographs, concise repair cards and an inspection-first quote panel. Retain editable sections, configurable SEO and portable ZIP exports.",
+      "Create a warm-ivory and dark-blue garage-door project variation with split architectural photographs, door-style comparison cards and a compact preparation checklist. Keep accessible navigation and offline demonstration forms."
+    ]
+  },
+  "deployBytes": 5073227,
+  "sourceBytes": 10044962
+}

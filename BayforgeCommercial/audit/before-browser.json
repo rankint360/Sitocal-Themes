@@ -1,0 +1,216 @@
+{
+  "theme": "bayforge-commercial",
+  "pages": 5,
+  "checks": 10,
+  "menu": "none",
+  "results": [
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Maintenance scope to discuss at a site assessmentSystem area",
+          "right": 671
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Maintenance scope to discuss at a site assessment",
+          "right": 671
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "System areaInformation to reviewRecord to retain",
+          "right": 671
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "System areaInformation to reviewRecord to retain",
+          "right": 671
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Information to review",
+          "right": 438
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "Information to review",
+          "right": 415
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Record to retain",
+          "right": 671
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "Record to retain",
+          "right": 649
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "loading-bays/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "loading-bays/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "maintenance/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "maintenance/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Maintenance scope to discuss at a site assessmentSystem area",
+          "right": 671
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Maintenance scope to discuss at a site assessment",
+          "right": 671
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "System areaInformation to reviewRecord to retain",
+          "right": 671
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "System areaInformation to reviewRecord to retain",
+          "right": 671
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Information to review",
+          "right": 438
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "Information to review",
+          "right": 415
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Record to retain",
+          "right": 671
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "text": "Record to retain",
+          "right": 649
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "operators/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "operators/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    }
+  ]
+}

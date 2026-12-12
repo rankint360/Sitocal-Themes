@@ -1,13 +1,20 @@
-# Dryhaven Water Removal — 1.0.0
+# Dryhaven Water Removal 1.1.0
 
-Reference-layout water-damage referral theme with 13 editable static pages. Deploy the deployment ZIP contents with index.html at the root on Cloudflare Pages or Netlify. No build command or server is needed. Source ZIP contains source/, artwork and this guide.
+Sea-glass and limestone water-response fieldbook: quiet serif headings, documentary drying imagery, a practical enquiry checklist and restrained offset photo frames.
 
-The reference's final deep-teal/cream palette, serif headings, photographic hero/sections, city/service pages and referral disclosures are retained. Headings, copy, metadata and image descriptions are editable through Sitocal's HTML adapter. Saved content is reflected in draft preview and exported ZIP. CSS and photography are bundled locally. Navigation and the chat preview use native disclosures and respect reduced motion.
+## Deployment
 
-The third-party lead iframe is replaced with a local demo quote form. The chat interface is a disconnected preview; external chat, tracking and lead endpoints are removed. Forms, chat, calls, bookings and payments are not connected. Sample claims, prices, referral disclosures and contact details must be reviewed before publishing a real business website.
+Extract `dryhaven-water-removal-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
-Edit source/assets/theme.css and source/*/index.html. theme.json lists the full routes. Update the shared builder catalog/mockup manifest when registering a release; pushing the versioned deployment ZIP triggers the existing Cloudflare Pages workflow.
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a navy-and-ivory water-removal variation with an inspection-led split hero, moisture-reading photography and a drying progress timeline. Preserve editable city/service pages, local assets and disconnected forms.
-2. Create a warm-stone and forest restoration variation with a room-by-room recovery planner, insurance-document checklist and a restrained editorial layout. Keep responsive native navigation, demo chat and portable exports.
+
+1. Create a sage-and-ivory residential water-cleanup theme with window-lit drying photography, room-by-room assessment notes and clear service-area navigation. Keep the tone calm and useful, preserve every editable page and the complete domain-configurable SEO pack, and retain disconnected demo forms.
+2. Create a deep-slate and glacier-blue commercial water-recovery theme with equipment planning, a moisture-log layout and progress checkpoints for property managers. Use a distinct photographic composition, accessible mobile controls, portable exports and complete editable service/location pages.

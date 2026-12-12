@@ -1,0 +1,318 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": false,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/ants-and-cockroaches-florida-homes/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/bed-bug-prevention-travel-used-furniture/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/florida-pest-season-calendar-deland/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/mosquito-prevention-deland-volusia/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "blog/rodent-proofing-deland-homes/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "faq/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/beresford-woods/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/cresswind-deland/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/delaney-reserve/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/historic-downtown-stetson/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/north-deland/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/pelham-park/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/seasons-at-grandview-gardens/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/south-deland-lake-beresford/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/trinity-gardens/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/victoria-park/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "locations/woodland-village/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "privacy/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/bed-bug-treatment/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/flea-treatment/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/fly-control/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/general-pest-control/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "services/wasp-and-stinging-insect-control/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "terms/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    },
+    {
+      "file": "404.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Moved demo notice to global footer"
+      ]
+    }
+  ]
+}

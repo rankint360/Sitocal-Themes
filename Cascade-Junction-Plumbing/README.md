@@ -1,16 +1,7 @@
-# Cascade Junction Plumbing
+# Cascade Junction Plumbing — premium audited release 1.4.0
 
-Renamed clone of the reference template. The design and page structure follow the reference. Includes 21 captured pages. Reference: https://theme15-preview.netlify.app.
+Charcoal-and-fired-copper plumbing workshop: oversized working-detail photography, bold trade typography, rounded inspection sheets and accessible symptom guidance.
 
-## Deploy and edit
+[Deployment ZIP](cascade-junction-plumbing-netlify-deploy-v1.4.0.zip) · [Editable source ZIP](cascade-junction-plumbing-editable-source-v1.4.0.zip)
 
-Extract the deployment ZIP and upload the folder containing index.html to Netlify. For source-based deployment, extract the source ZIP and publish the site directory. There is no build command or package installation. Edit the HTML and assets under site. The theme uses root-relative routes, so preview it through an HTTP server.
-
-## Demo behavior
-
-Forms are demonstration only. Phone and email actions lead to Contact. Sample business claims are illustrative. Embedded maps were replaced with links to the public service area. See ASSET-SOURCES.json in the source ZIP for asset origins. Visual browser verification is pending.
-
-## Variation prompts
-
-1. Create a plumbing services edition for property managers with a recurring-service scope and visit preparation guide.
-2. Create a residential edition with a photo-led homepage and a concise section on the questions to ask before requesting service.
+See [setup and variation guide](SETUP-AND-VARIATION-PROMPTS.md), [reviewed source](source/SEO-GUIDE.md) and audit/ for page-level evidence.

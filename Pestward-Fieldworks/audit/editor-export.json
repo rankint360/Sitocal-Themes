@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "pestward-fieldworks",
+  "editablePages": 21,
+  "editableFields": 2472,
+  "savedPreviews": 21,
+  "exportedEditedPages": 21,
+  "exportBytes": 2068782,
+  "exportSha256": "78d93ff1c417d9dc049361a2281f8ef51bf7ea46fe96d3c79d8bdfd3d428da12",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

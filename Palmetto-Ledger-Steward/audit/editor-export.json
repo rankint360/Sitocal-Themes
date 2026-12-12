@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "palmetto-ledger-steward",
+  "editablePages": 20,
+  "editableFields": 2215,
+  "savedPreviews": 20,
+  "exportedEditedPages": 20,
+  "exportBytes": 2839157,
+  "exportSha256": "4098afafdba22d746c5994e9e1fc72280b7cdc8099e8858a900d2ffb65ad575a",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

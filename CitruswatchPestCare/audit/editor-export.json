@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "citruswatch-pest-care",
+  "editablePages": 33,
+  "editableFields": 2176,
+  "savedPreviews": 33,
+  "exportedEditedPages": 33,
+  "exportBytes": 2819680,
+  "exportSha256": "e3b85401946ff9a422b33a17ea23a7535b0103876539e804a25319263e0fa563",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

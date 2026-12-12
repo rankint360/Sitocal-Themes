@@ -1,0 +1,861 @@
+[
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "About Us",
+    "description": "Loftmark Studio — insulation contractor across Orlando, and how the work is done.",
+    "label": "About Loftmark Studio",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "About Loftmark Studio",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Loftmark Studio - about"
+  },
+  {
+    "file": "blog/index.html",
+    "route": "/blog/",
+    "title": "Insulation Contractor Blog | Tips & Advice",
+    "description": "Read expert insulation contractor tips, advice, and insights from Loftmark Studio in Orlando.",
+    "label": "Insulation Contractor Tips & Insights",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Tips & Insights",
+        "route": "/blog/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Contact Loftmark Studio",
+    "description": "Contact Loftmark Studio about insulation contractor service information and scheduling in Orlando.",
+    "label": "Get In Touch",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Get In Touch",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Loftmark Studio",
+    "description": "Loftmark Studio covers loft insulation, spray foam insulation, solid wall insulation and more across Orlando.",
+    "label": "Comfort begins beneath the surface.",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Technician fitting insulation between wall studs"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Areas We Serve | Loftmark Studio",
+    "description": "Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Winter Garden, FL and more.",
+    "label": "Areas We Serve",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "locations/insulation-contractor-apopka-fl/index.html",
+    "route": "/locations/insulation-contractor-apopka-fl/",
+    "title": "Insulation Contractor in Apopka, FL",
+    "description": "Insulation Contractor information for Apopka, FL. Call Loftmark Studio about it.",
+    "label": "Insulation Contractor in Apopka, FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Insulation Contractor in Apopka, FL",
+        "route": "/locations/insulation-contractor-apopka-fl/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "locations/insulation-contractor-kissimmee-fl/index.html",
+    "route": "/locations/insulation-contractor-kissimmee-fl/",
+    "title": "Insulation Contractor in Kissimmee, FL",
+    "description": "Insulation Contractor information for Kissimmee, FL. Call Loftmark Studio about it.",
+    "label": "Insulation Contractor in Kissimmee, FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Insulation Contractor in Kissimmee, FL",
+        "route": "/locations/insulation-contractor-kissimmee-fl/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "locations/insulation-contractor-sanford-fl/index.html",
+    "route": "/locations/insulation-contractor-sanford-fl/",
+    "title": "Insulation Contractor in Sanford, FL",
+    "description": "Insulation Contractor information for Sanford, FL. Call Loftmark Studio about it.",
+    "label": "Insulation Contractor in Sanford, FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Insulation Contractor in Sanford, FL",
+        "route": "/locations/insulation-contractor-sanford-fl/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "locations/insulation-contractor-winter-garden-fl/index.html",
+    "route": "/locations/insulation-contractor-winter-garden-fl/",
+    "title": "Insulation Contractor in Winter Garden, FL",
+    "description": "Insulation Contractor information for Winter Garden, FL. Call Loftmark Studio about it.",
+    "label": "Insulation Contractor in Winter Garden, FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Insulation Contractor in Winter Garden, FL",
+        "route": "/locations/insulation-contractor-winter-garden-fl/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "locations/insulation-contractor-winter-park-fl/index.html",
+    "route": "/locations/insulation-contractor-winter-park-fl/",
+    "title": "Insulation Contractor in Winter Park, FL",
+    "description": "Insulation Contractor information for Winter Park, FL. Call Loftmark Studio about it.",
+    "label": "Insulation Contractor in Winter Park, FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Insulation Contractor in Winter Park, FL",
+        "route": "/locations/insulation-contractor-winter-park-fl/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "privacy/index.html",
+    "route": "/privacy/",
+    "title": "Privacy Policy | Loftmark Studio",
+    "description": "Privacy Policy for Loftmark Studio. Learn how we collect, use, and protect your information.",
+    "label": "Privacy Policy",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Privacy Policy",
+        "route": "/privacy/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "reviews/index.html",
+    "route": "/reviews/",
+    "title": "Reviews & Social in Orlando",
+    "description": "Follow Loftmark Studio on social media, leave a review, and see our work in Orlando.",
+    "label": "Reviews & Connect",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Reviews & Connect",
+        "route": "/reviews/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "services/commercial-insulation/index.html",
+    "route": "/services/commercial-insulation/",
+    "title": "Commercial Insulation in Orlando",
+    "description": "Commercial Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL,...",
+    "label": "Commercial Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Commercial Insulation in Orlando",
+        "route": "/services/commercial-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Commercial Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/dense-pack-cellulose-insulation/index.html",
+    "route": "/services/dense-pack-cellulose-insulation/",
+    "title": "Dense-pack Cellulose Insulation in Orlando",
+    "description": "Dense-pack Cellulose Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, A...",
+    "label": "Dense-pack Cellulose Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Dense-pack Cellulose Insulation in Orlando",
+        "route": "/services/dense-pack-cellulose-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Dense-pack Cellulose Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/energy-efficiency-upgrades/index.html",
+    "route": "/services/energy-efficiency-upgrades/",
+    "title": "Energy Efficiency Upgrades in Orlando",
+    "description": "Energy Efficiency Upgrades services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka...",
+    "label": "Energy Efficiency Upgrades in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Energy Efficiency Upgrades in Orlando",
+        "route": "/services/energy-efficiency-upgrades/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Energy Efficiency Upgrades services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/fiberglass-batt-insulation/index.html",
+    "route": "/services/fiberglass-batt-insulation/",
+    "title": "Fiberglass Batt Insulation in Orlando",
+    "description": "Fiberglass Batt Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka...",
+    "label": "Fiberglass Batt Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Fiberglass Batt Insulation in Orlando",
+        "route": "/services/fiberglass-batt-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Fiberglass Batt Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/garage-door-insulation/index.html",
+    "route": "/services/garage-door-insulation/",
+    "title": "Garage Door Insulation in Orlando",
+    "description": "Garage Door Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL...",
+    "label": "Garage Door Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Garage Door Insulation in Orlando",
+        "route": "/services/garage-door-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Garage Door Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/garage-insulation/index.html",
+    "route": "/services/garage-insulation/",
+    "title": "Garage Insulation in Orlando",
+    "description": "Garage Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Win...",
+    "label": "Garage Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Garage Insulation in Orlando",
+        "route": "/services/garage-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Garage Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/home-energy-audit/index.html",
+    "route": "/services/home-energy-audit/",
+    "title": "Home Energy Audit in Orlando",
+    "description": "Home Energy Audit services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Win...",
+    "label": "Home Energy Audit in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Home Energy Audit in Orlando",
+        "route": "/services/home-energy-audit/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Home Energy Audit services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "All Insulation Contractor Services in Orlando",
+    "description": "Browse insulation contractor service information from Loftmark Studio in Orlando.",
+    "label": "Insulation Contractor Services in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "services/insulation-rebates-and-utility-incentives/index.html",
+    "route": "/services/insulation-rebates-and-utility-incentives/",
+    "title": "Insulation Rebates And Utility Incentives in Orlando",
+    "description": "Insulation Rebates And Utility Incentives services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanf...",
+    "label": "Insulation Rebates And Utility Incentives in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Insulation Rebates And Utility Incentives in Orlando",
+        "route": "/services/insulation-rebates-and-utility-incentives/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Insulation Rebates And Utility Incentives services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/insulation-removal/index.html",
+    "route": "/services/insulation-removal/",
+    "title": "Insulation Removal in Orlando",
+    "description": "Insulation Removal information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Winter Gard...",
+    "label": "Insulation Removal in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Insulation Removal in Orlando",
+        "route": "/services/insulation-removal/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Insulation Removal by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/loft-insulation/index.html",
+    "route": "/services/loft-insulation/",
+    "title": "Loft Insulation in Orlando",
+    "description": "Loft Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Winte...",
+    "label": "Loft Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Loft Insulation in Orlando",
+        "route": "/services/loft-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Loft Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/metal-building-insulation/index.html",
+    "route": "/services/metal-building-insulation/",
+    "title": "Metal Building Insulation in Orlando",
+    "description": "Metal Building Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka,...",
+    "label": "Metal Building Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Metal Building Insulation in Orlando",
+        "route": "/services/metal-building-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Metal Building Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/new-construction-insulation/index.html",
+    "route": "/services/new-construction-insulation/",
+    "title": "New Construction Insulation in Orlando",
+    "description": "New Construction Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopk...",
+    "label": "New Construction Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "New Construction Insulation in Orlando",
+        "route": "/services/new-construction-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "New Construction Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/radiant-barrier-installation/index.html",
+    "route": "/services/radiant-barrier-installation/",
+    "title": "Radiant Barrier Installation in Orlando",
+    "description": "Radiant Barrier Installation information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, W...",
+    "label": "Radiant Barrier Installation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Radiant Barrier Installation in Orlando",
+        "route": "/services/radiant-barrier-installation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Radiant Barrier Installation by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/rodent-damaged-insulation-cleanup/index.html",
+    "route": "/services/rodent-damaged-insulation-cleanup/",
+    "title": "Rodent-damaged Insulation Cleanup in Orlando",
+    "description": "Rodent-damaged Insulation Cleanup services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL,...",
+    "label": "Rodent-damaged Insulation Cleanup in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Rodent-damaged Insulation Cleanup in Orlando",
+        "route": "/services/rodent-damaged-insulation-cleanup/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Rodent-damaged Insulation Cleanup services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/roof-insulation/index.html",
+    "route": "/services/roof-insulation/",
+    "title": "Roof Insulation in Orlando",
+    "description": "Roof Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, Winte...",
+    "label": "Roof Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Roof Insulation in Orlando",
+        "route": "/services/roof-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Roof Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/solid-wall-insulation/index.html",
+    "route": "/services/solid-wall-insulation/",
+    "title": "Solid Wall Insulation in Orlando",
+    "description": "Solid Wall Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL,...",
+    "label": "Solid Wall Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Solid Wall Insulation in Orlando",
+        "route": "/services/solid-wall-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Solid Wall Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/spray-foam-insulation/index.html",
+    "route": "/services/spray-foam-insulation/",
+    "title": "Spray Foam Insulation in Orlando",
+    "description": "Spray Foam Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL,...",
+    "label": "Spray Foam Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Spray Foam Insulation in Orlando",
+        "route": "/services/spray-foam-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Spray Foam Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/storm-damaged-insulation-replacement/index.html",
+    "route": "/services/storm-damaged-insulation-replacement/",
+    "title": "Storm-damaged Insulation Replacement in Orlando",
+    "description": "Storm-damaged Insulation Replacement services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, ...",
+    "label": "Storm-damaged Insulation Replacement in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Storm-damaged Insulation Replacement in Orlando",
+        "route": "/services/storm-damaged-insulation-replacement/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Storm-damaged Insulation Replacement services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/thermal-imaging-inspection/index.html",
+    "route": "/services/thermal-imaging-inspection/",
+    "title": "Thermal Imaging Inspection in Orlando",
+    "description": "Thermal Imaging Inspection services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka...",
+    "label": "Thermal Imaging Inspection in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Thermal Imaging Inspection in Orlando",
+        "route": "/services/thermal-imaging-inspection/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Thermal Imaging Inspection services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/warehouse-insulation/index.html",
+    "route": "/services/warehouse-insulation/",
+    "title": "Warehouse Insulation in Orlando",
+    "description": "Warehouse Insulation services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL, ...",
+    "label": "Warehouse Insulation in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Warehouse Insulation in Orlando",
+        "route": "/services/warehouse-insulation/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Warehouse Insulation services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/water-damaged-insulation-replacement/index.html",
+    "route": "/services/water-damaged-insulation-replacement/",
+    "title": "Water-damaged Insulation Replacement in Orlando",
+    "description": "Water-damaged Insulation Replacement services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, ...",
+    "label": "Water-damaged Insulation Replacement in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Water-damaged Insulation Replacement in Orlando",
+        "route": "/services/water-damaged-insulation-replacement/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Water-damaged Insulation Replacement services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "services/whole-home-air-sealing/index.html",
+    "route": "/services/whole-home-air-sealing/",
+    "title": "Whole-home Air Sealing in Orlando",
+    "description": "Whole-home Air Sealing services information for Orlando. Loftmark Studio serves Winter Park, FL, Kissimmee, FL, Sanford, FL, Apopka, FL...",
+    "label": "Whole-home Air Sealing in Orlando",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Insulation Contractor Services in Orlando",
+        "route": "/services/"
+      },
+      {
+        "name": "Whole-home Air Sealing in Orlando",
+        "route": "/services/whole-home-air-sealing/"
+      }
+    ],
+    "image": "/assets/insulation-technician.png",
+    "imageAlt": "Whole-home Air Sealing services by Loftmark Studio in Orlando"
+  },
+  {
+    "file": "tos/index.html",
+    "route": "/tos/",
+    "title": "Terms of Service | Loftmark Studio",
+    "description": "Terms of Service for Loftmark Studio — Insulation Contractor services in Orlando.",
+    "label": "Terms of Service",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Terms of Service",
+        "route": "/tos/"
+      }
+    ],
+    "image": "/assets/pexels/6124239.jpg",
+    "imageAlt": "Gloved hands working beside pink insulation in a timber wall"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Loftmark Studio",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Loftmark Studio",
+    "description": "Use the complete directory to find a service or information page.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

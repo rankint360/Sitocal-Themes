@@ -1,0 +1,32 @@
+{
+  "id": "dryhaven-water-removal",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 13,
+  "currentPages": 15,
+  "responsiveChecks": 45,
+  "editablePages": 14,
+  "profile": {
+    "direction": "Sea-glass and limestone water-response fieldbook: quiet serif headings, documentary drying imagery, a practical enquiry checklist and restrained offset photo frames.",
+    "accent": "#116d70",
+    "ink": "#18383c",
+    "muted": "#526967",
+    "surface": "#eef3ee",
+    "card": "#fffdf8",
+    "line": "#c6d5cf",
+    "radius": "4px 24px 4px 24px",
+    "shadow": "0 10px 26px #163b3212",
+    "layout": "drying-fieldbook",
+    "heading": "Georgia,serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Plan the next conversation",
+    "relatedIntro": "Compare the relevant water-removal information and check the areas covered before arranging independent help.",
+    "extraCss": ":root{--c:#116d70;--ink:#18383c;--mut:#526967;--line:#c6d5cf;--bg:#f6f3eb}.hero .in{max-width:680px}.hero p.lead{max-width:58ch;line-height:1.7}.hero .w{padding-block:clamp(2.5rem,5vw,4.5rem)}.btn{border-radius:6px;letter-spacing:.01em}.card{border-radius:6px 20px 6px 6px}.dh-brief{padding:clamp(2.5rem,5vw,4rem) 0;background:#edf3ee;border-block:1px solid #c6d5cf}.dh-brief h2{max-width:25ch;font-family:Georgia,serif}.dh-brief-intro{max-width:60ch;color:#526967}.dh-brief-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.75rem}.dh-brief details{padding:1.15rem;border:1px solid #b7cbc1;border-radius:6px 20px 6px 6px;background:#fffdf8;align-self:start}.dh-brief summary{font-weight:700;cursor:pointer;min-height:44px;line-height:1.5}.dh-brief details p{font-size:1rem;line-height:1.7;color:#526967}.dh-brief details[open]{border-color:#116d70;background:#f9fcf8}.dh-step{display:block;color:#116d70;font:700 .8rem/1.5 system-ui;letter-spacing:.13em;margin-bottom:.7rem}.main{font-size:.82rem;gap:12px}.premium-footer-nav{width:100%;max-width:1140px;padding-inline:20px}.premium-photo{transition:transform .25s ease,box-shadow .25s ease}.premium-photo:hover{transform:translateY(-2px)}@media(max-width:1100px){header nav.main{display:none!important}.dh-mobile{display:block!important}.hdcall{margin-left:auto}.dh-mobile nav a{min-height:44px;display:inline-flex;align-items:center}.hero .in{max-width:none}}@media(min-width:1101px){.dh-mobile{display:none!important}}@media(max-width:700px){.dh-brief-grid{grid-template-columns:1fr}.hero p.lead{font-size:1rem}.hero h1{font-size:clamp(2rem,8.5vw,2.8rem)}.hero .w{padding-top:2.5rem}.trust{gap:.65rem}}",
+    "variationPrompts": [
+      "Create a sage-and-ivory residential water-cleanup theme with window-lit drying photography, room-by-room assessment notes and clear service-area navigation. Keep the tone calm and useful, preserve every editable page and the complete domain-configurable SEO pack, and retain disconnected demo forms.",
+      "Create a deep-slate and glacier-blue commercial water-recovery theme with equipment planning, a moisture-log layout and progress checkpoints for property managers. Use a distinct photographic composition, accessible mobile controls, portable exports and complete editable service/location pages."
+    ]
+  },
+  "deployBytes": 643644,
+  "sourceBytes": 5809747
+}

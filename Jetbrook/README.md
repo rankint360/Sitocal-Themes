@@ -1,16 +1,7 @@
-# Jetbrook
+# Jetbrook — premium audited release 1.5.0
 
-Renamed clone of the reference template. The design and page structure follow the reference. Includes 18 captured pages. Reference: https://theme8preview.netlify.app.
+Marine-blue and warm-sand drain-service notebook: documentary drain photographs, straight service rules, numbered inspection steps and wide inset image frames.
 
-## Deploy and edit
+[Deployment ZIP](jetbrook-netlify-deploy-v1.5.0.zip) · [Editable source ZIP](jetbrook-editable-source-v1.5.0.zip)
 
-Extract the deployment ZIP and upload the folder containing index.html to Netlify. For source-based deployment, extract the source ZIP and publish the site directory. There is no build command or package installation. Edit the HTML and assets under site. The theme uses root-relative routes, so preview it through an HTTP server.
-
-## Demo behavior
-
-Forms are demonstration only. Phone and email actions lead to Contact. Sample business claims are illustrative. Embedded maps were replaced with links to the public service area. See ASSET-SOURCES.json in the source ZIP for asset origins. Visual browser verification is pending.
-
-## Variation prompts
-
-1. Create a drain cleaning edition for property managers with a recurring-service scope and visit preparation guide.
-2. Create a residential edition with a photo-led homepage and a concise section on the questions to ask before requesting service.
+See [setup and variation guide](SETUP-AND-VARIATION-PROMPTS.md), [reviewed source](source/SEO-GUIDE.md) and audit/ for page-level evidence.

@@ -1,0 +1,4379 @@
+{
+  "theme": "alderwick-kitchens",
+  "pages": 64,
+  "checks": 192,
+  "menu": true,
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "sourceSha256": "b78d8aacf92abda6efe8c652b719449ffd16fcd25a814da13fd011c54a638224",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "sourceSha256": "b78d8aacf92abda6efe8c652b719449ffd16fcd25a814da13fd011c54a638224",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "404.html",
+      "width": 320,
+      "sourceSha256": "b78d8aacf92abda6efe8c652b719449ffd16fcd25a814da13fd011c54a638224",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "f264e28e2733e0af23cd2d7fe4108e974adade4694130ba95c284ed957555297",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "f264e28e2733e0af23cd2d7fe4108e974adade4694130ba95c284ed957555297",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 320,
+      "sourceSha256": "f264e28e2733e0af23cd2d7fe4108e974adade4694130ba95c284ed957555297",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "A",
+          "class": "",
+          "text": "🔧Appliance ServicesInstallation, gas fitting, plumbing roug",
+          "right": 323
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "text": "📞Free EstimateIn-home consultation, fixed-price proposal",
+          "right": 323
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "05b83d2599a1435cd26a1e74b65eb57cc938eb9beeb9f25ceeb8adc1dab56b56",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "05b83d2599a1435cd26a1e74b65eb57cc938eb9beeb9f25ceeb8adc1dab56b56",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Remodel TypeAvg CostValue AddedROIBest For",
+          "right": 555
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "ROI",
+          "right": 435
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best For",
+          "right": 555
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Minor Remodel~$28,000~$31,640113%Refacing, countertops, appl",
+          "right": 555
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "113%",
+          "right": 435
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Refacing, countertops, appliances, flooring",
+          "right": 555
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Mid-Range Remodel~$80,000~$39,600~50%Full replacement, layou",
+          "right": 555
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~50%",
+          "right": 435
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "05b83d2599a1435cd26a1e74b65eb57cc938eb9beeb9f25ceeb8adc1dab56b56",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Remodel TypeAvg CostValue AddedROIBest For",
+          "right": 555
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Value Added",
+          "right": 360
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "ROI",
+          "right": 435
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best For",
+          "right": 555
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Minor Remodel~$28,000~$31,640113%Refacing, countertops, appl",
+          "right": 555
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~$31,640",
+          "right": 360
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "113%",
+          "right": 435
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Refacing, countertops, appliances, flooring",
+          "right": 555
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "b67f9d9fb0a5aa2b7183261f23f81948819ea704f1b901b5287e0bd32e9a40ba",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "b67f9d9fb0a5aa2b7183261f23f81948819ea704f1b901b5287e0bd32e9a40ba",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk showsFlat-pack or stock ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical strength",
+          "right": 460
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Where the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Flat-pack or stock + installerLowest cabinet costFit, filler",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Flat-pack or stock + installerLowest cabinet costFit, filler",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Lowest cabinet cost",
+          "right": 460
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "b67f9d9fb0a5aa2b7183261f23f81948819ea704f1b901b5287e0bd32e9a40ba",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk showsFlat-pack or stock ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "RouteTypical strengthWhere the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical strength",
+          "right": 460
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Where the risk shows",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Flat-pack or stock + installerLowest cabinet costFit, filler",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Flat-pack or stock + installerLowest cabinet costFit, filler",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Lowest cabinet cost",
+          "right": 460
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "9e31270550dd0fd991da17950d2165cdcc3afa2da9b8ee8b78ec75857f26766e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "9e31270550dd0fd991da17950d2165cdcc3afa2da9b8ee8b78ec75857f26766e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "ScopeTypical CostTimeline",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ScopeTypical CostTimeline",
+          "right": 416
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Timeline",
+          "right": 416
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Cabinet refacing (door + drawer front replacement)$3,500–$9,",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet refacing (door + drawer front replacement)$3,500–$9,",
+          "right": 416
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "3–5 days",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Semi-custom cabinet replacement$8,000–$22,0004–6 weeks",
+          "right": 416
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "4–6 weeks",
+          "right": 416
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "9e31270550dd0fd991da17950d2165cdcc3afa2da9b8ee8b78ec75857f26766e",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "ScopeTypical CostTimeline",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ScopeTypical CostTimeline",
+          "right": 416
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Timeline",
+          "right": 416
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Cabinet refacing (door + drawer front replacement)$3,500–$9,",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet refacing (door + drawer front replacement)$3,500–$9,",
+          "right": 416
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "3–5 days",
+          "right": 416
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Semi-custom cabinet replacement$8,000–$22,0004–6 weeks",
+          "right": 416
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "4–6 weeks",
+          "right": 416
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/contractor-tips/index.html",
+      "width": 1366,
+      "sourceSha256": "4cbac3a0be4d696c53f9fa0e2eb2d7a26cc2f59c7f73723e8690b83a493537a8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/contractor-tips/index.html",
+      "width": 390,
+      "sourceSha256": "4cbac3a0be4d696c53f9fa0e2eb2d7a26cc2f59c7f73723e8690b83a493537a8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/contractor-tips/index.html",
+      "width": 320,
+      "sourceSha256": "4cbac3a0be4d696c53f9fa0e2eb2d7a26cc2f59c7f73723e8690b83a493537a8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/index.html",
+      "width": 1366,
+      "sourceSha256": "93a4e2a3188670068979df61e34153b00a95fe0b286df87813e459b743119f07",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/index.html",
+      "width": 390,
+      "sourceSha256": "93a4e2a3188670068979df61e34153b00a95fe0b286df87813e459b743119f07",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/index.html",
+      "width": 320,
+      "sourceSha256": "93a4e2a3188670068979df61e34153b00a95fe0b286df87813e459b743119f07",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/page/2/index.html",
+      "width": 1366,
+      "sourceSha256": "f4de2b5e3f04c35e57c54b9ce21ae1c9ecaee85358eed45a080e878faeff5acd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/page/2/index.html",
+      "width": 390,
+      "sourceSha256": "f4de2b5e3f04c35e57c54b9ce21ae1c9ecaee85358eed45a080e878faeff5acd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/costs-budgeting/page/2/index.html",
+      "width": 320,
+      "sourceSha256": "f4de2b5e3f04c35e57c54b9ce21ae1c9ecaee85358eed45a080e878faeff5acd",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-design-trends/index.html",
+      "width": 1366,
+      "sourceSha256": "2ed403da597bdc1cb3e33fbfbfc527d019f581c6f912d824f258be5e08f16766",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-design-trends/index.html",
+      "width": 390,
+      "sourceSha256": "2ed403da597bdc1cb3e33fbfbfc527d019f581c6f912d824f258be5e08f16766",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-design-trends/index.html",
+      "width": 320,
+      "sourceSha256": "2ed403da597bdc1cb3e33fbfbfc527d019f581c6f912d824f258be5e08f16766",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-remodeling-guides/index.html",
+      "width": 1366,
+      "sourceSha256": "53587580af2000a7dbe6080bbf82dc5e7e472ea64bf0542b864ba8abe307d2f5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-remodeling-guides/index.html",
+      "width": 390,
+      "sourceSha256": "53587580af2000a7dbe6080bbf82dc5e7e472ea64bf0542b864ba8abe307d2f5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "category/kitchen-remodeling-guides/index.html",
+      "width": 320,
+      "sourceSha256": "53587580af2000a7dbe6080bbf82dc5e7e472ea64bf0542b864ba8abe307d2f5",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "188e564198d7c8cd65c6334affc42a262387f4821b8c0ecb565e1ca59a31e26c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "188e564198d7c8cd65c6334affc42a262387f4821b8c0ecb565e1ca59a31e26c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 320,
+      "sourceSha256": "188e564198d7c8cd65c6334affc42a262387f4821b8c0ecb565e1ca59a31e26c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gallery/index.html",
+      "width": 1366,
+      "sourceSha256": "d0729e0e8f9a949fac24e01911168e055d06e010b1133903e1ac57ec0810f030",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gallery/index.html",
+      "width": 390,
+      "sourceSha256": "d0729e0e8f9a949fac24e01911168e055d06e010b1133903e1ac57ec0810f030",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "gallery/index.html",
+      "width": 320,
+      "sourceSha256": "d0729e0e8f9a949fac24e01911168e055d06e010b1133903e1ac57ec0810f030",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "bca6911c718b98c5dded69e34e630f618d4e1a07566e11adc179f3721710fcf8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "bca6911c718b98c5dded69e34e630f618d4e1a07566e11adc179f3721710fcf8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up1Wiring ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical Grand Rapids range",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Where it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "1Wiring or plumbing found behind the wallsCovered by conting",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "1Wiring or plumbing found behind the wallsCovered by conting",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Covered by contingency (not predictable before demo)",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "bca6911c718b98c5dded69e34e630f618d4e1a07566e11adc179f3721710fcf8",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up1Wiring ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "#SurpriseTypical Grand Rapids rangeWhere it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical Grand Rapids range",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Where it shows up",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "1Wiring or plumbing found behind the wallsCovered by conting",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "1Wiring or plumbing found behind the wallsCovered by conting",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Covered by contingency (not predictable before demo)",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "1f42997bad2a90139d9471d2e61a6bfd46469ecc51fc59b704bd0ddf55d97e20",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "1f42997bad2a90139d9471d2e61a6bfd46469ecc51fc59b704bd0ddf55d97e20",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "1f42997bad2a90139d9471d2e61a6bfd46469ecc51fc59b704bd0ddf55d97e20",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "79ad43776ba81aa2211df0939e617c6688561d82aa56337439b328910d7d8a03",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "79ad43776ba81aa2211df0939e617c6688561d82aa56337439b328910d7d8a03",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LayoutCommon In Grand RapidsBest FeatureMain LimitationTypic",
+          "right": 523
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Main Limitation",
+          "right": 435
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical Cost to Optimize",
+          "right": 523
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Galley (2 walls)West Grand, Roosevelt Park bungalowsMost eff",
+          "right": 523
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Closed, dark feel",
+          "right": 435
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "$3,000–$8,000 to open",
+          "right": 523
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "L-ShapedHeritage Hill, Creston foursquaresNatural work trian",
+          "right": 523
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Dead corner cabinet space",
+          "right": 435
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "79ad43776ba81aa2211df0939e617c6688561d82aa56337439b328910d7d8a03",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "NKBA RuleMeasurementWhy It Matters",
+          "right": 386
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "NKBA RuleMeasurementWhy It Matters",
+          "right": 386
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why It Matters",
+          "right": 386
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Each leg of triangle4–9 feetUnder 4ft = cramped. Over 9ft = ",
+          "right": 386
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Each leg of triangle4–9 feetUnder 4ft = cramped. Over 9ft = ",
+          "right": 386
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Under 4ft = cramped. Over 9ft = too many steps.",
+          "right": 386
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Total perimeter13–26 feetOver 26ft = inefficient. Under 13ft",
+          "right": 386
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Over 26ft = inefficient. Under 13ft = congested.",
+          "right": 386
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "5533ea423833042ca716f5bbcdbbc81c04129927e7efbbef5a07a9516836e9ca",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "5533ea423833042ca716f5bbcdbbc81c04129927e7efbbef5a07a9516836e9ca",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "OptionRate (2026)Needs Equity?Best ForRisk",
+          "right": 479
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Risk",
+          "right": 479
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Home Equity Loan~7.75% fixed✅ YesFixed budget projectsHome a",
+          "right": 479
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Home as collateral",
+          "right": 479
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "HELOC~7.40% variable✅ YesPhased projectsRate can rise",
+          "right": 479
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Rate can rise",
+          "right": 479
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cash-Out Refinance~6.5–7.0% fixed✅ YesLarge projects + rate ",
+          "right": 479
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Resets mortgage",
+          "right": 479
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "5533ea423833042ca716f5bbcdbbc81c04129927e7efbbef5a07a9516836e9ca",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "OptionRate (2026)Needs Equity?Best ForRisk",
+          "right": 479
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best For",
+          "right": 390
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Risk",
+          "right": 479
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Home Equity Loan~7.75% fixed✅ YesFixed budget projectsHome a",
+          "right": 479
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Fixed budget projects",
+          "right": 390
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Home as collateral",
+          "right": 479
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "HELOC~7.40% variable✅ YesPhased projectsRate can rise",
+          "right": 479
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Phased projects",
+          "right": 390
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "National Franchise",
+          "right": 466
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "General Contractor",
+          "right": 600
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~ General home services",
+          "right": 466
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "National Franchise",
+          "right": 466
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "General Contractor",
+          "right": 600
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~ General home services",
+          "right": 466
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "c7e4e2f4894da2cc91bac2e2a68df0a1c94e41ccf6ec8b068f0fec2cab8baa5c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "c7e4e2f4894da2cc91bac2e2a68df0a1c94e41ccf6ec8b068f0fec2cab8baa5c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it mattersScope of workWhat is",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it matters",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it matters",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What to look for",
+          "right": 406
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it matters",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Scope of workWhat is being demolished, rebuilt and installed",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Scope of workWhat is being demolished, rebuilt and installed",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "What is being demolished, rebuilt and installed, in plain wo",
+          "right": 406
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "c7e4e2f4894da2cc91bac2e2a68df0a1c94e41ccf6ec8b068f0fec2cab8baa5c",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it mattersScope of workWhat is",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it matters",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Quote lineWhat to look forWhy it matters",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What to look for",
+          "right": 406
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it matters",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Scope of workWhat is being demolished, rebuilt and installed",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Scope of workWhat is being demolished, rebuilt and installed",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "What is being demolished, rebuilt and installed, in plain wo",
+          "right": 406
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "8d7397bf9c6898c6224eaad00a8695e994c50b31b0a7f16bbe5a8a87cff3c935",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "8d7397bf9c6898c6224eaad00a8695e994c50b31b0a7f16bbe5a8a87cff3c935",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "8d7397bf9c6898c6224eaad00a8695e994c50b31b0a7f16bbe5a8a87cff3c935",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "af100d477d315d79aecc9b86081c93fcfca117d041142aafe6fb167cd8ab2017",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "af100d477d315d79aecc9b86081c93fcfca117d041142aafe6fb167cd8ab2017",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Color / Finish2026 ShareTrendResale SafetyPaint Codes",
+          "right": 475
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Paint Codes",
+          "right": 475
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural Wood (white oak)29%↑ #1 first time✅ HighNatural / li",
+          "right": 475
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Natural / light stain",
+          "right": 475
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Warm White / Off-White28%→ Stable✅ HighestBM White Dove · SW",
+          "right": 475
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "BM White Dove · SW Alabaster",
+          "right": 475
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Warm Greige / Mushroom22%↑ Fast grow✅ HighSW Agreeable Gray ",
+          "right": 475
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "SW Agreeable Gray · BM Pale Oak",
+          "right": 475
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "af100d477d315d79aecc9b86081c93fcfca117d041142aafe6fb167cd8ab2017",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Color / Finish2026 ShareTrendResale SafetyPaint Codes",
+          "right": 475
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Resale Safety",
+          "right": 384
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Paint Codes",
+          "right": 475
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural Wood (white oak)29%↑ #1 first time✅ HighNatural / li",
+          "right": 475
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "✅ High",
+          "right": 384
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Natural / light stain",
+          "right": 475
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Warm White / Off-White28%→ Stable✅ HighestBM White Dove · SW",
+          "right": 475
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "✅ Highest",
+          "right": 384
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "713ee23df0affd689910de1d6522d8cfa3323cbc644e894d676c85a5f075a582",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "713ee23df0affd689910de1d6522d8cfa3323cbc644e894d676c85a5f075a582",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "OptionCost Grand RapidsTimelineDurabilityBest When",
+          "right": 535
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Durability",
+          "right": 440
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best When",
+          "right": 535
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "DIY Cabinet Painting$200 to $6003 to 5 days2 to 4 yearsTempo",
+          "right": 535
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "2 to 4 years",
+          "right": 440
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Temporary / tight budget",
+          "right": 535
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Professional Painting$800 to $3,5003 to 7 days5 to 8 yearsCo",
+          "right": 535
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "5 to 8 years",
+          "right": 440
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "713ee23df0affd689910de1d6522d8cfa3323cbc644e894d676c85a5f075a582",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "OptionCost Grand RapidsTimelineDurabilityBest When",
+          "right": 535
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Timeline",
+          "right": 348
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Durability",
+          "right": 440
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best When",
+          "right": 535
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "DIY Cabinet Painting$200 to $6003 to 5 days2 to 4 yearsTempo",
+          "right": 535
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "3 to 5 days",
+          "right": 348
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "2 to 4 years",
+          "right": 440
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Temporary / tight budget",
+          "right": 535
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "830b6b47a6e9a8ad9dc2fac73402a61a1b68ccae804f9faf338db3fae052751a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "830b6b47a6e9a8ad9dc2fac73402a61a1b68ccae804f9faf338db3fae052751a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "InsetFull overlayPartial overlayLookDoors sit flush inside t",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "InsetFull overlayPartial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "InsetFull overlayPartial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Inset",
+          "right": 401
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Full overlay",
+          "right": 535
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Partial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "LookDoors sit flush inside the frame with a thin, even gapDo",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LookDoors sit flush inside the frame with a thin, even gapDo",
+          "right": 697
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "830b6b47a6e9a8ad9dc2fac73402a61a1b68ccae804f9faf338db3fae052751a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "InsetFull overlayPartial overlayLookDoors sit flush inside t",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "InsetFull overlayPartial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "InsetFull overlayPartial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Inset",
+          "right": 401
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Full overlay",
+          "right": 535
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Partial overlay",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "LookDoors sit flush inside the frame with a thin, even gapDo",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LookDoors sit flush inside the frame with a thin, even gapDo",
+          "right": 697
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "daa7cb9f0970cb86a378ebbc156fce3930c99ed1a383303d64f9a1be3fab3f87",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "daa7cb9f0970cb86a378ebbc156fce3930c99ed1a383303d64f9a1be3fab3f87",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead timeStockPre-built ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead time",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead time",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Our cost range",
+          "right": 556
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Lead time",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "StockPre-built in standard sizes.$3,000–$8,000 plus $2,000–$",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "StockPre-built in standard sizes.$3,000–$8,000 plus $2,000–$",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "$3,000–$8,000 plus $2,000–$4,000 to install",
+          "right": 556
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "daa7cb9f0970cb86a378ebbc156fce3930c99ed1a383303d64f9a1be3fab3f87",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead timeStockPre-built ",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead time",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet typeWhat it isOur cost rangeLead time",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What it is",
+          "right": 366
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Our cost range",
+          "right": 556
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Lead time",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "StockPre-built in standard sizes.$3,000–$8,000 plus $2,000–$",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "StockPre-built in standard sizes.$3,000–$8,000 plus $2,000–$",
+          "right": 697
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "590a014a317a0838cdb731dae8ac5356735d3a9c856878db4a7c66d986ef5fd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "590a014a317a0838cdb731dae8ac5356735d3a9c856878db4a7c66d986ef5fd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "590a014a317a0838cdb731dae8ac5356735d3a9c856878db4a7c66d986ef5fd0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-countertops-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "e7a733c3de3c15bd6a8ca425b235a010695fe8be96a6f4ad0352d3e4c4bd948c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-countertops-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "e7a733c3de3c15bd6a8ca425b235a010695fe8be96a6f4ad0352d3e4c4bd948c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-countertops-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "e7a733c3de3c15bd6a8ca425b235a010695fe8be96a6f4ad0352d3e4c4bd948c",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "db5947fd4483a1f30674e1e5dbca07a36e9800d2855fc3213fa49c2c541733e6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "db5947fd4483a1f30674e1e5dbca07a36e9800d2855fc3213fa49c2c541733e6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "db5947fd4483a1f30674e1e5dbca07a36e9800d2855fc3213fa49c2c541733e6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-design-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "02a5f092fb88c1d4d7050f60504748cef7e9c182a9b25a19552cf7a8dc2f40ce",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-design-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "02a5f092fb88c1d4d7050f60504748cef7e9c182a9b25a19552cf7a8dc2f40ce",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-design-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "02a5f092fb88c1d4d7050f60504748cef7e9c182a9b25a19552cf7a8dc2f40ce",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "0f98b385090e2d6132887053f5b7e1df57cefc782ca5ebb9a5ab43a2d2400fda",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "0f98b385090e2d6132887053f5b7e1df57cefc782ca5ebb9a5ab43a2d2400fda",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "TypeCost InstalledWaterproofMichigan ClimateDurabilityBest F",
+          "right": 586
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Michigan Climate",
+          "right": 399
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Durability",
+          "right": 491
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best For",
+          "right": 586
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LVP (Luxury Vinyl Plank)$4 to $9✅ 100%✅ Excellent15 to 25 yr",
+          "right": 586
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "✅ Excellent",
+          "right": 399
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "15 to 25 yrs",
+          "right": 491
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most GR homes — best value",
+          "right": 586
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "0f98b385090e2d6132887053f5b7e1df57cefc782ca5ebb9a5ab43a2d2400fda",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "TypeCost InstalledWaterproofMichigan ClimateDurabilityBest F",
+          "right": 586
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Michigan Climate",
+          "right": 399
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Durability",
+          "right": 491
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Best For",
+          "right": 586
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LVP (Luxury Vinyl Plank)$4 to $9✅ 100%✅ Excellent15 to 25 yr",
+          "right": 586
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "✅ Excellent",
+          "right": 399
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "15 to 25 yrs",
+          "right": 491
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Most GR homes — best value",
+          "right": 586
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "3c92846e2b80d0633dd93e5fc99b3deb36391f0aaec89f6884c8322d56989cef",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "3c92846e2b80d0633dd93e5fc99b3deb36391f0aaec89f6884c8322d56989cef",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "LVPPorcelain tileInstalled costAbout $4–$9 per sq ftAbout $6",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "LVPPorcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LVPPorcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "LVP",
+          "right": 434
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Porcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Installed costAbout $4–$9 per sq ftAbout $6–$14 per sq ftWat",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Installed costAbout $4–$9 per sq ftAbout $6–$14 per sq ft",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "About $4–$9 per sq ft",
+          "right": 434
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "3c92846e2b80d0633dd93e5fc99b3deb36391f0aaec89f6884c8322d56989cef",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "LVPPorcelain tileInstalled costAbout $4–$9 per sq ftAbout $6",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "LVPPorcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "LVPPorcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "LVP",
+          "right": 434
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Porcelain tile",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Installed costAbout $4–$9 per sq ftAbout $6–$14 per sq ftWat",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Installed costAbout $4–$9 per sq ftAbout $6–$14 per sq ft",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "About $4–$9 per sq ft",
+          "right": 434
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-cascade-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "a69badb46c0e96362e0a52d53eb2663a339cb1c10cc5135f1474813a8d99a888",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-cascade-mi/index.html",
+      "width": 390,
+      "sourceSha256": "a69badb46c0e96362e0a52d53eb2663a339cb1c10cc5135f1474813a8d99a888",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-cascade-mi/index.html",
+      "width": 320,
+      "sourceSha256": "a69badb46c0e96362e0a52d53eb2663a339cb1c10cc5135f1474813a8d99a888",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "a51a906dd0f95fdea9e0519084d87b1785b17b589ddd6ba0d53f3a31508f5f62",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "a51a906dd0f95fdea9e0519084d87b1785b17b589ddd6ba0d53f3a31508f5f62",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "a51a906dd0f95fdea9e0519084d87b1785b17b589ddd6ba0d53f3a31508f5f62",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "a885308ef9b59209ae0fb89670b403767e19345369319d95c36172bcf471cf84",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "a885308ef9b59209ae0fb89670b403767e19345369319d95c36172bcf471cf84",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "a885308ef9b59209ae0fb89670b403767e19345369319d95c36172bcf471cf84",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-grandville-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "4c2bb6f8a6301e2631ba75275417aab7c69ab9d32f06c4ce319512b97d3aca88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-grandville-mi/index.html",
+      "width": 390,
+      "sourceSha256": "4c2bb6f8a6301e2631ba75275417aab7c69ab9d32f06c4ce319512b97d3aca88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-grandville-mi/index.html",
+      "width": 320,
+      "sourceSha256": "4c2bb6f8a6301e2631ba75275417aab7c69ab9d32f06c4ce319512b97d3aca88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-kentwood-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "04db27bced3a4f8aef6bdae93b10fbfbca157c5bc169687243be34d83aedb4b1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-kentwood-mi/index.html",
+      "width": 390,
+      "sourceSha256": "04db27bced3a4f8aef6bdae93b10fbfbca157c5bc169687243be34d83aedb4b1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-kentwood-mi/index.html",
+      "width": 320,
+      "sourceSha256": "04db27bced3a4f8aef6bdae93b10fbfbca157c5bc169687243be34d83aedb4b1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "1de9a0ea1856d84011eddc77f4d8d4310ba20099c95c7d0378c78884729be453",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "1de9a0ea1856d84011eddc77f4d8d4310ba20099c95c7d0378c78884729be453",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "1de9a0ea1856d84011eddc77f4d8d4310ba20099c95c7d0378c78884729be453",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "5037022fe7f38f14727c7c96b1fd885c6f9bf6f1bda85953198dd1d6312d0934",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "5037022fe7f38f14727c7c96b1fd885c6f9bf6f1bda85953198dd1d6312d0934",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "StageWhat happensTypical duration1. Plan, design, permitsMea",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "StageWhat happensTypical duration",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "StageWhat happensTypical duration",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What happens",
+          "right": 424
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical duration",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "1. Plan, design, permitsMeasure, settle the layout, choose m",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "1. Plan, design, permitsMeasure, settle the layout, choose m",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Measure, settle the layout, choose materials, apply for perm",
+          "right": 424
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "5037022fe7f38f14727c7c96b1fd885c6f9bf6f1bda85953198dd1d6312d0934",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "StageWhat happensTypical duration1. Plan, design, permitsMea",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "StageWhat happensTypical duration",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "StageWhat happensTypical duration",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What happens",
+          "right": 424
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical duration",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "1. Plan, design, permitsMeasure, settle the layout, choose m",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "1. Plan, design, permitsMeasure, settle the layout, choose m",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Measure, settle the layout, choose materials, apply for perm",
+          "right": 424
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-walker-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "55b2d02f9e03239ab234aca1fb824f42bc09e966d1bb77c08f4aa7d9ecd366d7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-walker-mi/index.html",
+      "width": 390,
+      "sourceSha256": "55b2d02f9e03239ab234aca1fb824f42bc09e966d1bb77c08f4aa7d9ecd366d7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-walker-mi/index.html",
+      "width": 320,
+      "sourceSha256": "55b2d02f9e03239ab234aca1fb824f42bc09e966d1bb77c08f4aa7d9ecd366d7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-wyoming-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "e39b978b11769af29fd39a116228f6ef18ab718b5d441eddab4e79dbb35f02c6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-wyoming-mi/index.html",
+      "width": 390,
+      "sourceSha256": "e39b978b11769af29fd39a116228f6ef18ab718b5d441eddab4e79dbb35f02c6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodel-wyoming-mi/index.html",
+      "width": 320,
+      "sourceSha256": "e39b978b11769af29fd39a116228f6ef18ab718b5d441eddab4e79dbb35f02c6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "df2bb1394fac472b4c1ec6950d18d7194a0743a95360c56c0ab77f2460ff8bb3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "df2bb1394fac472b4c1ec6950d18d7194a0743a95360c56c0ab77f2460ff8bb3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "df2bb1394fac472b4c1ec6950d18d7194a0743a95360c56c0ab77f2460ff8bb3",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html",
+      "width": 1366,
+      "sourceSha256": "cc6ab4cebc3c4ac985ab5142554734ba2d9d7b494d3f9fb997acf9681a26e227",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html",
+      "width": 390,
+      "sourceSha256": "cc6ab4cebc3c4ac985ab5142554734ba2d9d7b494d3f9fb997acf9681a26e227",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html",
+      "width": 320,
+      "sourceSha256": "cc6ab4cebc3c4ac985ab5142554734ba2d9d7b494d3f9fb997acf9681a26e227",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html",
+      "width": 1366,
+      "sourceSha256": "80e0ebbfebc2a109b8b6ba2253155d03e7a7bd11bfdcc1f6b6b34bfbc37a3b85",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html",
+      "width": 390,
+      "sourceSha256": "80e0ebbfebc2a109b8b6ba2253155d03e7a7bd11bfdcc1f6b6b34bfbc37a3b85",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html",
+      "width": 320,
+      "sourceSha256": "80e0ebbfebc2a109b8b6ba2253155d03e7a7bd11bfdcc1f6b6b34bfbc37a3b85",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "79a2a2bfdf9d7163fd2b0e6b672d5a3dfa89c85ec7b268dbaaf410a9e9bbb6c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "79a2a2bfdf9d7163fd2b0e6b672d5a3dfa89c85ec7b268dbaaf410a9e9bbb6c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "79a2a2bfdf9d7163fd2b0e6b672d5a3dfa89c85ec7b268dbaaf410a9e9bbb6c0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "198cd3080fe7060bff985bc1aece82936c1e0e993dedcdb7f74e69cbfd22c742",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "198cd3080fe7060bff985bc1aece82936c1e0e993dedcdb7f74e69cbfd22c742",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "198cd3080fe7060bff985bc1aece82936c1e0e993dedcdb7f74e69cbfd22c742",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "6d9024ffa07fbb489cd5ece9a1e367d3ac18e3deeff30d4b025835f54db9868d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "6d9024ffa07fbb489cd5ece9a1e367d3ac18e3deeff30d4b025835f54db9868d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "6d9024ffa07fbb489cd5ece9a1e367d3ac18e3deeff30d4b025835f54db9868d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "1207e36528f8ba9f61494c0f8006f6cbfd542fc05aec2c1e40c79d8c323784b7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "1207e36528f8ba9f61494c0f8006f6cbfd542fc05aec2c1e40c79d8c323784b7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "1207e36528f8ba9f61494c0f8006f6cbfd542fc05aec2c1e40c79d8c323784b7",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "9a3bfa456135211d853a03063512bceca78cc6481835e8a53fee9ce466cabd3d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "9a3bfa456135211d853a03063512bceca78cc6481835e8a53fee9ce466cabd3d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "9a3bfa456135211d853a03063512bceca78cc6481835e8a53fee9ce466cabd3d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "012ccd954e3688be4fb321466ae7cda90741f5b2b3899e2d4204a1c5d063ece8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "012ccd954e3688be4fb321466ae7cda90741f5b2b3899e2d4204a1c5d063ece8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "012ccd954e3688be4fb321466ae7cda90741f5b2b3899e2d4204a1c5d063ece8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "8b3ae0b48e25e7027c828ea8ec09ac28fd0153d5cbe0af17caead35eb80825f6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "8b3ae0b48e25e7027c828ea8ec09ac28fd0153d5cbe0af17caead35eb80825f6",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet Finish20242026Trend",
+          "right": 412
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Trend",
+          "right": 412
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural Wood (white oak)26%29%↑ #1 first time ever",
+          "right": 412
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "↑ #1 first time ever",
+          "right": 412
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "White painted30%28%↓ Declining",
+          "right": 412
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "↓ Declining",
+          "right": 412
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Warm greige/mushroom18%22%↑ Fast growing",
+          "right": 412
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "↑ Fast growing",
+          "right": 412
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "8b3ae0b48e25e7027c828ea8ec09ac28fd0153d5cbe0af17caead35eb80825f6",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cabinet Finish20242026Trend",
+          "right": 412
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "2026",
+          "right": 324
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Trend",
+          "right": 412
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Natural Wood (white oak)26%29%↑ #1 first time ever",
+          "right": 412
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "29%",
+          "right": 324
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "↑ #1 first time ever",
+          "right": 412
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "White painted30%28%↓ Declining",
+          "right": 412
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "28%",
+          "right": 324
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "651228fee6a58569fbaba70d81956aa9c94cbfecbd678ab4bad676f972c8cf76",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "651228fee6a58569fbaba70d81956aa9c94cbfecbd678ab4bad676f972c8cf76",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "651228fee6a58569fbaba70d81956aa9c94cbfecbd678ab4bad676f972c8cf76",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-window-door-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "eecedb82b2da0db9768ab2d076c0f62f7202a79578d4786e1079c138aa2c298e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-window-door-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "eecedb82b2da0db9768ab2d076c0f62f7202a79578d4786e1079c138aa2c298e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "kitchen-window-door-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "eecedb82b2da0db9768ab2d076c0f62f7202a79578d4786e1079c138aa2c298e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "efbd16bf0bcec1a32d6056bd8b2d89bced0de0f8941b7248088b6de55f915e1e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "efbd16bf0bcec1a32d6056bd8b2d89bced0de0f8941b7248088b6de55f915e1e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "efbd16bf0bcec1a32d6056bd8b2d89bced0de0f8941b7248088b6de55f915e1e",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "8206a10d4a97ace7e79066db0181d3235bcca32db382d70447d42e87009f4dfe",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "8206a10d4a97ace7e79066db0181d3235bcca32db382d70447d42e87009f4dfe",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "8206a10d4a97ace7e79066db0181d3235bcca32db382d70447d42e87009f4dfe",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "9a5c9e99183a09d7556b4d34d38c298a663cba29cd4d9a171110cfe71931d773",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "9a5c9e99183a09d7556b4d34d38c298a663cba29cd4d9a171110cfe71931d773",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "9a5c9e99183a09d7556b4d34d38c298a663cba29cd4d9a171110cfe71931d773",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "a1933d3bf41db4c59e3eeeb2ae31340758229290bd533b7c10a3629bce304d6b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "a1933d3bf41db4c59e3eeeb2ae31340758229290bd533b7c10a3629bce304d6b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "a1933d3bf41db4c59e3eeeb2ae31340758229290bd533b7c10a3629bce304d6b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "2a59111ec98f4d8eabd9d3ef59660862b15a4c1a6840227cfee246e38756ce88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "2a59111ec98f4d8eabd9d3ef59660862b15a4c1a6840227cfee246e38756ce88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 320,
+      "sourceSha256": "2a59111ec98f4d8eabd9d3ef59660862b15a4c1a6840227cfee246e38756ce88",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "be9513f848cc643569acf2f202850fc4df3384c41142eb92ae695fd6c5be5b69",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "be9513f848cc643569acf2f202850fc4df3384c41142eb92ae695fd6c5be5b69",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "QuartzGraniteWhat it isEngineered stone made in a factory fr",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "QuartzGranite",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "QuartzGranite",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Quartz",
+          "right": 437
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Granite",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "What it isEngineered stone made in a factory from ground qua",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What it isEngineered stone made in a factory from ground qua",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Engineered stone made in a factory from ground quartz and re",
+          "right": 437
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "be9513f848cc643569acf2f202850fc4df3384c41142eb92ae695fd6c5be5b69",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "QuartzGraniteWhat it isEngineered stone made in a factory fr",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "QuartzGranite",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "QuartzGranite",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Quartz",
+          "right": 437
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Granite",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "What it isEngineered stone made in a factory from ground qua",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What it isEngineered stone made in a factory from ground qua",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Engineered stone made in a factory from ground quartz and re",
+          "right": 437
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 1366,
+      "sourceSha256": "102975c3171f515023ea15cc871f5059c102fcd30549b26038a701dfc0f9e7a1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 390,
+      "sourceSha256": "102975c3171f515023ea15cc871f5059c102fcd30549b26038a701dfc0f9e7a1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "site-map/index.html",
+      "width": 320,
+      "sourceSha256": "102975c3171f515023ea15cc871f5059c102fcd30549b26038a701dfc0f9e7a1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "af962b83e0c2d8207e4fe43278ca6e1f65b8fc8e1c8bc89ce9eaea3b9dfe2804",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "af962b83e0c2d8207e4fe43278ca6e1f65b8fc8e1c8bc89ce9eaea3b9dfe2804",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ScopeCost RangeTimelineWhat’s Included",
+          "right": 425
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 425
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cosmetic Refresh$8,000–$15,0001–2 weeksPaint, hardware, ligh",
+          "right": 425
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Paint, hardware, lighting, minor fixes",
+          "right": 425
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Targeted Update$12,000–$22,0002–4 weeksRefacing + countertop",
+          "right": 425
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Refacing + countertops + flooring",
+          "right": 425
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Full Small Kitchen Remodel ★ Best ROI$18,000–$35,0004–7 week",
+          "right": 425
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "All surfaces + appliances + layout tweak",
+          "right": 425
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "af962b83e0c2d8207e4fe43278ca6e1f65b8fc8e1c8bc89ce9eaea3b9dfe2804",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "ScopeCost RangeTimelineWhat’s Included",
+          "right": 425
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Timeline",
+          "right": 322
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What’s Included",
+          "right": 425
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Cosmetic Refresh$8,000–$15,0001–2 weeksPaint, hardware, ligh",
+          "right": 425
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "1–2 weeks",
+          "right": 322
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Paint, hardware, lighting, minor fixes",
+          "right": 425
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Targeted Update$12,000–$22,0002–4 weeksRefacing + countertop",
+          "right": 425
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "2–4 weeks",
+          "right": 322
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "c8c719a812a01f88bc1aea9b325e5b89f40243ce11925b551b7e0745fb5c0ced",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "c8c719a812a01f88bc1aea9b325e5b89f40243ce11925b551b7e0745fb5c0ced",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "c8c719a812a01f88bc1aea9b325e5b89f40243ce11925b551b7e0745fb5c0ced",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/kitchen-remodeling-cost/index.html",
+      "width": 1366,
+      "sourceSha256": "5b50138d086f9667bd0ae26df5fbcf5ac45f54dff7a5cea13f82c1afbf883e10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/kitchen-remodeling-cost/index.html",
+      "width": 390,
+      "sourceSha256": "5b50138d086f9667bd0ae26df5fbcf5ac45f54dff7a5cea13f82c1afbf883e10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "tag/kitchen-remodeling-cost/index.html",
+      "width": 320,
+      "sourceSha256": "5b50138d086f9667bd0ae26df5fbcf5ac45f54dff7a5cea13f82c1afbf883e10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms-conditions/index.html",
+      "width": 1366,
+      "sourceSha256": "91ee04e64f37cce6f1c75ab2bbd01fbcd9850d18e4e26472a0b623b0a1d4bc9b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms-conditions/index.html",
+      "width": 390,
+      "sourceSha256": "91ee04e64f37cce6f1c75ab2bbd01fbcd9850d18e4e26472a0b623b0a1d4bc9b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms-conditions/index.html",
+      "width": 320,
+      "sourceSha256": "91ee04e64f37cce6f1c75ab2bbd01fbcd9850d18e4e26472a0b623b0a1d4bc9b",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "ebd18266c16bed30df56e75943267d53a0cc385068d935005f76c111f1938791",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "ebd18266c16bed30df56e75943267d53a0cc385068d935005f76c111f1938791",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "ebd18266c16bed30df56e75943267d53a0cc385068d935005f76c111f1938791",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "ac50cdbd5c234766777f3a15fe3a589186f333eb18a372fddf57bc1694734a12",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "ac50cdbd5c234766777f3a15fe3a589186f333eb18a372fddf57bc1694734a12",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "ac50cdbd5c234766777f3a15fe3a589186f333eb18a372fddf57bc1694734a12",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 1366,
+      "sourceSha256": "fd3dce5d2b8f0939205cf5b7e10468d53f75648549d4953d5e0194a710a50f4d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 390,
+      "sourceSha256": "fd3dce5d2b8f0939205cf5b7e10468d53f75648549d4953d5e0194a710a50f4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What usually stays off the list",
+          "right": 572
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical timeline",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "$10,000Cabinet painting or refacing, new countertops, backsp",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "$10,000Cabinet painting or refacing, new countertops, backsp",
+          "right": 697
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "New cabinet boxes, flooring across the whole kitchen, moving",
+          "right": 572
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html",
+      "width": 320,
+      "sourceSha256": "fd3dce5d2b8f0939205cf5b7e10468d53f75648549d4953d5e0194a710a50f4d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "BudgetWhat it realistically coversWhat usually stays off the",
+          "right": 697
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What it realistically covers",
+          "right": 375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What usually stays off the list",
+          "right": 572
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Typical timeline",
+          "right": 697
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "$10,000Cabinet painting or refacing, new countertops, backsp",
+          "right": 697
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "$10,000Cabinet painting or refacing, new countertops, backsp",
+          "right": 697
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Palmetto LedgerPest Control",
+        "html": "<a class=\"brand\" href=\"/\" aria-label=\"Palmetto Ledger home\" data-site-brand=\"\">\n          <span class=\"brand-mark\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M5 19C2 10 8 4 20 4c0 12-6 18-15 15Zm0 0L17 7M10 14V9m0 5h5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span>\n          <span class=\"brand-copy\"><strong>Palmetto Ledger</strong><span>Pest Control</span></span>\n        </a>"
+      },
+      {
+        "text": "Palmetto LedgerPest Control",
+        "html": "<a class=\"brand\" href=\"/\" data-site-brand=\"\"><span class=\"brand-mark\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M5 19C2 10 8 4 20 4c0 12-6 18-15 15Zm0 0L17 7M10 14V9m0 5h5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span><span class=\"brand-copy\"><strong>Palmetto Ledger</strong><span>Pest Control</span></span></a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "reviews",
+        "class": "section photo-section",
+        "text": "Customer storiesWhat Our Customers SayHear from our satisfied customers about their experiences with our pest control services.5.0★★★★★Customer feedbackMTMaria T.Homeowner, Old Naples★★★★★Palmetto Ledger did a fantastic job eliminating the ants in my kitchen. Their team was professional and thorough. Highly recommend!JRJames R.Restaurant Owner, Park Shore★★★★★I called them for an emergency pest issue at my restaurant, and they responded quickly. The service was excellent, and I am very satisfied.LKLinda K.Homeowner, Lely Resort★★★★★They helped me with a termite problem that was damaging my home. The technicians were knowledgeable and efficient.",
+        "headings": 1
+      }
+    ],
+    "forms": 3
+  }
+]

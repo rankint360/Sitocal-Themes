@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Tidewell Plumbing",
+        "html": "<a href=\"/\" class=\"flex items-center gap-2 font-black text-xl tracking-tighter uppercase\" data-site-brand=\"\">\n        <div class=\"w-3 h-3 bg-primary rounded-full animate-pulse\"></div>\n        <span class=\"text-base max-w-[260px] leading-tight line-clamp-2\">Tidewell Plumbing</span>\n      </a>"
+      },
+      {
+        "text": "Tidewell Plumbing",
+        "html": "<a href=\"/\" class=\"group inline-flex max-w-full items-center gap-3 font-black text-2xl tracking-tighter uppercase\">\n            <span class=\"size-3 shrink-0 bg-primary transition-transform group-hover:rotate-45\"></span>\n            <span class=\"break-words\">Tidewell Plumbing</span>\n          </a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "",
+        "class": "py-24 bg-secondary text-secondary-foreground",
+        "text": "What Our Customers Say \"I had a burst pipe in the middle of the night, and they were there within 30 minutes! Exceptional service.\" — John D. Homeowner, Moorings \"Their team fixed my leaky faucet quickly and efficiently. I highly recommend their Plumbing Contractor services.\" — Sarah T. Resident, Pelican Bay \"I called for an emergency plumbing issue, and they responded immediately. Great job!\" — Michael R. Business Owner, North Naples \"They installed my new water heater and did a fantastic job. Very professional and knowledgeable.\" — Emily F. Homeowner, Golden Gate \"Fast and reliable service. They cleared my clogged drain in no time!\" — David S. Resident, Aqualane Shores \"I trust them for al",
+        "headings": 1
+      }
+    ],
+    "forms": 1
+  }
+]

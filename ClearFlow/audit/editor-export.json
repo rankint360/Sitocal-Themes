@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "editablePages": 23,
+  "editableFields": 3833,
+  "checks": [
+    "Every native content page saved edit and SEO export test passed",
+    "HTTP import/edit/reload/variation/preview/ZIP tests passed",
+    "Real editor autosave/reload, saved preview, desktop/mobile ZIP, keyboard menu, FAQ and disconnected forms passed"
+  ],
+  "browserLog": "clearflow-final-editor-browser-2.log"
+}

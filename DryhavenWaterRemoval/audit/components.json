@@ -1,0 +1,117 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "alpine/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "eagle-mountain/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "lehi/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "lindon/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "orem/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "privacy/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/basement-flooding-cleanup/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/burst-pipe-water-removal/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/emergency-water-extraction/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/mold-inspection-after-water-damage/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-damage-marketing-provo-ut/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    }
+  ]
+}

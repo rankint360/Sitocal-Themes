@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "dryhaven-water-removal",
+  "editablePages": 14,
+  "editableFields": 669,
+  "savedPreviews": 14,
+  "exportedEditedPages": 14,
+  "exportBytes": 643618,
+  "exportSha256": "a1fa7c9cc23d7bafcedade1c5a702389269e2c5f586269bc7eaecec495f6d7bd",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

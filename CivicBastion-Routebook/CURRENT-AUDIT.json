@@ -1,0 +1,32 @@
+{
+  "id": "civicbastion-routebook",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 18,
+  "currentPages": 19,
+  "responsiveChecks": 57,
+  "editablePages": 17,
+  "profile": {
+    "direction": "Plum-and-peach urban property routebook: strong map-like headers, serif planning sections, neatly matted photographs and clear inspection routes instead of a red dispatch aesthetic.",
+    "accent": "#65527d",
+    "ink": "#232c46",
+    "muted": "#575b70",
+    "surface": "#e9e6ee",
+    "card": "#fffdf9",
+    "line": "#c9c3d1",
+    "radius": "24px 4px 4px 24px",
+    "shadow": "0 12px 26px #30305412",
+    "layout": "routebook",
+    "heading": "Georgia,serif",
+    "breakpoint": 850,
+    "relatedHeading": "Plan the next inspection route",
+    "relatedIntro": "Compare treatment information, read how to prepare and check the areas covered before arranging a visit.",
+    "extraCss": ":root{--accent:#65527d;--accent-rgb:101,82,125;--accent-dark:#493b5b;--accent-bright:#a58fbd;--accent-soft:#edac92;--accent-tint:#eee5f2;--navy:#232c46;--navy-2:#303054;--blue:#4d4a85;--blue-light:#e4e4f0;--cream:#eeeff2}main p{font-size:max(1rem,1em)!important}.sc-photo-kicker,.svc-tag{font-size:.875rem!important}.svc-board{border-radius:8px;background:#393960;border-left:5px solid #edac92}.svc-board figcaption{font-size:.875rem}.svc-actions a:first-child{border-radius:6px}.civic-offer-code{display:inline-block;border:1px dashed #857994;padding:.6rem .9rem;font-family:monospace;font-size:1rem;user-select:all;cursor:text;background:#fffdf9;color:#232c46}.premium-related--routebook{border-top:3px solid #65527d;border-radius:16px 4px 16px 4px}.premium-related--routebook .premium-related-grid>a{border-radius:8px;border-left:3px solid #edac92}.sc-photo{border-radius:16px 4px 16px 4px}.main-nav{gap:1rem}.brand>span:last-child{line-height:1.15}.nav-actions .button{white-space:nowrap}@media(max-width:850px){.nav-links,.nav-actions{display:none!important}.brand{flex:1;max-width:none;min-width:0}.brand>span:last-child{font-size:1rem;max-width:17ch;white-space:normal}.brand small{font-size:.65rem;letter-spacing:.05em;white-space:nowrap;line-height:1.2}.main-nav{gap:.6rem}.premium-mobile-nav summary{white-space:nowrap;background:#303054;color:#fff}.premium-mobile-nav nav{background:#fffdf9;color:#232c46}.svc-board{grid-template-columns:1fr;gap:1rem}.svc-board svg{max-height:8rem}}\n:root{--muted:#575b70}.brand small{color:#575b70}\n.eyebrow-light{color:#ffe0ce}",
+    "variationPrompts": [
+      "Create an ink-and-linen pest-service routebook with district cards, building inspection photographs and numbered preparation notes. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a terracotta-and-charcoal urban pest workbook with perimeter diagrams, property photographs and native prevention FAQs. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 2380263,
+  "sourceBytes": 3433053
+}

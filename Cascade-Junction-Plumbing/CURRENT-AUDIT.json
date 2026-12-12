@@ -1,0 +1,32 @@
+{
+  "id": "cascade-junction-plumbing",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 23,
+  "currentPages": 24,
+  "responsiveChecks": 72,
+  "editablePages": 22,
+  "profile": {
+    "direction": "Charcoal-and-fired-copper plumbing workshop: oversized working-detail photography, bold trade typography, rounded inspection sheets and accessible symptom guidance.",
+    "accent": "#ac3f10",
+    "ink": "#18232c",
+    "muted": "#4a5863",
+    "surface": "#eee5d9",
+    "card": "#fffaf3",
+    "line": "#ccb9a3",
+    "radius": "28px 6px 28px 6px",
+    "shadow": "0 14px 32px #0b101614",
+    "layout": "pipework",
+    "heading": "inherit",
+    "breakpoint": 1199,
+    "relatedHeading": "Find the service that fits the symptoms",
+    "relatedIntro": "Compare inspection and repair options, read practical preparation advice and check the areas served.",
+    "extraCss": ".svc-hero{padding-top:8rem}.svc-hero .svc-tag,.sc-photo-kicker{font-size:.875rem!important}.svc-board{border-radius:8px!important}.site-header__initial{font-size:1.1rem}.site-header__name{font-size:1rem;max-width:21ch;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.2}.site-header__bar{border-radius:14px;gap:.75rem}.fixture-dropdown summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:1rem}.fixture-dropdown:not([open])>.nav-drop__panel{display:none}.fixture-dropdown[open]>.nav-drop__panel{display:block;opacity:1;visibility:visible}.fixture-symptoms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.fixture-symptom{padding:1rem 1.25rem;border:1px solid #665347;border-radius:8px;background:#121a23;color:#fff}.fixture-symptom summary{min-height:44px;cursor:pointer;font-size:1.05rem}.fixture-symptom-body{padding-top:1rem}.fixture-symptom h3{font:400 1.5rem/1.3 Georgia,serif;margin-bottom:1rem}.fixture-symptom dt{font-size:.875rem;color:#ffb78f;margin-top:1rem;font-weight:700}.fixture-symptom dd{margin:0}.fixture-symptom p{color:#e9ddd4;font-size:1rem}.fixture-faq{border-bottom:1px solid var(--line);padding:1rem 0}.fixture-faq summary{min-height:48px;cursor:pointer;font-weight:600}.fixture-faq-body{padding-top:1rem;color:var(--fg-muted)}.premium-related--fixturedesk{border-radius:8px;border-top:3px solid #b23a07}.premium-related--fixturedesk .premium-related-grid>a{border-radius:4px}.flow [data-flow],.flow [data-ripple]>* ,.flow [data-flap]>*{opacity:1!important;visibility:visible!important;transform:none!important}.quotes__stage .quote{position:static!important;opacity:1!important;visibility:visible!important}.marquee__track{animation:none!important;width:100%;flex-wrap:wrap}.marquee__group{flex-wrap:wrap;max-width:100%}.site-header__call{display:none!important}#site-menu{display:none!important}@media(min-width:1200px){.site-header__nav{display:block}}@media(max-width:1199px){.site-header__nav,.site-header__tools{display:none!important}.site-header__brand{max-width:calc(100% - 80px);flex:1;min-width:0}.site-header__name{font-size:.875rem;max-width:20ch}.site-header__bar{padding:.5rem}.premium-mobile-nav summary{white-space:nowrap;background:#ffb78f;color:#18232c;padding:.55rem .7rem}.fixture-symptoms{grid-template-columns:1fr}.site-header{padding:.6rem .75rem 0}.svc-hero{padding-top:8rem}} .hero__img.premium-photo{border-radius:0;box-shadow:none;outline:0}.hero__stage{min-height:720px}.hero__title{max-width:14ch}.hero__lead{max-width:44ch}.premium-related--pipework{border-top:3px solid #c94c18;border-radius:8px}.premium-related--pipework .premium-related-grid>a{border-radius:10px;border-bottom:3px solid #d47748}.fixture-symptom{border-radius:12px 4px 12px 4px}.media--arch{border-radius:80px 80px 12px 12px}@media(max-width:700px){.hero__stage{min-height:720px}.hero__content{padding-top:7rem}.hero__title{max-width:15ch;font-size:clamp(2.6rem,10vw,3.6rem)}}",
+    "variationPrompts": [
+      "Create a deep-teal and cream plumbing service journal with pipework photography, clear repair categories and a practical inspection lead. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a charcoal-and-copper plumbing workshop with equipment photo plates, maintenance guidance and a concise service-area directory. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 3810543,
+  "sourceBytes": 10109764
+}

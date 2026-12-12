@@ -1,0 +1,66 @@
+{
+  "id": "saguaro-bath-remodel",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 48,
+  "currentPages": 50,
+  "responsiveChecks": 150,
+  "editablePages": 49,
+  "profile": {
+    "direction": "Desert-sage and travertine bathroom studio: warm editorial headings, generous project photo plates and clear native planning FAQs.",
+    "accent": "#4b6250",
+    "ink": "#303e34",
+    "muted": "#58665b",
+    "surface": "#f1eee5",
+    "card": "#fffdf7",
+    "line": "#d6d6c8",
+    "radius": "28px 8px 28px 8px",
+    "shadow": "0 12px 26px #303e3410",
+    "layout": "bath-studio",
+    "heading": "Georgia,serif",
+    "breakpoint": 1024,
+    "copyReplacements": [
+      {
+        "from": "IronWood Bath & Remodel",
+        "to": "Saguaro Bath & Remodel"
+      },
+      {
+        "from": "Ironwood Bath & Remodel",
+        "to": "Saguaro Bath & Remodel"
+      },
+      {
+        "from": "IronWood",
+        "to": "Saguaro"
+      }
+    ],
+    "relatedHeading": "Plan a bathroom that works for you",
+    "relatedIntro": "Compare shower, vanity, tile and accessibility options, then prepare questions for your consultation.",
+    "extraCss": "body{background:#fffdf7}.saguaro-wordmark{color:#303e34}.saguaro-wordmark small{color:#58665b}.single-content h1,.single-content h2{font-family:Georgia,serif!important;font-weight:400!important}.single-content h1{line-height:1.1}.saguaro-accordion{max-width:100%;min-width:0;box-sizing:border-box}.saguaro-accordion>summary{width:auto!important;max-width:100%!important;box-sizing:border-box;white-space:normal;min-width:0;display:flex!important;padding:1rem!important;gap:1rem;text-align:left}.saguaro-accordion>summary .kt-blocks-accordion-title-wrap{min-width:0;flex:1}.saguaro-accordion>summary .kt-blocks-accordion-title{white-space:normal;overflow-wrap:anywhere}.saguaro-accordion>summary .kt-blocks-accordion-icon-trigger{flex:none}.kb-gallery-figure{overflow:hidden;border-radius:28px 8px 28px 8px!important}.kb-gallery-figure img{transition:transform .4s ease}.kb-gallery-figure:hover img{transform:scale(1.025)}.saguaro-quote button{background:#303e34;color:#fff}.premium-photo-notes--bath-studio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--bath-studio img{width:100%;height:270px;object-fit:cover}.premium-photo-notes--bath-studio figcaption{padding:1rem 0;color:#58665b;border-bottom:1px solid #4b6250}.saguaro-mobile summary{font-size:1rem}.saguaro-accordion p{font-size:1rem!important;line-height:1.75}@media(max-width:700px){.saguaro-accordion{margin-left:0!important;margin-right:0!important}.saguaro-accordion>summary{font-size:1rem!important}.single-content h1{font-size:2.4rem!important}.saguaro-wordmark{width:auto;max-width:230px}.site-header .header-button{font-size:1rem!important}}@media(prefers-reduced-motion:reduce){.kb-gallery-figure img{transition:none}.kb-gallery-figure:hover img{transform:none}}@media(max-width:767px){main p{font-size:max(14px,1rem)!important;line-height:1.65}}@media(max-width:767px){#inner-wrap p{font-size:1rem!important;line-height:1.65}}main .entry-summary,main .entry-footer{display:block!important}main .entry-summary{padding:1rem 0}main .entry-footer{padding:0 0 1rem}main .ib-estimator-card{opacity:1!important;transform:none!important}.single-content .alignfull{max-width:100%!important;width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box}.kb-gallery-ul{margin-left:0!important;margin-right:0!important;max-width:100%;box-sizing:border-box}main table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}main table th,main table td{min-width:135px}:root,body{--global-palette1:#4b6250;--global-palette2:#303e34;--global-palette-highlight:#4b6250;--global-palette-highlight-alt:#303e34}#inner-wrap .saguaro-quote>p{font-size:14px!important}#inner-wrap a:not([class]){color:#3e5944!important}#inner-wrap .wp-block-button__link{color:#fff!important;background:#4b6250!important;border-color:#4b6250!important}",
+    "photoNotes": {
+      "label": "Bathroom layout and material details",
+      "items": [
+        {
+          "src": "/assets/pexels/6316060.jpg",
+          "alt": "Dark tiled bathroom with glass shower and white vanity",
+          "caption": "Coordinate shower space and vanity placement"
+        },
+        {
+          "src": "/assets/pexels/6394561.jpg",
+          "alt": "Marble tiled bathroom with pedestal sink and glass shower",
+          "caption": "Compare fixture shapes and wall finishes"
+        },
+        {
+          "src": "/assets/pexels/7533929.jpg",
+          "alt": "Green tiled bathroom with white sink and mirror",
+          "caption": "Consider tile colour alongside daily maintenance"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a desert-sage and travertine bathroom studio with project photographs, curved tile-detail frames and native consultation FAQs. Preserve all editable service pages.",
+      "Create a walnut-and-ivory bathroom planning theme with accessible shower comparisons, fixture photo plates and a clear renovation timeline. Keep SEO and portable exports."
+    ]
+  },
+  "deployBytes": 6365311,
+  "sourceBytes": 13238350
+}

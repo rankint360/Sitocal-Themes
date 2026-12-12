@@ -1,0 +1,451 @@
+{
+  "name": "Jetbrook Linecheck",
+  "id": "jetbrook-linecheck",
+  "version": "1.5.0",
+  "category": "Drain cleaning",
+  "variant": "companion",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Drain Cleaning Jupiter FL | Clogged Drain Cleaner in Jupiter",
+      "description": "For expert Drain Cleaning Jupiter FL and reliable Clogged Drain Cleaner in Jupiter, trust our licensed team to resolve all your drain issues efficiently.",
+      "label": "Follow the blockage upstream.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/pexels/32588548.webp",
+      "imageAlt": "A plumbing worker holding a pipe fitting",
+      "fieldCount": 102
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Drain Cleaning Jupiter FL | Drain Cleaning Jupiter",
+      "description": "Learn about Drain Cleaning Jupiter FL and our trusted services in Jupiter. Licensed and insured since 2014, we prioritize your drain needs.",
+      "label": "About Drain Cleaning Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Drain Cleaning Jupiter FL",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/pexels/32588548.webp",
+      "imageAlt": "A plumbing worker holding a pipe fitting",
+      "fieldCount": 44
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Blog | Jetbrook Linecheck",
+      "description": "Practical guides and local tips for Drain Cleaning in Jupiter.",
+      "label": "Drain Cleaning insights for Jupiter",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Drain Cleaning insights for Jupiter",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/pexels/39743618.webp",
+      "imageAlt": "House entrance with a garden gate",
+      "fieldCount": 25
+    },
+    {
+      "file": "blog/how-to-clean-a-clogged-kitchen-drain-effectively/index.html",
+      "route": "/blog/how-to-clean-a-clogged-kitchen-drain-effectively/",
+      "title": "How to clean a clogged kitchen drain effectively in Jupiter",
+      "description": "Learn how to clean a clogged kitchen drain effectively with expert tips and methods specific to Jupiter, Florida.",
+      "label": "How to clean a clogged kitchen drain effectively",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Drain Cleaning insights for Jupiter",
+          "route": "/blog/"
+        },
+        {
+          "name": "How to clean a clogged kitchen drain effectively",
+          "route": "/blog/how-to-clean-a-clogged-kitchen-drain-effectively/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 63
+    },
+    {
+      "file": "blog/why-is-my-drain-backing-up-in-jupiter/index.html",
+      "route": "/blog/why-is-my-drain-backing-up-in-jupiter/",
+      "title": "Why is my drain backing up in Jupiter?",
+      "description": "Discover the causes of drain backup in Jupiter and learn how to fix and prevent these issues effectively.",
+      "label": "Why is my drain backing up in Jupiter?",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Drain Cleaning insights for Jupiter",
+          "route": "/blog/"
+        },
+        {
+          "name": "Why is my drain backing up in Jupiter?",
+          "route": "/blog/why-is-my-drain-backing-up-in-jupiter/"
+        }
+      ],
+      "image": "/assets/pexels/10099103.webp",
+      "imageAlt": "Kitchen faucet against a tiled backsplash",
+      "fieldCount": 57
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Drain Cleaning Jupiter FL | Drain Cleaning Jupiter",
+      "description": "For fast service, Contact Drain Cleaning Jupiter FL. Call us at (561) 555-0142 for immediate assistance with your drainage needs in Jupiter.",
+      "label": "Contact Drain Cleaning Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Drain Cleaning Jupiter FL",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/12880833.webp",
+      "imageAlt": "Workers examining an exposed water pipe",
+      "fieldCount": 37
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | Jetbrook Linecheck",
+      "description": "We proudly offer our Drain Cleaning services throughout Jupiter, Florida, including neighborhoods like Abacoa and Jupiter Farms. Our team is always ready to assist you with your drainage needs.",
+      "label": "Areas We Serve in Jupiter",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve in Jupiter",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 50
+    },
+    {
+      "file": "locations/drain-cleaning-in-abacoa/index.html",
+      "route": "/locations/drain-cleaning-in-abacoa/",
+      "title": "Drain Cleaning Abacoa | Clogged Drain Cleaner in Abacoa",
+      "description": "Drain Cleaning in Abacoa is essential for maintaining your plumbing. Choose our affordable Clogged Drain Cleaner Abacoa for reliable service.",
+      "label": "Drain Cleaning in Abacoa",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve in Jupiter",
+          "route": "/locations/"
+        },
+        {
+          "name": "Drain Cleaning in Abacoa",
+          "route": "/locations/drain-cleaning-in-abacoa/"
+        }
+      ],
+      "image": "/assets/pexels/32803122.webp",
+      "imageAlt": "Home exterior framed by a leafy garden",
+      "fieldCount": 96
+    },
+    {
+      "file": "locations/drain-cleaning-in-jonathans-landing/index.html",
+      "route": "/locations/drain-cleaning-in-jonathans-landing/",
+      "title": "Drain Cleaning Jonathan's Landing | Clogged Drain Cleaner in Jonathan's Landing",
+      "description": "Drain Cleaning in Jonathan's Landing is essential for maintaining your plumbing. We also offer affordable Clogged Drain Cleaner in Jonathan's Landing. Call now!",
+      "label": "Drain Cleaning in Jonathan's Landing",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve in Jupiter",
+          "route": "/locations/"
+        },
+        {
+          "name": "Drain Cleaning in Jonathan's Landing",
+          "route": "/locations/drain-cleaning-in-jonathans-landing/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 96
+    },
+    {
+      "file": "locations/drain-cleaning-in-jupiter-farms/index.html",
+      "route": "/locations/drain-cleaning-in-jupiter-farms/",
+      "title": "Drain Cleaning Jupiter Farms | Clogged Drain Cleaner in Jupiter Farms",
+      "description": "Drain Cleaning in Jupiter Farms is essential for maintaining your plumbing. We offer affordable Clogged Drain Cleaner services in Jupiter Farms. Call us today!",
+      "label": "Drain Cleaning in Jupiter Farms",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve in Jupiter",
+          "route": "/locations/"
+        },
+        {
+          "name": "Drain Cleaning in Jupiter Farms",
+          "route": "/locations/drain-cleaning-in-jupiter-farms/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 96
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - Jetbrook Linecheck",
+      "description": "Learn how Jetbrook Linecheck in Jupiter, Florida, collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/pexels/39743618.webp",
+      "imageAlt": "House entrance with a garden gate",
+      "fieldCount": 50
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Drain Cleaning Services in Jupiter | Jetbrook Linecheck",
+      "description": "Explore our expert Drain Cleaning Jupiter FL services. We provide reliable solutions for all your drain issues, ensuring your home runs smoothly.",
+      "label": "Our Drain Cleaning Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/pexels/5237888.webp",
+      "imageAlt": "Hands washing dishes at a kitchen sink",
+      "fieldCount": 62
+    },
+    {
+      "file": "services/drain-snaking-services/index.html",
+      "route": "/services/drain-snaking-services/",
+      "title": "Drain Snaking Services Jupiter | Drain Unclogging in Jupiter",
+      "description": "Drain Snaking Services Jupiter FL provides expert drain unclogging solutions. Call us for affordable drain snaking cleaner Jupiter today!",
+      "label": "Drain Snaking Services Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Drain Snaking Services Jupiter FL",
+          "route": "/services/drain-snaking-services/"
+        }
+      ],
+      "image": "/assets/pexels/34295403.webp",
+      "imageAlt": "Stainless steel sink and faucet",
+      "fieldCount": 102
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "route": "/services/grease-trap-cleaning/",
+      "title": "Grease Trap Cleaning Jupiter | Grease Removal in Jupiter",
+      "description": "Grease Trap Cleaning Jupiter FL is essential for maintaining your plumbing. Our affordable grease trap cleaner in Jupiter ensures your system runs smoothly.",
+      "label": "Grease Trap Cleaning Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Grease Trap Cleaning Jupiter FL",
+          "route": "/services/grease-trap-cleaning/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Worker using a spanner on pipework",
+      "fieldCount": 100
+    },
+    {
+      "file": "services/hydro-jetting-services/index.html",
+      "route": "/services/hydro-jetting-services/",
+      "title": "Hydro Jetting Services Jupiter | Hydro Cleaning in Jupiter",
+      "description": "Hydro Jetting Services Jupiter FL provide effective drain cleaning solutions. Get affordable hydro jetting cleaner Jupiter today for clear pipes!",
+      "label": "Hydro Jetting Services Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Hydro Jetting Services Jupiter FL",
+          "route": "/services/hydro-jetting-services/"
+        }
+      ],
+      "image": "/assets/pexels/10099103.webp",
+      "imageAlt": "Kitchen faucet against a tiled backsplash",
+      "fieldCount": 102
+    },
+    {
+      "file": "services/rooter-services/index.html",
+      "route": "/services/rooter-services/",
+      "title": "Rooter Services Jupiter | Drain Rooting in Jupiter",
+      "description": "Rooter Services Jupiter FL are essential for maintaining your plumbing. We offer affordable Jupiter rooter services. Call for a free estimate today!",
+      "label": "Rooter Services Jupiter FL for Your Plumbing Needs",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Rooter Services Jupiter FL for Your Plumbing Needs",
+          "route": "/services/rooter-services/"
+        }
+      ],
+      "image": "/assets/pexels/32588548.webp",
+      "imageAlt": "Plumber working on a pipe fitting",
+      "fieldCount": 100
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "route": "/services/sewer-line-cleaning/",
+      "title": "Sewer Line Cleaning Jupiter | Sewer Cleaning in Jupiter",
+      "description": "Sewer Line Cleaning Jupiter FL is essential for maintaining your plumbing. Get affordable clogged sewer cleaner Jupiter services today for a healthy home.",
+      "label": "Sewer Line Cleaning Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Sewer Line Cleaning Jupiter FL",
+          "route": "/services/sewer-line-cleaning/"
+        }
+      ],
+      "image": "/assets/pexels/34295403.webp",
+      "imageAlt": "Stainless steel sink and faucet",
+      "fieldCount": 100
+    },
+    {
+      "file": "services/video-camera-inspection/index.html",
+      "route": "/services/video-camera-inspection/",
+      "title": "Video Camera Inspection Jupiter | Video Inspection in Jupiter",
+      "description": "Video Camera Inspection Jupiter FL is essential for diagnosing plumbing issues. Get affordable video inspection Jupiter services today!",
+      "label": "Video Camera Inspection Jupiter FL",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services",
+          "route": "/services/"
+        },
+        {
+          "name": "Video Camera Inspection Jupiter FL",
+          "route": "/services/video-camera-inspection/"
+        }
+      ],
+      "image": "/assets/pexels/5237888.webp",
+      "imageAlt": "Hands washing dishes at a kitchen sink",
+      "fieldCount": 98
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Jetbrook Linecheck",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 15
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
+}

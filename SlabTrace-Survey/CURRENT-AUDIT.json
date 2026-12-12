@@ -1,0 +1,58 @@
+{
+  "id": "slabtrace-survey",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 19,
+  "currentPages": 20,
+  "responsiveChecks": 60,
+  "editablePages": 18,
+  "profile": {
+    "direction": "Basalt-and-lime inspection survey: measured pipe-route diagrams, numbered evidence notes and calm documentary photo plates.",
+    "accent": "#5c642c",
+    "ink": "#343c30",
+    "muted": "#5e6559",
+    "surface": "#edf0e5",
+    "card": "#fafbf5",
+    "line": "#d0d6c7",
+    "radius": "6px 24px 6px 6px",
+    "shadow": "0 12px 28px #163d4c10",
+    "layout": "slab-survey",
+    "heading": "Arial,sans-serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Follow the leak investigation",
+    "relatedIntro": "Compare detection and repair options, review preparation guidance and find nearby service information.",
+    "extraCss": "body{background:#fafbf5}:root{--t6-green:#d7df9c;--t6-ink:#343c30;--t6-muted:#5e6559;--t6-hairline:#d0d6c7}.t6-band-ink{background:#343c30;color:white}.t6-hero-overlay{background:linear-gradient(90deg,#102e3ce8,#102e3c99)!important}#home h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.6rem,5vw,4.7rem);max-width:17ch}.t6-nav-native{position:relative}.t6-nav-native>summary{cursor:pointer;padding:.75rem;font-size:1rem}.t6-nav-native[open]>.t6-nav-panel{display:block!important;opacity:1!important;visibility:visible!important;transform:none!important;pointer-events:auto!important}.t6-nav-panel{max-height:70vh;overflow-y:auto}.t6-nav-panel a{color:#343c30}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{background:#edf0e5;color:#343c30}.premium-mobile-nav nav{background:#fafbf5}.t6-faq-item{border:1px solid #d0d6c7;border-radius:12px;margin:.75rem 0}.t6-faq-item summary{padding:1.2rem;font-size:1.05rem}.t6-faq-item p{padding:0 1.2rem 1.2rem}.premium-photo-notes--mineral-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--mineral-journal img{width:100%;height:270px;object-fit:cover}.premium-photo-notes--mineral-journal figcaption{padding:1rem 0;color:#5e6559;border-bottom:1px solid #5c642c}#t6Drawer,#t6NavToggle{display:none!important}@media(max-width:1100px){.t6-nav-desktop{display:none!important}header>.t6-container{gap:.5rem!important;flex-wrap:wrap}#home{padding:4rem 0!important}}[data-zip-list]{display:flex!important;flex-wrap:wrap!important;justify-content:center;gap:.5rem;max-width:100%}[data-zip-list]>span{display:inline-flex;padding:.5rem .75rem;border:1px solid #d0d6c7;border-radius:99px;background:#fafbf5;color:#343c30}@media(max-width:900px){.t6-toc{display:block!important;position:static!important;width:100%;margin:1.5rem 0}}[data-step-number]{color:#5c642c!important}.svc-hero{background:#343c30;color:#fafbf5}.svc-inner{gap:3rem}.svc-hero h1{font-family:Arial,sans-serif!important;font-weight:600!important;max-width:18ch;font-size:clamp(2.6rem,4.6vw,4.6rem)!important}.svc-tag{color:#d7df9c!important}.svc-board{border-radius:6px 24px 6px 6px;border:1px solid #899276;color:#d7df9c}.svc-guide{background:#edf0e5;color:#343c30}.svc-guide details{border:1px solid #d0d6c7;border-radius:6px;margin:.75rem 0;padding:1rem}.premium-photo-notes--slab-survey{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--slab-survey img{width:100%;height:270px;object-fit:cover}.premium-photo-notes--slab-survey figcaption{padding:1rem 0;border-bottom:1px solid #5c642c;color:#5e6559}@media(max-width:700px){.svc-inner{grid-template-columns:1fr;gap:2rem}}.svc-inner{width:min(1180px,calc(100% - 3rem));margin-inline:auto}.svc-guide{padding:4rem 0}.svc-board{margin:0}",
+    "photoNotes": {
+      "label": "Investigation and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/16509869.webp",
+          "alt": "Worker using a spanner on pipework",
+          "caption": "Inspect accessible pipework and fittings"
+        },
+        {
+          "src": "/assets/pexels/12880833.webp",
+          "alt": "Workers around exposed pipes beside a building",
+          "caption": "Access planning is part of the repair scope"
+        },
+        {
+          "src": "/assets/pexels/8031873.webp",
+          "alt": "Landscaped home exterior",
+          "caption": "Keep the property context in view"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a basalt-and-lime slab leak survey theme with pipe-route diagrams, numbered evidence notes and real pipework photo plates. Preserve editable pages and SEO exports.",
+      "Create a navy-and-ochre underground pipe investigation theme with a preparation checklist, native FAQs and a simple inspection-first service directory."
+    ],
+    "copyReplacements": [
+      {
+        "from": "baltimore",
+        "to": "Baltimore"
+      }
+    ]
+  },
+  "deployBytes": 2440199,
+  "sourceBytes": 4539625
+}

@@ -1,0 +1,435 @@
+{
+  "name": "Carrygrove Roomplan",
+  "id": "carrygrove-roomplan",
+  "version": "1.5.0",
+  "category": "Moving services",
+  "variant": "companion",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Carrygrove Roomplan | Careful Movers in Austin, TX",
+      "description": "Calm, careful moving in Austin with a clear plan from first box to final walkthrough.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        }
+      ],
+      "image": "/assets/vendor/5c58cd0de7.jpeg",
+      "imageAlt": "Carrygrove Roomplan team at work",
+      "fieldCount": 119
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Carrygrove Roomplan | Austin Movers",
+      "description": "Meet the Austin moving team behind the careful plan â€” insured, experienced and accountable from first walkthrough to final room.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Carrygrove Roomplan: trusted Austin movers",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/vendor/6e1f4ea88a.jpeg",
+      "imageAlt": "",
+      "fieldCount": 74
+    },
+    {
+      "file": "apartment-moving/index.html",
+      "route": "/apartment-moving/",
+      "title": "Local Moving in Austin | Carrygrove Roomplan",
+      "description": "Careful local moving in Austin with a written plan.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Apartment Moving built around a clear plan.",
+          "route": "/apartment-moving/"
+        }
+      ],
+      "image": "/assets/vendor/8715939d2f.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Practical guides from the local team.",
+      "description": "Practical local service guides.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/vendor/c395a2f931.jpeg",
+      "imageAlt": "",
+      "fieldCount": 25
+    },
+    {
+      "file": "blog/calm-moving-day-checklist/index.html",
+      "route": "/blog/calm-moving-day-checklist/",
+      "title": "A calm moving-day checklist",
+      "description": "The useful decisions to make before the crew arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Practical guides from the local team.",
+          "route": "/blog/"
+        },
+        {
+          "name": "A calm moving-day checklist",
+          "route": "/blog/calm-moving-day-checklist/"
+        }
+      ],
+      "image": "/assets/vendor/eb9db2c601.jpeg",
+      "imageAlt": "A calm moving-day checklist",
+      "fieldCount": 29
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Carrygrove Roomplan",
+      "description": "Plan an Austin move with the local Carrygrove Roomplan team.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Carrygrove Roomplan",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/vendor/2d477cf37d.jpeg",
+      "imageAlt": "",
+      "fieldCount": 38
+    },
+    {
+      "file": "local-moving/index.html",
+      "route": "/local-moving/",
+      "title": "Local Moving built around a clear plan. | Carrygrove Roomplan",
+      "description": "Local Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Local Moving built around a clear plan.",
+          "route": "/local-moving/"
+        }
+      ],
+      "image": "/assets/vendor/c395a2f931.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Austin Service Areas | Carrygrove Roomplan",
+      "description": "Moving service across Austin and nearby communities.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Austin routes, familiar buildings, local crews.",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/vendor/c395a2f931.jpeg",
+      "imageAlt": "",
+      "fieldCount": 33
+    },
+    {
+      "file": "long-distance-moving/index.html",
+      "route": "/long-distance-moving/",
+      "title": "Long-Distance Moving built around a clear plan. | Carrygrove Roomplan",
+      "description": "Long-Distance Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Long-Distance Moving built around a clear plan.",
+          "route": "/long-distance-moving/"
+        }
+      ],
+      "image": "/assets/vendor/5c58cd0de7.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    },
+    {
+      "file": "moving-austin/index.html",
+      "route": "/moving-austin/",
+      "title": "Austin Movers | Carrygrove Roomplan",
+      "description": "Careful moving service across Austin.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Austin movers who know the route.",
+          "route": "/moving-austin/"
+        }
+      ],
+      "image": "/assets/vendor/5c58cd0de7.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "moving-buda/index.html",
+      "route": "/moving-buda/",
+      "title": "Buda Movers | Carrygrove Roomplan",
+      "description": "Buda movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Buda movers who know the route.",
+          "route": "/moving-buda/"
+        }
+      ],
+      "image": "/assets/vendor/6e1f4ea88a.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "moving-cedar-park/index.html",
+      "route": "/moving-cedar-park/",
+      "title": "Cedar Park Movers | Carrygrove Roomplan",
+      "description": "Cedar Park movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Cedar Park movers who know the route.",
+          "route": "/moving-cedar-park/"
+        }
+      ],
+      "image": "/assets/vendor/b30d0070ad.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "moving-georgetown/index.html",
+      "route": "/moving-georgetown/",
+      "title": "Georgetown Movers | Carrygrove Roomplan",
+      "description": "Georgetown movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Georgetown movers who know the route.",
+          "route": "/moving-georgetown/"
+        }
+      ],
+      "image": "/assets/vendor/c395a2f931.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "moving-pflugerville/index.html",
+      "route": "/moving-pflugerville/",
+      "title": "Pflugerville Movers | Carrygrove Roomplan",
+      "description": "Pflugerville movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pflugerville movers who know the route.",
+          "route": "/moving-pflugerville/"
+        }
+      ],
+      "image": "/assets/vendor/1c225cee71.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "moving-round-rock/index.html",
+      "route": "/moving-round-rock/",
+      "title": "Round Rock Movers | Carrygrove Roomplan",
+      "description": "Round Rock movers who know the route. From downtown loading zones to Hill Country drives, the access plan starts before moving day.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Round Rock movers who know the route.",
+          "route": "/moving-round-rock/"
+        }
+      ],
+      "image": "/assets/vendor/b30d0070ad.jpeg",
+      "imageAlt": "",
+      "fieldCount": 189
+    },
+    {
+      "file": "office-moving/index.html",
+      "route": "/office-moving/",
+      "title": "Office Moving built around a clear plan. | Carrygrove Roomplan",
+      "description": "Office Moving built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Office Moving built around a clear plan.",
+          "route": "/office-moving/"
+        }
+      ],
+      "image": "/assets/vendor/67de33ff17.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    },
+    {
+      "file": "packing-and-unpacking/index.html",
+      "route": "/packing-and-unpacking/",
+      "title": "Packing & Unpacking built around a clear plan. | Carrygrove Roomplan",
+      "description": "Packing & Unpacking built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Packing & Unpacking built around a clear plan.",
+          "route": "/packing-and-unpacking/"
+        }
+      ],
+      "image": "/assets/vendor/c52596f560.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | Carrygrove Roomplan",
+      "description": "How Carrygrove Roomplan handles website information.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/vendor/44e4a80ce3.jpeg",
+      "imageAlt": "",
+      "fieldCount": 25
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Moving Services | Carrygrove Roomplan",
+      "description": "Austin moving services built around a clear plan.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Moving help for the whole day, not just the heavy parts.",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/vendor/0ef95f0634.jpeg",
+      "imageAlt": "",
+      "fieldCount": 74
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Carrygrove Roomplan",
+      "description": "Find every Carrygrove Roomplan service, service area and information page in one clear website directory.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "fieldCount": 14
+    },
+    {
+      "file": "specialty-items/index.html",
+      "route": "/specialty-items/",
+      "title": "Specialty Items built around a clear plan. | Carrygrove Roomplan",
+      "description": "Specialty Items built around a clear plan. Protection, access and placement planned before the truck arrives.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Specialty Items built around a clear plan.",
+          "route": "/specialty-items/"
+        }
+      ],
+      "image": "/assets/vendor/899169e2d2.jpeg",
+      "imageAlt": "",
+      "fieldCount": 120
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": true
+  }
+}

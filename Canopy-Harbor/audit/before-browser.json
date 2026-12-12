@@ -1,0 +1,1401 @@
+{
+  "theme": "canopy-harbor",
+  "pages": 21,
+  "checks": 42,
+  "menu": "none",
+  "results": [
+    {
+      "file": "404.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/coconut-grove/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/coconut-grove/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/coral-gables/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/coral-gables/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/downtown-miami/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/downtown-miami/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/little-havana/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/little-havana/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/wynwood/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/wynwood/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/bed-bug-treatment/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/bed-bug-treatment/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/bee-and-wasp-removal/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/bee-and-wasp-removal/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 3
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 3
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 2
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "fixed top-0 right-0 h-full w-80 bg-card border-l border-border transform translate-x-full transition-transform duration-300 ease-in-out z-50 lg:hidden",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex flex-col h-full",
+          "text": "Menu\n          \n            \n              \n              \n ",
+          "right": 710
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-6 border-b border-border",
+          "text": "Menu",
+          "right": 710
+        },
+        {
+          "tag": "SPAN",
+          "class": "text-lg font-bold text-foreground",
+          "text": "Menu",
+          "right": 462
+        },
+        {
+          "tag": "BUTTON",
+          "class": "p-2 text-foreground hover:text-primary transition-colors",
+          "text": "",
+          "right": 686
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto p-6",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 710
+        },
+        {
+          "tag": "UL",
+          "class": "space-y-2",
+          "text": "Home\n              \n            \n            \n              ",
+          "right": 686
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Home",
+          "right": 686
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1
+    },
+    {
+      "file": "sitemap.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "sitemap.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "theme": "emberwell-water-heating",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "51bf239a8aea1d47b238de2ad3e97353fc16a3c029019b11d4cc3205bb4d6b50",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 1434
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 1491
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Whether it leaks or not",
+          "right": 1491
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--ink marquee",
+          "text": "Photos of what we findTest the T&P valveCheck the anode rodC",
+          "right": 1434
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Photos of what we findTest the T&P valveCheck the anode rodC",
+          "right": 2076
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Check the anode rod",
+          "right": 1381
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Confirm no leaks before leaving",
+          "right": 2076
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "51bf239a8aea1d47b238de2ad3e97353fc16a3c029019b11d4cc3205bb4d6b50",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 410
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 410
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 410
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 410
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 410
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 415
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 941
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "How long it has acted up",
+          "right": 618
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "51bf239a8aea1d47b238de2ad3e97353fc16a3c029019b11d4cc3205bb4d6b50",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 340
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 340
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 340
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 340
+        },
+        {
+          "tag": "SPAN",
+          "class": "service-list__arrow",
+          "text": "",
+          "right": 340
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 340
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingHow long it has acted upWhether it leaks ",
+          "right": 945
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "How long it has acted up",
+          "right": 622
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

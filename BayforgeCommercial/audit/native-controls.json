@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "Can a maintenance interval be chosen without seeing the site?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What information helps with an operator fault?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Does an overhead-door visit cover the dock leveller too?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What if the opening appears unsafe?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": null,
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

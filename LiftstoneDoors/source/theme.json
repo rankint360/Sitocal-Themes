@@ -1,0 +1,50 @@
+{
+  "id": "liftstone-doors",
+  "name": "Liftstone Doors",
+  "category": "Garage door repair & installation",
+  "version": "1.1.0",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Liftstone Doors — Garage Door Repair Theme",
+      "description": "Editable garage door repair theme with service, project, location and quote sections.",
+      "label": "We Are Yuma Arizona's Garage Door Experts!",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/b92abd54bf8047.webp",
+      "imageAlt": "",
+      "fieldCount": 126
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Liftstone Doors",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 23
+    }
+  ],
+  "editorCompatibility": "sitocal.library-project/1 HTML adapter; editable headings, paragraphs, FAQ summaries and page metadata",
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
+}

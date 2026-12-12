@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "One slow drain",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "The same blockage returns",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Several fixtures are affected",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "When does a drain need a camera inspection?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Is hydro jetting suitable for every pipe?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What affects the estimate?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I book an inspection on this website?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

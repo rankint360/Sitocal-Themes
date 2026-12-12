@@ -1,16 +1,20 @@
-# Liftstone Doors — 1.0.0
+# Liftstone Doors 1.1.0
 
-Garage door repair and installation theme adapted from the user-supplied https://garagedoorsrepairyuma.com/. The reference is a single-page website; this theme preserves that format. Liftstone Doors retains the reference composition, photography, service blocks, project gallery, FAQ and quote layout. Liftstone Workshop uses an independent graphite/saffron design and a new editorial composition.
+Deep-ink and fired-clay garage-door project guide: condensed trade headings, readable service copy, real residential photographs and quietly rounded quote panels.
 
 ## Deployment
-The netlify-deploy ZIP also runs on Cloudflare Pages and other static hosts. Extract with index.html at the root. The existing shared Pages workflow automatically detects this versioned ZIP when pushed to main. No WordPress installation, build command, credentials or backend are required.
 
-## Editing in Sitocal
-Registered in Customize a Theme and Build from Scratch > Design & Branding, plus the public library. The existing sitocal.library-project/1 adapter exposes headings, paragraphs, FAQ summaries and metadata. Saved edits are rendered in draft previews and exported ZIPs. Source CSS, local photos and fonts remain portable. The editable-source ZIP contains source/, previews, this guide and asset notes.
+Extract `liftstone-doors-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
 
-## Demo behavior
-The quote form, calls, bookings and payments are disconnected. Business contact information is fictional. Review layouts are explicitly labelled as samples. Map embeds and analytics were removed. Mobile navigation, native FAQs, anchored navigation and reduced-motion support work without WordPress. Replace business details and review any illustrative claims before publishing a customer website.
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
 
-## Two variation prompts
-1. Create a residential garage-door variation in midnight blue, white and warm orange, with a repair-focused hero, a real project gallery and a safety-inspection checklist. Keep the local assets, editable copy and disconnected demo form.
-2. Create a commercial overhead-door variation in charcoal, steel and amber with a wide industrial hero, service categories for loading bays and operators, and a maintenance-planning section. Preserve accessibility, mobile layouts, preview metadata and ZIP portability.
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
+
+## Variation prompts
+
+1. Create a slate-and-clay garage-door service theme with broad residential photographs, concise repair cards and an inspection-first quote panel. Retain editable sections, configurable SEO and portable ZIP exports.
+2. Create a warm-ivory and dark-blue garage-door project variation with split architectural photographs, door-style comparison cards and a compact preparation checklist. Keep accessible navigation and offline demonstration forms.

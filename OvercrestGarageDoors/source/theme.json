@@ -2,52 +2,258 @@
   "id": "overcrest-garage-doors",
   "name": "Overcrest Garage Doors",
   "category": "Garage doors",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "demo": true,
   "pages": [
     {
+      "file": "index.html",
       "route": "/",
-      "file": "index.html"
+      "title": "Garage Door Repair in New York | Overcrest Garage Doors",
+      "description": "Overcrest Garage Doors provides garage door repair, installation, opener service, spring replacement, and emergency service across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "When your garage door stops working, everything feels a little more complicated.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/pexels/residential-hero.webp",
+      "imageAlt": "Contemporary home with a garage and landscaped driveway",
+      "fieldCount": 136
     },
     {
-      "route": "/residential-garage-door-fishers-island-ny/",
-      "file": "residential-garage-door-fishers-island-ny/index.html"
-    },
-    {
-      "route": "/garage-doors-with-windows-7-things-to-know/",
-      "file": "garage-doors-with-windows-7-things-to-know/index.html"
-    },
-    {
-      "route": "/how-to-fix-garage-door-sensor/",
-      "file": "how-to-fix-garage-door-sensor/index.html"
-    },
-    {
-      "route": "/blog/",
-      "file": "blog/index.html"
-    },
-    {
-      "route": "/contact-us/",
-      "file": "contact-us/index.html"
-    },
-    {
-      "route": "/services/",
-      "file": "services/index.html"
-    },
-    {
+      "file": "about-us/index.html",
       "route": "/about-us/",
-      "file": "about-us/index.html"
+      "title": "About Overcrest Garage Doors | Garage Door Experts",
+      "description": "Get to know Overcrest Garage Doors, your local source for garage door repair, installation, opener service, and spring replacement across New York and surrounding areas.",
+      "label": "About Overcrest Garage Doors",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Overcrest Garage Doors",
+          "route": "/about-us/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 81
     },
     {
-      "route": "/category/garage-door-repair/",
-      "file": "category/garage-door-repair/index.html"
-    },
-    {
-      "route": "/contact/",
-      "file": "contact/index.html"
-    },
-    {
+      "file": "about/index.html",
       "route": "/about/",
-      "file": "about/index.html"
+      "title": "About Overcrest Garage Doors — about | Overcrest Garage Doors",
+      "description": "Explore About Overcrest Garage Doors. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "About Overcrest Garage Doors",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Overcrest Garage Doors",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 81
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "How to Fix a Garage Door Sensor: Step-by-Step Guide",
+      "description": "Garage door won't close? Learn how to fix a garage door sensor with simple troubleshooting, alignment and cleaning steps, plus when to call a professional.",
+      "label": "Garage Door Guides & Advice",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Garage Door Guides & Advice",
+          "route": "/blog/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 28
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "route": "/category/garage-door-repair/",
+      "title": "Garage Door Repair - Overcrest Garage Doors",
+      "description": "Explore Category: Garage Door Repair. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "Category: Garage Door Repair",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Category: Garage Door Repair",
+          "route": "/category/garage-door-repair/"
+        }
+      ],
+      "image": "/assets/photo-4c0c24db4810e0.webp",
+      "imageAlt": "Garage door safety sensors mounted on both sides of the door opening",
+      "fieldCount": 24
+    },
+    {
+      "file": "contact-us/index.html",
+      "route": "/contact-us/",
+      "title": "Contact Overcrest Garage Doors | Garage Door Service",
+      "description": "Need garage door repair in New York, NYC, Long Island, or North Jersey? Contact Overcrest Garage Doors for repairs, installation, opener service, spring replacement, and emergency help.",
+      "label": "Contact Overcrest Garage Doors",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Overcrest Garage Doors",
+          "route": "/contact-us/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 64
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Overcrest Garage Doors — contact | Overcrest Garage Doors",
+      "description": "Explore Contact Overcrest Garage Doors. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "Contact Overcrest Garage Doors",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Overcrest Garage Doors",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 64
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "route": "/garage-doors-with-windows-7-things-to-know/",
+      "title": "Garage Doors With Windows: 7 Things to Know Before You Buy",
+      "description": "Thinking about garage doors with windows? Compare glass types, privacy, insulation, security, and cost before you buy, replace, or upgrade your garage door.",
+      "label": "Garage Doors With Windows: 7 Things to Know Before You Buy in 2026",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Garage Doors With Windows: 7 Things to Know Before You Buy in 2026",
+          "route": "/garage-doors-with-windows-7-things-to-know/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 102
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "route": "/how-to-fix-garage-door-sensor/",
+      "title": "Garage Door Sensor Repair: How to Fix It Yourself",
+      "description": "Garage door sensor repair made easy: step-by-step alignment, cleaning and wiring fixes for a door that won't close, plus when to call a professional.",
+      "label": "Garage Door Sensor Repair: How to Fix, Align, and Troubleshoot It Yourself",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Garage Door Sensor Repair: How to Fix, Align, and Troubleshoot It Yourself",
+          "route": "/how-to-fix-garage-door-sensor/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 115
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "route": "/residential-garage-door-fishers-island-ny/",
+      "title": "Residential Garage Door Fishers Island NY | Overcrest Garage Doors",
+      "description": "Residential garage door Fishers Island NY guide: compare materials and styles, know when to replace, and understand cost factors before you request a quote.",
+      "label": "Residential Garage Door Fishers Island NY: A Complete Guide by Overcrest Garage Doors",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Residential Garage Door Fishers Island NY: A Complete Guide by Overcrest Garage Doors",
+          "route": "/residential-garage-door-fishers-island-ny/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 106
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Garage Door Repair & Installation Services | Overcrest Garage Doors",
+      "description": "Explore garage door repair, installation, opener repair, spring replacement, and 24/7 emergency services for homes and businesses across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "Garage Door Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Garage Door Services",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/pexels/residential-brick.webp",
+      "imageAlt": "Brick home with a double garage and paved driveway",
+      "fieldCount": 95
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Overcrest Garage Doors",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 12
     }
-  ]
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
 }

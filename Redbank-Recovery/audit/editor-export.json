@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "redbank-recovery",
+  "editablePages": 19,
+  "editableFields": 2263,
+  "savedPreviews": 19,
+  "exportedEditedPages": 19,
+  "exportBytes": 2814645,
+  "exportSha256": "2e49b3ce8aeb2f70a406fedaba3423e4b99c5971353e23b4352f6f723fcfbed8",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

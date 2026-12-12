@@ -1,0 +1,597 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Alderwick Kitchens",
+      "description": "Find the right service or information page using the website directory.",
+      "label": "Page not found",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About | Kitchen Remodeling Grand Rapids MI Design-Build",
+      "description": "Licensed design-build kitchen remodeling contractor in Grand Rapids MI — one crew, one contract, seven services in-house. Call (866) 227-8057.",
+      "label": "About Kitchen RemodelingGrand Rapids MI",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "benefits-of-kitchen-remodeling-grand-rapids-mi/index.html",
+      "route": "/benefits-of-kitchen-remodeling-grand-rapids-mi/",
+      "title": "Benefits of Kitchen Remodeling Grand Rapids MI | 113% ROI",
+      "description": "10 benefits of kitchen remodeling in Grand Rapids MI. Minor remodels return 113% ROI per Zonda 2025 — plus home value, energy and safety gains.",
+      "label": "10 Benefits of Kitchen Remodeling in Grand Rapids MI — Real Data, Real ROI (2026)",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "big-box-vs-local-remodeler-kitchen-grand-rapids-mi/index.html",
+      "route": "/big-box-vs-local-remodeler-kitchen-grand-rapids-mi/",
+      "title": "Big-Box Cabinets vs Local Remodeler: Grand Rapids MI",
+      "description": "Big-box kitchen packages, flat-pack cabinets, DIY or a local remodeler? Compare cost, quality, installation and risk for your Grand Rapids kitchen.",
+      "label": "Big-Box Cabinets, DIY or a Local Remodeler? How to Choose in Grand Rapids MI",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "cabinet-refacing-vs-replacement-grand-rapids-mi/index.html",
+      "route": "/cabinet-refacing-vs-replacement-grand-rapids-mi/",
+      "title": "Cabinet Refacing vs Replacement Grand Rapids MI",
+      "description": "Cabinet refacing vs full replacement in Grand Rapids MI. Real cost comparison, when each makes sense, and how to assess your cabinet boxes before deciding.",
+      "label": "Cabinet Refacing vs. Replacement in Grand Rapids MI — When Each Makes Sense",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "category/contractor-tips/index.html",
+      "route": "/category/contractor-tips/",
+      "title": "Contractor Tips Archives | kitchenremodelinggrandrapids.com",
+      "description": "Contractor Tips. How to choose, hire and work with kitchen remodeling contractors in Grand Rapids MI.",
+      "label": "Contractor Tips",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "category/costs-budgeting/index.html",
+      "route": "/category/costs-budgeting/",
+      "title": "Costs & Budgeting Archives | kitchenremodelinggrandrapids.com",
+      "description": "Costs & Budgeting. Real kitchen remodeling costs, budget breakdowns and ROI data for Grand Rapids MI homeowners.",
+      "label": "Costs & Budgeting",
+      "images": 13,
+      "issues": []
+    },
+    {
+      "file": "category/costs-budgeting/page/2/index.html",
+      "route": "/category/costs-budgeting/page/2/",
+      "title": "Costs & Budgeting Archives | Page 2 of 2 | kitchenremodelinggrandrapids.com",
+      "description": "2: Costs & Budgeting. Real kitchen remodeling costs, budget breakdowns and ROI data for Grand Rapids MI homeowners.",
+      "label": "Costs & Budgeting",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "category/kitchen-design-trends/index.html",
+      "route": "/category/kitchen-design-trends/",
+      "title": "Kitchen Design & Trends Archives | kitchenremodelinggrandrapids.com",
+      "description": "Kitchen Design & Trends. Kitchen design ideas, layout tips and 2025 remodeling trends for Grand Rapids homeowners.",
+      "label": "Kitchen Design & Trends",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "category/kitchen-remodeling-guides/index.html",
+      "route": "/category/kitchen-remodeling-guides/",
+      "title": "Kitchen Remodeling Guides Archives | kitchenremodelinggrandrapids.com",
+      "description": "Kitchen Remodeling Guides. Complete guides for kitchen remodeling in Grand Rapids MI — costs, timelines, planning and process.",
+      "label": "Kitchen Remodeling Guides",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact | Kitchen Remodeling Grand Rapids MI",
+      "description": "Schedule an in-home kitchen remodeling estimate in Grand Rapids MI. Call (866) 227-8057. Serving all GR neighborhoods and Kent County.",
+      "label": "Contact Kitchen Remodeling Grand Rapids MI",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "gallery/index.html",
+      "route": "/gallery/",
+      "title": "Kitchen Remodeling Gallery | Kitchen Remodel Photos",
+      "description": "Browse kitchen remodel photos across Grand Rapids MI neighborhoods: cabinets, countertops and layouts. In-home estimate.",
+      "label": "Kitchen Remodeling Gallery Grand Rapids MI — Projects, Materials & Design Ideas",
+      "images": 95,
+      "issues": []
+    },
+    {
+      "file": "hidden-costs-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/hidden-costs-kitchen-remodel-grand-rapids-mi/",
+      "title": "Kitchen Remodel Hidden Costs in Grand Rapids MI (2026)",
+      "description": "Surprise costs that push Grand Rapids kitchen remodels over budget, from old wiring and lead testing to permits and change orders, and how to plan.",
+      "label": "Kitchen Remodel Hidden Costs in Grand Rapids MI: 10 Surprises to Budget For (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/index.html",
+      "route": "/how-to-choose-kitchen-remodeling-contractor-grand-rapids-mi/",
+      "title": "7 Questions to Choose a Kitchen Contractor Grand Rapids MI",
+      "description": "7 questions every Grand Rapids homeowner should ask before hiring a kitchen contractor. EPA RRP, fixed pricing, permits — what to look for.",
+      "label": "How to Choose a Kitchen Remodeling Contractor in Grand Rapids MI — 7 Questions to Ask Before Signing",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "how-to-design-kitchen-layout-grand-rapids-mi/index.html",
+      "route": "/how-to-design-kitchen-layout-grand-rapids-mi/",
+      "title": "How to Design a Kitchen Layout Grand Rapids MI | 5 Layouts",
+      "description": "Step-by-step kitchen layout design guide for Grand Rapids MI homeowners. Work triangle rules, 5 layout types, clearances and load-bearing wall guidance.",
+      "label": "How to Design a Kitchen Layout Grand Rapids MI — Work Triangle, 5 Layouts & Clearances (2026)",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "how-to-finance-kitchen-renovation-grand-rapids-mi/index.html",
+      "route": "/how-to-finance-kitchen-renovation-grand-rapids-mi/",
+      "title": "Kitchen Renovation Financing Grand Rapids MI | 6 Options",
+      "description": "6 ways to finance a kitchen renovation in Grand Rapids MI — HELOC, home equity loan, personal loan, contractor financing. 2026 rates compared.",
+      "label": "How to Finance a Kitchen Renovation in Grand Rapids MI — 6 Options Compared (2026)",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Kitchen Remodeling Grand Rapids MI | Design-Build Contractor",
+      "description": "Kitchen remodeling in Grand Rapids MI — cabinets, countertops, flooring, design and demolition by one licensed design-build crew. Estimate: (866) 227-8057.",
+      "label": "Kitchen Remodeling Grand Rapids MI — Local Design-Build Experts",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/index.html",
+      "route": "/is-my-kitchen-remodel-quote-reasonable-grand-rapids-mi/",
+      "title": "Is Your Kitchen Remodel Quote Reasonable? Grand Rapids MI",
+      "description": "How to read a kitchen remodel quote: what a fair estimate includes, red flags, why quotes vary so much, and questions to ask before you sign.",
+      "label": "Is Your Kitchen Remodel Quote Reasonable? How to Read an Estimate in Grand Rapids MI",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-appliance-services-grand-rapids-mi/index.html",
+      "route": "/kitchen-appliance-services-grand-rapids-mi/",
+      "title": "Kitchen Appliance Services Grand Rapids MI | Installation",
+      "description": "Kitchen appliance installation in Grand Rapids MI — dishwashers, ovens, cooktops, range hoods and refrigerators, with plumbing hookups. (866) 227-8057.",
+      "label": "Kitchen Appliance Services Grand Rapids MI — Installation, Plumbing & Connection",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-cabinet-colors-2026-grand-rapids-mi/index.html",
+      "route": "/kitchen-cabinet-colors-2026-grand-rapids-mi/",
+      "title": "Kitchen Cabinet Colors 2026 Grand Rapids MI | Full Guide",
+      "description": "Best kitchen cabinet colors for Grand Rapids MI homes in 2026 — wood overtakes white, warm greige replaces cool gray. SW and Benjamin Moore paint codes.",
+      "label": "Best Kitchen Cabinet Colors 2026 — Grand Rapids MI Homeowner’s Guide",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "kitchen-cabinet-painting-refinishing-grand-rapids-mi/index.html",
+      "route": "/kitchen-cabinet-painting-refinishing-grand-rapids-mi/",
+      "title": "Kitchen Cabinet Painting & Refinishing Grand Rapids MI",
+      "description": "Cabinet painting & refinishing in Grand Rapids MI: costs, the 6-step process, durability, and when to paint, refinish or reface. Free cabinet assessment.",
+      "label": "Kitchen Cabinet Painting & Refinishing Grand Rapids MI — Costs, Process & Results (2026)",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-cabinet-quality-guide-grand-rapids-mi/index.html",
+      "route": "/kitchen-cabinet-quality-guide-grand-rapids-mi/",
+      "title": "Kitchen Cabinet Quality Guide: Overlay vs Inset, MDF vs Wood",
+      "description": "How to judge cabinet quality: overlay vs inset, MDF vs solid wood, hinges, hardware and standard sizes, so you choose cabinets that last.",
+      "label": "Kitchen Cabinet Quality Guide for Grand Rapids MI: Overlay vs Inset, MDF vs Solid Wood",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/index.html",
+      "route": "/kitchen-cabinet-tariffs-lead-times-grand-rapids-mi/",
+      "title": "Kitchen Cabinet Tariffs ; Lead Times, Grand Rapids MI",
+      "description": "What the cabinet tariff means for Grand Rapids kitchen remodels, how lead times affect your schedule, and whether to order before 2027.",
+      "label": "Kitchen Cabinet Tariffs and Lead Times in Grand Rapids MI: What to Know for 2026–2027",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-cabinets-grand-rapids-mi/index.html",
+      "route": "/kitchen-cabinets-grand-rapids-mi/",
+      "title": "Kitchen Cabinets Grand Rapids MI | Custom & Refacing",
+      "description": "Custom kitchen cabinets in Grand Rapids MI — custom, semi-custom, refacing, restoration and painting by a licensed Michigan builder. (866) 227-8057.",
+      "label": "Kitchen Cabinets Grand Rapids MI — Custom, Refacing, Restoration & Painting",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-countertops-grand-rapids-mi/index.html",
+      "route": "/kitchen-countertops-grand-rapids-mi/",
+      "title": "Kitchen Countertops Grand Rapids MI | Granite & Quartz",
+      "description": "Granite and quartz kitchen countertops in Grand Rapids MI — templated, fabricated and installed, backsplash included. Estimate: (866) 227-8057.",
+      "label": "Kitchen Countertops Grand Rapids MIGranite · Quartz · Quartzite · Natural Stone",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-demolition-services-grand-rapids-mi/index.html",
+      "route": "/kitchen-demolition-services-grand-rapids-mi/",
+      "title": "Kitchen Demolition Grand Rapids MI | EPA RRP-Certified Crew",
+      "description": "EPA RRP-certified kitchen demolition in Grand Rapids MI — cabinet and countertop demo and full gut-outs, lead tested on pre-1978 homes. (866) 227-8057.",
+      "label": "Kitchen Demolition Services Grand Rapids MI — Safe, Fast & Fully Coordinated",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-design-grand-rapids-mi/index.html",
+      "route": "/kitchen-design-grand-rapids-mi/",
+      "title": "Kitchen Design Grand Rapids MI | 3D Layouts, Design-Build",
+      "description": "3D kitchen design in Grand Rapids MI — layout planning, permit-ready drawings and design-build service from one crew. Estimate: (866) 227-8057.",
+      "label": "Kitchen Design Grand Rapids MI — 3D Planning, Layout & Full Design-Build",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-flooring-grand-rapids-mi/index.html",
+      "route": "/kitchen-flooring-grand-rapids-mi/",
+      "title": "Kitchen Flooring Grand Rapids MI | LVP, Hardwood, Tile",
+      "description": "Kitchen flooring in Grand Rapids MI — LVP, engineered hardwood and porcelain tile rated for Michigan's climate, subfloor prep included. (866) 227-8057.",
+      "label": "Kitchen Flooring Grand Rapids MI — LVP, Hardwood, Tile & Heated Floors",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "kitchen-flooring-tile-vs-lvp-grand-rapids-mi/index.html",
+      "route": "/kitchen-flooring-tile-vs-lvp-grand-rapids-mi/",
+      "title": "Tile vs LVP Kitchen Flooring in Grand Rapids MI (2026)",
+      "description": "Tile or luxury vinyl plank for your Grand Rapids kitchen? Compare cost, comfort, water resistance, winter cold and how each looks with your cabinets.",
+      "label": "Tile vs LVP Kitchen Flooring in Grand Rapids MI: Which Holds Up Best? (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-cascade-mi/index.html",
+      "route": "/kitchen-remodel-cascade-mi/",
+      "title": "Kitchen Remodel Cascade MI | Luxury Kitchen Remodeling",
+      "description": "Luxury kitchen remodeling for Cascade Township homes, ZIP 49546. Layout changes, custom cabinets and an in-home estimate. Licensed Michigan builder.",
+      "label": "Kitchen Remodel in Cascade, MI: Custom and Luxury Kitchens for Township Homes",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-contractor-problems-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodel-contractor-problems-grand-rapids-mi/",
+      "title": "Kitchen Remodel Gone Wrong: What to Do in Michigan",
+      "description": "Bad workmanship, surprise charges or stalled work? Steps to take with your remodeler, how to judge acceptable work, and where to get help in Michigan.",
+      "label": "When a Kitchen Remodel Goes Wrong: Bad Work, Extra Charges and What to Do in Michigan",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodel-details-lighting-outlets-range-hood-grand-rapids-mi/",
+      "title": "Kitchen Lighting, Outlets & Range Hood Planning Guide",
+      "description": "The small details that make a kitchen work: lighting layers, outlet placement, range hood choice, appliance clearances and backsplash planning.",
+      "label": "Kitchen Remodel Details People Forget: Lighting, Outlets, Range Hoods and Clearances (Grand Rapids MI)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-grandville-mi/index.html",
+      "route": "/kitchen-remodel-grandville-mi/",
+      "title": "Kitchen Remodel Grandville MI | Kitchen Renovation Pros",
+      "description": "Kitchen remodeling for Grandville homes, ZIP 49418. Design, cabinets, counters and an in-home estimate from a licensed Michigan builder.",
+      "label": "Kitchen Remodel in Grandville, MI: Design, Cabinets and Counters Done by One Team",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-kentwood-mi/index.html",
+      "route": "/kitchen-remodel-kentwood-mi/",
+      "title": "Kitchen Remodel Kentwood MI | Kitchen Remodeling Pros",
+      "description": "Kitchen remodeling for Kentwood homes in 49508, 49512, 49546 and 49548. Clear permit guidance, custom cabinets and an in-home estimate.",
+      "label": "Kitchen Remodel in Kentwood, MI: Permit-Ready Planning for Your Home",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-regrets-mistakes-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodel-regrets-mistakes-grand-rapids-mi/",
+      "title": "Kitchen Remodel Regrets and Mistakes to Avoid (2026)",
+      "description": "The most common kitchen remodel regrets and how to avoid them: layout, storage, lighting, materials and planning mistakes homeowners wish they had caught.",
+      "label": "Kitchen Remodel Regrets: 12 Mistakes to Avoid in Grand Rapids MI (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-timeline-order-of-work-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodel-timeline-order-of-work-grand-rapids-mi/",
+      "title": "Kitchen Remodel Timeline Grand Rapids MI | Order of Work",
+      "description": "A realistic week-by-week kitchen remodel timeline for Grand Rapids homes: what happens first, how long each stage takes, and what causes delays.",
+      "label": "Kitchen Remodel Timeline in Grand Rapids MI: Order of Work, Week by Week (2026)",
+      "images": 10,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-walker-mi/index.html",
+      "route": "/kitchen-remodel-walker-mi/",
+      "title": "Kitchen Remodel Walker MI | Kitchen Remodeling Pros",
+      "description": "Kitchen remodeling for Walker homes, ZIPs 49534 and 49544. Permit-ready planning, custom cabinets and an in-home estimate. Licensed Michigan builder.",
+      "label": "Kitchen Remodel in Walker, MI: Planned Around the City’s Permit Rules and Your Daily Life",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodel-wyoming-mi/index.html",
+      "route": "/kitchen-remodel-wyoming-mi/",
+      "title": "Kitchen Remodel Wyoming MI | Kitchen Remodeling Pros",
+      "description": "Kitchen remodeling for Wyoming, MI homes in 49509 and 49519. Permit guidance, custom cabinets and an in-home estimate. Licensed Michigan builder.",
+      "label": "Kitchen Remodel in Wyoming, MI: Local Permits, Honest Pricing, One Team",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Blog Grand Rapids MI | Tips & Guides",
+      "description": "Kitchen remodeling blog for Grand Rapids MI homeowners. Cost guides, contractor tips, cabinet colors, layout design and neighborhood-specific advice.",
+      "label": "Blog",
+      "images": 13,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/2/index.html",
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/page/2/",
+      "title": "Blog | Alderwick Kitchens",
+      "description": "Blog. Tile or luxury vinyl plank for your Grand Rapids kitchen? Compare cost, comfort, water resistance, winter cold and how each looks with your cabinets.",
+      "label": "Blog",
+      "images": 13,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-blog-grand-rapids-mi/page/3/index.html",
+      "route": "/kitchen-remodeling-blog-grand-rapids-mi/page/3/",
+      "title": "Blog | Alderwick Kitchens — 3",
+      "description": "Blog. Kitchen Design & Trends · Grand Rapids MI Best Kitchen Cabinet Colors 2026 — Grand Rapids MI Homeowner’s…",
+      "label": "Blog",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-cost-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-cost-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Cost Grand Rapids MI 2026 | Price Guide",
+      "description": "Full kitchen remodeling cost breakdown for Grand Rapids MI. Cabinet, countertop, flooring — real prices from $8K to $85K plus. In-home estimate.",
+      "label": "How Much Does Kitchen Remodeling Cost in Grand Rapids MI? (2026 Guide)",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-creston-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-creston-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Creston | Kitchen Contractor",
+      "description": "Foursquare and craftsman kitchen remodels in Creston, Grand Rapids MI 49505. Layout, cabinet and counter upgrades. In-home estimate.",
+      "label": "Kitchen Remodeling Creston Grand Rapids MI — Kitchens for Foursquares, Craftsman Homes & Ranches",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-garfield-park-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-garfield-park-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Garfield Park | Kitchen Renovation",
+      "description": "Cape Cod and bungalow kitchen projects in Garfield Park, Grand Rapids MI. Cabinets, counters and layout changes. Licensed Michigan builder.",
+      "label": "Kitchen Remodeling Garfield Park Grand Rapids MI — Bungalow, Cape Cod & Ranch Kitchen Specialists",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-heritage-hill-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-heritage-hill-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Heritage Hill | Historic Home Kitchens",
+      "description": "Kitchen renovation in Heritage Hill, Grand Rapids MI 49506. Historic-district aware design and lead-safe work in older homes. In-home estimate.",
+      "label": "Kitchen Remodeling Heritage Hill Grand Rapids MI — Kitchens for Victorian, Colonial Revival & Prairie Homes",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-neca-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-neca-grand-rapids-mi/",
+      "title": "Kitchen Remodeling NECA | Aging-in-Place Kitchen Design",
+      "description": "Kitchen remodelers serving NECA in northeast Grand Rapids MI 49505. Wiring checks, wall openings and ranch or Cape Cod layouts. In-home visit.",
+      "label": "Kitchen Remodeling NECA Grand Rapids MI — Kitchens for Mid-Century Ranches & Cape Cods",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-roosevelt-park-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-roosevelt-park-grand-rapids-mi/",
+      "title": "Kitchen Remodeling Roosevelt Park | Budget Kitchen Remodel",
+      "description": "Phased kitchen remodel plans for Roosevelt Park, Grand Rapids MI 49503. Budget-first scopes and lead-safe work in older homes. In-home estimate.",
+      "label": "Kitchen Remodeling Roosevelt Park Grand Rapids MI — Budget-Smart Kitchens for Older Southwest Side Homes",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-trends-2026-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-trends-2026-grand-rapids-mi/",
+      "title": "2026 Kitchen Trends Grand Rapids MI | Wood & Warm Neutrals",
+      "description": "Latest 2026 kitchen remodeling trends for Grand Rapids MI. Wood overtakes white cabinets, warm neutrals rise, semi-open layouts growing. Houzz and NKBA data.",
+      "label": "2026 Kitchen Remodeling Trends — What Grand Rapids MI Homeowners Are Choosing",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "kitchen-remodeling-west-grand-grand-rapids-mi/index.html",
+      "route": "/kitchen-remodeling-west-grand-grand-rapids-mi/",
+      "title": "Kitchen Remodeling West Grand | Kitchen Remodelers",
+      "description": "Bungalow kitchen updates in West Grand, Grand Rapids MI 49504. Layout fixes, cabinets and counters for older homes. In-home estimate.",
+      "label": "Kitchen Remodeling West Grand Grand Rapids MI — Kitchens for West Side Bungalows & Ranches",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "kitchen-window-door-grand-rapids-mi/index.html",
+      "route": "/kitchen-window-door-grand-rapids-mi/",
+      "title": "Kitchen Window Replacement Grand Rapids MI | Garden Windows",
+      "description": "Kitchen window replacement in Grand Rapids MI — double-pane and garden windows, glass-only replacement, plus cabinet doors and hardware. (866) 227-8057.",
+      "label": "Kitchen Window Remodel Grand Rapids MI — Replacement, Garden Windows & Cabinet Doors",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "living-in-your-house-during-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/living-in-your-house-during-kitchen-remodel-grand-rapids-mi/",
+      "title": "Living Through a Kitchen Remodel: Grand Rapids MI Guide",
+      "description": "Can you stay home during a kitchen remodel? How to set up a temporary kitchen, handle dust and noise, and know when moving out is smarter.",
+      "label": "Can You Live in Your House During a Kitchen Remodel? Grand Rapids MI Survival Guide",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "old-house-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/old-house-kitchen-remodel-grand-rapids-mi/",
+      "title": "Old House Kitchen Remodel in Grand Rapids MI by Era",
+      "description": "What to expect when remodeling a kitchen in a Grand Rapids home from the early 1900s to the 1980s: wiring, plumbing, layouts, lead, asbestos and budget.",
+      "label": "Remodeling an Older Kitchen in Grand Rapids MI: What to Expect by Era (1920s to 1980s)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "open-concept-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/open-concept-kitchen-remodel-grand-rapids-mi/",
+      "title": "Open Concept Kitchen & Wall Removal, Grand Rapids MI",
+      "description": "Thinking about opening up your kitchen? What removing a wall involves in Grand Rapids homes: load-bearing walls, permits, process, and semi-open options.",
+      "label": "Open Concept Kitchen Remodel in Grand Rapids MI: Removing a Wall, Cost and Structure (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "plan-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/plan-kitchen-remodel-grand-rapids-mi/",
+      "title": "Plan a Kitchen Remodel in Grand Rapids MI: Start Here",
+      "description": "Not sure where to begin? A step-by-step kitchen remodel planning guide for Grand Rapids homeowners: budget, timeline, permits, hiring and design.",
+      "label": "How to Plan a Kitchen Remodel in Grand Rapids MI: Start-Here Guide (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy | Kitchen Remodeling Grand Rapids MI",
+      "description": "Privacy Policy for kitchenremodelinggrandrapids.com — how we collect, use and protect your information.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "quartz-vs-granite-countertops-grand-rapids-mi/index.html",
+      "route": "/quartz-vs-granite-countertops-grand-rapids-mi/",
+      "title": "Quartz vs Granite Countertops in Grand Rapids MI (2026)",
+      "description": "Quartz or granite for your Grand Rapids kitchen? Compare cost, durability, upkeep and downsides, plus the most durable and most affordable options.",
+      "label": "Quartz vs Granite Countertops in Grand Rapids MI: Cost, Durability and Downsides (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Alderwick Kitchens",
+      "description": "Find every Alderwick Kitchens service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "small-kitchen-renovation-grand-rapids-mi/index.html",
+      "route": "/small-kitchen-renovation-grand-rapids-mi/",
+      "title": "Small Kitchen Renovation Grand Rapids MI | Layouts, Storage",
+      "description": "Small kitchen renovation in Grand Rapids MI: galley layouts, storage solutions and the highest-ROI upgrades for compact kitchens.",
+      "label": "Small Kitchen Renovation Grand Rapids MI — Layouts, Storage & Real Costs (2026)",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "tag/grand-rapids-mi/index.html",
+      "route": "/tag/grand-rapids-mi/",
+      "title": "Grand Rapids MI Archives | kitchenremodelinggrandrapids.com",
+      "description": "Grand Rapids MI. The honest kitchen remodeling cost guide for Grand Rapids MI homeowners. Real 2025 price ranges by scope, service and neighborhood — from a…",
+      "label": "Grand Rapids MI",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "tag/kitchen-remodeling-cost/index.html",
+      "route": "/tag/kitchen-remodeling-cost/",
+      "title": "Kitchen Remodeling Cost Archives | kitchenremodelinggrandrapids.com",
+      "description": "Kitchen Remodeling Cost. The honest kitchen remodeling cost guide for Grand Rapids MI homeowners. Real 2025 price ranges by scope, service and neighborhood…",
+      "label": "Kitchen Remodeling Cost",
+      "images": 4,
+      "issues": []
+    },
+    {
+      "file": "terms-conditions/index.html",
+      "route": "/terms-conditions/",
+      "title": "Terms and Conditions | Kitchen Remodeling Grand Rapids MI",
+      "description": "Terms and Conditions for kitchenremodelinggrandrapids.com. Kitchen Remodeling Grand Rapids MI — 119 Paddock Ave SE, Grand Rapids, MI 49506.",
+      "label": "Terms & Conditions",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "update-kitchen-without-full-remodel-grand-rapids-mi/index.html",
+      "route": "/update-kitchen-without-full-remodel-grand-rapids-mi/",
+      "title": "Update a Kitchen Without a Full Remodel, Grand Rapids MI",
+      "description": "Keep what works and refresh the rest: updating old cabinets, keeping granite counters, swapping doors, plus when a full remodel is the better move.",
+      "label": "How to Update a Grand Rapids Kitchen Without a Full Remodel: 8 Smart Options (2026)",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "walk-in-pantry-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/walk-in-pantry-kitchen-remodel-grand-rapids-mi/",
+      "title": "Is a Walk-In Pantry Worth It? Grand Rapids Kitchen Remodel",
+      "description": "Walk-in pantry, cabinet pantry or butler’s pantry? How much space you need, what it adds and when it is worth the cost in a Grand Rapids kitchen.",
+      "label": "Is a Walk-In Pantry Worth Adding to Your Grand Rapids Kitchen Remodel?",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/index.html",
+      "route": "/what-10k-30k-50k-kitchen-remodel-grand-rapids-mi/",
+      "title": "$10k, $30k or $50k Kitchen Remodel in Grand Rapids MI",
+      "description": "See what a $10,000, $30,000 or $50,000 budget realistically buys in a Grand Rapids kitchen remodel, plus where to spend and where to save.",
+      "label": "What Does $10k, $30k or $50k Get You in a Grand Rapids MI Kitchen Remodel? (2026)",
+      "images": 11,
+      "issues": []
+    }
+  ],
+  "htmlCount": 64,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

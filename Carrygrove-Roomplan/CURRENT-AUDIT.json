@@ -1,0 +1,32 @@
+{
+  "id": "carrygrove-roomplan",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 22,
+  "currentPages": 23,
+  "responsiveChecks": 69,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Walnut-and-apricot room-planning studio: warm paper surfaces, a floor-plan illustration, softly squared photo mats and room-by-room packing guidance.",
+    "accent": "#875539",
+    "ink": "#3b302c",
+    "muted": "#645044",
+    "surface": "#f1e4d3",
+    "card": "#fffdf9",
+    "line": "#ccb59c",
+    "radius": "8px 8px 36px 8px",
+    "shadow": "6px 6px 0 #70432f12",
+    "layout": "roomplan",
+    "heading": "Georgia,serif",
+    "breakpoint": 980,
+    "relatedHeading": "Build your move, room by room",
+    "relatedIntro": "Explore moving options, compare packing guidance and check service areas as you put the room plan together.",
+    "extraCss": "main p.canopy-paragraph{font-size:max(1rem,1em)!important}.sc-photo-kicker,.svc-hero .svc-tag{font-size:.875rem!important}.svc-board{border-radius:8px;border-color:#f2c896;box-shadow:10px 10px 0 #50312355}.svc-actions a:first-child{border-radius:4px}.carry-faq{border:1px solid #ccb59c;border-radius:6px;padding:.4rem 1rem;background:#fffdf9}.carry-faq summary{cursor:pointer;min-height:52px}.carry-faq>div{padding:.5rem .75rem 1rem}.carry-step{padding:.6rem 0;border-top:1px solid #ab8871}.carry-step summary{cursor:pointer;min-height:48px}.carry-step p{color:#f8ede2;font-size:1rem;padding:0 1rem 1rem}.process-stage{background:#f0d9bf;color:#3b302c;min-height:0;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center;gap:1.4rem;border-radius:8px;border:1px solid #ccb59c}.process-stage h3{font:400 clamp(2rem,4vw,3rem)/1.1 Georgia,serif}.process-stage p{color:#645044;font-size:1rem}.process-stage a{text-decoration:underline;min-height:44px}.premium-related--roomplan{border-top:3px solid #875539}.premium-related--roomplan .premium-related-grid>a{border-radius:6px}.sc-photo{background:#f1e4d3;border-radius:8px}.nav-dropdown:hover .nav-dropdown-panel,.nav-dropdown:focus-within .nav-dropdown-panel{opacity:1;visibility:visible;transform:none;pointer-events:auto}.nav-backdrop{display:none!important}@media(max-width:980px){.nav-links{display:none!important}.main-nav{gap:.6rem}.nav-cta{display:none}.premium-mobile-nav summary{color:#3b302c;background:#f2c896;white-space:nowrap}.premium-mobile-nav nav{background:#fffdf9;color:#3b302c}.brand-name{font-size:.95rem;line-height:1.2;max-width:16ch}}\n:root{--muted:#645044;--ink:#3b302c;--stone:#eee2d3;--stone-dark:#dfcfb9;--cream:#f8f1e7;--lime-soft:#f4ddbd;--green-950-rgb:48,35,29}\n.hero-fact-card{display:block!important}.hero-fact-card .canopy-paragraph{color:#f0e5d8;font-size:.9375rem}\n.reviews-heading .eyebrow{color:#f1c89b}",
+    "variationPrompts": [
+      "Create a clay-and-cream moving planner with room diagrams, labeled packing photography and an accessible preparation checklist. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a slate-and-soft-yellow relocation workbook with numbered move stages, loading photographs and clear household planning cards. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 5815097,
+  "sourceBytes": 6735805
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "jetbrook",
+  "editablePages": 19,
+  "editableFields": 1394,
+  "savedPreviews": 19,
+  "exportedEditedPages": 19,
+  "exportBytes": 2576772,
+  "exportSha256": "11f6589fe5a232ba86ca04d9b76397c66a4ed01c75b16db06934270da45911c6",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

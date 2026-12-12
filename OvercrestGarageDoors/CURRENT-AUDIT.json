@@ -1,0 +1,62 @@
+{
+  "id": "overcrest-garage-doors",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 11,
+  "currentPages": 13,
+  "responsiveChecks": 39,
+  "editablePages": 12,
+  "profile": {
+    "direction": "Oxblood and limestone door-service handbook: real residential project photographs, compact repair copy, generous light reading cards and native review navigation.",
+    "accent": "#9e3540",
+    "ink": "#283540",
+    "muted": "#56626d",
+    "surface": "#eef0f1",
+    "card": "#fffdf8",
+    "line": "#c8ced2",
+    "radius": "8px 8px 32px 8px",
+    "shadow": "0 14px 28px #28354014",
+    "layout": "door-handbook",
+    "heading": "inherit",
+    "breakpoint": 1100,
+    "relatedHeading": "Find the next part of your door plan",
+    "relatedIntro": "Explore service information, learn about the team and read practical garage-door guidance.",
+    "copyReplacements": [
+      {
+        "from": "Pro Garage Door USA",
+        "to": "Overcrest Garage Doors"
+      },
+      {
+        "from": "progaragedoorusa.com",
+        "to": "Overcrest Garage Doors"
+      }
+    ],
+    "extraCss": "body{margin:0;background:#fffdf8}#pgusa-homepage{--pg-red:#9e3540;--pg-ink:#283540}.pghf-logo span{font-size:1.4rem;line-height:1.1}.pghf-logo small{font-size:.75rem;letter-spacing:.1em}.pg-hero h1{font-size:clamp(2.7rem,4.3vw,4.1rem)!important;line-height:1.08!important;max-width:17ch}.pg-hero p{font-size:1.0625rem;line-height:1.75}.pg-slide img{width:100%;height:100%;object-fit:cover;outline:none;box-shadow:none;border-radius:0!important}.pg-card,.pg-form,.pg-leadbox{border-radius:8px 8px 28px 8px!important}.pg-sec--mist{background:#eef0f1}.pg-sec h2{max-width:23ch}.premium-related--door-handbook .premium-related-grid>a{border-radius:4px;border-top:3px solid #9e3540}.premium-photo-notes--door-handbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--door-handbook img{width:100%;height:300px;object-fit:cover}.premium-photo-notes--door-handbook figcaption{padding:1rem 0;border-bottom:2px solid #9e3540;font-size:.875rem;color:#56626d}.pg-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory}.pg-track .pg-quote{flex:0 0 min(380px,85vw);white-space:normal}.overcrest-review-controls{display:flex;gap:.75rem;justify-content:flex-end;margin-top:1rem}.overcrest-review-controls button{background:#283540;color:#fff;border:1px solid #283540;border-radius:6px;padding:.65rem 1rem;font-size:1rem;min-height:44px}.theme-mobile{background:#283540;color:#fff}.theme-mobile summary{color:#fff}.theme-mobile a{color:#283540}.theme-mobile nav{max-height:70vh;overflow:auto}.premium-site-map,.premium-error-page{width:min(1100px,calc(100% - 2rem));margin:3rem auto}.pghf-main__row{gap:1rem}.pghf-nav__list{gap:1rem}@media(max-width:1100px){.pghf-nav,.pghf-actions{display:none!important}.theme-mobile{display:block!important}.pg-hero h1{font-size:clamp(2.4rem,8vw,3.3rem)!important}}\n.pgusa-ghf .pghf-logo{flex:0 1 240px;max-width:240px;min-width:0}.pgusa-ghf .pghf-logo>span{display:block;min-width:0}.pgusa-ghf .pghf-logo [data-site-brand-name]{display:block;max-width:100%}.pgf-brand__logo [data-site-brand-name]{display:block;max-width:240px}\n",
+    "photoNotes": {
+      "label": "Residential garage-door context",
+      "items": [
+        {
+          "src": "/assets/pexels/residential-brick.webp",
+          "alt": "Brick home with a double garage and paved driveway",
+          "caption": "The door within the whole frontage"
+        },
+        {
+          "src": "/assets/pexels/residential-driveway.webp",
+          "alt": "Residential garage at the end of a wide driveway",
+          "caption": "Driveway and access planning"
+        },
+        {
+          "src": "/assets/pexels/residential-suburban.webp",
+          "alt": "Suburban home with an attached two-car garage",
+          "caption": "Everyday residential use"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a limestone-and-oxblood garage-door theme with project photographs, compact repair information and a clear service-preparation journal. Keep all editable pages and portable SEO exports.",
+      "Create a blue-steel and warm-white overhead-door variation for residential and small commercial properties, with maintenance notes, an architectural gallery and native review navigation. Retain disconnected demo enquiries."
+    ]
+  },
+  "deployBytes": 2883200,
+  "sourceBytes": 6295161
+}

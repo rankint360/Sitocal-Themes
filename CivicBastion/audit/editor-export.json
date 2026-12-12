@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "civicbastion",
+  "editablePages": 17,
+  "editableFields": 1517,
+  "savedPreviews": 17,
+  "exportedEditedPages": 17,
+  "exportBytes": 2491597,
+  "exportSha256": "58d80f364b62b9971049a4772f8ce0a4776a3e64f7d3bdd5e5a180b2a0461be5",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

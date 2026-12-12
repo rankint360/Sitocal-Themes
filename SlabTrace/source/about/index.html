@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+  
+  
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    
+    <link rel="shortcut icon" href="/assets/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/global.css">
+    <style>/*! tailwindcss v4.3.0 | MIT License | https://tailwindcss.com */
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+}
+</style>
+  <style id="rl-hidden-rules">[data-rl-hidden="1"]{display:none !important;}</style><link rel="stylesheet" href="/assets/theme-custom.css"><link rel="stylesheet" href="/assets/sitocal-photo-refresh.css"><link rel="stylesheet" href="/assets/photo-gallery.css"><link rel="stylesheet" href="/assets/photo-presentation.css"><link rel="stylesheet" href="/assets/premium.css"><meta http-equiv="Content-Security-Policy" content="script-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'"><!-- site-local-seo:start -->
+<title>About SlabTrace | about slab leak detection Baltimore</title>
+<meta name="description" content="Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://themes.sitelocal.cc/slabtrace/about/">
+<link rel="describedby" href="https://themes.sitelocal.cc/slabtrace/llms.txt">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SlabTrace"><meta property="og:title" content="About SlabTrace | about slab leak detection Baltimore"><meta property="og:description" content="Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs."><meta property="og:url" content="https://themes.sitelocal.cc/slabtrace/about/"><meta property="og:image" content="https://themes.sitelocal.cc/slabtrace/assets/pexels/8031873.webp"><meta property="og:image:alt" content="Landscaped residential home exterior"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="About SlabTrace | about slab leak detection Baltimore"><meta name="twitter:description" content="Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs."><meta name="twitter:image" content="https://themes.sitelocal.cc/slabtrace/assets/pexels/8031873.webp"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://themes.sitelocal.cc/slabtrace/#website","name":"SlabTrace","url":"https://themes.sitelocal.cc/slabtrace/"},{"@type":"WebPage","@id":"https://themes.sitelocal.cc/slabtrace/about/#webpage","name":"About SlabTrace | about slab leak detection Baltimore","description":"Learn about slab leak detection in Baltimore. Serving the community since 2014, we provide trusted services for all your leak detection needs.","url":"https://themes.sitelocal.cc/slabtrace/about/","isPartOf":{"@id":"https://themes.sitelocal.cc/slabtrace/#website"},"inLanguage":"en","primaryImageOfPage":{"@type":"ImageObject","url":"https://themes.sitelocal.cc/slabtrace/assets/pexels/8031873.webp"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://themes.sitelocal.cc/slabtrace/"},{"@type":"ListItem","position":2,"name":"About slab leak detection in Baltimore","item":"https://themes.sitelocal.cc/slabtrace/about/"}]}]}</script>
+<!-- site-local-seo:end -->
+</head>
+  <body><a class="premium-skip" href="#main">Skip to main content</a>
+    
+<header style="position:sticky;top:0;z-index:50;background:#fff;color:var(--t6-ink);border-bottom:1px solid var(--t6-hairline);box-shadow:0 1px 0 rgba(23,34,7,0.04);">
+  <div class="t6-container" style="display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-top:0.95rem;padding-bottom:0.95rem;">
+    <a href="/" style="display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--t6-ink);" data-site-brand="">
+      <span style="width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:var(--t6-green);color:var(--t6-ink);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg>
+      </span>
+      <span style="font-family:var(--font-display);font-weight:700;font-size:1.2rem;letter-spacing:-0.01em;color:var(--t6-ink);" data-site-brand-name="">SlabTrace</span>
+    </a>
+
+    <nav aria-label="Primary" class="t6-nav-desktop">
+      <a href="/" class="t6-nav-link">Home</a>
+      <a class="t6-nav-link" href="/about">About</a>
+      <details class="t6-nav-native"><summary>Services</summary><div class="t6-nav-panel">
+          <div class="t6-nav-panel-grid">
+        <a class="t6-nav-panel-item" href="/services/slab-leak-detection">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Slab Leak Detection</span>
+            <span class="t6-nav-panel-desc">We utilize cutting-edge leak detection equipment, including infrared cameras and moisture meters, to pinpoint slab leaks accurately. Our services are ideal for homeowners in Baltimore County who notice water damage.</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/services/slab-leak-repair">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Slab Leak Repair</span>
+            <span class="t6-nav-panel-desc">Once detected, our licensed plumbers provide slab leak repair Baltimore residents trust. We use high-quality sealants and waterproofing materials to prevent future leaks, ensuring your home's foundation remains intact.</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/services/leak-location-services">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Leak Location Services</span>
+            <span class="t6-nav-panel-desc">Our leak location services in Baltimore employ hydrostatic testing equipment to find hidden leaks within your plumbing system. This proactive approach saves you money and protects your property from moisture damage.</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/services/water-line-inspection">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Water Line Inspection</span>
+            <span class="t6-nav-panel-desc">Regular water line inspections help prevent slab leaks caused by pipe corrosion. We offer thorough inspections using advanced tools to ensure your pipes, whether PVC or copper, are in top condition.</span>
+          </span>
+        </a></div>
+          <a class="t6-nav-panel-all" href="/services">View all services →</a>
+        </div></details>
+      <details class="t6-nav-native"><summary>Locations</summary><div class="t6-nav-panel">
+          <div class="t6-nav-panel-grid">
+        <a class="t6-nav-panel-item" href="/locations/slab-leak-detection-in-fells-point">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Fells Point</span>
+            <span class="t6-nav-panel-desc">Local service in Fells Point</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/locations/slab-leak-detection-in-canton">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Canton</span>
+            <span class="t6-nav-panel-desc">Local service in Canton</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/locations/slab-leak-detection-in-mount-vernon">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Mount Vernon</span>
+            <span class="t6-nav-panel-desc">Local service in Mount Vernon</span>
+          </span>
+        </a>
+        <a class="t6-nav-panel-item" href="/locations/slab-leak-detection-in-inner-harbor">
+          <span class="t6-nav-panel-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <span class="t6-nav-panel-text">
+            <span class="t6-nav-panel-title">Inner Harbor</span>
+            <span class="t6-nav-panel-desc">Local service in Inner Harbor</span>
+          </span>
+        </a></div>
+          <a class="t6-nav-panel-all" href="/locations">View all service areas →</a>
+        </div></details>
+      <a class="t6-nav-link" href="/blog">Blog</a>
+      <a class="t6-nav-link" href="/contact">Contact</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:.85rem;">
+      <a href="/contact" class="t6-link-grow t6-nav-phone" style="display:none;color:var(--t6-ink);font-family:var(--font-display);font-weight:600;letter-spacing:0;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+              (410) 555-0142
+            </a>
+      <a class="t6-btn t6-btn-primary" href="/contact">Free Estimate</a>
+      <button id="t6NavToggle" aria-label="Open menu" aria-expanded="false" aria-controls="t6Drawer" class="t6-nav-toggle premium-legacy-menu" style="background:transparent;border:1px solid var(--t6-hairline);color:var(--t6-ink);width:42px;height:42px;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+  <details class="premium-mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/about/">About</a><a href="/services/">Services</a><a href="/locations/">Service areas</a><a href="/blog/">Guides</a><a href="/contact/">Contact</a></nav></details></div>
+
+  <div id="t6Drawer" class="t6-drawer" style="background:var(--t6-ink);border-top:1px solid rgba(255,255,255,.1);">
+    <div class="t6-container" style="padding:1.25rem 1.5rem 1.75rem;">
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.6rem;font-family:var(--font-body);font-weight:500;font-size:1rem;">
+        <li><a href="/" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">Home</a></li>
+        <li><a href="/about" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">About</a></li>
+        <li><a href="/services" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">Services</a></li>
+        <li><a href="/locations" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">Locations</a></li>
+        <li><a href="/blog" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">Blog</a></li>
+        <li><a href="/contact" style="color:#fff;text-decoration:none;display:block;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08);">Contact</a></li>
+      </ul>
+      <details style="margin-top:1.25rem;color:#fff;"><summary style="font-family:var(--font-display);cursor:pointer;font-weight:600;">Browse Services</summary><ul style="list-style:none;padding:.6rem 0 0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.4rem .8rem;color:rgba(255,255,255,.85);"><li><a class="t6-link-grow t6-link-grow--on-ink" href="/services/slab-leak-detection">Slab Leak Detection</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/services/slab-leak-repair">Slab Leak Repair</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/services/leak-location-services">Leak Location Services</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/services/water-line-inspection">Water Line Inspection</a></li></ul></details>
+      <details style="margin-top:1rem;color:#fff;"><summary style="font-family:var(--font-display);cursor:pointer;font-weight:600;">Service Areas</summary><ul style="list-style:none;padding:.6rem 0 0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.4rem .8rem;color:rgba(255,255,255,.85);"><li><a class="t6-link-grow t6-link-grow--on-ink" href="/locations/slab-leak-detection-in-fells-point">Fells Point</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/locations/slab-leak-detection-in-canton">Canton</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/locations/slab-leak-detection-in-mount-vernon">Mount Vernon</a></li><li><a class="t6-link-grow t6-link-grow--on-ink" href="/locations/slab-leak-detection-in-inner-harbor">Inner Harbor</a></li></ul></details>
+      <a href="/contact" class="t6-btn t6-btn-primary" style="margin-top:1.5rem;width:100%;">Call (410) 555-0142</a>
+    </div>
+  </div>
+  <style>
+    .t6-nav-desktop { display: none; align-items: center; gap: 1.85rem; font-family: var(--font-body); font-weight: 500; font-size: 0.95rem; }
+    .t6-nav-link { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--t6-ink); text-decoration: none; padding: 0.4rem 0; }
+    .t6-nav-link:hover { color: var(--t6-green-dark); }
+    .t6-nav-chevron { transition: transform 0.2s ease; }
+    .t6-nav-dropdown { position: relative; }
+    .t6-nav-dropdown > .t6-nav-link { cursor: pointer; }
+    .t6-nav-panel {
+      position: absolute;
+      top: 100%; left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      width: 540px;
+      background: #fff;
+      border: 1px solid var(--t6-hairline);
+      border-radius: 12px;
+      box-shadow: 0 18px 50px rgba(23, 34, 7, 0.13);
+      padding: 1.25rem;
+      opacity: 0; visibility: hidden;
+      transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+    .t6-nav-dropdown:hover > .t6-nav-panel,
+    .t6-nav-dropdown:focus-within > .t6-nav-panel {
+      opacity: 1; visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+    .t6-nav-dropdown:hover .t6-nav-chevron,
+    .t6-nav-dropdown:focus-within .t6-nav-chevron { transform: rotate(180deg); }
+    .t6-nav-panel-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.45rem;
+      max-height: 380px;
+      overflow-y: auto;
+    }
+    .t6-nav-panel-item {
+      display: flex; gap: 0.7rem; align-items: flex-start;
+      padding: 0.7rem 0.8rem;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--t6-ink);
+      transition: background 0.15s ease;
+    }
+    .t6-nav-panel-item:hover { background: var(--t6-band); color: var(--t6-ink); }
+    .t6-nav-panel-icon {
+      flex: 0 0 36px;
+      width: 36px; height: 36px;
+      background: rgba(169, 223, 89, 0.22);
+      border-radius: 8px;
+      display: inline-flex; align-items: center; justify-content: center;
+      color: var(--t6-ink);
+    }
+    .t6-nav-panel-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 0.2rem; }
+    .t6-nav-panel-title { font-family: var(--font-display); font-weight: 600; font-size: 0.92rem; line-height: 1.2; color: var(--t6-ink); }
+    .t6-nav-panel-desc { font-size: 0.78rem; color: var(--t6-muted); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .t6-nav-panel-all {
+      display: block;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--t6-hairline);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--t6-ink);
+      text-decoration: none;
+    }
+    .t6-nav-panel-all:hover { color: var(--t6-green-dark); }
+    @media (min-width: 1024px) {
+      .t6-nav-desktop { display: flex !important; }
+      .t6-nav-toggle { display: none !important; }
+      .t6-nav-phone { display: inline-flex !important; align-items: center; gap: 6px; }
+    }
+  </style>
+</header>
+    <main id="main"><section class="premium-breadcrumb" data-section="content"><nav aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About slab leak detection in Baltimore</span></nav></section>
+      
+<section class="t6-band-ink" style="position:relative;padding:7rem 0 4.5rem;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:url(/assets/vendor/6493cc384d.jpeg) center/cover no-repeat;"></div>
+  <div class="t6-hero-overlay"></div>
+  <div class="t6-container" style="position:relative;text-align:center;">
+    <ul style="display: inline-flex; gap: 0.75rem; margin: 0px 0px 1.25rem; padding: 0px; list-style: none; font-family: var(--font-body); font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; opacity: 1 !important; visibility: visible !important;">
+      <li style="display:flex;align-items:center;gap:.5rem;color:rgba(255,255,255,.78);"><a href="/" style="color:inherit;text-decoration:none;">Home</a></li><li style="display:flex;align-items:center;gap:.5rem;color:var(--t6-green);"><span style="opacity:.5;">/</span><a href="#" style="color:inherit;text-decoration:none;">About Us</a></li>
+    </ul>
+    <h1 style="color: rgb(255, 255, 255); margin: 0px auto 1rem; max-width: 880px; opacity: 1 !important; visibility: visible !important;">About slab leak detection in Baltimore</h1>
+    <hr class="t6-hr-green" style="margin:1rem auto 1.25rem;">
+    <p style="color: rgba(255, 255, 255, 0.88); max-width: 680px; margin: 0px auto; font-size: 1.08rem; line-height: 1.65; opacity: 1 !important; visibility: visible !important;">At SlabTrace, we specialize in slab leak detection in Baltimore. Since 2014, our licensed team has been committed to providing effective solutions for our community.</p>
+  </div>
+</section>
+      
+<section class="t6-trust-strip" aria-label="Why customers trust us">
+  <div class="t6-container">
+    <div class="t6-trust-strip__grid">
+      
+      <div class="t6-trust-item" style="opacity: 1 !important; visibility: visible !important;">
+        <span class="t6-trust-item__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg></span>
+        <span style="display:flex;flex-direction:column;gap:2px;">
+          <span class="t6-trust-item__label">Licensed</span>
+          <span class="t6-trust-item__value">Licensed &amp; Bonded</span>
+        </span>
+      </div>
+      <div class="t6-trust-item" style="opacity: 1 !important; visibility: visible !important;">
+        <span class="t6-trust-item__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>
+        <span style="display:flex;flex-direction:column;gap:2px;">
+          <span class="t6-trust-item__label">Fully Insured</span>
+          <span class="t6-trust-item__value">Insured &amp; Bonded</span>
+        </span>
+      </div>
+      <div class="t6-trust-item" style="opacity: 1 !important; visibility: visible !important;">
+        <span class="t6-trust-item__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+        <span style="display:flex;flex-direction:column;gap:2px;">
+          <span class="t6-trust-item__label">24/7 Emergency</span>
+          <span class="t6-trust-item__value">Same-Day Response</span>
+        </span>
+      </div>
+      <div class="t6-trust-item" style="opacity: 1 !important; visibility: visible !important;">
+        <span class="t6-trust-item__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path></svg></span>
+        <span style="display:flex;flex-direction:column;gap:2px;">
+          <span class="t6-trust-item__label">Warranty Backed</span>
+          <span class="t6-trust-item__value">Workmanship Guaranteed in Baltimore</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section><section style="padding:80px 40px;background:#f8fafc;font-family:inherit"><h2 style="text-align:center;font-size:2rem;font-weight:700;margin-bottom:12px;color:#1a202c">Get In Touch</h2><p style="text-align:center;color:#64748b;margin-bottom:48px">We'd love to hear from you. Send us a message!</p><form data-demo-form="" style="max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:16px"><p class="text-sm">Demo form. Use sample details. Nothing is sent or saved.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px"><input type="text" placeholder="First name" style="padding:12px 16px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;outline:none;font-family:inherit" aria-label="First name"><input type="text" placeholder="Last name" style="padding:12px 16px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;outline:none;font-family:inherit" aria-label="Last name"></div><input type="email" placeholder="Email address" style="padding:12px 16px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;outline:none;font-family:inherit" aria-label="Email address"><textarea placeholder="Your message…" rows="4" style="padding:12px 16px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;resize:vertical;outline:none;font-family:inherit" aria-label="Your message…"></textarea><button type="submit" style="background:#e05d38;color:#fff;padding:14px;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer;font-family:inherit">Send Message</button><p role="status" class="text-sm"></p></form></section>
+      
+<section id="about" class="t6-section t6-band-white">
+  <div class="t6-container">
+    <div style="display:grid;gap:3rem;grid-template-columns:1fr;align-items:center;">
+      <div style="opacity: 1 !important; visibility: visible !important;">
+        <div class="t6-image-frame t6-image-frame--square">
+          <img src="/assets/pexels/8031873.webp" alt="Landscaped residential home exterior" loading="lazy" width="1080" height="720" decoding="async" class="premium-photo">
+        </div>
+        <div style="margin-top:1rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div class="t6-image-frame" style="aspect-ratio:1;"><img src="/assets/vendor/ec3f0a13c2.jpeg" alt="On the job" loading="lazy" width="940" height="627" decoding="async" class="premium-photo"></div>
+              <div style="background:var(--t6-green);color:var(--t6-ink);padding:1.25rem 1.5rem;border-radius:12px;display:flex;flex-direction:column;justify-content:center;">
+                <p style="margin:0;font-family:var(--font-display);font-size:2.5rem;font-weight:800;color:var(--t6-ink);line-height:1;">15+</p>
+                <p style="margin:.4rem 0 0;font-family:var(--font-body);font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;">Years Local Trade</p>
+              </div>
+            </div>
+      </div>
+      <div style="opacity: 1 !important; visibility: visible !important;">
+        <h2 style="margin:.6rem 0 1.25rem;">Our Story and Growth</h2>
+        <hr class="t6-hr-green" style="margin-bottom:1.5rem;">
+        <p style="font-size:1.05rem;line-height:1.7;color:var(--t6-text);margin-bottom:1.1rem;">SlabTrace was founded in 2014 by a team of experienced plumbers who recognized the growing need for specialized slab leak detection in Baltimore. Our mission has always been to provide reliable and prompt service to homeowners facing slab leaks. We understand the unique challenges of our local environment, and that's why we focus on using advanced tools like infrared cameras and moisture meters to identify leaks accurately.</p><p style="font-size:1.05rem;line-height:1.7;color:var(--t6-text);margin-bottom:1.1rem;">Over the years, we have built a dedicated team of Baltimore slab leak detection experts. We serve various neighborhoods, including Hampden, Roland Park, and Pikesville. Our reputation as a trusted Baltimore slab leak detection company is backed by our commitment to excellence and integrity. As part of our services, we also offer water line inspections and leak location services, ensuring that we address the root of any issue.</p>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.75rem;padding-top:1.5rem;border-top:1px solid var(--t6-hairline);">
+          <div>
+            <p style="margin:0;font-family:var(--font-display);font-weight:800;font-size:2rem;color:var(--t6-ink);line-height:1;letter-spacing:-.02em;">3,200+</p>
+            <p class="t6-muted" style="margin:.3rem 0 0;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;">Jobs Completed</p>
+          </div>
+          <div>
+            <p style="margin:0;font-family:var(--font-display);font-weight:800;font-size:2rem;color:var(--t6-ink);line-height:1;letter-spacing:-.02em;">4.9★</p>
+            <p class="t6-muted" style="margin:.3rem 0 0;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;">Google Rating</p>
+          </div>
+          <div>
+            <p style="margin:0;font-family:var(--font-display);font-weight:800;font-size:2rem;color:var(--t6-ink);line-height:1;letter-spacing:-.02em;">24/7</p>
+            <p class="t6-muted" style="margin:.3rem 0 0;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;">Emergency Line</p>
+          </div>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <a class="t6-btn t6-btn-ghost" href="/about">Meet The Crew</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    @media (min-width: 900px) {
+      section#about > .t6-container > div { grid-template-columns: 1fr 1.1fr !important; gap: 4rem !important; }
+    }
+  </style>
+</section>
+
+      
+      <section class="t6-section t6-band-cream">
+        <div class="t6-container" style="text-align:center;max-width:760px;margin:0 auto;">
+          <h2 style="margin:.6rem 0 1rem;">Our Mission</h2>
+          <hr class="t6-hr-green" style="margin:0 auto 1.25rem;">
+          <p style="font-size:1.1rem;line-height:1.7;color:var(--t6-ink);">At SlabTrace, our mission is to provide the highest quality slab leak detection services in Baltimore. We aim to protect homes from moisture damage and foundation problems caused by leaks. Our Baltimore slab leak detection company history speaks to our commitment to our community and the safety of its homes, ensuring our customers receive timely and effective solutions.</p>
+        </div>
+      </section>
+
+      
+      <section class="t6-section t6-band-white">
+        <div class="t6-container">
+          <div style="text-align:center;max-width:680px;margin:0 auto 2.5rem;">
+            <h2 style="margin:.6rem 0 1rem;">Our Core Values</h2>
+            <p class="t6-muted" style="font-size:1.05rem;">Our values shape our approach to every job we take on. We believe in transparency, reliability, and quality service.</p>
+          </div>
+          <div class="t6-grid-3">
+            
+            <article class="t6-card" style="padding: 1.75rem; opacity: 1 !important; visibility: visible !important;">
+              <p style="margin:0 0 .85rem;font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--t6-green);line-height:1;" data-step-number="">01</p>
+              <h3 style="margin:0 0 .55rem;font-size:1.15rem;color:var(--t6-ink);">Integrity</h3>
+              <p class="t6-muted" style="margin:0;font-size:.95rem;line-height:1.6;">We operate with integrity on every job, ensuring that our estimates are fair and our work is code-correct. Our customers can trust that we will deliver on our promises.</p>
+            </article>
+            <article class="t6-card" style="padding: 1.75rem; opacity: 1 !important; visibility: visible !important;">
+              <p style="margin:0 0 .85rem;font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--t6-green);line-height:1;" data-step-number="">02</p>
+              <h3 style="margin:0 0 .55rem;font-size:1.15rem;color:var(--t6-ink);">Expertise</h3>
+              <p class="t6-muted" style="margin:0;font-size:.95rem;line-height:1.6;">With years of experience in slab leak detection, our team is well-versed in the latest techniques and tools. We utilize advanced equipment like hydrostatic testing equipment to pinpoint leaks accurately.</p>
+            </article>
+            <article class="t6-card" style="padding: 1.75rem; opacity: 1 !important; visibility: visible !important;">
+              <p style="margin:0 0 .85rem;font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--t6-green);line-height:1;" data-step-number="">03</p>
+              <h3 style="margin:0 0 .55rem;font-size:1.15rem;color:var(--t6-ink);">Community Focus</h3>
+              <p class="t6-muted" style="margin:0;font-size:.95rem;line-height:1.6;">As a Baltimore-based company, we are proud to serve our local neighborhoods. We understand the specific needs of our community and tailor our services accordingly, ensuring we can address any slab leak issues that arise.</p>
+            </article>
+            <article class="t6-card" style="padding: 1.75rem; opacity: 1 !important; visibility: visible !important;">
+              <p style="margin:0 0 .85rem;font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--t6-green);line-height:1;">04</p>
+              <h3 style="margin:0 0 .55rem;font-size:1.15rem;color:var(--t6-ink);">Customer Commitment</h3>
+              <p class="t6-muted" style="margin:0;font-size:.95rem;line-height:1.6;">We are committed to providing same-day services when you contact our slab leak detection Baltimore team. Our goal is to resolve your issues swiftly and effectively, minimizing damage to your property.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="t6-section t6-band-cream">
+        <div class="t6-container">
+          <div style="display:grid;gap:3rem;grid-template-columns:1fr;align-items:center;">
+            <div style="opacity: 1 !important; visibility: visible !important;">
+              <h2 style="margin:.6rem 0 1rem;">Meet Our Team</h2>
+              <p style="font-size:1.05rem;line-height:1.7;color:var(--t6-ink);">Our team consists of licensed and insured professionals with extensive experience in slab leak detection in Baltimore. Each member is certified and has undergone rigorous training, ensuring we deliver top-notch services. We pride ourselves on our ability to work efficiently, even in emergency situations. Our team understands the urgency of slab leak issues and is equipped to handle them with care and precision.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; opacity: 1 !important; visibility: visible !important;">
+              <div style="background:var(--t6-ink);color:#fff;padding:1.5rem;border-radius:6px;">
+                <p style="font-family:var(--font-display);font-weight:800;font-size:2.4rem;color:var(--t6-green);line-height:1;margin:0;">Local</p>
+                <p style="margin:.4rem 0 0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;">Family-owned &amp; operated</p>
+              </div>
+              <div style="background:#fff;border:1px solid var(--t6-hairline);padding:1.5rem;border-radius:6px;">
+                <p style="font-family:var(--font-display);font-weight:800;font-size:2.4rem;color:var(--t6-ink);line-height:1;margin:0;">Insured</p>
+                <p style="margin:.4rem 0 0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:var(--t6-muted);">Licensed &amp; bonded</p>
+              </div>
+              <div style="background:#fff;border:1px solid var(--t6-hairline);padding:1.5rem;border-radius:6px;grid-column:1 / -1;">
+                <p style="font-family:var(--font-display);font-weight:800;font-size:1.4rem;color:var(--t6-ink);line-height:1.1;margin:0;">Licensed &amp; Insured</p>
+                <p style="margin:.5rem 0 0;color:var(--t6-muted);font-size:.92rem;">Local trade pros — references on request.</p>
+              </div>
+            </div>
+          </div>
+          <style>@media (min-width:900px){section.t6-section.t6-band-cream > .t6-container > div { grid-template-columns: 1.1fr 1fr !important; gap: 4rem !important; }}</style>
+        </div>
+      </section>
+
+      
+<section class="t6-band-green" style="position:relative;padding:4.5rem 0;">
+  <div class="t6-container" style="position:relative;display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;">
+    <div style="max-width: 760px; opacity: 1 !important; visibility: visible !important;">
+      <h2 style="color:var(--t6-ink);margin:.6rem 0 1rem;font-size:clamp(2rem,3vw + 1rem,3rem);">Need slab leak detection in Baltimore?</h2>
+      <p style="color:var(--t6-ink);opacity:.85;font-size:1.08rem;max-width:580px;line-height:1.65;">Don't let a slab leak cause further damage. Contact us today for reliable and effective solutions. We're here to help!</p>
+    </div>
+    <div style="display: flex; gap: 0.85rem; flex-wrap: wrap; align-items: center; opacity: 1 !important; visibility: visible !important;">
+      <a href="/contact" class="t6-btn t6-btn-on-green" style="font-size:1.02rem;padding:1rem 1.85rem;">Call (410) 555-0142</a>
+      <a class="t6-btn t6-btn-ghost" href="/contact" style="font-size:1.02rem;">Contact us now</a>
+    </div>
+  </div>
+  <style>
+    @media (min-width: 900px) {
+      section.t6-band-green > .t6-container { grid-template-columns: 1.4fr 1fr !important; }
+    }
+  </style>
+</section>
+      
+<section id="contact" class="t6-section t6-band-white">
+  <div class="t6-container">
+    <div style="display:grid;gap:2.5rem;grid-template-columns:1fr;">
+      <div style="opacity: 1 !important; visibility: visible !important;">
+        <h2 style="margin:.6rem 0 1rem;">Get in touch with us</h2>
+        <p class="t6-muted" style="font-size:1.05rem;max-width:520px;">We invite you to reach out for slab leak detection services in Baltimore. Our team is ready to assist you 24/7 and typically responds within an hour.</p>
+
+        <form data-demo-form="" style="margin-top:1.75rem;display:grid;gap:1rem;max-width:560px;"><p class="text-sm">Demo form. Use sample details. Nothing is sent or saved.</p>
+          <div style="display:grid;gap:1rem;grid-template-columns:1fr 1fr;">
+            <input class="t6-input" type="text" name="name" placeholder="Your name" required="" aria-label="name">
+            <input class="t6-input" type="tel" name="phone" placeholder="Phone number" required="" aria-label="phone">
+          </div>
+          <input class="t6-input" type="email" name="email" placeholder="Email address" aria-label="email">
+          <select class="t6-select" name="service" aria-label="service">
+            <option value="">What do you need help with?</option>
+            <option>Emergency / same-day service</option>
+            <option>Repair / diagnostic</option>
+            <option>New install / replacement</option>
+            <option>Maintenance / inspection</option>
+            <option>Other</option>
+          </select>
+          <textarea class="t6-textarea" name="message" rows="5" placeholder="Tell us what's going on (one sentence is fine)" aria-label="message"></textarea>
+          <button type="submit" class="t6-btn t6-btn-primary" style="justify-self:start;">Send Request</button>
+          <p class="t6-muted" style="margin:0;font-size:.85rem;">Or call us right now at <a href="/contact" class="t6-link-grow">(410) 555-0142</a> — we answer.</p>
+        <p role="status" class="text-sm"></p></form>
+      </div>
+
+      <div style="opacity: 1 !important; visibility: visible !important;">
+        <div style="background:var(--t6-band);border:1px solid var(--t6-hairline);border-radius:14px;padding:1.85rem;">
+          <h3 style="margin:0 0 1rem;font-size:1.4rem;">SlabTrace</h3>
+          <hr class="t6-hr-green" style="margin:0 0 1.25rem;">
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1rem;">
+            <li style="display:flex;gap:.85rem;">
+              <span class="t6-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg></span>
+              <div>
+                <p style="margin:0;font-family:var(--font-body);font-weight:500;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--t6-muted);">Phone</p>
+                <a href="/contact" style="font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:var(--t6-ink);text-decoration:none;">(410) 555-0142</a>
+              </div>
+            </li>
+            <li style="display:flex;gap:.85rem;">
+              <span class="t6-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+              <div>
+                <p style="margin:0;font-family:var(--font-body);font-weight:500;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--t6-muted);">Address</p>
+                <p style="margin:0;color:var(--t6-text);">50 Radcliff Ln, Baltimore</p>
+              </div>
+            </li>
+            <li style="display:flex;gap:.85rem;">
+              <span class="t6-icon-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+              <div>
+                <p style="margin:0;font-family:var(--font-body);font-weight:500;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;color:var(--t6-muted);">Hours</p>
+                <p style="margin:0;color:var(--t6-text);font-size:.95rem;line-height:1.55;">Mon–Fri: 7AM – 7PM<br>Sat: 8AM – 4PM<br>Sun: Emergency Only<br><strong style="color:var(--t6-green-dark);">24/7 Emergency Available</strong></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div style="margin-top:1.5rem;border:1px solid var(--t6-hairline);border-radius:14px;overflow:hidden;background:#fff;">
+          <div class="svc-map-note"><strong>Baltimore, Maryland</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Baltimore%2C%20Maryland">View the service area on a map</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    @media (min-width: 900px) {
+      section#contact > .t6-container > div:first-child { grid-template-columns: 1.1fr 1fr !important; gap: 3.5rem !important; }
+    }
+  </style>
+</section>
+    <section aria-label="Illustrative service photographs" class="sc-photo-gallery"><figure><img src="/assets/pexels/16509869.webp" alt="Worker using a spanner on pipework" width="1080" height="715" loading="lazy" decoding="async" class="premium-photo"></figure><figure><img src="/assets/pexels/8146198.webp" alt="Tiled floor and windows in an interior" width="1080" height="721" loading="lazy" decoding="async" class="premium-photo"></figure></section><section class="premium-related premium-related--mineral-journal" data-section="content"><h2>Follow the leak investigation</h2><p>Compare detection and repair options, review preparation guidance and find nearby service information.</p><div class="premium-related-grid"><a href="/blog/price-of-slab-leak-detection-in-baltimore/"><h3>price of slab leak detection in Baltimore</h3><p>Discover the price of slab leak detection in Baltimore and what factors influence the cost.</p><span class="premium-route-label">View page</span></a><a href="/services/slab-leak-detection/"><h3>Expert slab leak detection in Baltimore</h3><p>slab leak detection in Baltimore is crucial for homeowners. Our Baltimore slab leak detection services ensure your home stays safe and dry.</p><span class="premium-route-label">View page</span></a><a href="/locations/slab-leak-detection-in-canton/"><h3>Reliable Slab Leak Detection in Canton</h3><p>slab leak detection in Canton is essential for homeowners. Get emergency slab leak detection services today. Call us for a free estimate!</p><span class="premium-route-label">View page</span></a></div></section></main>
+    
+<footer class="t6-band-ink" style="position:relative;padding:4.5rem 0 2rem;margin-top:3rem;">
+  <div class="t6-container" style="position:relative;">
+    <div style="display:grid;gap:2.5rem;grid-template-columns:1.4fr 1fr 1fr 1fr;">
+      <div>
+        <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;">
+          <span style="width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:var(--t6-green);color:var(--t6-ink);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg>
+          </span>
+          <span style="font-family:var(--font-display);font-weight:700;font-size:1.3rem;color:#fff;letter-spacing:-.01em;">SlabTrace</span>
+        </div>
+        <hr class="t6-hr-green" style="margin:0 0 1rem;">
+        <p style="color:rgba(255,255,255,.78);max-width:340px;font-size:.95rem;line-height:1.7;">Licensed, insured slab leak detection  pros serving local homes and businesses with same-day response and a real workmanship warranty.</p>
+        <div style="margin-top:1.25rem;display:flex;gap:.6rem;">
+          <a href="#" aria-label="Facebook" style="color:#fff;display:inline-flex;width:36px;height:36px;border:1px solid rgba(255,255,255,.25);border-radius:50%;align-items:center;justify-content:center;text-decoration:none;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"></path></svg>
+          </a>
+          <a href="#" aria-label="Google" style="color:#fff;display:inline-flex;width:36px;height:36px;border:1px solid rgba(255,255,255,.25);border-radius:50%;align-items:center;justify-content:center;text-decoration:none;font-family:var(--font-display);font-weight:700;">G</a>
+          <a href="#" aria-label="Yelp" style="color:#fff;display:inline-flex;width:36px;height:36px;border:1px solid rgba(255,255,255,.25);border-radius:50%;align-items:center;justify-content:center;text-decoration:none;font-family:var(--font-display);font-weight:700;">Y</a>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="color:#fff;font-family:var(--font-display);font-weight:600;font-size:1rem;margin-bottom:1rem;">Contact</h4>
+        <hr class="t6-hr-green" style="margin:0 0 1rem;">
+        <div style="color:rgba(255,255,255,.85);font-size:.92rem;line-height:1.7;">
+          <p style="margin:0 0 .4rem;"><a href="/contact" style="color:#fff;text-decoration:none;font-weight:600;">(410) 555-0142</a></p>
+          <p style="margin:0 0 .4rem;">50 Radcliff Ln, Baltimore</p>
+          <p style="margin:0;">Mon–Fri: 7AM – 7PM<br>Sat: 8AM – 4PM<br>24/7 Emergency</p>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="color:#fff;font-family:var(--font-display);font-weight:600;font-size:1rem;margin-bottom:1rem;">Services</h4>
+        <hr class="t6-hr-green" style="margin:0 0 1rem;">
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.92rem;">
+          <li><a href="/services/slab-leak-detection" style="color:rgba(255,255,255,.85);text-decoration:none;">Slab Leak Detection</a></li><li><a href="/services/slab-leak-repair" style="color:rgba(255,255,255,.85);text-decoration:none;">Slab Leak Repair</a></li><li><a href="/services/leak-location-services" style="color:rgba(255,255,255,.85);text-decoration:none;">Leak Location Services</a></li><li><a href="/services/water-line-inspection" style="color:rgba(255,255,255,.85);text-decoration:none;">Water Line Inspection</a></li>
+          <li><a class="t6-link-grow t6-link-grow--on-ink" href="/services" style="color:var(--t6-green);">View All →</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 style="color:#fff;font-family:var(--font-display);font-weight:600;font-size:1rem;margin-bottom:1rem;">Quick Links</h4>
+        <hr class="t6-hr-green" style="margin:0 0 1rem;">
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.92rem;">
+          <li><a href="/about" style="color:rgba(255,255,255,.85);text-decoration:none;">About Us</a></li>
+          <li><a href="/locations" style="color:rgba(255,255,255,.85);text-decoration:none;">Service Areas</a></li>
+          <li><a href="/locations/slab-leak-detection-in-fells-point" style="color:rgba(255,255,255,.85);text-decoration:none;">Fells Point</a></li><li><a href="/locations/slab-leak-detection-in-canton" style="color:rgba(255,255,255,.85);text-decoration:none;">Canton</a></li><li><a href="/locations/slab-leak-detection-in-mount-vernon" style="color:rgba(255,255,255,.85);text-decoration:none;">Mount Vernon</a></li>
+          <li><a href="/contact" style="color:rgba(255,255,255,.85);text-decoration:none;">Contact</a></li>
+          <li><a href="/privacy-policy" style="color:rgba(255,255,255,.85);text-decoration:none;">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center;color:rgba(255,255,255,.6);font-size:.85rem;">
+      <p style="margin:0;">© 2026 SlabTrace. Licensed &amp; insured. All rights reserved.</p>
+      <p style="margin:0;display:flex;gap:1rem;align-items:center;">
+        <span style="display:inline-flex;gap:6px;align-items:center;">
+          <span style="font-family:var(--font-display);font-weight:700;color:var(--t6-green);">VISA</span>
+          <span style="font-family:var(--font-display);font-weight:700;color:var(--t6-green);">MC</span>
+          <span style="font-family:var(--font-display);font-weight:700;color:var(--t6-green);">AMEX</span>
+          <span style="font-family:var(--font-display);font-weight:700;color:var(--t6-green);">CASH</span>
+        </span>
+      </p>
+    </div>
+  </div>
+  <style>
+    @media (max-width: 900px) {
+      footer.t6-band-ink > .t6-container > div:first-child { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 600px) {
+      footer.t6-band-ink > .t6-container > div:first-child { grid-template-columns: 1fr !important; }
+    }
+  </style>
+<p id="theme-demo" class="premium-demo-note">Theme demonstration. Forms, calls, bookings and payments are disconnected.</p><nav class="premium-footer-nav" aria-label="Website directory"><a href="/site-map/">Browse all pages</a></nav></footer>
+    
+<div class="t6-mobile-cta" role="region" aria-label="Mobile call to action" style="transition: transform 0.25s; transform: translateY(0px);">
+  <a href="/contact" class="t6-mobile-cta__call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+    Call (410) 555-0142
+  </a>
+  <a href="#contact" class="t6-mobile-cta__quote">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+    Get Quote
+  </a>
+</div>
+<div class="t6-rail" role="region" aria-label="Quick contact rail">
+  <a href="/contact">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+    Call
+  </a>
+  <a href="#contact">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+    Quote
+  </a>
+</div>
+    
+    
+  
+<script defer="" src="/assets/theme-ui.js"></script></body></html>

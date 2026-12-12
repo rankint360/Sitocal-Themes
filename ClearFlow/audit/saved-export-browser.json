@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "engine": "Native ClearFlow browser integration",
+  "checks": [
+    "Desktop saved ZIP",
+    "Mobile saved ZIP",
+    "Offline assets and 404"
+  ],
+  "log": "clearflow-final-editor-browser-2.log"
+}

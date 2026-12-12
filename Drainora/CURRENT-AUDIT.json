@@ -1,0 +1,32 @@
+{
+  "id": "drainora",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 20,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Charcoal and violet service workshop: documentary pipework photography, restrained colour accents, inset gallery frames and practical service navigation.",
+    "accent": "#ad8bff",
+    "ink": "#f6f4fc",
+    "muted": "#c4c0cf",
+    "surface": "#1c1c25",
+    "card": "#24232f",
+    "line": "#484054",
+    "radius": "12px 42px 12px 12px",
+    "shadow": "0 14px 32px #08070d55",
+    "layout": "workshop",
+    "heading": "inherit",
+    "breakpoint": 1023,
+    "relatedHeading": "Choose the next step for your drains",
+    "relatedIntro": "Compare clearing methods, explore service areas and find the information you need before arranging a visit.",
+    "extraCss": "header a[data-site-brand]>span{display:inline!important;font-size:1.05rem}#home{min-height:0}#home>.container{min-height:760px;padding-top:7rem;padding-bottom:3rem}#home h1 .text-muted-foreground{color:#d7d1e0}.premium-hero-photo{position:relative;margin:0;padding:.7rem;border:1px solid #484054;border-radius:14px 46px 14px 14px;background:#22212b}.premium-hero-photo img{display:block;width:100%;height:480px;object-fit:cover;object-position:45% center;border-radius:8px 36px 8px 8px}.premium-hero-photo figcaption{padding:1rem .6rem .5rem;color:#d9d1e8;font-size:.9rem;line-height:1.6}.premium-eyebrow{font-size:.875rem;color:#d0bcff;text-transform:uppercase;letter-spacing:.12em}.premium-hero-points{display:flex;gap:1rem;flex-wrap:wrap;padding-top:1.25rem;border-top:1px solid #484054}.premium-hero-points span{font-size:.875rem;color:#d9d1e8}.premium-related--workshop{border:1px solid #484054;border-radius:1rem}.premium-related--workshop .premium-related-grid>a{border-radius:.75rem;background:#272530}@media(max-width:1023px){#home>.container{min-height:0;padding-top:6.5rem;padding-bottom:2rem}.premium-hero-photo img{height:330px}}\n:root{--primary:#7445da}.btn-primary,.bg-primary{background:#7445da!important;color:#fff!important}.sc-photo{background:#25203a!important}.sc-photo h2,.sc-photo .sc-photo-kicker{color:#f6f4fc!important}.sc-photo p{color:#d8d2e8!important}\n[data-site-brand]{min-width:0;flex-shrink:1}[data-site-brand-name]{white-space:normal!important;overflow-wrap:anywhere;max-width:240px;min-width:0;line-height:1.2}\n",
+    "variationPrompts": [
+      "Create a midnight-and-linen drain service theme with documentary technician photography and a clear symptom-to-inspection layout. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a soft-grey and copper drain-care studio with numbered cleaning methods, property photographs and a compact service directory. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 2887764,
+  "sourceBytes": 6125544
+}

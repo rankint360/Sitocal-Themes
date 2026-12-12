@@ -1,0 +1,164 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Request a service visit | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Let’s start with the symptom.",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "door-installation/index.html",
+      "route": "/door-installation/",
+      "title": "A new door, properly considered | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "A new door, properly considered",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage door care for everyday life | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "For the dooryou count on.Every day.",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "opener-service/index.html",
+      "route": "/opener-service/",
+      "title": "Openers & everyday access | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Openers & everyday access",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "projects/index.html",
+      "route": "/projects/",
+      "title": "Project photography | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Look at the whole frontage.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "safety-inspection/index.html",
+      "route": "/safety-inspection/",
+      "title": "Visual safety-inspection checklist | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Notice a change.Know when to pause.",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "spring-repair/index.html",
+      "route": "/spring-repair/",
+      "title": "Springs, cables & balance | Havenlift Residential",
+      "description": "Residential garage door repair, project inspiration and a visual safety-inspection checklist.",
+      "label": "Springs, cables & balance",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 7,
+  "issueCount": 21,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {
+    "Residential garage door repair, project inspiration and a visual safety-inspection checklist.": [
+      "contact/index.html",
+      "door-installation/index.html",
+      "index.html",
+      "opener-service/index.html",
+      "projects/index.html",
+      "safety-inspection/index.html",
+      "spring-repair/index.html"
+    ]
+  },
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": false,
+    "SEO-GUIDE.md": false
+  }
+}

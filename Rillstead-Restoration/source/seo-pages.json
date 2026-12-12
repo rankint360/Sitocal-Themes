@@ -1,0 +1,457 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Rillstead Restoration",
+    "description": "Explore Page not found. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "About Rillstead Restoration",
+    "description": "A local water damage team in Springfield, IL.",
+    "label": "A calm local team for stressful days",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "A calm local team for stressful days",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/images/demo/drywall-measure-1600.webp",
+    "imageAlt": "Rillstead Restoration"
+  },
+  {
+    "file": "blog/first-hour-after-a-leak/index.html",
+    "route": "/blog/first-hour-after-a-leak/",
+    "title": "The first hour after a leak",
+    "description": "What to switch off, what to photograph and what to leave alone.",
+    "label": "The first hour after a leak",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Practical guides from the local team.",
+        "route": "/blog/"
+      },
+      {
+        "name": "The first hour after a leak",
+        "route": "/blog/first-hour-after-a-leak/"
+      }
+    ],
+    "image": "/assets/images/demo/van-arrival-1600.webp",
+    "imageAlt": "The first hour after a leak"
+  },
+  {
+    "file": "blog/index.html",
+    "route": "/blog/",
+    "title": "Practical guides from the local team.",
+    "description": "Straightforward advice for planning service, spotting problems early and understanding the options.",
+    "label": "Practical guides from the local team.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Practical guides from the local team.",
+        "route": "/blog/"
+      }
+    ],
+    "image": "/assets/images/demo/inspect-baseboard-1600.webp",
+    "imageAlt": ""
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Contact Rillstead Restoration",
+    "description": "Explore Talk to the team. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Talk to the team",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Talk to the team",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/images/demo/mud-floor-1600.webp",
+    "imageAlt": ""
+  },
+  {
+    "file": "flood-cleanup/index.html",
+    "route": "/flood-cleanup/",
+    "title": "Water Extraction in Springfield, IL",
+    "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+    "label": "Flood Cleanup",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Flood Cleanup",
+        "route": "/flood-cleanup/"
+      }
+    ],
+    "image": "/assets/images/demo/hygrometer-1600.webp",
+    "imageAlt": "Experienced Water Damage Restoration professionals at work"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Water Damage Restoration in Springfield, IL | Rillstead Restoration",
+    "description": "Water extraction, structural drying, leak and flood cleanup, mold remediation and repairs in Springfield, IL.",
+    "label": "Water damage restoration in Springfield, handled calmly.",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/images/demo/crawlspace-1600.webp",
+    "imageAlt": "Water Damage Restoration in Springfield"
+  },
+  {
+    "file": "leak-and-burst-pipe-cleanup/index.html",
+    "route": "/leak-and-burst-pipe-cleanup/",
+    "title": "Leak and Burst Pipe Cleanup — leak-and-burst-pipe-cleanup | Rillstead Restoration",
+    "description": "Explore Leak and Burst Pipe Cleanup. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Leak and Burst Pipe Cleanup",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Leak and Burst Pipe Cleanup",
+        "route": "/leak-and-burst-pipe-cleanup/"
+      }
+    ],
+    "image": "/assets/images/demo/moisture-bathroom-1600.webp",
+    "imageAlt": "Quality Leak and Burst Pipe Cleanup in Springfield"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Rillstead Restoration",
+    "description": "Explore Areas we serve. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Areas we serve",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas we serve",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/images/demo/pipe-leak-1600.webp",
+    "imageAlt": ""
+  },
+  {
+    "file": "mold-remediation/index.html",
+    "route": "/mold-remediation/",
+    "title": "Mold Remediation — mold-remediation | Rillstead Restoration",
+    "description": "Explore Mold Remediation. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Mold Remediation",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Mold Remediation",
+        "route": "/mold-remediation/"
+      }
+    ],
+    "image": "/assets/images/demo/dry-room-1600.webp",
+    "imageAlt": "Quality Mold Remediation in Springfield"
+  },
+  {
+    "file": "privacy-policy/index.html",
+    "route": "/privacy-policy/",
+    "title": "Privacy policy",
+    "description": "Explore Privacy policy. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Privacy policy",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Privacy policy",
+        "route": "/privacy-policy/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "repairs-and-rebuild/index.html",
+    "route": "/repairs-and-rebuild/",
+    "title": "Repairs and Rebuild — repairs-and-rebuild | Rillstead Restoration",
+    "description": "Explore Repairs and Rebuild. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Repairs and Rebuild",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Repairs and Rebuild",
+        "route": "/repairs-and-rebuild/"
+      }
+    ],
+    "image": "/assets/images/demo/cleanup-floor-1600.webp",
+    "imageAlt": "Repairs and Rebuild"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Help for every stage of a water problem — services | Rillstead Restoration",
+    "description": "Explore Help for every stage of a water problem. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Help for every stage of a water problem",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Help for every stage of a water problem",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/images/demo/dry-room-1600.webp",
+    "imageAlt": ""
+  },
+  {
+    "file": "sitemap.html",
+    "route": "/sitemap.html",
+    "title": "Page index | Rillstead Restoration",
+    "description": "Explore Page index. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Page index",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page index",
+        "route": "/sitemap.html"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "structural-drying/index.html",
+    "route": "/structural-drying/",
+    "title": "Structural Drying — structural-drying | Rillstead Restoration",
+    "description": "Explore Structural Drying. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Structural Drying",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Structural Drying",
+        "route": "/structural-drying/"
+      }
+    ],
+    "image": "/assets/images/demo/inspect-baseboard-1600.webp",
+    "imageAlt": "Structural Drying by Rillstead Restoration"
+  },
+  {
+    "file": "water-damage-restoration-auburn/index.html",
+    "route": "/water-damage-restoration-auburn/",
+    "title": "Water Damage Restoration in Chatham, IL",
+    "description": "Explore Water damage restoration in Auburn. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Auburn",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Auburn",
+        "route": "/water-damage-restoration-auburn/"
+      }
+    ],
+    "image": "/assets/images/demo/ceiling-drips-1600.webp",
+    "imageAlt": "Water Damage Restoration in Auburn"
+  },
+  {
+    "file": "water-damage-restoration-chatham/index.html",
+    "route": "/water-damage-restoration-chatham/",
+    "title": "Water damage restoration in Chatham — water-damage-restoration-chatham | Rillstead Restoration",
+    "description": "Explore Water damage restoration in Chatham. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Chatham",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Chatham",
+        "route": "/water-damage-restoration-chatham/"
+      }
+    ],
+    "image": "/assets/images/demo/moisture-bathroom-1600.webp",
+    "imageAlt": "Water Damage Restoration in Chatham"
+  },
+  {
+    "file": "water-damage-restoration-riverton/index.html",
+    "route": "/water-damage-restoration-riverton/",
+    "title": "Water damage restoration in Riverton — water-damage-restoration-riverton | Rillstead Restoration",
+    "description": "Explore Water damage restoration in Riverton. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Riverton",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Riverton",
+        "route": "/water-damage-restoration-riverton/"
+      }
+    ],
+    "image": "/assets/images/demo/crawlspace-1600.webp",
+    "imageAlt": "Water Damage Restoration in Riverton"
+  },
+  {
+    "file": "water-damage-restoration-rochester/index.html",
+    "route": "/water-damage-restoration-rochester/",
+    "title": "Water damage restoration in Rochester — water-damage-restoration-rochester | Rillstead Restoration",
+    "description": "Explore Water damage restoration in Rochester. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Rochester",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Rochester",
+        "route": "/water-damage-restoration-rochester/"
+      }
+    ],
+    "image": "/assets/images/demo/flooded-room-1600.webp",
+    "imageAlt": "Water Damage Restoration in Rochester"
+  },
+  {
+    "file": "water-damage-restoration-sherman/index.html",
+    "route": "/water-damage-restoration-sherman/",
+    "title": "Water damage restoration in Sherman — water-damage-restoration-sherman | Rillstead Restoration",
+    "description": "Explore Water damage restoration in Sherman. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Sherman",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Sherman",
+        "route": "/water-damage-restoration-sherman/"
+      }
+    ],
+    "image": "/assets/images/demo/moisture-bathroom-1600.webp",
+    "imageAlt": "Water Damage Restoration in Sherman"
+  },
+  {
+    "file": "water-damage-restoration-springfield/index.html",
+    "route": "/water-damage-restoration-springfield/",
+    "title": "Water damage restoration in Springfield — water-damage-restoration-springfield | Rillstead Restoration",
+    "description": "Explore Water damage restoration in Springfield. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water damage restoration in Springfield",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water damage restoration in Springfield",
+        "route": "/water-damage-restoration-springfield/"
+      }
+    ],
+    "image": "/assets/images/demo/wet-vac-1600.webp",
+    "imageAlt": "Water Damage Restoration in Springfield"
+  },
+  {
+    "file": "water-extraction/index.html",
+    "route": "/water-extraction/",
+    "title": "Water Extraction — water-extraction | Rillstead Restoration",
+    "description": "Explore Water Extraction. Find service details, preparation guidance and related information from Rillstead Restoration.",
+    "label": "Water Extraction",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Water Extraction",
+        "route": "/water-extraction/"
+      }
+    ],
+    "image": "/assets/images/demo/inspect-ceiling-1600.webp",
+    "imageAlt": "Water Extraction in Springfield, IL"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Rillstead Restoration",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

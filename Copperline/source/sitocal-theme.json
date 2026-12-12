@@ -1,0 +1,367 @@
+{
+  "schemaVersion": "static-theme/1",
+  "id": "copperline",
+  "name": "Copperline",
+  "version": "1.4.0",
+  "category": "Drain cleaning & plumbing",
+  "demo": true,
+  "entry": "index.html",
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "title": "Drain care starts with a closer look"
+    },
+    {
+      "path": "/services/",
+      "file": "services/index.html",
+      "title": "Drain & sewer services"
+    },
+    {
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "Our inspection-first approach"
+    },
+    {
+      "path": "/locations/",
+      "file": "locations/index.html",
+      "title": "Service areas"
+    },
+    {
+      "path": "/contact/",
+      "file": "contact/index.html",
+      "title": "Request an inspection"
+    },
+    {
+      "path": "/services/commercial-drain-cleaning/",
+      "file": "services/commercial-drain-cleaning/index.html",
+      "title": "Commercial Drain Cleaning"
+    },
+    {
+      "path": "/services/drain-snaking/",
+      "file": "services/drain-snaking/index.html",
+      "title": "Drain Snaking"
+    },
+    {
+      "path": "/services/hydro-jetting/",
+      "file": "services/hydro-jetting/index.html",
+      "title": "Hydro Jetting"
+    },
+    {
+      "path": "/services/sewer-line-cleaning/",
+      "file": "services/sewer-line-cleaning/index.html",
+      "title": "Sewer Line Cleaning"
+    },
+    {
+      "path": "/services/drain-repair-and-replacement/",
+      "file": "services/drain-repair-and-replacement/index.html",
+      "title": "Drain Repair and Replacement"
+    },
+    {
+      "path": "/services/grease-trap-cleaning/",
+      "file": "services/grease-trap-cleaning/index.html",
+      "title": "Grease Trap Cleaning"
+    },
+    {
+      "path": "/services/toilet-drain-cleaning/",
+      "file": "services/toilet-drain-cleaning/index.html",
+      "title": "Toilet Drain Cleaning"
+    },
+    {
+      "path": "/services/kitchen-sink-drain-cleaning/",
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "title": "Kitchen Sink Drain Cleaning"
+    },
+    {
+      "path": "/services/tub-and-shower-drain-cleaning/",
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "title": "Tub and Shower Drain Cleaning"
+    },
+    {
+      "path": "/services/video-camera-drain-inspection/",
+      "file": "services/video-camera-drain-inspection/index.html",
+      "title": "Video Camera Drain Inspection"
+    },
+    {
+      "path": "/locations/belle-glade/",
+      "file": "locations/belle-glade/index.html",
+      "title": "Drain care in Belle Glade"
+    },
+    {
+      "path": "/locations/boca-raton/",
+      "file": "locations/boca-raton/index.html",
+      "title": "Drain care in Boca Raton"
+    },
+    {
+      "path": "/locations/boynton-beach/",
+      "file": "locations/boynton-beach/index.html",
+      "title": "Drain care in Boynton Beach"
+    },
+    {
+      "path": "/locations/briny-breezes/",
+      "file": "locations/briny-breezes/index.html",
+      "title": "Drain care in Briny Breezes"
+    },
+    {
+      "path": "/locations/cloud-lake/",
+      "file": "locations/cloud-lake/index.html",
+      "title": "Drain care in Cloud Lake"
+    },
+    {
+      "path": "/privacy/",
+      "file": "privacy/index.html",
+      "title": "Privacy information"
+    },
+    {
+      "path": "/terms/",
+      "file": "terms/index.html",
+      "title": "Demo terms"
+    }
+  ],
+  "styles": [
+    "assets/styles.css"
+  ],
+  "scripts": [
+    "assets/app.js"
+  ],
+  "content": "theme.json",
+  "sections": [
+    "hero",
+    "standards",
+    "inspection",
+    "services",
+    "symptoms",
+    "process",
+    "locations",
+    "faq",
+    "quote"
+  ],
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 3385,
+      "sha256": "dec9c73b9c16adb1ba7bdabe65736e1658b47a8debe2d29acb73e71cdd7b497a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 13526,
+      "sha256": "8fe8eb45681a7f948eee4955de6745c6dc034609c4928713e2440ce675bcac10"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "path": "theme.json",
+      "bytes": 3183,
+      "sha256": "3585dc834969c2c7199e54b95c3e0edc170d0a431278e2ea18810ef536557e3f"
+    },
+    {
+      "path": "_headers",
+      "bytes": 122,
+      "sha256": "4fd596995c6d028bf3f45da5630265c3c7e3adfcccfe4489d6a6b88b4c602e0d"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 6905,
+      "sha256": "566c32a8b27853eee22f5aad455d6c6b3242b74bf01f85398b61c3c1428227d6"
+    },
+    {
+      "path": "assets/app.js",
+      "bytes": 1663,
+      "sha256": "e2d45059f5d009dab0232a628e29a4bd55746a0eec29cd5d6384760a63f28414"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "bytes": 198,
+      "sha256": "e817ae8a9e37197fc40444e9882623e111cac204aa2769861021f40129c2df72"
+    },
+    {
+      "path": "assets/photo-gallery.css",
+      "bytes": 990,
+      "sha256": "8324a94888ad39a6e74259ca69d95072694f92120972f69a5da684ce2f92b1cc"
+    },
+    {
+      "path": "assets/photo-presentation.css",
+      "bytes": 1586,
+      "sha256": "87765da08cf4a1b90a456552e4bf2b5a71e3a1fc176859d2302bfcc7c59b0f5a"
+    },
+    {
+      "path": "assets/sitocal-photo-refresh.css",
+      "bytes": 1692,
+      "sha256": "316e274ad2033fbed577356494f24be96a09d62fd70d1fe2ffe1cf6b9cbc32b7"
+    },
+    {
+      "path": "assets/styles.css",
+      "bytes": 12195,
+      "sha256": "288476dbbbc58554bcd4095bc4a5b2c081148fe3cac8bd8e204f0920b2b4f9b8"
+    },
+    {
+      "path": "assets/technician.jpg",
+      "bytes": 583161,
+      "sha256": "58afa50d4866ec6662aaad7fb80f8f89a3eb1a5e5745a66cb172295a30abaf52"
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 6328,
+      "sha256": "f25f1867e50856ffedd14efc9015c74fd662f5619f537aab2375ea83c97d0e99"
+    },
+    {
+      "path": "locations/index.html",
+      "bytes": 6384,
+      "sha256": "8d095817788524d605e5e505422f7f11df648cd5369b3de82f82763b1d5706df"
+    },
+    {
+      "path": "privacy/index.html",
+      "bytes": 3838,
+      "sha256": "1838ba69ee6b8e84ffddfe365c7ad2d03461b587d47edcf967cba0e2fa175fd4"
+    },
+    {
+      "path": "services/index.html",
+      "bytes": 9507,
+      "sha256": "25930cdaebbaf9a12fc0722bd554562bef4ca0a92b183007b530e0c0f651001b"
+    },
+    {
+      "path": "terms/index.html",
+      "bytes": 3847,
+      "sha256": "9f91cdbb3e04da4b186327ec7b54478c2ac71308d4ad14531fb2660921b0de77"
+    },
+    {
+      "path": "assets/pexels/10099103.webp",
+      "bytes": 37662,
+      "sha256": "6fffbfb3c618835244e590f435e014ddb587f0591902bac0b45de43a7209a9b5"
+    },
+    {
+      "path": "assets/pexels/12880833.webp",
+      "bytes": 288944,
+      "sha256": "4b740b3ed8cffd11ccc768eebbc2eaf91813adeef24b0809e4f9284dcd4a763d"
+    },
+    {
+      "path": "assets/pexels/16509869.webp",
+      "bytes": 38210,
+      "sha256": "d80c752846cb975a01833bfb6a0f0613c92db5e274850e49a8f701ac8fe7bc8f"
+    },
+    {
+      "path": "assets/pexels/32588548.webp",
+      "bytes": 197502,
+      "sha256": "534992c37e0ae543266f79817b338588e2429be7bda61ea7b673c3972786d12a"
+    },
+    {
+      "path": "assets/pexels/32803122.webp",
+      "bytes": 401348,
+      "sha256": "23b14817afc21857d7bd84ff8ac485ade061991410911a2f6da7acea857ce98c"
+    },
+    {
+      "path": "assets/pexels/34295403.webp",
+      "bytes": 36166,
+      "sha256": "a828f7eb2c30c39cf012a30b5846fb22e685e9cf1bfa88538cc2d981d45b5cb6"
+    },
+    {
+      "path": "assets/pexels/37340086.webp",
+      "bytes": 121296,
+      "sha256": "d5542448f2ff05c77767278cfe81af2ddbda4b4e0893aa96d7db614a5125166a"
+    },
+    {
+      "path": "assets/pexels/39743618.webp",
+      "bytes": 385794,
+      "sha256": "bfe1f3fa360bab7d11dadf6b52376a4f1ac28dd6de13c7367f7ffe1355226fe3"
+    },
+    {
+      "path": "assets/pexels/5237888.webp",
+      "bytes": 23400,
+      "sha256": "c2ca338a6eba58154959f4da4b1a8d48d51887ec04a2394db178eeafff05dae3"
+    },
+    {
+      "path": "assets/pexels/8031873.webp",
+      "bytes": 161758,
+      "sha256": "828b3f4a6213d3500a2c619c9a8c8e382fd0e4f0dc9ad2b81efb7f29f2c97705"
+    },
+    {
+      "path": "assets/pexels/8146198.webp",
+      "bytes": 82258,
+      "sha256": "449e84851fd4304a8b3e04a16914a4ebfa8377a3042dcbf31e99cee50b1565af"
+    },
+    {
+      "path": "assets/pexels/sources.json",
+      "bytes": 3781,
+      "sha256": "950403fcaaf2ff05932c776e0f886c33dca834ab088dae2e59c725086b65e134"
+    },
+    {
+      "path": "locations/belle-glade/index.html",
+      "bytes": 7562,
+      "sha256": "c57b44e8325884237350617f8333264ed79be14cd6a9fea11c696bd9c354b069"
+    },
+    {
+      "path": "locations/boca-raton/index.html",
+      "bytes": 7549,
+      "sha256": "734ec48dde83cd4a10ff9d1dd8cc69d073599ec752be32c21d477ce2e9561115"
+    },
+    {
+      "path": "locations/boynton-beach/index.html",
+      "bytes": 7561,
+      "sha256": "20e83d838ef961116272e15d6d07993a1029b6d6395864b519ab1116f2218e74"
+    },
+    {
+      "path": "locations/briny-breezes/index.html",
+      "bytes": 7572,
+      "sha256": "5e3305cf8b6a503bafa51f8bd461a0694644bbd49e3128e79218e182e9d7c3f9"
+    },
+    {
+      "path": "locations/cloud-lake/index.html",
+      "bytes": 7543,
+      "sha256": "17057211e265dcded02d5b4813856bbdbbcad5dc33f5f9141420729d1ab3c72f"
+    },
+    {
+      "path": "services/commercial-drain-cleaning/index.html",
+      "bytes": 8575,
+      "sha256": "48e8d3386de4f28de39ebcae803c545fec5b5086df8fc09f1e52a3f58bde9087"
+    },
+    {
+      "path": "services/drain-repair-and-replacement/index.html",
+      "bytes": 8589,
+      "sha256": "4875db088850adc39dc6eaaffef80e0469903d3e4c949d1e974bab6866c75908"
+    },
+    {
+      "path": "services/drain-snaking/index.html",
+      "bytes": 8514,
+      "sha256": "a2e480599c79be61976fb515d46b3c63544fafccac54a62e1f6034c1c617ed31"
+    },
+    {
+      "path": "services/grease-trap-cleaning/index.html",
+      "bytes": 8562,
+      "sha256": "d419c0c980f894ae5091f153e60056fd0c823df2b2e08e980f627b4463a3f318"
+    },
+    {
+      "path": "services/hydro-jetting/index.html",
+      "bytes": 8551,
+      "sha256": "9e54da8f3750636c647e66310ff49c971ce5df99004b57e2c5e9c3330f58ca93"
+    },
+    {
+      "path": "services/kitchen-sink-drain-cleaning/index.html",
+      "bytes": 8551,
+      "sha256": "75adb29e036355eee85014194d652246844ab3d77a4f889a95c71d4659900d65"
+    },
+    {
+      "path": "services/sewer-line-cleaning/index.html",
+      "bytes": 8542,
+      "sha256": "a34b579b00eb4b1cd9171232748d42d7374538522886fbcbab37ca5a61052af6"
+    },
+    {
+      "path": "services/toilet-drain-cleaning/index.html",
+      "bytes": 8532,
+      "sha256": "dc163b1424f1105f9d076dea1add6cd797c7e8a428caa51e1d462bc05aba696a"
+    },
+    {
+      "path": "services/tub-and-shower-drain-cleaning/index.html",
+      "bytes": 8547,
+      "sha256": "935842c74b4684867dedef78e6da3635c1c24a1835c01bdab73e305d35ed9286"
+    },
+    {
+      "path": "services/video-camera-drain-inspection/index.html",
+      "bytes": 8615,
+      "sha256": "60dcd0882c7f0a293e054b9a83c63c24a61955edb6795801322d0b238dc31f8c"
+    }
+  ],
+  "editorCompatibility": "Static HTML/CSS with section hooks; requires a Sitocal adapter. Not a verified native import."
+}

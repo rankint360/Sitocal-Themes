@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01 · Door movement",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02 · Opener response",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03 · Visible wear",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What are the signs of a failing garage door?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much does garage door repair cost in Pueblo?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How long does garage door repair take?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you offer emergency garage door repair services?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can you help with garage door installation?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

@@ -1,0 +1,33 @@
+:root {
+  --background: #f5f1e7; --foreground: #233328; --card: #fffaf1;
+  --card-foreground: #233328; --popover: #fffaf1; --popover-foreground: #233328;
+  --primary: #31533d; --primary-foreground: #fffaf1;
+  --secondary: #55714b; --secondary-foreground: #fffaf1;
+  --accent: #dcb17a; --accent-foreground: #233328;
+  --muted: #ece6d7; --muted-foreground: #506153; --border: #a7ae9d; --input: #687565;
+  --ring: #55714b; --color-section-bg-1: #ece7d8; --color-section-bg-2: #e3eadc;
+  --color-section-bg-3: #f3e7d5; --color-section-bg-4: #e8eedf; --color-section-bg-5: #efe6d7;
+}
+.dark { --primary: #a6c6a3; --secondary: #a5bb95; --accent: #e7ba83; }
+h1,h2,h3 { font-family: Georgia, 'Times New Roman', serif; letter-spacing: -.025em; }
+.field-hero { background: #20372b; color: #fffaf1; padding: clamp(3rem,8vw,7rem) 1.4rem; }
+.field-grid { display:grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem,6vw,6rem); align-items:center; max-width:1200px; margin:auto; }
+.field-label { font: 700 .74rem/1.5 Arial,sans-serif; letter-spacing:.18em; color:#ebc493; text-transform:uppercase; }
+.field-hero h1 { font-size:clamp(2.7rem,6vw,5.4rem); line-height:1.02; margin:1.15rem 0; }
+.field-hero p:not(.field-label) { color:#e1e7dc; max-width:35rem; font: 1rem/1.7 Arial,sans-serif; }
+.field-actions { display:flex; flex-wrap:wrap; gap:1.25rem; align-items:center; margin-top:1.7rem; }
+.field-actions a { text-decoration:underline; text-underline-offset:5px; }
+.field-actions a:first-child { background:#ebc493; color:#233328; padding:.75rem 1.1rem; font-weight:700; text-decoration:none; }
+.field-board { margin:0; padding:1.15rem; border:1px solid #718b76; background:#294334; }
+.field-board svg { width:100%; height:auto; display:block; }
+.field-board figcaption { border-top:1px solid #718b76; padding-top:1rem; font: .8rem/1.55 Arial,sans-serif; color:#e1e7dc; }
+.field-guide { padding:clamp(3rem,6vw,5rem) 1.4rem; background:#e6eddf; }
+.field-guide h2 { font-size:clamp(2rem,4vw,3.35rem); margin-bottom:1rem; }
+.field-guide p { line-height:1.7; }
+.field-guide details { border-top:1px solid #a7ae9d; padding:1rem 0; }
+.field-guide details:last-child { border-bottom:1px solid #a7ae9d; }
+.field-guide summary { cursor:pointer; font-weight:700; }
+.field-guide details p { margin-top:.75rem; }
+.field-guide .field-label { color:#31533d; margin-bottom:1rem; }
+:focus-visible { outline: 3px solid #a4642f; outline-offset:4px; }
+@media(max-width:720px) { .field-grid { grid-template-columns:1fr; } }

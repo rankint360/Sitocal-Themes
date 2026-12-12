@@ -1,0 +1,18 @@
+{
+  "engine": "Native Chrome DOMParser; no third-party HTML or imaging libraries",
+  "baselineIssues": 4,
+  "direction": "Deep-ink and fired-clay garage-door project guide: condensed trade headings, readable service copy, real residential photographs and quietly rounded quote panels.",
+  "changes": [
+    "Complete searchable visitor directory and internal page links",
+    "Theme-specific photographic presentation and responsive layout",
+    "Domain-configurable canonical/social/structured metadata, sitemap, robots and llms files",
+    "Reviewed offline controls and accessible form status messages"
+  ],
+  "evidence": [
+    "after-static.json",
+    "after-browser.json",
+    "native-controls.json",
+    "editor-export.json",
+    "saved-export-browser.json"
+  ]
+}

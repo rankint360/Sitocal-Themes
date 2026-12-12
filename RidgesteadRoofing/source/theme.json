@@ -1,0 +1,364 @@
+{
+  "id": "ridgestead-roofing",
+  "name": "Ridgestead Roofing",
+  "version": "1.1.0",
+  "category": "Roofing repair & replacement",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Ridgestead Roofing - Connect With Trusted Dallas-Fort Worth Roofing Professionals",
+      "description": "Connect with vetted roofing professionals in Dallas-Fort Worth. Residential, commercial, emergency services. Free roof inspections. Call (555) 010-0184.",
+      "label": "Connect With Dallas-Fort Worth's Trusted Roofing Professionals",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/roof-4a72e8a36578.webp",
+      "imageAlt": "Illustrative roofing scene: Roof inspector carefully examining roof edge and gutters from a ladder",
+      "fieldCount": 70
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Ridgestead Roofing - Connecting You With Trusted Professionals",
+      "description": "Learn about Ridgestead Roofing, the trusted network connecting Dallas-Fort Worth homeowners with vetted roofing professionals since 2010.",
+      "label": "About Ridgestead Roofing",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Ridgestead Roofing",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/roof-29e144d83c3c.webp",
+      "imageAlt": "Illustrative roofing scene: Professional roofing contractor surveying DFW neighborhoods from a rooftop",
+      "fieldCount": 53
+    },
+    {
+      "file": "cities/index.html",
+      "route": "/cities/",
+      "title": "Roofing Services Across Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Find trusted roofing services in your DFW city. We serve Dallas, Fort Worth, Arlington, Plano, and 21 other major metros.",
+      "label": "Roofing Services Across Dallas-Fort Worth",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Roofing Services Across Dallas-Fort Worth",
+          "route": "/cities/"
+        }
+      ],
+      "image": "/assets/pexels/38749884.jpg",
+      "imageAlt": "Roofing crew laying a membrane on a flat roof",
+      "fieldCount": 96
+    },
+    {
+      "file": "commercial/index.html",
+      "route": "/commercial/",
+      "title": "Commercial Roofing Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Connect with commercial roofing specialists in DFW. TPO, EPDM, metal roofing, maintenance programs. Free assessments. Call (555) 010-0184.",
+      "label": "Commercial Roofing Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Commercial Roofing Services",
+          "route": "/commercial/"
+        }
+      ],
+      "image": "/assets/roof-3dc912482919.webp",
+      "imageAlt": "Illustrative roofing scene: Commercial flat roof installation crew applying membrane roofing system",
+      "fieldCount": 47
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Ridgestead Roofing | Dallas-Fort Worth Roofing Pros",
+      "description": "Contact Ridgestead Roofing to connect with trusted roofing contractors in Dallas-Fort Worth. Call (555) 010-0184 or fill out our online form.",
+      "label": "Contact Ridgestead Roofing",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Ridgestead Roofing",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/38749884.jpg",
+      "imageAlt": "Roofing crew laying a membrane on a flat roof",
+      "fieldCount": 47
+    },
+    {
+      "file": "emergency/index.html",
+      "route": "/emergency/",
+      "title": "24/7 Emergency Roofing Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Emergency roofing services in DFW. Storm damage, leaks, hail damage. 24/7 response. Call (555) 010-0184 now for immediate assistance.",
+      "label": "24/7 Emergency Roofing Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "24/7 Emergency Roofing Services",
+          "route": "/emergency/"
+        }
+      ],
+      "image": "/assets/roof-47496bb75219.webp",
+      "imageAlt": "Illustrative roofing scene: Roofing inspector assessing severe storm damage on a residential roof",
+      "fieldCount": 45
+    },
+    {
+      "file": "how-it-works/index.html",
+      "route": "/how-it-works/",
+      "title": "How It Works - Get Connected With Roofing Professionals | Ridgestead Roofing",
+      "description": "Learn how Ridgestead Roofing connects you with trusted roofing professionals in 3 simple steps. Free service, vetted contractors, fast response.",
+      "label": "How It Works",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "How It Works",
+          "route": "/how-it-works/"
+        }
+      ],
+      "image": "/assets/roof-47496bb75219.webp",
+      "imageAlt": "Illustrative roofing scene: Homeowner reviewing roof damage with a roofing inspector on their property",
+      "fieldCount": 48
+    },
+    {
+      "file": "residential/index.html",
+      "route": "/residential/",
+      "title": "Residential Roofing Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Connect with trusted residential roofing contractors in DFW. Roof replacement, repair, inspection, and maintenance. Free quotes. Call (555) 010-0184.",
+      "label": "Residential Roofing Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Residential Roofing Services",
+          "route": "/residential/"
+        }
+      ],
+      "image": "/assets/roof-c0268a7a428a.webp",
+      "imageAlt": "Illustrative roofing scene: Beautiful residential home with premium stone and shingle roof in DFW",
+      "fieldCount": 63
+    },
+    {
+      "file": "services/hail-damage/index.html",
+      "route": "/services/hail-damage/",
+      "title": "Hail Damage Roof Repair Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Expert hail damage roof repair and replacement in DFW. Free inspections, insurance claim assistance. Call (555) 010-0184.",
+      "label": "Hail Damage Roof Repair",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Hail Damage Roof Repair",
+          "route": "/services/hail-damage/"
+        }
+      ],
+      "image": "/assets/roof-47496bb75219.webp",
+      "imageAlt": "Illustrative roofing scene: Inspector documenting hail damage on residential roof shingles",
+      "fieldCount": 38
+    },
+    {
+      "file": "services/insurance-claims/index.html",
+      "route": "/services/insurance-claims/",
+      "title": "Roofing Insurance Claims Assistance DFW | Ridgestead Roofing",
+      "description": "Get help navigating roofing insurance claims in Dallas-Fort Worth. Connect with contractors experienced in storm damage claims. Call (555) 010-0184.",
+      "label": "Insurance Claims Assistance",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Insurance Claims Assistance",
+          "route": "/services/insurance-claims/"
+        }
+      ],
+      "image": "/assets/pexels/38749884.jpg",
+      "imageAlt": "Roofing crew laying a membrane on a flat roof",
+      "fieldCount": 43
+    },
+    {
+      "file": "services/roof-inspection/index.html",
+      "route": "/services/roof-inspection/",
+      "title": "Roof Inspection Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Professional roof inspections in DFW. Comprehensive assessments, detailed reports. Free inspections available. Call (555) 010-0184.",
+      "label": "Professional Roof Inspection Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Professional Roof Inspection Services",
+          "route": "/services/roof-inspection/"
+        }
+      ],
+      "image": "/assets/roof-47496bb75219.webp",
+      "imageAlt": "Illustrative roofing scene: Professional roof inspector documenting damage on a residential roof using a tablet",
+      "fieldCount": 38
+    },
+    {
+      "file": "services/roof-maintenance/index.html",
+      "route": "/services/roof-maintenance/",
+      "title": "Roof Maintenance Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Professional roof maintenance in DFW. Extend your roof's life, prevent costly repairs. Maintenance programs available. Call (555) 010-0184.",
+      "label": "Professional Roof Maintenance Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Professional Roof Maintenance Services",
+          "route": "/services/roof-maintenance/"
+        }
+      ],
+      "image": "/assets/roof-7d80461ae42e.webp",
+      "imageAlt": "Illustrative roofing scene: Professional roofer installing and securing gutters on a residential home",
+      "fieldCount": 38
+    },
+    {
+      "file": "services/roof-repair/index.html",
+      "route": "/services/roof-repair/",
+      "title": "Roof Repair Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Professional roof repair services in DFW. Leak repairs, shingle replacement, storm damage. Fast response. Free estimates. Call (555) 010-0184.",
+      "label": "Professional Roof Repair Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Professional Roof Repair Services",
+          "route": "/services/roof-repair/"
+        }
+      ],
+      "image": "/assets/roof-7848139523dc.webp",
+      "imageAlt": "Illustrative roofing scene: Professional roofer sealing a roof penetration to stop leaks",
+      "fieldCount": 46
+    },
+    {
+      "file": "services/roof-replacement/index.html",
+      "route": "/services/roof-replacement/",
+      "title": "Roof Replacement Services Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Professional roof replacement in DFW. Asphalt, metal, tile roofing. Free estimates. Licensed contractors. Call (555) 010-0184.",
+      "label": "Professional Roof Replacement Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Professional Roof Replacement Services",
+          "route": "/services/roof-replacement/"
+        }
+      ],
+      "image": "/assets/roof-09777703dc01.webp",
+      "imageAlt": "Illustrative roofing scene: Professional roofing crew performing a complete residential roof replacement",
+      "fieldCount": 39
+    },
+    {
+      "file": "services/roofing-systems/index.html",
+      "route": "/services/roofing-systems/",
+      "title": "Roofing Systems & Materials Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Explore roofing systems in DFW: Asphalt, Metal, Tile, TPO, and more. Find the perfect roof for your property. Call (555) 010-0184.",
+      "label": "Roofing Systems & Materials",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Roofing Systems & Materials",
+          "route": "/services/roofing-systems/"
+        }
+      ],
+      "image": "/assets/pexels/38749884.jpg",
+      "imageAlt": "Roofing crew laying a membrane on a flat roof",
+      "fieldCount": 44
+    },
+    {
+      "file": "services/storm-damage/index.html",
+      "route": "/services/storm-damage/",
+      "title": "Storm Damage Restoration Dallas-Fort Worth | Ridgestead Roofing",
+      "description": "Storm damage roof restoration in DFW. Wind, hail, tornado damage. Insurance claim assistance. 24/7 emergency service. Call (555) 010-0184.",
+      "label": "Storm Damage Restoration Services",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Storm Damage Restoration Services",
+          "route": "/services/storm-damage/"
+        }
+      ],
+      "image": "/assets/roof-47496bb75219.webp",
+      "imageAlt": "Illustrative roofing scene: Roofing inspector on storm-damaged roof documenting shingle damage with a tablet",
+      "fieldCount": 38
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Ridgestead Roofing",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 14
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
+}

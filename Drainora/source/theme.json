@@ -1,0 +1,492 @@
+{
+  "id": "drainora",
+  "name": "Drainora",
+  "version": "1.5.0",
+  "category": "Drain cleaning",
+  "demo": true,
+  "source": "Faithful renamed static clone",
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Professional Drain Cleaning Jupiter | Drainora",
+      "description": "Drain cleaning in Jupiter, with useful information on inspections, drain snaking, hydro-jetting and service areas. Compare options and plan your next step.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Gloved hands adjusting a metal pipe connection with spanners",
+      "fieldCount": 106
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Drainora - Expert Drain Cleaning in Jupiter",
+      "description": "Learn about Drainora, your trusted local experts in drain cleaning services in Jupiter. Discover our mission, values, and dedicated team.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Welcome to Drainora mission & values.",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/pexels/16509869.webp",
+      "imageAlt": "Worker using a spanner on pipework",
+      "fieldCount": 46
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Drainora - Local Drain Cleaning Experts",
+      "description": "Get in touch with Drainora for reliable drain cleaning services in Jupiter and surrounding areas.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Us",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/pexels/10099103.webp",
+      "imageAlt": "Kitchen faucet against a tiled backsplash",
+      "fieldCount": 20
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "undefined",
+      "description": "undefined",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 25
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "route": "/locations/belle-glade/",
+      "title": "Expert Drain Cleaning Services in Belle Glade | Drainora",
+      "description": "Drainora provides top-notch drain cleaning services in Belle Glade, including commercial drain cleaning, hydro jetting, and sewer line cleaning. Contact us for reliable and efficient solutions!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        },
+        {
+          "name": "Professional Drain Cleaning Services in Belle Glade",
+          "route": "/locations/belle-glade/"
+        }
+      ],
+      "image": "/assets/pexels/39743618.webp",
+      "imageAlt": "House entrance with a garden gate",
+      "fieldCount": 92
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "route": "/locations/boca-raton/",
+      "title": "Expert Drain Cleaning Services in Boca Raton | Drainora",
+      "description": "Drainora provides reliable and efficient drain cleaning services in Boca Raton, ensuring your plumbing systems flow smoothly with our expert team.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        },
+        {
+          "name": "Reliable Drain Cleaning in Boca Raton",
+          "route": "/locations/boca-raton/"
+        }
+      ],
+      "image": "/assets/pexels/32803122.webp",
+      "imageAlt": "Home exterior framed by a leafy garden",
+      "fieldCount": 92
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "route": "/locations/boynton-beach/",
+      "title": "Expert Drain Cleaning Services in Boynton Beach | Drainora",
+      "description": "Drainora offers reliable drain cleaning services in Boynton Beach, including commercial drain cleaning, hydro jetting, and more. Call us today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        },
+        {
+          "name": "Reliable Drain Cleaning in Boynton Beach",
+          "route": "/locations/boynton-beach/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 92
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "route": "/locations/briny-breezes/",
+      "title": "Expert Drain Cleaning Services in Briny Breezes | Drainora",
+      "description": "Discover top-notch drain cleaning services in Briny Breezes with Drainora. From commercial drain cleaning to hydro jetting, we ensure your plumbing runs smoothly.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        },
+        {
+          "name": "Reliable Drain Cleaning Services in Briny Breezes",
+          "route": "/locations/briny-breezes/"
+        }
+      ],
+      "image": "/assets/pexels/32803122.webp",
+      "imageAlt": "Home exterior framed by a leafy garden",
+      "fieldCount": 92
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "route": "/locations/cloud-lake/",
+      "title": "Expert Drain Cleaning Services in Cloud Lake - Drainora",
+      "description": "Drainora offers reliable and efficient drain cleaning services in Cloud Lake. From commercial drain cleaning to hydro jetting, we have the solutions you need.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve across the region.",
+          "route": "/locations/"
+        },
+        {
+          "name": "Top-Notch Drain Cleaning in Cloud Lake",
+          "route": "/locations/cloud-lake/"
+        }
+      ],
+      "image": "/assets/pexels/32803122.webp",
+      "imageAlt": "Home exterior framed by a leafy garden",
+      "fieldCount": 92
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Comprehensive Drain Cleaning Services | Drainora",
+      "description": "Explore our range of professional drain cleaning services in Jupiter, including commercial and residential solutions.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/pexels/10099103.webp",
+      "imageAlt": "Kitchen faucet against a tiled backsplash",
+      "fieldCount": 45
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "route": "/services/commercial-drain-cleaning/",
+      "title": "Commercial Drain Cleaning in Jupiter | Drainora",
+      "description": "Expert commercial drain cleaning services in Jupiter. Trust Drainora for reliable and efficient drain solutions tailored for your business.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Reliable Commercial Drain Cleaning in Jupiter",
+          "route": "/services/commercial-drain-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-5237888.jpeg",
+      "imageAlt": "A person washing a plate with soap suds at a kitchen sink, emphasizing cleanliness.",
+      "fieldCount": 182
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "route": "/services/drain-repair-and-replacement/",
+      "title": "Professional Drain Repair and Replacement in Jupiter",
+      "description": "Drainora offers expert drain repair and replacement services to resolve your drainage issues effectively. Trust our experienced team for reliable solutions.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Drain Repair and Replacement Services in Jupiter",
+          "route": "/services/drain-repair-and-replacement/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-4239115.jpeg",
+      "imageAlt": "Close-up of a hand in a glove cleaning a foam-covered gold drain in a sink.",
+      "fieldCount": 205
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "route": "/services/drain-snaking/",
+      "title": "Expert Drain Snaking Services in Jupiter | Drainora",
+      "description": "Experience fast and effective drain snaking services in Jupiter. Our skilled technicians use advanced techniques to clear clogged drains efficiently.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Professional Drain Snaking in Jupiter",
+          "route": "/services/drain-snaking/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-8853537.jpeg",
+      "imageAlt": "A solar technician performing maintenance on solar panels outdoors.",
+      "fieldCount": 187
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "route": "/services/grease-trap-cleaning/",
+      "title": "Expert Grease Trap Cleaning Services in Jupiter",
+      "description": "Drainora offers professional grease trap cleaning to ensure compliance and efficiency for your business. Call us today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Reliable Grease Trap Cleaning in Jupiter",
+          "route": "/services/grease-trap-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-8853537.jpeg",
+      "imageAlt": "A solar technician performing maintenance on solar panels outdoors.",
+      "fieldCount": 186
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "route": "/services/hydro-jetting/",
+      "title": "Expert Hydro Jetting Services in Jupiter | Drainora",
+      "description": "Experience powerful hydro jetting services in Jupiter to clear stubborn clogs and restore your drains efficiently. Call Drainora today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Hydro Jetting for Unclogged Drains",
+          "route": "/services/hydro-jetting/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-4239115.jpeg",
+      "imageAlt": "Close-up of a hand in a glove cleaning a foam-covered gold drain in a sink.",
+      "fieldCount": 187
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "route": "/services/kitchen-sink-drain-cleaning/",
+      "title": "Expert Kitchen Sink Drain Cleaning in Jupiter | Drainora",
+      "description": "Reliable kitchen sink drain cleaning services in Jupiter. Trust Drainora for expert solutions to your drain issues.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Professional Kitchen Sink Drain Cleaning",
+          "route": "/services/kitchen-sink-drain-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-8853537.jpeg",
+      "imageAlt": "A solar technician performing maintenance on solar panels outdoors.",
+      "fieldCount": 148
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "route": "/services/sewer-line-cleaning/",
+      "title": "Expert Sewer Line Cleaning Services in Jupiter - Drainora",
+      "description": "Ensure your home's plumbing system runs smoothly with professional sewer line cleaning from Drainora. Fast, reliable, and local service!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Professional Sewer Line Cleaning",
+          "route": "/services/sewer-line-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-5237888.jpeg",
+      "imageAlt": "A person washing a plate with soap suds at a kitchen sink, emphasizing cleanliness.",
+      "fieldCount": 191
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "route": "/services/toilet-drain-cleaning/",
+      "title": "Expert Toilet Drain Cleaning in Jupiter | Drainora",
+      "description": "Get professional toilet drain cleaning services in Jupiter. Our experienced team ensures your drains are clear and functioning properly. Call Drainora today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Reliable Toilet Drain Cleaning Services",
+          "route": "/services/toilet-drain-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-8853537.jpeg",
+      "imageAlt": "A solar technician performing maintenance on solar panels outdoors.",
+      "fieldCount": 173
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "route": "/services/tub-and-shower-drain-cleaning/",
+      "title": "Expert Tub and Shower Drain Cleaning in Jupiter - Drainora",
+      "description": "Experience top-notch tub and shower drain cleaning services in Jupiter. Trust Drainora for effective and reliable solutions to your drainage problems.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Professional Tub and Shower Drain Cleaning",
+          "route": "/services/tub-and-shower-drain-cleaning/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-4254168.jpeg",
+      "imageAlt": "Side view of focused young man in uniform and hardhat checking setup of solar panels",
+      "fieldCount": 188
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "route": "/services/video-camera-drain-inspection/",
+      "title": "Expert Video Camera Drain Inspection in Jupiter | Drainora",
+      "description": "Discover reliable video camera drain inspection services in Jupiter. Identify issues quickly and accurately with our expert solutions.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Drain Cleaning Services tailored for you.",
+          "route": "/services/"
+        },
+        {
+          "name": "Video Camera Drain Inspection in Jupiter",
+          "route": "/services/video-camera-drain-inspection/"
+        }
+      ],
+      "image": "/assets/vendor/pexels-photo-5237888.jpeg",
+      "imageAlt": "A person washing a plate with soap suds at a kitchen sink, emphasizing cleanliness.",
+      "fieldCount": 179
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Drainora",
+      "description": "Find every Drainora service, service area and information page in one clear website directory.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "fieldCount": 13
+    }
+  ],
+  "editorCompatibility": "Raw HTML/CSS; requires a Sitocal HTML adapter. Not the ClearFlow portable-document contract.",
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
+}

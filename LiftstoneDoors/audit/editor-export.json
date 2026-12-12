@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "liftstone-doors",
+  "editablePages": 2,
+  "editableFields": 149,
+  "savedPreviews": 2,
+  "exportedEditedPages": 2,
+  "exportBytes": 5074806,
+  "exportSha256": "f2b67f3d31b4d0c47eda02f721dd3859a3627a22494ac9e2cdea6dc8bdc58cb2",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

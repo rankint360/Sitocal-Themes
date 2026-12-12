@@ -1,0 +1,129 @@
+{
+  "id": "bayforge-commercial",
+  "name": "Bayforge Commercial",
+  "version": "1.1.0",
+  "category": "Commercial overhead doors & loading bays",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Commercial overhead-door systems | Bayforge Commercial",
+      "description": "KEEP THE OPENING WORKING. A loading bay is part of a working site. Give the door, drive and maintenance plan the same attention as the operation around them.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        }
+      ],
+      "image": "/assets/commercial-hero.webp",
+      "imageAlt": "Industrial loading dock with closed overhead bay doors and vehicle approach markings",
+      "fieldCount": 70
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Prepare a site enquiry | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Start with a clear site brief.",
+          "route": "/contact/"
+        }
+      ],
+      "fieldCount": 18
+    },
+    {
+      "file": "loading-bays/index.html",
+      "route": "/loading-bays/",
+      "title": "Loading bays & overhead doors | Bayforge Commercial",
+      "description": "Loading bays & overhead doors. Understand the opening as part of the loading operation.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Loading bays & overhead doors",
+          "route": "/loading-bays/"
+        }
+      ],
+      "image": "/assets/commercial-hero.webp",
+      "imageAlt": "Commercial overhead door operating environment",
+      "fieldCount": 21
+    },
+    {
+      "file": "maintenance/index.html",
+      "route": "/maintenance/",
+      "title": "Planned maintenance | Bayforge Commercial",
+      "description": "Planned maintenance. Start with door and operator identification, available product instructions, site use and previously reported issues.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Planned maintenance",
+          "route": "/maintenance/"
+        }
+      ],
+      "image": "/assets/commercial-forklift.webp",
+      "imageAlt": "Commercial overhead door operating environment",
+      "fieldCount": 38
+    },
+    {
+      "file": "operators/index.html",
+      "route": "/operators/",
+      "title": "Operators & controls | Bayforge Commercial",
+      "description": "Operators & controls. Provide the operator model, available instructions, controls and the fault reported by the site team. Avoid assuming that an operatorâ€¦",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Operators & controls",
+          "route": "/operators/"
+        }
+      ],
+      "image": "/assets/commercial-interior.webp",
+      "imageAlt": "Commercial overhead door operating environment",
+      "fieldCount": 25
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Bayforge Commercial",
+      "description": "Find every Bayforge Commercial service, service area and information page in one clear website directory.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "fieldCount": 6
+    }
+  ],
+  "editorCompatibility": "sitocal.library-project/1 HTML adapter; editable copy, FAQs, table content and metadata",
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
+}

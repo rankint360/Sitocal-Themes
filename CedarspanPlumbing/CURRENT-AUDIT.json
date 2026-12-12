@@ -1,0 +1,32 @@
+{
+  "id": "cedarspan-plumbing",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 53,
+  "currentPages": 55,
+  "responsiveChecks": 165,
+  "editablePages": 54,
+  "profile": {
+    "direction": "Navy-and-burnished-orange neighborhood plumbing firm: branded crew and vehicle photography, clear local service guidance, warm white reading cards and restrained rounded frames.",
+    "accent": "#ac4e22",
+    "ink": "#102d44",
+    "muted": "#41566a",
+    "surface": "#edf1f2",
+    "card": "#ffffff",
+    "line": "#c8d3da",
+    "radius": "18px 18px 6px 18px",
+    "shadow": "0 10px 26px #102d4412",
+    "layout": "cedar",
+    "heading": "inherit",
+    "breakpoint": 1024,
+    "relatedHeading": "Find the right help for your home",
+    "relatedIntro": "Compare plumbing services, practical guidance and the nearby areas served before arranging the next step.",
+    "extraCss": ".cedar-quote p,.cedar-footer-note{font-size:.875rem!important}.cedar-wordmark{color:#102d44}.cedar-wordmark svg{stroke:#93421b}.cedar-quote{border-radius:18px 6px 18px 6px;border-color:#c8d3da}.cedar-quote button{background:#93421b;opacity:1;cursor:pointer}.cedar-accordion{max-width:100%;min-width:0}.cedar-accordion>summary{font-size:1rem;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;gap:1rem}.cedar-accordion .kt-blocks-accordion-title-wrap{min-width:0;white-space:normal}.cedar-accordion .kt-blocks-accordion-icon-trigger{flex:none}.wp-block-cover .wp-block-cover__background{background:#102d44!important;opacity:.62!important}.cedar-mobile{color:#102d44}.cedar-mobile nav a{min-height:44px;display:inline-flex;align-items:center}.premium-related--cedar{border-radius:18px 6px 18px 6px;border-top:3px solid #93421b}.premium-related--cedar .premium-related-grid>a{border-radius:8px}.entry-content table{display:block;overflow-x:auto}.wp-block-cover h1{max-width:22ch;margin-inline:auto}.site-header .header-button{background:#93421b!important}.cedar-footer-note{background:#102d44}@media(max-width:600px){.cedar-accordion>summary{width:100%!important;box-sizing:border-box}.wp-block-cover h1{font-size:clamp(2rem,8vw,3rem)!important}} .cedar-hero-description{font-size:1rem!important;line-height:1.7!important;color:#fff!important;max-width:58ch;margin:1rem auto 1.5rem!important}.kb-row-layout-id53_de54ea-eb .kt-row-column-wrap{min-height:0!important;padding-top:3rem!important;padding-bottom:3rem!important}\nmain .wp-block-button__link{background:#93421b!important;color:#fff!important}.site-header .header-button{color:#fff!important}\n\n:root{--global-palette1:#93421b;--wp--preset--color--palette-1:#93421b;--kb-token--primitive--color--brand--primary:#93421b}\n",
+    "variationPrompts": [
+      "Create a navy-and-warm-white local plumbing theme with technician photography, emergency preparation notes and a clear repair timeline. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a forest-and-brass residential plumbing journal with fixture photo plates, accessible service FAQs and neighborhood service cards. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 6429781,
+  "sourceBytes": 12422463
+}

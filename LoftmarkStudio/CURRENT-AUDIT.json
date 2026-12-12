@@ -1,0 +1,52 @@
+{
+  "id": "loftmark-studio",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 36,
+  "currentPages": 38,
+  "responsiveChecks": 114,
+  "editablePages": 37,
+  "profile": {
+    "direction": "Aubergine-and-porcelain home-comfort atelier: full-height material photographs, serif editorial headings, fine copper rules and clear preparation cards.",
+    "accent": "#8c5d43",
+    "ink": "#402f39",
+    "muted": "#66565e",
+    "surface": "#f0e9e7",
+    "card": "#fffaf7",
+    "line": "#d4c6ca",
+    "radius": "32px 4px 4px 4px",
+    "shadow": "0 14px 28px #402f3912",
+    "layout": "comfort-atelier",
+    "heading": "Georgia,serif",
+    "breakpoint": 1050,
+    "relatedHeading": "Continue your home-comfort plan",
+    "relatedIntro": "Compare insulation choices, review the preparation notes and find local service information for your building.",
+    "extraCss": "body{background:#fffaf7}:root{--primary:#57414e;--primary-dark:#402f39;--primary-text:#402f39;--accent:#8a622d;--accent-hover:#704e24;--text:#402f39;--text-light:#66565e;--bg:#fffaf7;--bg-alt:#f0e9e7;--bg-cream:#f4f2e9;--border:#d4c6ca;--band-bg:#402f39;--band-text:#fffaf7;--band-muted:#dce7df;--cta-bg:#57414e;--cta-text:#fffaf7;--cta-muted:#e1e9e2;--on-dark:#fffaf7}.site-header{background:#402f39}.nav-container{gap:1rem}.logo .lm-wordmark{font-size:1.05rem}.hero-under-banner{background:#f0e9e7!important;padding:3.5rem 0!important;color:#402f39;text-align:left}.hero-under-banner .container{display:grid!important;grid-template-columns:1fr 1fr!important;gap:2rem;align-items:center}.lm-premium-copy h1{font:400 clamp(2.8rem,4.5vw,4.4rem)/1.08 Georgia,serif;color:#402f39}.lm-premium-copy>p{font-size:1.125rem;line-height:1.75;color:#66565e;max-width:45ch}.lm-premium-copy .trust-badges{justify-content:flex-start;gap:.8rem;margin:1.5rem 0}.trust-badge{font-size:.875rem}.lm-premium-photo{margin:0}.lm-premium-photo img{width:100%;height:440px;object-fit:cover;border-radius:8px 64px 8px 8px;outline:0;box-shadow:10px 10px 0 #d1decf}.lm-premium-photo figcaption{font-size:.875rem;line-height:1.6;margin:1.25rem .3rem 0;color:#66565e}.hero-under-banner .hero-form{grid-column:1/-1;width:100%;max-width:none;margin:1rem 0 0;text-align:left;border-radius:8px 28px 8px 8px;padding:1.5rem;background:#fffaf7;box-shadow:none;border:1px solid #d4c6ca}.hero-form form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1rem;align-items:end}.hero-form .lm-demo{grid-column:1/-1;margin:0;font-size:.875rem}.hero-form .form-group{margin:0}.hero-form input,.hero-form button{height:48px}.hero-form h3{margin-top:0}.hero-form>p{font-size:.875rem!important}.card,.review-card{border-radius:8px 28px 8px 8px}.card{border:1px solid #d4c6ca;box-shadow:none}.card:hover{border-color:#7c9b83}.card h3{font-family:Georgia,serif}.premium-photo-notes--comfort-atelier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--comfort-atelier img{width:100%;height:300px;object-fit:cover}.premium-photo-notes--comfort-atelier figcaption{font-size:.875rem;padding:1rem 0;color:#66565e;border-bottom:1px solid #d4c6ca}.lm-mobile{padding-inline:1rem}.lm-mobile summary{padding:.9rem 1rem}.mobile-call-btn{display:none!important}.premium-related--comfort-atelier .premium-related-grid>a{border-radius:4px;border-left:3px solid #8a622d}main p{font-size:max(1rem,1em)}@media(max-width:1050px){.nav-links,.nav-phone,.nav-cta{display:none!important}.lm-mobile{display:block!important;background:#402f39}.hero-under-banner .container{grid-template-columns:1fr!important}.lm-premium-photo img{height:350px}.hero-form form{grid-template-columns:1fr 1fr}.hero-form .form-btn{width:100%}}@media(max-width:550px){.hero-under-banner{padding:2rem 0!important}.hero-form form{grid-template-columns:1fr}.lm-premium-copy h1{font-size:2.7rem}.lm-premium-photo img{height:300px}.hero-form .lm-demo{grid-column:auto}}\n.hero-under-banner h1,.hero-under-banner h2{text-shadow:none!important}.lm-premium-copy>p{text-align:left!important;margin-left:0!important}.lm-demo{font-size:.875rem!important}main p[style*=\"font-size\"]{font-size:.875rem!important}\nmain .section .container>p>.card-link{color:#57414e!important}\n:root{--on-dark:#fffaf7;--on-dark-muted:#e1d6dc;--accent-on-dark:#e9cdbb;--accent-text:#8c5d43;--primary-text:#57414e}.studio-hero{background:#402f39;color:#fffaf7;min-height:610px}.studio-hero h1{font-family:Georgia,serif;font-weight:400;color:#fffaf7;text-shadow:none}.studio-hero-copy p{color:#e9e0e5}.studio-hero-copy .eyebrow{font-size:.875rem;color:#e9cdbb}.studio-hero-copy a{background:#e9cdbb;color:#402f39;border-radius:4px}.studio-hero-photo{margin:1.5rem 1.5rem 1.5rem 0;border-radius:34px 4px 4px 4px}.studio-hero-photo img{outline:0;box-shadow:none;object-position:55% center}.studio-hero-photo figcaption{background:#fffaf7;color:#402f39;border-radius:4px;font-size:.875rem}.studio-ribbon{background:#f0e9e7;color:#66565e;border-color:#d4c6ca;font-size:.875rem}.cards-grid .card{border-radius:4px;border-top:3px solid #8c5d43}.cards-grid .card h3{font-family:Georgia,serif}.premium-related--comfort-atelier .premium-related-grid>a{border-radius:4px;border-left:3px solid #8c5d43}.premium-photo-notes--comfort-atelier figure:nth-child(even) img{border-radius:4px 32px 4px 4px}@media(max-width:900px){.studio-hero-photo{margin:0 1rem 1rem;height:340px}.studio-hero-copy{padding:3rem 1.5rem}.studio-hero-copy h1{font-size:clamp(2.6rem,8vw,4rem)}}\nheader .lm-wordmark,header .lm-wordmark *,footer .lm-wordmark,footer .lm-wordmark *{color:#fffaf7!important}",
+    "photoNotes": {
+      "label": "Insulation materials and installation",
+      "items": [
+        {
+          "src": "/assets/pexels/6124239.jpg",
+          "alt": "Gloved hands working beside pink insulation in a timber wall",
+          "caption": "Wall insulation and the surrounding details"
+        },
+        {
+          "src": "/assets/pexels/38749884.jpg",
+          "alt": "Two workers securing a roofing membrane to timber framing",
+          "caption": "Layers around the roof structure"
+        },
+        {
+          "src": "/assets/pexels/38749885.jpg",
+          "alt": "A worker fastening roofing membrane to the framing",
+          "caption": "Connections and careful preparation"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a porcelain-and-aubergine insulation studio with material close-ups, a building-envelope checklist and clear scope-of-work cards. Retain every editable service and location page and complete SEO exports.",
+      "Create a pale-limestone and copper home-comfort variation with an architectural photo journal, accessible preparation expanders and understated photo motion. Keep all enquiries as offline demonstrations."
+    ]
+  },
+  "deployBytes": 4310397,
+  "sourceBytes": 8284279
+}

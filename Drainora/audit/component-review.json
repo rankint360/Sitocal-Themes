@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Drainora",
+        "html": "<a class=\"flex items-center gap-3 group\" href=\"/\">\n<div class=\"w-9 h-9 rounded-lg bg-linear-to-br from-accent-primary to-accent-secondary flex items-center justify-center transition-transform duration-300 group-hover:scale-110\">\n<svg class=\"w-5 h-5 text-white\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n<path d=\"M13 10V3L4 14h7v7l9-11h-7z\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path>\n</svg>\n</div>\n<span class=\"text-lg font-bold text-foreground hidden sm:block\">Drainora</span>\n</a>"
+      },
+      {
+        "text": "Drainora",
+        "html": "<a class=\"inline-flex items-center gap-2 group mb-6\" href=\"/\">\n<div class=\"min-w-10 min-h-10 rounded-xl bg-linear-to-br from-accent-primary to-accent-secondary flex items-center justify-center\">\n<svg class=\"w-5 h-5 text-white\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n<path d=\"M13 10V3L4 14h7v7l9-11h-7z\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path>\n</svg>\n</div>\n<span class=\"text-xl font-bold text-foreground\">Drainora</span>\n</a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What Our Customers Say",
+        "tag": "SECTION",
+        "id": "testimonials",
+        "class": "relative bg-background py-24 lg:py-32 overflow-hidden text-foreground",
+        "text": "Testimonials What Our Customers Say See what our satisfied clients have to say about our services. \"Drainora provided exceptional service when my drains backed up. Their team was prompt, professional, and resolved my issue quickly!\" S Sarah M. Homeowner",
+        "headings": 1
+      }
+    ],
+    "forms": 1
+  }
+]

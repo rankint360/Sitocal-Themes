@@ -1,0 +1,67 @@
+{
+  "theme": "canopy-harbor-habitat",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "2d35ddbfdcafd61394a574866382205eb8114c9a2f1be6c2bf0cbe3dacba3a99",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "2d35ddbfdcafd61394a574866382205eb8114c9a2f1be6c2bf0cbe3dacba3a99",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "absolute bottom-0 left-1/3 w-72 h-72 bg-secondary rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-4000",
+          "text": "",
+          "right": 418
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "2d35ddbfdcafd61394a574866382205eb8114c9a2f1be6c2bf0cbe3dacba3a99",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "absolute top-0 left-1/4 w-72 h-72 bg-primary rounded-full mix-blend-multiply filter blur-xl animate-blob",
+          "text": "",
+          "right": 368
+        },
+        {
+          "tag": "DIV",
+          "class": "absolute bottom-0 left-1/3 w-72 h-72 bg-secondary rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-4000",
+          "text": "",
+          "right": 395
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

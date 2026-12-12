@@ -1,0 +1,1534 @@
+{
+  "contract": "sitocal.portable-theme/1",
+  "id": "privacy",
+  "path": "/privacy/",
+  "title": "Preview privacy information | ClearFlow",
+  "nodes": [
+    {
+      "id": "privacy-n1",
+      "type": "element",
+      "tag": "html",
+      "attrs": {
+        "lang": "en"
+      },
+      "children": [
+        {
+          "id": "privacy-n2",
+          "type": "element",
+          "tag": "head",
+          "attrs": {},
+          "children": [
+            {
+              "id": "privacy-n3",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "charset": "utf-8"
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n4",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "viewport",
+                "content": "width=device-width,initial-scale=1"
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n5",
+              "type": "element",
+              "tag": "title",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "privacy-n6",
+                  "type": "text",
+                  "value": "Preview privacy information | ClearFlow"
+                }
+              ]
+            },
+            {
+              "id": "privacy-n7",
+              "type": "element",
+              "tag": "meta",
+              "attrs": {
+                "name": "description",
+                "content": "How this demonstration handles form entries."
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n8",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/styles.css"
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n9",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-gallery.css"
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n10",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "stylesheet",
+                "href": "/assets/photo-presentation.css"
+              },
+              "children": []
+            },
+            {
+              "id": "privacy-n11",
+              "type": "element",
+              "tag": "link",
+              "attrs": {
+                "rel": "icon",
+                "href": "/assets/favicon.svg"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "privacy-n12",
+          "type": "element",
+          "tag": "body",
+          "attrs": {
+            "class": "variant-default variant-default variant-default variant-default"
+          },
+          "children": [
+            {
+              "id": "privacy-n13",
+              "type": "element",
+              "tag": "a",
+              "attrs": {
+                "class": "skip",
+                "href": "#main"
+              },
+              "children": [
+                {
+                  "id": "privacy-n14",
+                  "type": "text",
+                  "value": "Skip to content"
+                }
+              ]
+            },
+            {
+              "id": "privacy-n15",
+              "type": "element",
+              "tag": "div",
+              "attrs": {
+                "class": "topbar"
+              },
+              "children": [
+                {
+                  "id": "privacy-n16",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n17",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n18",
+                          "type": "text",
+                          "value": "Local drain & sewer care · Jupiter, Florida"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n19",
+                      "type": "element",
+                      "tag": "span",
+                      "attrs": {
+                        "class": "secondary"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n20",
+                          "type": "text",
+                          "value": "Residential & commercial · "
+                        },
+                        {
+                          "id": "privacy-n21",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n22",
+                              "type": "text",
+                              "value": "Drain & sewer services "
+                            },
+                            {
+                              "id": "privacy-n23",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "aria-hidden": "true"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n24",
+                                  "type": "text",
+                                  "value": "↗"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "privacy-n25",
+              "type": "element",
+              "tag": "header",
+              "attrs": {},
+              "children": [
+                {
+                  "id": "privacy-n26",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap header"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n27",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "aria-label": "ClearFlow home",
+                        "class": "brand",
+                        "href": "/"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n28",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true",
+                            "class": "mark"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n29",
+                              "type": "text",
+                              "value": "≈"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n30",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n31",
+                              "type": "text",
+                              "value": "ClearFlow"
+                            },
+                            {
+                              "id": "privacy-n32",
+                              "type": "element",
+                              "tag": "small",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n33",
+                                  "type": "text",
+                                  "value": "DRAIN & SEWER SPECIALISTS"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n34",
+                      "type": "element",
+                      "tag": "button",
+                      "attrs": {
+                        "aria-controls": "navigation",
+                        "aria-expanded": "false",
+                        "class": "menu"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n35",
+                          "type": "text",
+                          "value": "Menu ☰"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n36",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Main navigation",
+                        "class": "nav",
+                        "id": "navigation"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n37",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n38",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n39",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n40",
+                              "type": "text",
+                              "value": "Services"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n41",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/about/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n42",
+                              "type": "text",
+                              "value": "About us"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n43",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n44",
+                              "type": "text",
+                              "value": "Service areas"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n45",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/contact/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n46",
+                              "type": "text",
+                              "value": "Contact"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n47",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "class": "btn",
+                        "href": "/contact/"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n48",
+                          "type": "text",
+                          "value": "Get an estimate "
+                        },
+                        {
+                          "id": "privacy-n49",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n50",
+                      "type": "element",
+                      "tag": "details",
+                      "attrs": {
+                        "class": "premium-mobile-nav"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n51",
+                          "type": "element",
+                          "tag": "summary",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n52",
+                              "type": "text",
+                              "value": "Menu"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n53",
+                          "type": "element",
+                          "tag": "nav",
+                          "attrs": {
+                            "aria-label": "Mobile navigation"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n54",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n55",
+                                  "type": "text",
+                                  "value": "Home"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n56",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n57",
+                                  "type": "text",
+                                  "value": "Services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n58",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n59",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n60",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n61",
+                                  "type": "text",
+                                  "value": "About"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n62",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n63",
+                                  "type": "text",
+                                  "value": "Contact"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n64",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/site-map/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n65",
+                                  "type": "text",
+                                  "value": "All pages"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "privacy-n66",
+              "type": "element",
+              "tag": "main",
+              "attrs": {
+                "id": "main"
+              },
+              "children": [
+                {
+                  "id": "privacy-n67",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-breadcrumb",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n68",
+                      "type": "element",
+                      "tag": "nav",
+                      "attrs": {
+                        "aria-label": "Breadcrumb"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n69",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n70",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n71",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-hidden": "true"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n72",
+                              "type": "text",
+                              "value": "/"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n73",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {
+                            "aria-current": "page"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n74",
+                              "type": "text",
+                              "value": "A demo that keeps your details local."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "privacy-n75",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "wrap page-intro",
+                    "data-section": "hero"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n76",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "crumb"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n77",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n78",
+                              "type": "text",
+                              "value": "Home"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n79",
+                          "type": "text",
+                          "value": " / Privacy information"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n80",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "eyebrow"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n81",
+                          "type": "text",
+                          "value": "Privacy information"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n82",
+                      "type": "element",
+                      "tag": "h1",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n83",
+                          "type": "text",
+                          "value": "A demo that keeps"
+                        },
+                        {
+                          "id": "privacy-n84",
+                          "type": "element",
+                          "tag": "br",
+                          "attrs": {},
+                          "children": []
+                        },
+                        {
+                          "id": "privacy-n85",
+                          "type": "text",
+                          "value": "your details local."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n86",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n87",
+                          "type": "text",
+                          "value": "This page describes this template preview, not a deployed business privacy policy."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "privacy-n88",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "section wrap legal"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n89",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n90",
+                          "type": "text",
+                          "value": "Demo forms"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n91",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n92",
+                          "type": "text",
+                          "value": "Form entries are used only in your current browser page to demonstrate validation and confirmation. This template does not transmit them or store them in cookies or local storage."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n93",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n94",
+                          "type": "text",
+                          "value": "Hosting"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n95",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n96",
+                          "type": "text",
+                          "value": "The hosting provider may process ordinary request information, such as an IP address, to serve the site. No analytics or third-party tracking scripts are bundled with this theme."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n97",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n98",
+                          "type": "text",
+                          "value": "Before a business launch"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n99",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n100",
+                          "type": "text",
+                          "value": "Replace this demo information with a policy reflecting the actual business, hosting, analytics, integrations, and data handling."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "privacy-n101",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "aria-label": "Illustrative service photographs",
+                    "class": "sc-photo-gallery sc-photo-gallery--compact"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n102",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n103",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Under-sink water filtration tanks and drain connections",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "800",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/12329328.webp",
+                            "width": "1200"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n104",
+                      "type": "element",
+                      "tag": "figure",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n105",
+                          "type": "element",
+                          "tag": "img",
+                          "attrs": {
+                            "alt": "Hands washing dishes at a kitchen sink",
+                            "class": "premium-photo",
+                            "decoding": "async",
+                            "height": "720",
+                            "loading": "lazy",
+                            "src": "/assets/pexels/5237888.webp",
+                            "width": "1080"
+                          },
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "privacy-n106",
+                  "type": "element",
+                  "tag": "section",
+                  "attrs": {
+                    "class": "premium-related premium-related--journal",
+                    "data-section": "content"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n107",
+                      "type": "element",
+                      "tag": "h2",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n108",
+                          "type": "text",
+                          "value": "Plan your drain care"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n109",
+                      "type": "element",
+                      "tag": "p",
+                      "attrs": {},
+                      "children": [
+                        {
+                          "id": "privacy-n110",
+                          "type": "text",
+                          "value": "Compare inspection and cleaning options, or check the areas our team serves."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n111",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "premium-related-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n112",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/locations/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n113",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n114",
+                                  "type": "text",
+                                  "value": "Close to home. Ready for your neighborhood."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n115",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n116",
+                                  "type": "text",
+                                  "value": "Drain-care information for Palm Beach County communities."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n117",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n118",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n119",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/drain-repair-and-replacement/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n120",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n121",
+                                  "type": "text",
+                                  "value": "Restore the flow. Protect your home."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n122",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n123",
+                                  "type": "text",
+                                  "value": "Practical repair options for damaged or deteriorating drainage pipes."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n124",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n125",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n126",
+                          "type": "element",
+                          "tag": "a",
+                          "attrs": {
+                            "href": "/services/hydro-jetting/"
+                          },
+                          "children": [
+                            {
+                              "id": "privacy-n127",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n128",
+                                  "type": "text",
+                                  "value": "A deeper clean for your pipes."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n129",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n130",
+                                  "type": "text",
+                                  "value": "High-pressure water clears stubborn buildup when the pipe condition allows."
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n131",
+                              "type": "element",
+                              "tag": "span",
+                              "attrs": {
+                                "class": "premium-route-label"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n132",
+                                  "type": "text",
+                                  "value": "View page"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "privacy-n133",
+              "type": "element",
+              "tag": "footer",
+              "attrs": {
+                "class": "footer"
+              },
+              "children": [
+                {
+                  "id": "privacy-n134",
+                  "type": "element",
+                  "tag": "div",
+                  "attrs": {
+                    "class": "wrap"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n135",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "footer-grid"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n136",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n137",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "aria-label": "ClearFlow home",
+                                "class": "brand",
+                                "href": "/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n138",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {
+                                    "aria-hidden": "true",
+                                    "class": "mark"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "privacy-n139",
+                                      "type": "text",
+                                      "value": "≈"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "privacy-n140",
+                                  "type": "element",
+                                  "tag": "span",
+                                  "attrs": {},
+                                  "children": [
+                                    {
+                                      "id": "privacy-n141",
+                                      "type": "text",
+                                      "value": "ClearFlow"
+                                    },
+                                    {
+                                      "id": "privacy-n142",
+                                      "type": "element",
+                                      "tag": "small",
+                                      "attrs": {},
+                                      "children": [
+                                        {
+                                          "id": "privacy-n143",
+                                          "type": "text",
+                                          "value": "DRAIN & SEWER SPECIALISTS"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n144",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n145",
+                                  "type": "text",
+                                  "value": "Clear drains. Clear answers."
+                                },
+                                {
+                                  "id": "privacy-n146",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "privacy-n147",
+                                  "type": "text",
+                                  "value": "Drain cleaning, inspection and repair."
+                                },
+                                {
+                                  "id": "privacy-n148",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "privacy-n149",
+                                  "type": "text",
+                                  "value": "Jupiter & Palm Beach County, Florida."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n150",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n151",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n152",
+                                  "type": "text",
+                                  "value": "Explore"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n153",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/about/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n154",
+                                  "type": "text",
+                                  "value": "About us"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n155",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n156",
+                                  "type": "text",
+                                  "value": "Our services"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n157",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/locations/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n158",
+                                  "type": "text",
+                                  "value": "Service areas"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n159",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/contact/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n160",
+                                  "type": "text",
+                                  "value": "Get an estimate"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n161",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n162",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n163",
+                                  "type": "text",
+                                  "value": "Drain care"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n164",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/commercial-drain-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n165",
+                                  "type": "text",
+                                  "value": "Commercial Drain Cleaning"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n166",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/drain-snaking/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n167",
+                                  "type": "text",
+                                  "value": "Drain Snaking"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n168",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/hydro-jetting/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n169",
+                                  "type": "text",
+                                  "value": "Hydro Jetting"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n170",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/services/sewer-line-cleaning/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n171",
+                                  "type": "text",
+                                  "value": "Sewer Line Cleaning"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n172",
+                          "type": "element",
+                          "tag": "div",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n173",
+                              "type": "element",
+                              "tag": "h3",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n174",
+                                  "type": "text",
+                                  "value": "Based in Jupiter"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n175",
+                              "type": "element",
+                              "tag": "p",
+                              "attrs": {},
+                              "children": [
+                                {
+                                  "id": "privacy-n176",
+                                  "type": "text",
+                                  "value": "Palm Beach County"
+                                },
+                                {
+                                  "id": "privacy-n177",
+                                  "type": "element",
+                                  "tag": "br",
+                                  "attrs": {},
+                                  "children": []
+                                },
+                                {
+                                  "id": "privacy-n178",
+                                  "type": "text",
+                                  "value": "Florida"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n179",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/privacy/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n180",
+                                  "type": "text",
+                                  "value": "Privacy information"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "privacy-n181",
+                              "type": "element",
+                              "tag": "a",
+                              "attrs": {
+                                "href": "/terms/"
+                              },
+                              "children": [
+                                {
+                                  "id": "privacy-n182",
+                                  "type": "text",
+                                  "value": "Demo terms"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "privacy-n183",
+                      "type": "element",
+                      "tag": "div",
+                      "attrs": {
+                        "class": "bottom"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n184",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n185",
+                              "type": "text",
+                              "value": "© 2026 ClearFlow"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "privacy-n186",
+                          "type": "element",
+                          "tag": "span",
+                          "attrs": {},
+                          "children": [
+                            {
+                              "id": "privacy-n187",
+                              "type": "text",
+                              "value": "Demonstration website · No live bookings."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "privacy-n188",
+                  "type": "element",
+                  "tag": "nav",
+                  "attrs": {
+                    "aria-label": "Website directory",
+                    "class": "premium-footer-nav"
+                  },
+                  "children": [
+                    {
+                      "id": "privacy-n189",
+                      "type": "element",
+                      "tag": "a",
+                      "attrs": {
+                        "href": "/site-map/"
+                      },
+                      "children": [
+                        {
+                          "id": "privacy-n190",
+                          "type": "text",
+                          "value": "Browse all pages"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "privacy-n67",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "privacy-n75",
+      "type": "hero",
+      "label": "hero",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "privacy-n88",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "privacy-n101",
+      "type": "content",
+      "label": "Content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    },
+    {
+      "id": "privacy-n106",
+      "type": "content",
+      "label": "content",
+      "canMove": true,
+      "canDuplicate": true,
+      "canHide": true
+    }
+  ],
+  "metadata": [
+    {
+      "kind": "title",
+      "nodeId": "privacy-n6",
+      "property": "value"
+    },
+    {
+      "kind": "description",
+      "nodeId": "privacy-n7",
+      "property": "attrs.content"
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Canopy Harbor",
+      "description": "",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Canopy Harbor | Trusted Pest Control in Miami",
+      "description": "Discover Canopy Harbor, your reliable partner for effective pest control solutions in Miami. Learn about our expertise, mission, and dedicated team.",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/da03345690.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f51f2edcf2.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/21ed05c673.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/18a9479ebc.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/04c2075086.jpg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e1d2599a6f.jpg"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Canopy Harbor - Reliable Pest Control in Miami",
+      "description": "Get in touch with Canopy Harbor for expert pest control services in Miami. We're here to help you with all your pest issues!",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control Miami | Affordable & Eco-Friendly Solutions",
+      "description": "Canopy Harbor offers the best pest control services in Miami, providing affordable and eco-friendly solutions for all your pest problems. Contact us for emergency pest control!",
+      "images": 10,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/coconut-grove/index.html",
+      "route": "/locations/coconut-grove/",
+      "title": "Expert Pest Control Services in Coconut Grove | Canopy Harbor",
+      "description": "Canopy Harbor offers reliable pest control services in Coconut Grove, including termite control, rodent control, bed bug treatment, and more. Call us today!",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/coral-gables/index.html",
+      "route": "/locations/coral-gables/",
+      "title": "Expert Pest Control Services in Coral Gables | Canopy Harbor",
+      "description": "Canopy Harbor offers comprehensive pest control services in Coral Gables, specializing in termite control, rodent control, bed bug treatment, and more. Trust our local expertise.",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1688580880.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/downtown-miami/index.html",
+      "route": "/locations/downtown-miami/",
+      "title": "Expert Pest Control Services in Downtown Miami | Canopy Harbor",
+      "description": "Canopy Harbor offers top-notch pest control services in Downtown Miami, specializing in termite control, rodent control, bed bug treatment, and more. Trust our local experts to keep your home pest-free.",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f17adb64c1.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f17adb64c1.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "",
+      "description": "",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-title"
+        },
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/little-havana/index.html",
+      "route": "/locations/little-havana/",
+      "title": "Expert Pest Control in Little Havana | Canopy Harbor",
+      "description": "Discover reliable pest control services in Little Havana. Canopy Harbor offers tailored solutions for termites, rodents, bed bugs, and more. Call us today!",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f17adb64c1.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/wynwood/index.html",
+      "route": "/locations/wynwood/",
+      "title": "Wynwood Pest Control Services | Canopy Harbor",
+      "description": "Expert pest control services in Wynwood. From termite control to mosquito management, Canopy Harbor ensures your home is pest-free with trusted local expertise.",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f17adb64c1.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/ant-control/index.html",
+      "route": "/services/ant-control/",
+      "title": "Expert Ant Control Services in Miami | Canopy Harbor",
+      "description": "Canopy Harbor offers reliable and effective ant control services in Miami. Protect your home from ant infestations with our expert solutions.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b8dbac3755.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/bed-bug-treatment/index.html",
+      "route": "/services/bed-bug-treatment/",
+      "title": "Expert Bed Bug Treatment in Miami | Canopy Harbor",
+      "description": "Get reliable and effective bed bug treatment services in Miami. Trust Canopy Harbor for comprehensive pest control solutions tailored to your needs.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b8dbac3755.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1688580880.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/bee-and-wasp-removal/index.html",
+      "route": "/services/bee-and-wasp-removal/",
+      "title": "Expert Bee and Wasp Removal in Miami | Canopy Harbor",
+      "description": "Professional bee and wasp removal services in Miami. Trust Canopy Harbor for safe and effective solutions to protect your home and family.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b8dbac3755.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1688580880.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/cockroach-control/index.html",
+      "route": "/services/cockroach-control/",
+      "title": "Expert Cockroach Control Services in Miami | Canopy Harbor",
+      "description": "Canopy Harbor offers reliable cockroach control services in Miami. Protect your home from roaches with our expert pest control solutions.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/1688580880.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/f17adb64c1.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/flea-and-tick-control/index.html",
+      "route": "/services/flea-and-tick-control/",
+      "title": "Flea and Tick Control in Miami | Canopy Harbor",
+      "description": "Get effective flea and tick control services in Miami to protect your home and pets. Trust Canopy Harbor for expert pest management solutions.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Services in Miami | Canopy Harbor",
+      "description": "Explore our comprehensive pest control services in Miami, including termite control, rodent control, and more. Learn how Canopy Harbor can help you today!",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/mosquito-control/index.html",
+      "route": "/services/mosquito-control/",
+      "title": "Expert Mosquito Control Services in Miami | Canopy Harbor",
+      "description": "Protect your home and family from mosquitoes with Canopy Harbor' expert mosquito control services in Miami. Safe, effective, and locally trusted.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/rodent-control/index.html",
+      "route": "/services/rodent-control/",
+      "title": "Expert Rodent Control Services in Miami | Canopy Harbor",
+      "description": "Protect your home from rodents with expert rodent control services from Canopy Harbor in Miami. Get fast, effective solutions tailored to your needs.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/spider-control/index.html",
+      "route": "/services/spider-control/",
+      "title": "Expert Spider Control in Miami | Canopy Harbor",
+      "description": "Get professional spider control services in Miami. Protect your home from harmful spiders with Canopy Harbor. Call today for a free consultation!",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/7d2f61b0d7.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/termite-control/index.html",
+      "route": "/services/termite-control/",
+      "title": "Expert Termite Control Services in Miami | Canopy Harbor",
+      "description": "Protect your home from termites with Canopy Harbor' expert termite control services in Miami. Trust our experienced team for effective and reliable solutions.",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/ccf3739b0b.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/482f30651d.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/e0493ced4b.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Canopy Harbor",
+      "description": "",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 21,
+  "issueCount": 122,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [
+    "sitemap.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

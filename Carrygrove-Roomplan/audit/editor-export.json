@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "carrygrove-roomplan",
+  "editablePages": 21,
+  "editableFields": 2285,
+  "savedPreviews": 21,
+  "exportedEditedPages": 21,
+  "exportBytes": 5814613,
+  "exportSha256": "eca2a6674a2a136f1b81d86f731161642f1f17870b51902bd9dbfa283c55f9fe",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

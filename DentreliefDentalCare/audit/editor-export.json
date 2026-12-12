@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "dentrelief-dental-care",
+  "editablePages": 4407,
+  "editableFields": 232228,
+  "savedPreviews": 4407,
+  "exportedEditedPages": 4407,
+  "exportBytes": 43983790,
+  "exportSha256": "54161c27c91e00d02eccc94efe782ad0908d0c7cbdd599f4829a2ebb2d4587da",
+  "legacyVersion": "1.1.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

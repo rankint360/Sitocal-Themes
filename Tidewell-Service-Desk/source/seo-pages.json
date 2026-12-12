@@ -1,0 +1,745 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Tidewell Service Desk",
+    "description": "Explore Page not found. Find service details, preparation guidance and related information from Tidewell Service Desk.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "About Tidewell Service Desk | Naples, FL",
+    "description": "Discover Plumbing Services Naples FL, providing reliable plumbing solutions since 2014. Trust our licensed team for all your plumbing needs in Naples.",
+    "label": "About Plumbing Services Naples FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "About Plumbing Services Naples FL",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "blog/5-tips-for-finding-reliable-commercial-plumbing-services-in-naples/index.html",
+    "route": "/blog/5-tips-for-finding-reliable-commercial-plumbing-services-in-naples/",
+    "title": "5 Tips for Finding Reliable Commercial Plumbing Naples FL",
+    "description": "Discover essential tips for finding reliable commercial plumbing services in Naples, FL. Ensure your business plumbing needs are met with quality.",
+    "label": "5 tips for finding reliable commercial plumbing services in Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "5 tips for finding reliable commercial plumbing services in Naples",
+        "route": "/blog/5-tips-for-finding-reliable-commercial-plumbing-services-in-naples/"
+      }
+    ],
+    "image": "/assets/images/gen/close-up-of-a-skilled-worker-welding-steel-pipes-764a3826.webp",
+    "imageAlt": "Close-up of a skilled worker welding steel pipes in an industrial setting, showcasing expertise and safety gear."
+  },
+  {
+    "file": "blog/common-plumbing-issues-in-aqualane-shores-and-solutions/index.html",
+    "route": "/blog/common-plumbing-issues-in-aqualane-shores-and-solutions/",
+    "title": "Common Plumbing Issues Aqualane Shores FL | Naples",
+    "description": "Explore common plumbing issues in Aqualane Shores FL and effective solutions. Get expert plumbing tips and services from Tidewell Service Desk.",
+    "label": "Common plumbing issues in Aqualane Shores and solutions",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "Common plumbing issues in Aqualane Shores and solutions",
+        "route": "/blog/common-plumbing-issues-in-aqualane-shores-and-solutions/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "blog/how-to-maintain-your-plumbing-system-in-old-naples/index.html",
+    "route": "/blog/how-to-maintain-your-plumbing-system-in-old-naples/",
+    "title": "Plumbing Maintenance Old Naples FL: Essential Tips",
+    "description": "Learn effective plumbing maintenance tips for Old Naples FL to keep your system running smoothly and prevent costly repairs.",
+    "label": "How to maintain your plumbing system inOld Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "How to maintain your plumbing system inOld Naples",
+        "route": "/blog/how-to-maintain-your-plumbing-system-in-old-naples/"
+      }
+    ],
+    "image": "/assets/images/gen/technician-inspects-and-repairs-a-heating-system-5548ea9a.webp",
+    "imageAlt": "Technician inspects and repairs a heating system in an industrial workshop setting."
+  },
+  {
+    "file": "blog/index.html",
+    "route": "/blog/",
+    "title": "Blog | Tidewell Service Desk",
+    "description": "Tips, guides and local insights about Plumbing Services in Naples from Tidewell Service Desk.",
+    "label": "Plumbing Services insightsfor Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      }
+    ],
+    "image": "/assets/images/gen/handyman-standing-on-a-ladder-with-tool-belt-rep-fd9e71a8.webp",
+    "imageAlt": "Handyman standing on a ladder with tool belt, repairing outdoors with visible tools."
+  },
+  {
+    "file": "blog/the-top-3-signs-you-need-sewer-line-services-in-naples/index.html",
+    "route": "/blog/the-top-3-signs-you-need-sewer-line-services-in-naples/",
+    "title": "Top Signs You Need Sewer Line Services in Naples",
+    "description": "Discover the top signs of sewer line issues in Naples, FL. Learn how to identify problems and when to seek sewer line services.",
+    "label": "The top 3 signs you need sewer line services in Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "The top 3 signs you need sewer line services in Naples",
+        "route": "/blog/the-top-3-signs-you-need-sewer-line-services-in-naples/"
+      }
+    ],
+    "image": "/assets/images/gen/stacked-concrete-pipes-in-an-outdoor-storage-are-b5a8fff5.webp",
+    "imageAlt": "Stacked concrete pipes in an outdoor storage area surrounded by grass."
+  },
+  {
+    "file": "blog/why-is-my-drain-making-gurgling-sounds-in-naples/index.html",
+    "route": "/blog/why-is-my-drain-making-gurgling-sounds-in-naples/",
+    "title": "Gurgling Drain Issues Naples FL: Causes & Solutions",
+    "description": "Discover why your drain is gurgling in Naples, FL, and learn effective solutions for gurgling drain issues.",
+    "label": "Why is my drain making gurgling soundsin Naples?",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "Why is my drain making gurgling soundsin Naples?",
+        "route": "/blog/why-is-my-drain-making-gurgling-sounds-in-naples/"
+      }
+    ],
+    "image": "/assets/images/gen/two-construction-workers-fitting-red-tubing-on-a-860b5edb.webp",
+    "imageAlt": "Two construction workers fitting red tubing on a brick wall at a construction site."
+  },
+  {
+    "file": "blog/why-is-my-toilet-continuously-running-in-naples/index.html",
+    "route": "/blog/why-is-my-toilet-continuously-running-in-naples/",
+    "title": "Toilet Running Issues Naples FL: Causes & Solutions",
+    "description": "Discover why your toilet is running continuously in Naples FL and explore effective solutions to fix toilet running issues.",
+    "label": "Why is my toilet continuously runningin Naples?",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "Why is my toilet continuously runningin Naples?",
+        "route": "/blog/why-is-my-toilet-continuously-running-in-naples/"
+      }
+    ],
+    "image": "/assets/images/gen/handyman-standing-on-a-ladder-with-tool-belt-rep-fd9e71a8.webp",
+    "imageAlt": "Handyman standing on a ladder with tool belt, repairing outdoors with visible tools."
+  },
+  {
+    "file": "blog/why-regular-drain-cleaning-is-important-for-your-home/index.html",
+    "route": "/blog/why-regular-drain-cleaning-is-important-for-your-home/",
+    "title": "Importance of Drain Cleaning Naples FL | Tidewell Service Desk",
+    "description": "Discover the importance of drain cleaning in Naples, FL. Regular maintenance prevents clogs and costly repairs.",
+    "label": "Why regular drain cleaning is important foryour home",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Plumbing Services insightsfor Naples",
+        "route": "/blog/"
+      },
+      {
+        "name": "Why regular drain cleaning is important foryour home",
+        "route": "/blog/why-regular-drain-cleaning-is-important-for-your-home/"
+      }
+    ],
+    "image": "/assets/images/gen/from-above-of-crop-anonymous-person-in-yellow-ru-221ddc76.webp",
+    "imageAlt": "From above of crop anonymous person in yellow rubber protective glove using sponge and detergent for washing white sink in bathroom"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Contact Plumbing Services Naples | Plumbing Contractor in",
+    "description": "For urgent Plumbing Services Naples FL, call us at +(239) 555-0142. We respond quickly to your needs, ensuring you get the help you need.",
+    "label": "Contact Plumbing Services Naples FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Contact Plumbing Services Naples FL",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Plumbing Services Naples FL | Plumbing Contractor in Naples",
+    "description": "For reliable Plumbing Services Naples FL and affordable Plumbing Contractor in Naples, trust our experts for all your plumbing needs. Contact us today!",
+    "label": "Start with the fixture that changed.",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Service Areas — Naples & Surrounding Areas | Tidewell Service Desk",
+    "description": "Tidewell Service Desk proudly serve Naples & Surrounding Areas. See every area we cover for plumbing services services.",
+    "label": "Areas We Serve\n          in Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/plumbing-services-in-aqualane-shores/index.html",
+    "route": "/locations/plumbing-services-in-aqualane-shores/",
+    "title": "Plumbing Services Aqualane Shores | Plumbing Contractor in",
+    "description": "Plumbing Services in Aqualane Shores offer reliable solutions for all your plumbing needs. Trust our Aqualane Shores Plumbing Contractor for quality service.",
+    "label": "Plumbing Services in Aqualane Shores",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Aqualane Shores",
+        "route": "/locations/plumbing-services-in-aqualane-shores/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/plumbing-services-in-coquina-sands/index.html",
+    "route": "/locations/plumbing-services-in-coquina-sands/",
+    "title": "Plumbing Services Coquina Sands | Plumbing Contractor in",
+    "description": "Plumbing Services in Coquina Sands are available for all your needs, including emergency plumbing services. Trust our local experts today!",
+    "label": "Plumbing Services in Coquina Sands",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Coquina Sands",
+        "route": "/locations/plumbing-services-in-coquina-sands/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/plumbing-services-in-east-naples/index.html",
+    "route": "/locations/plumbing-services-in-east-naples/",
+    "title": "Plumbing Services East Naples | Plumbing Contractor in East",
+    "description": "Plumbing Services in East Naples provide reliable solutions for all your plumbing needs. Trust our emergency plumbing services in East Naples today!",
+    "label": "Plumbing Services in East Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in East Naples",
+        "route": "/locations/plumbing-services-in-east-naples/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/plumbing-services-in-golden-gate/index.html",
+    "route": "/locations/plumbing-services-in-golden-gate/",
+    "title": "Plumbing Services Golden Gate | Plumbing Contractor in",
+    "description": "Plumbing Services in Golden Gate are available for all your needs, including Emergency Plumbing Services. Trust our local experts today!",
+    "label": "Plumbing Services in Golden Gate",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Golden Gate",
+        "route": "/locations/plumbing-services-in-golden-gate/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/plumbing-services-in-moorings/index.html",
+    "route": "/locations/plumbing-services-in-moorings/",
+    "title": "Plumbing Services Moorings | Plumbing Contractor in Moorings",
+    "description": "Plumbing Services in Moorings are essential for maintaining your home's plumbing systems. Contact us for reliable Plumbing Contractor in Moorings today!",
+    "label": "Plumbing Services in Moorings",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Moorings",
+        "route": "/locations/plumbing-services-in-moorings/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/plumbing-services-in-naples-park/index.html",
+    "route": "/locations/plumbing-services-in-naples-park/",
+    "title": "Plumbing Services Naples Park | Plumbing Contractor in",
+    "description": "Plumbing Services in Naples Park are essential for maintaining your home. We provide reliable emergency plumbing services in Naples Park. Contact us today!",
+    "label": "Plumbing Services in Naples Park",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Naples Park",
+        "route": "/locations/plumbing-services-in-naples-park/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/plumbing-services-in-north-naples/index.html",
+    "route": "/locations/plumbing-services-in-north-naples/",
+    "title": "Plumbing Services North Naples | Plumbing Contractor in",
+    "description": "Plumbing Services in North Naples are essential for homeowners. Our Emergency Plumbing Services ensure quick solutions to your plumbing issues in North Naples.",
+    "label": "Plumbing Services in North Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in North Naples",
+        "route": "/locations/plumbing-services-in-north-naples/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/plumbing-services-in-old-naples/index.html",
+    "route": "/locations/plumbing-services-in-old-naples/",
+    "title": "Plumbing Services Old Naples | Plumbing Contractor in Old",
+    "description": "Plumbing Services in Old Naples offer reliable solutions for all your plumbing needs, including Emergency Plumbing Services. Contact us today!",
+    "label": "Plumbing Services in Old Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Old Naples",
+        "route": "/locations/plumbing-services-in-old-naples/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/plumbing-services-in-pelican-bay/index.html",
+    "route": "/locations/plumbing-services-in-pelican-bay/",
+    "title": "Plumbing Services Pelican Bay | Plumbing Contractor in",
+    "description": "Plumbing Services in Pelican Bay are available for all your plumbing needs, including emergency plumbing services. Contact us today!",
+    "label": "Plumbing Services in Pelican Bay",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Pelican Bay",
+        "route": "/locations/plumbing-services-in-pelican-bay/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/plumbing-services-in-vanderbilt-beach/index.html",
+    "route": "/locations/plumbing-services-in-vanderbilt-beach/",
+    "title": "Plumbing Services Vanderbilt Beach | Plumbing Contractor in",
+    "description": "Plumbing Services in Vanderbilt Beach are available for all your needs, including emergency plumbing services. Trust our local experts today!",
+    "label": "Plumbing Services in Vanderbilt Beach",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve\n          in Naples",
+        "route": "/locations/"
+      },
+      {
+        "name": "Plumbing Services in Vanderbilt Beach",
+        "route": "/locations/plumbing-services-in-vanderbilt-beach/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "privacy-policy/index.html",
+    "route": "/privacy-policy/",
+    "title": "Privacy Policy | Tidewell Service Desk",
+    "description": "Read our privacy policy to understand how Tidewell Service Desk collects, uses, and protects your information.",
+    "label": "Privacy Policy",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Privacy Policy",
+        "route": "/privacy-policy/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/commercial-plumbing/index.html",
+    "route": "/services/commercial-plumbing/",
+    "title": "Commercial Plumbing Naples | Business Plumbing Services in",
+    "description": "Commercial Plumbing Naples FL offers reliable Business Plumbing Services Naples for local businesses. Contact us today for expert solutions.",
+    "label": "Commercial Plumbing Naples FL for Your Business Needs",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Commercial Plumbing Naples FL for Your Business Needs",
+        "route": "/services/commercial-plumbing/"
+      }
+    ],
+    "image": "/assets/images/gen/a-neat-installation-of-gas-meters-mounted-on-an-2127b3bf.webp",
+    "imageAlt": "A neat installation of gas meters mounted on an exterior wall in an urban setting."
+  },
+  {
+    "file": "services/drain-cleaning/index.html",
+    "route": "/services/drain-cleaning/",
+    "title": "Drain Cleaning Naples | Drain Unclogging Services in Naples",
+    "description": "Drain Cleaning Naples FL is essential for maintaining clear pipes. We offer affordable Drain Unclogging Services Naples to keep your home running smoothly.",
+    "label": "Drain Cleaning Naples FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Drain Cleaning Naples FL",
+        "route": "/services/drain-cleaning/"
+      }
+    ],
+    "image": "/assets/images/gen/from-above-of-crop-anonymous-person-in-yellow-ru-221ddc76.webp",
+    "imageAlt": "From above of crop anonymous person in yellow rubber protective glove using sponge and detergent for washing white sink in bathroom"
+  },
+  {
+    "file": "services/emergency-plumbing-services/index.html",
+    "route": "/services/emergency-plumbing-services/",
+    "title": "Emergency Plumbing Services Naples | 24/7 Plumbing Services",
+    "description": "Emergency Plumbing Services Naples FL are available 24/7 for urgent plumbing issues. Count on our expert team for reliable solutions in Naples.",
+    "label": "Emergency Plumbing Services Naples FL",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Emergency Plumbing Services Naples FL",
+        "route": "/services/emergency-plumbing-services/"
+      }
+    ],
+    "image": "/assets/images/gen/outdoor-fire-hydrant-and-hoses-against-a-brick-w-883354a8.webp",
+    "imageAlt": "Outdoor fire hydrant and hoses against a brick wall, emphasizing fire safety."
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Plumbing Services Naples FL | Tidewell Service Desk",
+    "description": "Explore our Plumbing Services Naples FL for reliable solutions. Contact us for all your plumbing needs in Naples today!",
+    "label": "Our Plumbing Services\n          in Naples",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/12880833.webp",
+    "imageAlt": "Workers examining an exposed water pipe"
+  },
+  {
+    "file": "services/residential-plumbing/index.html",
+    "route": "/services/residential-plumbing/",
+    "title": "Residential Plumbing Naples | Home Plumbing Services in",
+    "description": "Residential Plumbing Naples FL offers reliable home plumbing services in Naples. Get expert help for your plumbing needs today!",
+    "label": "Residential Plumbing Naples FL for your home",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Residential Plumbing Naples FL for your home",
+        "route": "/services/residential-plumbing/"
+      }
+    ],
+    "image": "/assets/images/gen/detailed-close-up-of-a-metal-faucet-mounted-on-a-7db8baf1.webp",
+    "imageAlt": "Detailed close-up of a metal faucet mounted on an exterior wall with visible textures."
+  },
+  {
+    "file": "services/sewer-line-services/index.html",
+    "route": "/services/sewer-line-services/",
+    "title": "Sewer Line Services Naples | Sewer Repair Solutions in",
+    "description": "Sewer Line Services Naples FL are essential for maintaining your plumbing system. We offer reliable Sewer Repair Solutions Naples to keep your home safe.",
+    "label": "Sewer Line Services Naples FL for your home",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Sewer Line Services Naples FL for your home",
+        "route": "/services/sewer-line-services/"
+      }
+    ],
+    "image": "/assets/images/gen/close-up-of-a-wet-manhole-cover-on-a-rainy-urban-088f8205.webp",
+    "imageAlt": "Close-up of a wet manhole cover on a rainy urban street, reflecting light."
+  },
+  {
+    "file": "services/water-heater-installation-and-repair/index.html",
+    "route": "/services/water-heater-installation-and-repair/",
+    "title": "Water Heater Installation and Repair Naples | Water Heating",
+    "description": "Water Heater Services Naples FL ensures reliable heating solutions. Get affordable Water Heater Installation Naples for your home today!",
+    "label": "Water Heater Services Naples FL for your home",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Plumbing Services\n          in Naples",
+        "route": "/services/"
+      },
+      {
+        "name": "Water Heater Services Naples FL for your home",
+        "route": "/services/water-heater-installation-and-repair/"
+      }
+    ],
+    "image": "/assets/images/gen/detailed-view-of-industrial-steel-pipes-and-a-ga-759ddaf2.webp",
+    "imageAlt": "Detailed view of industrial steel pipes and a gas meter on a brick wall."
+  },
+  {
+    "file": "sitemap.html",
+    "route": "/sitemap.html",
+    "title": "Page index | Tidewell Service Desk",
+    "description": "Explore Page index. Find service details, preparation guidance and related information from Tidewell Service Desk.",
+    "label": "Page index",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page index",
+        "route": "/sitemap.html"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Tidewell Service Desk",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

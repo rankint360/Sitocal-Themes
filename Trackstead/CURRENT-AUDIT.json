@@ -1,0 +1,52 @@
+{
+  "id": "trackstead",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 20,
+  "profile": {
+    "direction": "Timber-green and limestone garage-door journal: architectural property photographs, quiet serif headings and practical repair guidance.",
+    "accent": "#7d6040",
+    "ink": "#2c3c30",
+    "muted": "#526154",
+    "surface": "#edf0e6",
+    "card": "#fcfaf4",
+    "line": "#d0d7c9",
+    "radius": "6px 28px 6px 6px",
+    "shadow": "0 12px 28px #2c3c3010",
+    "layout": "garage-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 1050,
+    "relatedHeading": "Keep the garage door working safely",
+    "relatedIntro": "Compare repair and installation options, review preparation guidance and check the service area.",
+    "extraCss": "body{background:#fcfaf4}:root{--primary:#c9b28d;--primary-foreground:#2c3c30;--background:#fcfaf4;--foreground:#2c3c30;--card:#fffdf8;--card-foreground:#2c3c30;--muted:#edf0e6;--muted-foreground:#526154;--border:#d0d7c9}.track-header{position:sticky;top:0;z-index:100;background:#fcfaf4;border-bottom:1px solid #d0d7c9;color:#2c3c30}.track-header-inner{width:min(1180px,calc(100% - 2rem));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}.track-brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:#2c3c30;max-width:230px}.track-brand span{font-size:1.1rem!important;white-space:normal!important;max-width:none!important}.track-desktop-nav{display:flex;align-items:center;gap:1rem;font-size:.95rem}.track-desktop-nav>a{color:#2c3c30;text-decoration:none}.track-nav-drop{position:relative}.track-nav-drop summary{cursor:pointer;padding:.75rem 0}.track-nav-panel{position:absolute;top:100%;left:0;width:280px;max-height:65vh;overflow:auto;background:#fcfaf4;border:1px solid #d0d7c9;box-shadow:0 12px 28px #2c3c3015;padding:.75rem;z-index:150;display:grid;gap:.25rem}.track-nav-panel a{display:block;padding:.6rem;color:#2c3c30;text-decoration:none}.track-call{padding:.8rem 1rem;background:#2c3c30;color:white!important;border-radius:6px;text-decoration:none}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{color:#2c3c30;background:#edf0e6}.premium-mobile-nav nav{background:#fcfaf4}.track-photo-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4rem;width:min(1180px,calc(100% - 3rem));margin:auto;padding:4rem 0;background:#fcfaf4;color:#2c3c30}.track-hero-copy h1{font-family:Georgia,serif!important;font-weight:400!important;color:#2c3c30!important;-webkit-text-fill-color:#2c3c30!important;background:none!important;font-size:clamp(2.7rem,4.5vw,4.7rem);line-height:1.06;max-width:16ch;letter-spacing:-.04em}.track-hero-copy p{color:#526154!important;font-size:1.1rem;line-height:1.8}.track-hero-copy .hero__tag{color:#526154!important;font-size:.875rem}.track-hero-copy a{background:#2c3c30;color:#fff;border-radius:6px;box-shadow:none;padding:1rem 1.2rem}.track-hero-photo{margin:0}.track-hero-photo img{width:100%;height:530px;object-fit:cover;border-radius:6px 90px 6px 6px!important;box-shadow:none;outline:0}.track-hero-photo figcaption{padding:1rem 0;color:#526154;font-size:.875rem;border-bottom:1px solid #7d6040}.track-avatar{display:inline-grid;place-items:center;width:3rem;height:3rem;border:1px solid #a6b39e;border-radius:50%;font:1.3rem Georgia,serif;color:#526154;background:#fcfaf4}.premium-photo-notes--garage-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--garage-journal img{width:100%;height:270px;object-fit:cover}.premium-photo-notes--garage-journal figcaption{padding:1rem 0;color:#526154;border-bottom:1px solid #7d6040}#mobileSidebar,#sidebarOverlay{display:none!important}main p.text-xs{font-size:.875rem!important}[data-article-toc]{display:block!important;position:static!important;max-width:100%}@media(max-width:1050px){.track-desktop-nav,.track-call{display:none!important}.track-photo-hero{grid-template-columns:1fr;gap:2rem;padding:3rem 0}.track-hero-photo img{height:360px}.track-brand{max-width:240px}.track-header-inner{gap:.5rem}.premium-mobile-nav{margin-left:auto}}.track-brand span{color:#2c3c30!important}[data-track-dark-copy]{color:#d0d7c9!important}.track-hero-copy .btn-row{justify-content:flex-start}",
+    "photoNotes": {
+      "label": "Garage doors and property details",
+      "items": [
+        {
+          "src": "/assets/pexels/residential-brick.webp",
+          "alt": "Brick home with double garage and paved driveway",
+          "caption": "Plan service around the door and its surroundings"
+        },
+        {
+          "src": "/assets/pexels/residential-driveway.webp",
+          "alt": "Residential property with a garage and driveway",
+          "caption": "Keep the access area clear for an inspection"
+        },
+        {
+          "src": "/assets/pexels/residential-suburban.webp",
+          "alt": "Suburban home with attached garage",
+          "caption": "Review repair and replacement options for the home"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a timber-green and limestone garage-door journal with architectural driveway photography, refined serif headings and native service FAQs. Preserve every editable service and area page.",
+      "Create a navy-and-copper residential garage-door theme with project photo plates, clear inspection preparation and a practical maintenance directory. Keep portable SEO exports."
+    ]
+  },
+  "deployBytes": 3660120,
+  "sourceBytes": 7904249
+}

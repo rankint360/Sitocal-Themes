@@ -1,0 +1,52 @@
+{
+  "id": "loftmark-insulation",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 36,
+  "currentPages": 38,
+  "responsiveChecks": 114,
+  "editablePages": 37,
+  "profile": {
+    "direction": "Deep-forest and porcelain insulation studio: documentary material photographs, calm serif headings, generous reading surfaces and clear preparation notes.",
+    "accent": "#8a622d",
+    "ink": "#183f36",
+    "muted": "#4b6359",
+    "surface": "#eef3ec",
+    "card": "#fffef8",
+    "line": "#c4d3c6",
+    "radius": "8px 48px 8px 8px",
+    "shadow": "0 14px 32px #183f3612",
+    "layout": "material-studio",
+    "heading": "Georgia,serif",
+    "breakpoint": 1050,
+    "relatedHeading": "Plan your insulation project",
+    "relatedIntro": "Compare insulation methods, read the preparation notes and check local service information before arranging an assessment.",
+    "extraCss": "body{background:#fffef8}:root{--primary:#285b4c;--primary-dark:#183f36;--primary-text:#183f36;--accent:#8a622d;--accent-hover:#704e24;--text:#183f36;--text-light:#4b6359;--bg:#fffef8;--bg-alt:#eef3ec;--bg-cream:#f4f2e9;--border:#c4d3c6;--band-bg:#183f36;--band-text:#fffef8;--band-muted:#dce7df;--cta-bg:#285b4c;--cta-text:#fffef8;--cta-muted:#e1e9e2;--on-dark:#fffef8}.site-header{background:#183f36}.nav-container{gap:1rem}.logo .lm-wordmark{font-size:1.05rem}.hero-under-banner{background:#eef3ec!important;padding:3.5rem 0!important;color:#183f36;text-align:left}.hero-under-banner .container{display:grid!important;grid-template-columns:1fr 1fr!important;gap:2rem;align-items:center}.lm-premium-copy h1{font:400 clamp(2.8rem,4.5vw,4.4rem)/1.08 Georgia,serif;color:#183f36}.lm-premium-copy>p{font-size:1.125rem;line-height:1.75;color:#4b6359;max-width:45ch}.lm-premium-copy .trust-badges{justify-content:flex-start;gap:.8rem;margin:1.5rem 0}.trust-badge{font-size:.875rem}.lm-premium-photo{margin:0}.lm-premium-photo img{width:100%;height:440px;object-fit:cover;border-radius:8px 64px 8px 8px;outline:0;box-shadow:10px 10px 0 #d1decf}.lm-premium-photo figcaption{font-size:.875rem;line-height:1.6;margin:1.25rem .3rem 0;color:#4b6359}.hero-under-banner .hero-form{grid-column:1/-1;width:100%;max-width:none;margin:1rem 0 0;text-align:left;border-radius:8px 28px 8px 8px;padding:1.5rem;background:#fffef8;box-shadow:none;border:1px solid #c4d3c6}.hero-form form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1rem;align-items:end}.hero-form .lm-demo{grid-column:1/-1;margin:0;font-size:.875rem}.hero-form .form-group{margin:0}.hero-form input,.hero-form button{height:48px}.hero-form h3{margin-top:0}.hero-form>p{font-size:.875rem!important}.card,.review-card{border-radius:8px 28px 8px 8px}.card{border:1px solid #c4d3c6;box-shadow:none}.card:hover{border-color:#7c9b83}.card h3{font-family:Georgia,serif}.premium-photo-notes--material-studio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--material-studio img{width:100%;height:300px;object-fit:cover}.premium-photo-notes--material-studio figcaption{font-size:.875rem;padding:1rem 0;color:#4b6359;border-bottom:1px solid #c4d3c6}.lm-mobile{padding-inline:1rem}.lm-mobile summary{padding:.9rem 1rem}.mobile-call-btn{display:none!important}.premium-related--material-studio .premium-related-grid>a{border-radius:4px;border-left:3px solid #8a622d}main p{font-size:max(1rem,1em)}@media(max-width:1050px){.nav-links,.nav-phone,.nav-cta{display:none!important}.lm-mobile{display:block!important;background:#183f36}.hero-under-banner .container{grid-template-columns:1fr!important}.lm-premium-photo img{height:350px}.hero-form form{grid-template-columns:1fr 1fr}.hero-form .form-btn{width:100%}}@media(max-width:550px){.hero-under-banner{padding:2rem 0!important}.hero-form form{grid-template-columns:1fr}.lm-premium-copy h1{font-size:2.7rem}.lm-premium-photo img{height:300px}.hero-form .lm-demo{grid-column:auto}}\n.hero-under-banner h1,.hero-under-banner h2{text-shadow:none!important}.lm-premium-copy>p{text-align:left!important;margin-left:0!important}.lm-demo{font-size:.875rem!important}main p[style*=\"font-size\"]{font-size:.875rem!important}\nmain .section .container>p>.card-link{color:#285b4c!important}",
+    "photoNotes": {
+      "label": "Insulation materials and installation",
+      "items": [
+        {
+          "src": "/assets/pexels/6124239.jpg",
+          "alt": "Gloved hands working beside pink insulation in a timber wall",
+          "caption": "Wall insulation and the surrounding details"
+        },
+        {
+          "src": "/assets/pexels/38749884.jpg",
+          "alt": "Two workers securing a roofing membrane to timber framing",
+          "caption": "Layers around the roof structure"
+        },
+        {
+          "src": "/assets/pexels/38749885.jpg",
+          "alt": "A worker fastening roofing membrane to the framing",
+          "caption": "Connections and careful preparation"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a forest-and-limestone insulation theme with material close-ups, a clear assessment checklist and generous service comparisons. Preserve all editable service and location pages and configurable SEO exports.",
+      "Create a clay-and-porcelain home-comfort variation with a split photographic hero, an installation preparation journal and warm architectural reading panels. Keep accessible native menus and offline demonstration forms."
+    ]
+  },
+  "deployBytes": 4326006,
+  "sourceBytes": 7430300
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "RRillstead Drybook",
+        "html": "<a class=\"brand\" href=\"/\" aria-label=\"Rillstead Drybook home\" data-site-brand=\"\"><span class=\"brand__mark\" aria-hidden=\"true\"><b aria-hidden=\"true\">R</b></span><span class=\"brand__name\">Rillstead Drybook</span></a>"
+      },
+      {
+        "text": "RRillstead Drybook",
+        "html": "<a class=\"brand\" href=\"/\" data-site-brand=\"\"><span class=\"brand__mark\" aria-hidden=\"true\"><b aria-hidden=\"true\">R</b></span><span class=\"brand__name\">Rillstead Drybook</span></a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "What customers say",
+        "tag": "SECTION",
+        "id": "reviews",
+        "class": "section section--mist reviews",
+        "text": "What customers say 4.7 They showed us exactly where the water had gone and explained every reading. The basement was dry in four days.Dana R.Homeowner, ChathamClear scope, photos for the insurer and the repairs were scheduled before drying finished.Marcus T.Property managerCalm, careful crew. They protected the floors we were keeping and moved everything back.Priya S.Homeowner, Springfield",
+        "headings": 1
+      }
+    ],
+    "forms": 2
+  }
+]

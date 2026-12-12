@@ -1,0 +1,501 @@
+{
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | ClearFlow",
+      "description": "Return to the theme homepage.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "A local approach to drain care | ClearFlow",
+      "description": "How ClearFlow approaches drain inspection and cleaning.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Try the estimate form request | ClearFlow",
+      "description": "Try the demo contact form; no requests are transmitted.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Drain care, without the worry | ClearFlow",
+      "description": "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "route": "/locations/belle-glade/",
+      "title": "Drain care in Belle Glade | ClearFlow",
+      "description": "Explore drain-service options for Belle Glade.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "route": "/locations/boca-raton/",
+      "title": "Drain care in Boca Raton | ClearFlow",
+      "description": "Explore drain-service options for Boca Raton.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "route": "/locations/boynton-beach/",
+      "title": "Drain care in Boynton Beach | ClearFlow",
+      "description": "Explore drain-service options for Boynton Beach.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "route": "/locations/briny-breezes/",
+      "title": "Drain care in Briny Breezes | ClearFlow",
+      "description": "Explore drain-service options for Briny Breezes.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "route": "/locations/cloud-lake/",
+      "title": "Drain care in Cloud Lake | ClearFlow",
+      "description": "Explore drain-service options for Cloud Lake.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Our local service areas | ClearFlow",
+      "description": "Drain-care information for Palm Beach County communities.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "title": "Preview privacy information | ClearFlow",
+      "description": "How this demonstration handles form entries.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "route": "/services/commercial-drain-cleaning/",
+      "title": "Commercial Drain Cleaning | ClearFlow",
+      "description": "Drain care for busy kitchens, offices, and commercial properties.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "route": "/services/drain-repair-and-replacement/",
+      "title": "Drain Repair and Replacement | ClearFlow",
+      "description": "Practical repair options for damaged or deteriorating drainage pipes.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "route": "/services/drain-snaking/",
+      "title": "Drain Snaking | ClearFlow",
+      "description": "Targeted clearing for everyday blockages in household drains.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "route": "/services/grease-trap-cleaning/",
+      "title": "Grease Trap Cleaning | ClearFlow",
+      "description": "Routine grease-trap care for commercial kitchens and food businesses.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "route": "/services/hydro-jetting/",
+      "title": "Hydro Jetting | ClearFlow",
+      "description": "High-pressure water clears stubborn buildup when the pipe condition allows.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Drain & sewer services | ClearFlow",
+      "description": "Explore ten drain-cleaning and inspection services.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "route": "/services/kitchen-sink-drain-cleaning/",
+      "title": "Kitchen Sink Drain Cleaning | ClearFlow",
+      "description": "Clear food residue and buildup from hardworking kitchen drains.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "route": "/services/sewer-line-cleaning/",
+      "title": "Sewer Line Cleaning | ClearFlow",
+      "description": "Inspection-led solutions for backed-up or slow main sewer lines.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "route": "/services/toilet-drain-cleaning/",
+      "title": "Toilet Drain Cleaning | ClearFlow",
+      "description": "Careful troubleshooting and clearing for blocked toilet drains.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "route": "/services/tub-and-shower-drain-cleaning/",
+      "title": "Tub and Shower Drain Cleaning | ClearFlow",
+      "description": "Remove hair and soap buildup from bath and shower drains.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "route": "/services/video-camera-drain-inspection/",
+      "title": "Video Camera Drain Inspection | ClearFlow",
+      "description": "A closer look inside accessible pipes to help guide the right solution.",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "terms/index.html",
+      "route": "/terms/",
+      "title": "Demo terms | ClearFlow",
+      "description": "Usage information for this demonstration.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "variations/clearflow/index.html",
+      "route": "/variations/clearflow/",
+      "title": "Drain care, without the worry | ClearFlow",
+      "description": "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "variations/clearwater-local/index.html",
+      "route": "/variations/clearwater-local/",
+      "title": "Drain care, without the worry | ClearFlow",
+      "description": "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "variations/harbor-pro/index.html",
+      "route": "/variations/harbor-pro/",
+      "title": "Drain care, without the worry | ClearFlow",
+      "description": "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 26,
+  "issueCount": 78,
+  "duplicateTitles": {
+    "Drain care, without the worry | ClearFlow": [
+      "index.html",
+      "variations/clearflow/index.html",
+      "variations/clearwater-local/index.html",
+      "variations/harbor-pro/index.html"
+    ]
+  },
+  "duplicateDescriptions": {
+    "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.": [
+      "index.html",
+      "variations/clearflow/index.html",
+      "variations/clearwater-local/index.html",
+      "variations/harbor-pro/index.html"
+    ]
+  },
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

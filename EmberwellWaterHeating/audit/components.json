@@ -1,0 +1,141 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/why-is-my-water-heater-leaking-from-the-bottom-in-boise/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "plumbing-water-heater-downtown-boise/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "plumbing-water-heater-north-end-boise/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "tankless-water-heater-installation/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide"
+      ]
+    },
+    {
+      "file": "tankless-water-heater-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide"
+      ]
+    },
+    {
+      "file": "water-heater-installation/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide"
+      ]
+    },
+    {
+      "file": "water-heater-leak-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide"
+      ]
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed hidden duplicate scope note; all descriptions remain in the visible guide"
+      ]
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "404.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": [
+        "Corrected category-neutral error-page guidance"
+      ]
+    }
+  ]
+}

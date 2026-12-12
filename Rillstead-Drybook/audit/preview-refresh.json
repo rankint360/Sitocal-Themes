@@ -1,0 +1,194 @@
+{
+  "theme": "rillstead-drybook",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "23a54b51dd46782507e9f9970a2987b4bd687dc4adb97ba7edc3c34a1e14a49d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1423
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 1383
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 1383
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 1383
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1847
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "23a54b51dd46782507e9f9970a2987b4bd687dc4adb97ba7edc3c34a1e14a49d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 680
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 656
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 656
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 656
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 450
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 656
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 1023
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "23a54b51dd46782507e9f9970a2987b4bd687dc4adb97ba7edc3c34a1e14a49d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "FIGURE",
+          "class": "review",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 565
+        },
+        {
+          "tag": "SPAN",
+          "class": "stars",
+          "text": "",
+          "right": 541
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Clear scope, photos for the insurer and the repairs were sch",
+          "right": 541
+        },
+        {
+          "tag": "FIGCAPTION",
+          "class": "review__meta",
+          "text": "Marcus T.Property manager",
+          "right": 541
+        },
+        {
+          "tag": "SPAN",
+          "class": "review__name",
+          "text": "Marcus T.",
+          "right": 392
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "text": "Property manager",
+          "right": 541
+        },
+        {
+          "tag": "LI",
+          "class": "reviews__slide",
+          "text": "Calm, careful crew. They protected the floors we were keepin",
+          "right": 851
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

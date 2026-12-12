@@ -1,0 +1,145 @@
+{
+  "theme": "alderwick-kitchens",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "National Franchise",
+          "right": 466
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "General Contractor",
+          "right": 600
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~ General home services",
+          "right": 466
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "ff9162d6e0d813816bba58b50920c455f89b47a8897d2da6778df3550e6060e2",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What MattersUs — Local Grand RapidsNational FranchiseGeneral",
+          "right": 600
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "National Franchise",
+          "right": 466
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "General Contractor",
+          "right": 600
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Kitchen specialization✔ Kitchen-only · 15+ years~ General ho",
+          "right": 600
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "~ General home services",
+          "right": 466
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

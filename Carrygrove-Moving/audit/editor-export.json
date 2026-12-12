@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "carrygrove-moving",
+  "editablePages": 21,
+  "editableFields": 2281,
+  "savedPreviews": 21,
+  "exportedEditedPages": 21,
+  "exportBytes": 5854319,
+  "exportSha256": "1901942d1d858c8ad6b3e8038fe7eefe260e89abbd1d2be7319caa399cde72e8",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

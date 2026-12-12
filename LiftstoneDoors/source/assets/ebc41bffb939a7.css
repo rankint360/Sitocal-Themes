@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url("data:,");
+    src: url("data:,") format('embedded-opentype'),
+        url("data:,") format('woff2'),
+        url("data:,") format('woff'),
+        url("data:,") format('truetype'),
+        url("data:,") format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

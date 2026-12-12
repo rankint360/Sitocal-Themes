@@ -1,0 +1,213 @@
+{
+  "id": "clearflow",
+  "name": "ClearFlow",
+  "category": "Drain cleaning & plumbing",
+  "version": "1.6.0",
+  "brand": "ClearFlow",
+  "city": "Jupiter",
+  "region": "Palm Beach County, Florida",
+  "demo": true,
+  "description": "A polished, responsive local drain-service theme with demo-only interactions.",
+  "services": [
+    [
+      "Commercial Drain Cleaning",
+      "Keep business flowing.",
+      "Drain care for busy kitchens, offices, and commercial properties.",
+      "Recurring blockages in shared drains|Slow floor drains|Preventive maintenance planning"
+    ],
+    [
+      "Drain Snaking",
+      "A clear path through stubborn clogs.",
+      "Targeted clearing for everyday blockages in household drains.",
+      "Localized clogs|Slow bathroom sinks|Recurring fixture backups"
+    ],
+    [
+      "Hydro Jetting",
+      "A deeper clean for your pipes.",
+      "High-pressure water clears stubborn buildup when the pipe condition allows.",
+      "Grease and residue buildup|Recurring blockages|Drain maintenance"
+    ],
+    [
+      "Sewer Line Cleaning",
+      "Get to the root of the problem.",
+      "Inspection-led solutions for backed-up or slow main sewer lines.",
+      "Multiple slow fixtures|Recurring sewer backups|Main-line obstructions"
+    ],
+    [
+      "Drain Repair and Replacement",
+      "Restore the flow. Protect your home.",
+      "Practical repair options for damaged or deteriorating drainage pipes.",
+      "Damaged drain sections|Persistent leaks|Deteriorating pipework"
+    ],
+    [
+      "Grease Trap Cleaning",
+      "Cleaner kitchens start below the surface.",
+      "Routine grease-trap care for commercial kitchens and food businesses.",
+      "Grease accumulation|Kitchen odors|Scheduled cleaning"
+    ],
+    [
+      "Toilet Drain Cleaning",
+      "Leave the blockage behind.",
+      "Careful troubleshooting and clearing for blocked toilet drains.",
+      "Frequent toilet clogs|Poor flushing|Localized backups"
+    ],
+    [
+      "Kitchen Sink Drain Cleaning",
+      "A fresh start for your kitchen.",
+      "Clear food residue and buildup from hardworking kitchen drains.",
+      "Standing sink water|Food residue buildup|Slow kitchen drains"
+    ],
+    [
+      "Tub and Shower Drain Cleaning",
+      "Make slow showers a thing of the past.",
+      "Remove hair and soap buildup from bath and shower drains.",
+      "Standing shower water|Hair buildup|Slow bathtub drainage"
+    ],
+    [
+      "Video Camera Drain Inspection",
+      "See the problem. Know the next step.",
+      "A closer look inside accessible pipes to help guide the right solution.",
+      "Recurring drain issues|Suspected pipe damage|Unclear blockage locations"
+    ]
+  ],
+  "locations": [
+    "Belle Glade",
+    "Boca Raton",
+    "Boynton Beach",
+    "Briny Breezes",
+    "Cloud Lake"
+  ],
+  "sections": [
+    "hero",
+    "assurances",
+    "services",
+    "about",
+    "process",
+    "locations",
+    "faq",
+    "quote"
+  ],
+  "integration": {
+    "format": "static-html",
+    "content": "theme.json",
+    "tokens": "styles.css :root",
+    "note": "Generic export; not a verified proprietary Sitocal import schema."
+  },
+  "pages": [
+    {
+      "route": "/",
+      "file": "index.html",
+      "title": "Drain care, without the worry | ClearFlow"
+    },
+    {
+      "route": "/services/",
+      "file": "services/index.html",
+      "title": "Drain & sewer services | ClearFlow"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html",
+      "title": "A local approach to drain care | ClearFlow"
+    },
+    {
+      "route": "/locations/",
+      "file": "locations/index.html",
+      "title": "Our local service areas | ClearFlow"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html",
+      "title": "Try the estimate form request | ClearFlow"
+    },
+    {
+      "route": "/services/commercial-drain-cleaning/",
+      "file": "services/commercial-drain-cleaning/index.html",
+      "title": "Commercial Drain Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/drain-snaking/",
+      "file": "services/drain-snaking/index.html",
+      "title": "Drain Snaking | ClearFlow"
+    },
+    {
+      "route": "/services/hydro-jetting/",
+      "file": "services/hydro-jetting/index.html",
+      "title": "Hydro Jetting | ClearFlow"
+    },
+    {
+      "route": "/services/sewer-line-cleaning/",
+      "file": "services/sewer-line-cleaning/index.html",
+      "title": "Sewer Line Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/drain-repair-and-replacement/",
+      "file": "services/drain-repair-and-replacement/index.html",
+      "title": "Drain Repair and Replacement | ClearFlow"
+    },
+    {
+      "route": "/services/grease-trap-cleaning/",
+      "file": "services/grease-trap-cleaning/index.html",
+      "title": "Grease Trap Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/toilet-drain-cleaning/",
+      "file": "services/toilet-drain-cleaning/index.html",
+      "title": "Toilet Drain Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/kitchen-sink-drain-cleaning/",
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "title": "Kitchen Sink Drain Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/tub-and-shower-drain-cleaning/",
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "title": "Tub and Shower Drain Cleaning | ClearFlow"
+    },
+    {
+      "route": "/services/video-camera-drain-inspection/",
+      "file": "services/video-camera-drain-inspection/index.html",
+      "title": "Video Camera Drain Inspection | ClearFlow"
+    },
+    {
+      "route": "/locations/belle-glade/",
+      "file": "locations/belle-glade/index.html",
+      "title": "Drain care in Belle Glade | ClearFlow"
+    },
+    {
+      "route": "/locations/boca-raton/",
+      "file": "locations/boca-raton/index.html",
+      "title": "Drain care in Boca Raton | ClearFlow"
+    },
+    {
+      "route": "/locations/boynton-beach/",
+      "file": "locations/boynton-beach/index.html",
+      "title": "Drain care in Boynton Beach | ClearFlow"
+    },
+    {
+      "route": "/locations/briny-breezes/",
+      "file": "locations/briny-breezes/index.html",
+      "title": "Drain care in Briny Breezes | ClearFlow"
+    },
+    {
+      "route": "/locations/cloud-lake/",
+      "file": "locations/cloud-lake/index.html",
+      "title": "Drain care in Cloud Lake | ClearFlow"
+    },
+    {
+      "route": "/privacy/",
+      "file": "privacy/index.html",
+      "title": "Preview privacy information | ClearFlow"
+    },
+    {
+      "route": "/terms/",
+      "file": "terms/index.html",
+      "title": "Demo terms | ClearFlow"
+    },
+    {
+      "route": "/site-map/",
+      "file": "site-map/index.html",
+      "title": "Website directory | ClearFlow"
+    }
+  ]
+}

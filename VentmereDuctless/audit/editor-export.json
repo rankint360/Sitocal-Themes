@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "ventmere-ductless",
+  "editablePages": 29,
+  "editableFields": 1637,
+  "savedPreviews": 29,
+  "exportedEditedPages": 29,
+  "exportBytes": 959919,
+  "exportSha256": "a7eb66959dbb8c2662a54ca2139027092bbd4f56663903459de30113a40b25c5",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

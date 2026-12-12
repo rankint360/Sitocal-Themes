@@ -1,0 +1,516 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Cedarspan Plumbing",
+      "description": "Find the right service or information page using the website directory.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Cedarspan Plumbing - Local Plumbers You Trust",
+      "description": "Meet Cedarspan Plumbing, your local, licensed plumbers serving Hickory and Catawba County with honest pricing and 24/7 service. Call (555) 010-0190.",
+      "label": "About Cedarspan Plumbing",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "backflow-prevention-hickory-nc/index.html",
+      "route": "/backflow-prevention-hickory-nc/",
+      "title": "Backflow Prevention & Testing in Hickory, NC - Certified",
+      "description": "Backflow prevention and testing in Hickory, NC. We install, test, and repair backflow assemblies to protect your water and meet code. Call (555) 010-0190 today.",
+      "label": "Backflow Prevention and Testing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "bathroom-plumbing-hickory-nc/index.html",
+      "route": "/bathroom-plumbing-hickory-nc/",
+      "title": "Bathroom Plumbing in Hickory, NC - Repairs & Remodels",
+      "description": "Bathroom plumbing in Hickory, NC: leaks, clogs, fixtures, and full remodels. One local plumber for your whole bathroom, done to code. Call (555) 010-0190.",
+      "label": "Bathroom Plumbing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "burst-pipe-repair-hickory-nc/index.html",
+      "route": "/burst-pipe-repair-hickory-nc/",
+      "title": "Burst Pipe Repair in Hickory, NC - 24/7 Emergency Help",
+      "description": "Burst pipe in Hickory, NC? Shut off your water and call (555) 010-0190. We offer fast 24/7 burst pipe repair across Catawba County. Stop the damage today.",
+      "label": "Burst Pipe Repair in Hickory, NC",
+      "images": 10,
+      "issues": []
+    },
+    {
+      "file": "clogged-drain-repair-hickory-nc/index.html",
+      "route": "/clogged-drain-repair-hickory-nc/",
+      "title": "Clogged Drain Repair in Hickory, NC - Same-Day Help",
+      "description": "Stubborn clogged drain in Hickory, NC? Skip the chemicals and call (555) 010-0190. We clear tough clogs and fix the cause across Catawba County. Fast, upfront.",
+      "label": "Clogged Drain Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "commercial-plumbing-hickory-nc/index.html",
+      "route": "/commercial-plumbing-hickory-nc/",
+      "title": "Commercial Plumbing in Hickory, NC - Business Plumber",
+      "description": "Commercial plumbing in Hickory, NC for restaurants, offices, retail, and more. Fast response to keep your business running. Upfront pricing. Call (555) 010-0190.",
+      "label": "Commercial Plumbing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Cedarspan Plumbing - Call (555) 010-0190",
+      "description": "Contact Cedarspan Plumbing for 24/7 plumbing in Hickory and Catawba County. Call (555) 010-0190, email us, or request service online. Fast local help.",
+      "label": "Contact Cedarspan Plumbing",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "disclaimer/index.html",
+      "route": "/disclaimer/",
+      "title": "Disclaimer - Cedarspan Plumbing",
+      "description": "Read the disclaimer for the Cedarspan Plumbing website. Our content is general information, not professional advice for your specific situation.",
+      "label": "Disclaimer",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "downtown-hickory-plumber/index.html",
+      "route": "/downtown-hickory-plumber/",
+      "title": "Downtown Hickory Plumber - Historic Home Plumbing, NC",
+      "description": "Plumber in Downtown Hickory, NC. We know the historic homes and older pipe near Union Square, from repipes to sewer roots. 24/7 service. Call (555) 010-0190.",
+      "label": "Plumber in Downtown Hickory, NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "drain-cleaning-hickory-nc/index.html",
+      "route": "/drain-cleaning-hickory-nc/",
+      "title": "Drain Cleaning in Hickory, NC - Fast, Clean, Upfront",
+      "description": "Professional drain cleaning in Hickory, NC for slow and clogged drains, kitchen, bath, and main lines. Upfront pricing, 24/7 help. Call (555) 010-0190 today.",
+      "label": "Drain Cleaning in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "emergency-plumber-hickory-nc/index.html",
+      "route": "/emergency-plumber-hickory-nc/",
+      "title": "Emergency Plumber in Hickory, NC | 24/7 - (555) 010-0190",
+      "description": "Need an emergency plumber in Hickory, NC? We answer 24/7 for burst pipes, sewer backups, and no-water calls across Catawba County. Call (555) 010-0190 now.",
+      "label": "Emergency Plumber in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "faucet-repair-hickory-nc/index.html",
+      "route": "/faucet-repair-hickory-nc/",
+      "title": "Faucet Repair & Installation in Hickory, NC - Fast Fix",
+      "description": "Dripping or broken faucet in Hickory, NC? We repair and install kitchen and bath faucets fast, stop the drip, and cut your water waste. Call (555) 010-0190.",
+      "label": "Faucet Repair and Installation in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "financing/index.html",
+      "route": "/financing/",
+      "title": "Plumbing Financing in Hickory, NC - Cedarspan Plumbing",
+      "description": "Need to finance a water heater, repipe, or sewer repair in Hickory, NC? Learn your options and pay over time. Upfront pricing always. Call (555) 010-0190.",
+      "label": "Plumbing Financing in Hickory, NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "frozen-pipe-repair-hickory-nc/index.html",
+      "route": "/frozen-pipe-repair-hickory-nc/",
+      "title": "Frozen Pipe Repair in Hickory, NC - Thaw & Fix Fast",
+      "description": "Frozen pipes in Hickory, NC? Do not use an open flame. Call (555) 010-0190 for safe thawing and repair across Catawba County, plus help before pipes burst.",
+      "label": "Frozen Pipe Repair in Hickory, NC",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "garbage-disposal-hickory-nc/index.html",
+      "route": "/garbage-disposal-hickory-nc/",
+      "title": "Garbage Disposal Repair & Installation Hickory, NC",
+      "description": "Garbage disposal jammed, humming, or leaking in Hickory, NC? We repair and install disposals fast and keep your kitchen drain flowing. Call (555) 010-0190.",
+      "label": "Garbage Disposal Repair and Installation in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "gas-leak-detection-hickory-nc/index.html",
+      "route": "/gas-leak-detection-hickory-nc/",
+      "title": "Gas Leak Detection in Hickory, NC - Smell Gas? Call Now",
+      "description": "Smell gas in Hickory, NC? Leave now and call 911 and your utility, then call us at (555) 010-0190 for licensed gas leak detection and repair. Stay safe first.",
+      "label": "Gas Leak Detection in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "gas-line-hickory-nc/index.html",
+      "route": "/gas-line-hickory-nc/",
+      "title": "Gas Line Installation & Repair in Hickory, NC - Licensed",
+      "description": "Need gas line installation or repair in Hickory, NC? Licensed, code-compliant gas work for appliances, grills, and more, done safely. Call (555) 010-0190 today.",
+      "label": "Gas Line Installation and Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "hydro-jetting-hickory-nc/index.html",
+      "route": "/hydro-jetting-hickory-nc/",
+      "title": "Hydro Jetting in Hickory, NC - Clear Pipes for Good",
+      "description": "Hydro jetting in Hickory, NC blasts away grease, roots, and buildup for pipes that stay clear. Camera-checked and safe for your lines. Call (555) 010-0190.",
+      "label": "Hydro Jetting in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Plumber in Hickory, NC - 24/7 Local Plumbing Services",
+      "description": "Need a plumber in Hickory, NC? We handle 24/7 emergencies, drain cleaning, water heaters, leaks and repiping across Catawba County. Call (555) 010-0190.",
+      "label": "Plumbing help in Hickory, NC",
+      "images": 16,
+      "issues": []
+    },
+    {
+      "file": "kenworth-hickory-plumber/index.html",
+      "route": "/kenworth-hickory-plumber/",
+      "title": "Plumber in Kenworth, Hickory NC | Historic Home Experts",
+      "description": "Need a plumber in Kenworth, Hickory NC? We know the historic district's older bungalows and their aging pipe. Honest work, 24/7. Call (555) 010-0190 today.",
+      "label": "Plumber in Kenworth, Hickory NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "kitchen-plumbing-hickory-nc/index.html",
+      "route": "/kitchen-plumbing-hickory-nc/",
+      "title": "Kitchen Plumbing in Hickory, NC - Repairs & Remodels",
+      "description": "Kitchen plumbing in Hickory, NC: clogged drains, leaks, faucets, disposals, and remodels. One local plumber for your whole kitchen. Call (555) 010-0190 today.",
+      "label": "Kitchen Plumbing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "lake-hickory-plumber/index.html",
+      "route": "/lake-hickory-plumber/",
+      "title": "Lake Hickory Plumber | Lakefront & Well Water, NC",
+      "description": "Plumber near Lake Hickory, NC. We serve lakefront and Northlakes homes, city and well water, from water treatment to repairs. Call (555) 010-0190 today.",
+      "label": "Plumber Near Lake Hickory, NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "leak-detection-hickory-nc/index.html",
+      "route": "/leak-detection-hickory-nc/",
+      "title": "Leak Detection in Hickory, NC - Find Hidden Leaks Fast",
+      "description": "Hidden water leak in Hickory, NC? We find leaks in walls, slabs, and yards without tearing your home apart, then fix them. Call (555) 010-0190 for fast help.",
+      "label": "Leak Detection in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "mountain-view-plumber/index.html",
+      "route": "/mountain-view-plumber/",
+      "title": "Plumber in Mountain View, Hickory NC | Local & 24/7",
+      "description": "Need a plumber in Mountain View, Hickory NC? Local, licensed service for this growing south-side community, city and well homes. 24/7. Call (555) 010-0190.",
+      "label": "Plumber in Mountain View, Hickory NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "new-construction-plumbing-hickory-nc/index.html",
+      "route": "/new-construction-plumbing-hickory-nc/",
+      "title": "New Construction Plumbing in Hickory, NC - Build Right",
+      "description": "New construction plumbing in Hickory, NC for custom homes, additions, and remodels. Code-compliant, done right from the ground up. Call (555) 010-0190 today.",
+      "label": "New Construction Plumbing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "oakwood-hickory-plumber/index.html",
+      "route": "/oakwood-hickory-plumber/",
+      "title": "Oakwood Hickory Plumber | Historic District Plumbing NC",
+      "description": "Plumber for the Oakwood Historic District in Hickory, NC. We handle the older pipe, tree-root sewers, and careful repipes these grand homes need. Call (555) 010-0190.",
+      "label": "Plumber in the Oakwood Historic District, Hickory, NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "pipe-repair-hickory-nc/index.html",
+      "route": "/pipe-repair-hickory-nc/",
+      "title": "Pipe Repair in Hickory, NC - Leaks, Cracks & Corrosion",
+      "description": "Pipe repair in Hickory, NC for leaks, cracks, corrosion, and low pressure. We fix it right and tell you when repiping is smarter. Call (555) 010-0190 today.",
+      "label": "Pipe Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "plumbing-service-areas-hickory-nc/index.html",
+      "route": "/plumbing-service-areas-hickory-nc/",
+      "title": "Plumbing Service Areas - Hickory and Catawba County NC",
+      "description": "Cedarspan Plumbing serves Hickory, Newton, Conover, Sherrills Ford and all of Catawba County. Find your neighborhood or town. Call (555) 010-0190 for service.",
+      "label": "Areas We Serve in and Around Hickory",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "plumbing-services-hickory-nc/index.html",
+      "route": "/plumbing-services-hickory-nc/",
+      "title": "Plumbing Services in Hickory, NC - Cedarspan Plumbing",
+      "description": "Full-service plumbing in Hickory, NC: drain cleaning, water heaters, leak detection, sewer repair, repiping and 24/7 emergencies. Call (555) 010-0190.",
+      "label": "Plumbing Services in Hickory, NC",
+      "images": 6,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - Cedarspan Plumbing",
+      "description": "Learn how Cedarspan Plumbing collects, uses, and protects your information when you use our website or request plumbing service in Hickory, NC.",
+      "label": "Privacy Policy",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "property-manager-plumbing-hickory-nc/index.html",
+      "route": "/property-manager-plumbing-hickory-nc/",
+      "title": "Plumber for Property Managers & Realtors in Hickory, NC",
+      "description": "Plumbing for property managers and realtors in Hickory, NC. Reliable, fast, tenant-friendly service across your properties, plus inspections. Call (555) 010-0190.",
+      "label": "Plumbing for Property Managers and Realtors in Hickory, NC",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "repiping-hickory-nc/index.html",
+      "route": "/repiping-hickory-nc/",
+      "title": "Repiping in Hickory, NC - Replace Old Galvanized Pipe",
+      "description": "Whole-home repiping in Hickory, NC for old galvanized, polybutylene, and failing pipe. Restore pressure and water quality for good. Call (555) 010-0190 today.",
+      "label": "Whole-Home Repiping in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "residential-plumbing-hickory-nc/index.html",
+      "route": "/residential-plumbing-hickory-nc/",
+      "title": "Residential Plumbing in Hickory, NC - Your Home Plumber",
+      "description": "Residential plumbing in Hickory, NC for repairs, installs, and emergencies. One honest local plumber for your whole home, 24/7. Call (555) 010-0190 today.",
+      "label": "Residential Plumbing in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "reviews/index.html",
+      "route": "/reviews/",
+      "title": "Reviews and Results - Cedarspan Plumbing Plumbers",
+      "description": "See the kind of results Cedarspan Plumbing delivers and read customer reviews of our Hickory and Catawba County plumbing work. Call (555) 010-0190 today.",
+      "label": "Reviews and Results",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "septic-to-sewer-conversion-hickory-nc/index.html",
+      "route": "/septic-to-sewer-conversion-hickory-nc/",
+      "title": "Septic to Sewer Conversion in Hickory, NC - Full Service",
+      "description": "Connecting from septic to city sewer in Hickory, NC? We handle the line, the permits, and proper septic abandonment across Catawba County. Call (555) 010-0190.",
+      "label": "Septic to Sewer Conversion in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "sewer-camera-inspection-hickory-nc/index.html",
+      "route": "/sewer-camera-inspection-hickory-nc/",
+      "title": "Sewer Camera Inspection in Hickory, NC - See the Problem",
+      "description": "Sewer camera inspection in Hickory, NC shows exactly what is wrong inside your line, no guessing. Great before buying a home too. Call (555) 010-0190 today.",
+      "label": "Sewer Camera Inspection in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "sewer-line-repair-hickory-nc/index.html",
+      "route": "/sewer-line-repair-hickory-nc/",
+      "title": "Sewer Line Repair in Hickory, NC - Camera-Diagnosed",
+      "description": "Sewer line trouble in Hickory, NC? We camera-diagnose the real problem and repair roots, breaks, and backups across Catawba County. Call (555) 010-0190 today.",
+      "label": "Sewer Line Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "sewer-line-replacement-hickory-nc/index.html",
+      "route": "/sewer-line-replacement-hickory-nc/",
+      "title": "Sewer Line Replacement in Hickory, NC - Dig & No-Dig",
+      "description": "Need sewer line replacement in Hickory, NC? We replace collapsed and failing lines with trenchless or traditional methods, permits handled. Call (555) 010-0190.",
+      "label": "Sewer Line Replacement in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "sewer-root-removal-hickory-nc/index.html",
+      "route": "/sewer-root-removal-hickory-nc/",
+      "title": "Sewer Root Removal in Hickory, NC - Stop the Backups",
+      "description": "Tree roots in your sewer line in Hickory, NC? We cut, clear, and treat roots and fix how they got in, so backups stop coming back. Call (555) 010-0190 today.",
+      "label": "Sewer Root Removal in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Cedarspan Plumbing",
+      "description": "Find every Cedarspan Plumbing service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "slab-leak-repair-hickory-nc/index.html",
+      "route": "/slab-leak-repair-hickory-nc/",
+      "title": "Slab Leak Repair in Hickory, NC - Find & Fix It Right",
+      "description": "Slab leak in Hickory, NC? We detect and repair leaks under your foundation with the least invasive method, before they damage your home. Call (555) 010-0190.",
+      "label": "Slab Leak Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "st-stephens-hickory-plumber/index.html",
+      "route": "/st-stephens-hickory-plumber/",
+      "title": "Plumber in St. Stephens, Hickory NC | Local & 24/7",
+      "description": "Need a plumber in St. Stephens, Hickory NC? Local, licensed, 24/7 service for this large east-side community, city and well homes alike. Call (555) 010-0190.",
+      "label": "Plumber in St. Stephens, Hickory NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sump-pump-hickory-nc/index.html",
+      "route": "/sump-pump-hickory-nc/",
+      "title": "Sump Pump Installation & Repair in Hickory, NC - 24/7",
+      "description": "ump pump failing in Hickory, NC? We install, repair, and replace sump pumps to keep your crawlspace and basement dry through heavy rain. Call (555) 010-0190.",
+      "label": "Sump Pump Installation and Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "tankless-water-heater-hickory-nc/index.html",
+      "route": "/tankless-water-heater-hickory-nc/",
+      "title": "Tankless Water Heater Installation in Hickory, NC - Endless",
+      "description": "Tankless water heater installation in Hickory, NC for endless hot water and lower bills. We size, install, and service gas and electric units. Call (555) 010-0190.",
+      "label": "Tankless Water Heater Installation in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "terms/index.html",
+      "route": "/terms/",
+      "title": "Terms of Service - Cedarspan Plumbing",
+      "description": "Read the Terms of Service for Cedarspan Plumbing, covering use of our website, service requests, pricing, and limitations. Call (555) 010-0190.",
+      "label": "Terms of Service",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "toilet-repair-hickory-nc/index.html",
+      "route": "/toilet-repair-hickory-nc/",
+      "title": "Toilet Repair & Installation in Hickory, NC - Same-Day",
+      "description": "Running, clogged, or leaking toilet in Hickory, NC? We repair and install toilets fast, stop the water waste, and fix the cause. Call (555) 010-0190 today.",
+      "label": "Toilet Repair and Installation in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "trenchless-sewer-repair-hickory-nc/index.html",
+      "route": "/trenchless-sewer-repair-hickory-nc/",
+      "title": "Trenchless Sewer Repair in Hickory, NC - No-Dig Fix",
+      "description": "Trenchless sewer repair in Hickory, NC fixes your line with little or no digging, protecting your yard and driveway. Camera-checked first. Call (555) 010-0190.",
+      "label": "Trenchless Sewer Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "viewmont-plumber/index.html",
+      "route": "/viewmont-plumber/",
+      "title": "Viewmont Plumber | Hickory, NC Plumbing Services",
+      "description": "Plumber in Viewmont, Hickory, NC. Fast, honest plumbing for the north-side homes and businesses along the Highway 127 corridor. Call (555) 010-0190 today.",
+      "label": "Plumber in Viewmont, Hickory, NC",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "water-heater-installation-hickory-nc/index.html",
+      "route": "/water-heater-installation-hickory-nc/",
+      "title": "Water Heater Installation in Hickory, NC - Replace It Right",
+      "description": "Water heater installation and replacement in Hickory, NC. We size it right, install to code, and haul the old one away. Gas, electric, tankless. Call (555) 010-0190.",
+      "label": "Water Heater Installation & Replacement in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "water-heater-repair-hickory-nc/index.html",
+      "route": "/water-heater-repair-hickory-nc/",
+      "title": "Water Heater Repair in Hickory, NC - Fast Hot Water",
+      "description": "No hot water in Hickory, NC? We repair gas, electric, and tankless water heaters fast, with an honest repair-or-replace answer. Call (555) 010-0190 today.",
+      "label": "Water Heater Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "water-line-repair-hickory-nc/index.html",
+      "route": "/water-line-repair-hickory-nc/",
+      "title": "Water Line Repair in Hickory, NC - Main Line Leak Fix",
+      "description": "Water line leak in Hickory, NC? Soggy yard or high bill? We repair and replace the main water line to your home, trenchless where possible. Call (555) 010-0190.",
+      "label": "Water Line Repair in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "water-softener-hickory-nc/index.html",
+      "route": "/water-softener-hickory-nc/",
+      "title": "Water Softener Installation in Hickory, NC - Honest Advice",
+      "description": "Water softener installation in Hickory, NC, done honestly. City water is soft, so we install softeners for wells and hard water that truly need them. Call (555) 010-0190.",
+      "label": "Water Softener Installation in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "water-treatment-hickory-nc/index.html",
+      "route": "/water-treatment-hickory-nc/",
+      "title": "Water Treatment & Filtration in Hickory, NC - Honest Pricing",
+      "description": "Water treatment and filtration in Hickory, NC. We test first and recommend only what your water actually needs, city or well. No overselling. Call (555) 010-0190.",
+      "label": "Water Treatment and Filtration in Hickory, NC",
+      "images": 8,
+      "issues": []
+    },
+    {
+      "file": "well-pump-repair-hickory-nc/index.html",
+      "route": "/well-pump-repair-hickory-nc/",
+      "title": "Well Pump Repair in Hickory, NC - Well Water Systems",
+      "description": "Well pump or pressure tank trouble in Hickory, NC? We repair and replace well pumps and fix well water systems across Catawba County. Call (555) 010-0190 today.",
+      "label": "Well Pump and Well Water Systems in Hickory, NC",
+      "images": 8,
+      "issues": []
+    }
+  ],
+  "htmlCount": 55,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

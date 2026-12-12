@@ -1,0 +1,569 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | ClearFlow",
+    "description": "Return to the theme homepage.",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found.",
+        "route": "/404.html"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "A local approach to drain care | ClearFlow",
+    "description": "How ClearFlow approaches drain inspection and cleaning.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Good neighbors. Great attention to detail.",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Try the estimate form request | ClearFlow",
+    "description": "Try the demo contact form; no requests are transmitted.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Let’s get things flowing again.",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/12880833.webp",
+    "imageAlt": "Workers examining an exposed water pipe"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Drain care, without the worry | ClearFlow",
+    "description": "Drain cleaning, sewer inspection and repair in Jupiter and Palm Beach County.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "locations/belle-glade/index.html",
+    "route": "/locations/belle-glade/",
+    "title": "Drain care in Belle Glade | ClearFlow",
+    "description": "Explore drain-service options for Belle Glade.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      },
+      {
+        "name": "Clear drains. Closer to Belle Glade.",
+        "route": "/locations/belle-glade/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/boca-raton/index.html",
+    "route": "/locations/boca-raton/",
+    "title": "Drain care in Boca Raton | ClearFlow",
+    "description": "Explore drain-service options for Boca Raton.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      },
+      {
+        "name": "Clear drains. Closer to Boca Raton.",
+        "route": "/locations/boca-raton/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/boynton-beach/index.html",
+    "route": "/locations/boynton-beach/",
+    "title": "Drain care in Boynton Beach | ClearFlow",
+    "description": "Explore drain-service options for Boynton Beach.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      },
+      {
+        "name": "Clear drains. Closer to Boynton Beach.",
+        "route": "/locations/boynton-beach/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/briny-breezes/index.html",
+    "route": "/locations/briny-breezes/",
+    "title": "Drain care in Briny Breezes | ClearFlow",
+    "description": "Explore drain-service options for Briny Breezes.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      },
+      {
+        "name": "Clear drains. Closer to Briny Breezes.",
+        "route": "/locations/briny-breezes/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/cloud-lake/index.html",
+    "route": "/locations/cloud-lake/",
+    "title": "Drain care in Cloud Lake | ClearFlow",
+    "description": "Explore drain-service options for Cloud Lake.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      },
+      {
+        "name": "Clear drains. Closer to Cloud Lake.",
+        "route": "/locations/cloud-lake/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Our local service areas | ClearFlow",
+    "description": "Drain-care information for Palm Beach County communities.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Close to home. Ready for your neighborhood.",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "privacy/index.html",
+    "route": "/privacy/",
+    "title": "Preview privacy information | ClearFlow",
+    "description": "How this demonstration handles form entries.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "A demo that keeps your details local.",
+        "route": "/privacy/"
+      }
+    ],
+    "image": "/assets/pexels/12329328.webp",
+    "imageAlt": "Under-sink water filtration tanks and drain connections"
+  },
+  {
+    "file": "services/commercial-drain-cleaning/index.html",
+    "route": "/services/commercial-drain-cleaning/",
+    "title": "Commercial Drain Cleaning | ClearFlow",
+    "description": "Drain care for busy kitchens, offices, and commercial properties.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Keep business flowing.",
+        "route": "/services/commercial-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/drain-repair-and-replacement/index.html",
+    "route": "/services/drain-repair-and-replacement/",
+    "title": "Drain Repair and Replacement | ClearFlow",
+    "description": "Practical repair options for damaged or deteriorating drainage pipes.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Restore the flow. Protect your home.",
+        "route": "/services/drain-repair-and-replacement/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/drain-snaking/index.html",
+    "route": "/services/drain-snaking/",
+    "title": "Drain Snaking | ClearFlow",
+    "description": "Targeted clearing for everyday blockages in household drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "A clear path through stubborn clogs.",
+        "route": "/services/drain-snaking/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/grease-trap-cleaning/index.html",
+    "route": "/services/grease-trap-cleaning/",
+    "title": "Grease Trap Cleaning | ClearFlow",
+    "description": "Routine grease-trap care for commercial kitchens and food businesses.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Cleaner kitchens start below the surface.",
+        "route": "/services/grease-trap-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/5237888.webp",
+    "imageAlt": "Hands washing dishes at a kitchen sink"
+  },
+  {
+    "file": "services/hydro-jetting/index.html",
+    "route": "/services/hydro-jetting/",
+    "title": "Hydro Jetting | ClearFlow",
+    "description": "High-pressure water clears stubborn buildup when the pipe condition allows.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "A deeper clean for your pipes.",
+        "route": "/services/hydro-jetting/"
+      }
+    ],
+    "image": "/assets/pexels/5237888.webp",
+    "imageAlt": "Hands washing dishes at a kitchen sink"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Drain & sewer services | ClearFlow",
+    "description": "Explore ten drain-cleaning and inspection services.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/kitchen-sink-drain-cleaning/index.html",
+    "route": "/services/kitchen-sink-drain-cleaning/",
+    "title": "Kitchen Sink Drain Cleaning | ClearFlow",
+    "description": "Clear food residue and buildup from hardworking kitchen drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "A fresh start for your kitchen.",
+        "route": "/services/kitchen-sink-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/sewer-line-cleaning/index.html",
+    "route": "/services/sewer-line-cleaning/",
+    "title": "Sewer Line Cleaning | ClearFlow",
+    "description": "Inspection-led solutions for backed-up or slow main sewer lines.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Get to the root of the problem.",
+        "route": "/services/sewer-line-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/10099103.webp",
+    "imageAlt": "Kitchen faucet against a tiled backsplash"
+  },
+  {
+    "file": "services/toilet-drain-cleaning/index.html",
+    "route": "/services/toilet-drain-cleaning/",
+    "title": "Toilet Drain Cleaning | ClearFlow",
+    "description": "Careful troubleshooting and clearing for blocked toilet drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Leave the blockage behind.",
+        "route": "/services/toilet-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "services/tub-and-shower-drain-cleaning/index.html",
+    "route": "/services/tub-and-shower-drain-cleaning/",
+    "title": "Tub and Shower Drain Cleaning | ClearFlow",
+    "description": "Remove hair and soap buildup from bath and shower drains.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "Make slow showers a thing of the past.",
+        "route": "/services/tub-and-shower-drain-cleaning/"
+      }
+    ],
+    "image": "/assets/pexels/32588548.webp",
+    "imageAlt": "Plumber working on a pipe fitting"
+  },
+  {
+    "file": "services/video-camera-drain-inspection/index.html",
+    "route": "/services/video-camera-drain-inspection/",
+    "title": "Video Camera Drain Inspection | ClearFlow",
+    "description": "A closer look inside accessible pipes to help guide the right solution.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Better flow starts with the right solution.",
+        "route": "/services/"
+      },
+      {
+        "name": "See the problem. Know the next step.",
+        "route": "/services/video-camera-drain-inspection/"
+      }
+    ],
+    "image": "/assets/pexels/34295403.webp",
+    "imageAlt": "Stainless steel sink and faucet"
+  },
+  {
+    "file": "terms/index.html",
+    "route": "/terms/",
+    "title": "Demo terms | ClearFlow",
+    "description": "Usage information for this demonstration.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "A preview. Not a service agreement.",
+        "route": "/terms/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "variations/clearflow/index.html",
+    "route": "/variations/clearflow/",
+    "title": "ClearFlow — Clearflow design preview",
+    "description": "Drain trouble? Let’s get it sorted. Kitchen sink backing up? Shower taking too long to drain? Start with the problem you’re seeing. We’ll explain the…",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Drain trouble? Let’s get it sorted.",
+        "route": "/variations/clearflow/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "variations/clearwater-local/index.html",
+    "route": "/variations/clearwater-local/",
+    "title": "ClearFlow — Clearwater Local design preview",
+    "description": "Clearwater Local: Drain trouble? Let’s get it sorted. Kitchen sink backing up? Shower taking too long to drain? Start with the problem you’re seeing. We’ll explain the…",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Drain trouble? Let’s get it sorted.",
+        "route": "/variations/clearwater-local/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "variations/harbor-pro/index.html",
+    "route": "/variations/harbor-pro/",
+    "title": "ClearFlow — Harbor Pro design preview",
+    "description": "Harbor Pro: Drain trouble? Let’s get it sorted. Kitchen sink backing up? Shower taking too long to drain? Start with the problem you’re seeing. We’ll explain the…",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Drain trouble? Let’s get it sorted.",
+        "route": "/variations/harbor-pro/"
+      }
+    ],
+    "image": "/assets/pexels/16509869.webp",
+    "imageAlt": "Worker using a spanner on pipework"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | ClearFlow",
+    "description": "Find every ClearFlow service, service area and information page in one clear website directory.",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ]
+  }
+]

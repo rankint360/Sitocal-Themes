@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "civicbastion-routebook",
+  "editablePages": 17,
+  "editableFields": 1526,
+  "savedPreviews": 17,
+  "exportedEditedPages": 17,
+  "exportBytes": 2379939,
+  "exportSha256": "28277363bc8c1283414f87c7009343849990c78f2ec770b72ca2bf95ec137348",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

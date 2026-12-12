@@ -1,0 +1,50 @@
+{
+  "id": "liftstone-workshop",
+  "name": "Liftstone Workshop",
+  "category": "Garage door repair & installation",
+  "version": "1.1.0",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Liftstone Workshop — Garage Door Care",
+      "description": "A considered garage door service theme for repairs, installation and overhead systems.",
+      "label": "Built to open.Ready forevery day.",
+      "indexable": true,
+      "breadcrumbs": [],
+      "image": "/assets/pexels/residential-hero.webp",
+      "imageAlt": "Contemporary home with a garage and landscaped driveway",
+      "fieldCount": 53
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Liftstone Workshop",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Website directory",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "image": "",
+      "imageAlt": "",
+      "fieldCount": 7
+    }
+  ],
+  "editorCompatibility": "sitocal.library-project/1 HTML adapter; editable headings, paragraphs, FAQ summaries and page metadata",
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": false,
+    "pricing": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01Show us the spaces",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02Build one move plan",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03Meet your crew lead",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "04Settle every room",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How early should I request an estimate?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you protect floors and doorways?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can you pack only part of the home?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

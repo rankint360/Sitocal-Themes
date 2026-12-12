@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "adapter": "native-portable",
+  "checks": [
+    "Editable native fields",
+    "Saved brand and preset",
+    "Section order/visibility",
+    "Autosave and reload",
+    "Draft preview and exported ZIP"
+  ],
+  "log": "clearflow-final-editor-browser-2.log"
+}

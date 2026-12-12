@@ -1,0 +1,351 @@
+{
+  "name": "CivicBastion Routebook",
+  "id": "civicbastion-routebook",
+  "version": "1.5.0",
+  "category": "Urban pest management",
+  "variant": "companion",
+  "demo": true,
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control Services Los Angeles CA | Bug Control in Los",
+      "description": "For reliable Pest Control Services Los Angeles CA, trust our experts for effective bug control in Los Angeles. Contact us for a free estimate today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "imageAlt": "Person wearing a backpack sprayer beside a building",
+      "fieldCount": 137
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Pest Control Services Los Angeles | bug control in",
+      "description": "Explore About Pest Control Services Los Angeles, trusted since 2014. We offer affordable bug control in Los Angeles for your peace of mind.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "About Pest Control Services Los Angeles",
+          "route": "/about/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-at-work-505ab2bf.webp",
+      "imageAlt": "Person using a hand-held sprayer outdoors",
+      "fieldCount": 38
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Pest Control Services Los Angeles | bug control in",
+      "description": "Contact Pest Control Services Los Angeles for reliable pest control in Los Angeles. Call us at (213) 555-0142 for quick assistance.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Contact Pest Control Services Los Angeles",
+          "route": "/contact/"
+        }
+      ],
+      "image": "/assets/images/gen/general-pest-control-ee53e8af.webp",
+      "imageAlt": "Person using a fogging machine beside a fence",
+      "fieldCount": 42
+    },
+    {
+      "file": "fumigation-services/index.html",
+      "route": "/fumigation-services/",
+      "title": "Fumigation Services Los Angeles | Pest Fumigation in Los",
+      "description": "Fumigation Services Los Angeles CA provide effective pest control solutions. Contact us for affordable fumigation Los Angeles services tailored to your needs.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Fumigation Services Los Angeles CA",
+          "route": "/fumigation-services/"
+        }
+      ],
+      "image": "/assets/images/gen/general-pest-control-ee53e8af.webp",
+      "imageAlt": "Person using a fogging machine beside a fence",
+      "fieldCount": 114
+    },
+    {
+      "file": "general-pest-control/index.html",
+      "route": "/general-pest-control/",
+      "title": "General Pest Control Los Angeles | Pest Management in Los",
+      "description": "General Pest Control Los Angeles CA is essential for keeping your home pest-free. Discover our pest control services in Los Angeles today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "General Pest Control Los Angeles CA",
+          "route": "/general-pest-control/"
+        }
+      ],
+      "image": "/assets/images/gen/fumigation-services-c0d4cddb.webp",
+      "imageAlt": "Person using a fogging machine outside a building",
+      "fieldCount": 114
+    },
+    {
+      "file": "integrated-pest-management-solutions/index.html",
+      "route": "/integrated-pest-management-solutions/",
+      "title": "Integrated Pest Management Solutions Los Angeles | Pest",
+      "description": "Integrated Pest Management Los Angeles CA offers effective pest management solutions in Los Angeles to protect your property. Contact us for expert help today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Integrated Pest Management Los Angeles CA",
+          "route": "/integrated-pest-management-solutions/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "imageAlt": "Person wearing a backpack sprayer beside a building",
+      "fieldCount": 114
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | CivicBastion Routebook",
+      "description": "We proudly serve various neighborhoods in Los Angeles, providing reliable pest control services tailored to local needs. Our coverage includes Downtown Los Angeles and beyond.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Areas We Serve in Los Angeles",
+          "route": "/locations/"
+        }
+      ],
+      "image": "/assets/images/gen/fumigation-services-c0d4cddb.webp",
+      "imageAlt": "Person using a fogging machine outside a building",
+      "fieldCount": 51
+    },
+    {
+      "file": "pest-control-consultation-services/index.html",
+      "route": "/pest-control-consultation-services/",
+      "title": "Pest Control Consultation Services Los Angeles | Pest",
+      "description": "Pest Control Consultation Los Angeles CA provides expert pest consultation in Los Angeles to identify and manage infestations effectively. Call for a consultation!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Consultation Los Angeles CA",
+          "route": "/pest-control-consultation-services/"
+        }
+      ],
+      "image": "/assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+      "imageAlt": "People using treatment equipment outdoors",
+      "fieldCount": 112
+    },
+    {
+      "file": "pest-control-services-downtown-los-angeles/index.html",
+      "route": "/pest-control-services-downtown-los-angeles/",
+      "title": "Pest Control Services Downtown Los Angeles | Bug Control in",
+      "description": "Pest Control Services in Downtown Los Angeles provide effective bug control services in Downtown Los Angeles. Contact us for reliable pest management solutions.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Downtown Los Angeles",
+          "route": "/pest-control-services-downtown-los-angeles/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 110
+    },
+    {
+      "file": "pest-control-services-hollywood/index.html",
+      "route": "/pest-control-services-hollywood/",
+      "title": "Pest Control Services Hollywood | Bug Control in Hollywood",
+      "description": "Pest Control Services in Hollywood are essential for maintaining a pest-free environment. We offer affordable pest control services Hollywood. Contact us today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Hollywood",
+          "route": "/pest-control-services-hollywood/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-at-work-505ab2bf.webp",
+      "imageAlt": "Person using a hand-held sprayer outdoors",
+      "fieldCount": 110
+    },
+    {
+      "file": "pest-control-services-koreatown/index.html",
+      "route": "/pest-control-services-koreatown/",
+      "title": "Pest Control Services Koreatown | Bug Control in Koreatown",
+      "description": "Pest Control Services in Koreatown are essential for maintaining a pest-free environment. Get affordable pest control services Koreatown today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Koreatown",
+          "route": "/pest-control-services-koreatown/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "imageAlt": "Person wearing a backpack sprayer beside a building",
+      "fieldCount": 110
+    },
+    {
+      "file": "pest-control-services-silver-lake/index.html",
+      "route": "/pest-control-services-silver-lake/",
+      "title": "Pest Control Services Silver Lake | Bug Control in Silver",
+      "description": "Pest Control Services in Silver Lake are essential for maintaining a pest-free environment. We offer affordable pest control services Silver Lake. Call us today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Silver Lake",
+          "route": "/pest-control-services-silver-lake/"
+        }
+      ],
+      "image": "/assets/pexels/8031873.webp",
+      "imageAlt": "House exterior with a landscaped entrance",
+      "fieldCount": 110
+    },
+    {
+      "file": "pest-control-services-westwood/index.html",
+      "route": "/pest-control-services-westwood/",
+      "title": "Pest Control Services Westwood | Bug Control in Westwood",
+      "description": "Pest Control Services in Westwood provide effective bug control services in Westwood for homes and businesses. Contact us today for reliable pest solutions.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Pest Control Services in Westwood",
+          "route": "/pest-control-services-westwood/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "imageAlt": "Person wearing a backpack sprayer beside a building",
+      "fieldCount": 110
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - CivicBastion Routebook",
+      "description": "Read our Privacy Policy to understand how CivicBastion Routebook collects, uses, and protects your information.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Privacy Policy",
+          "route": "/privacy-policy/"
+        }
+      ],
+      "image": "/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+      "imageAlt": "Person wearing a backpack sprayer beside a building",
+      "fieldCount": 51
+    },
+    {
+      "file": "seasonal-pest-control-packages/index.html",
+      "route": "/seasonal-pest-control-packages/",
+      "title": "Seasonal Pest Control Packages Los Angeles | Seasonal Pest",
+      "description": "Seasonal Pest Control Packages Los Angeles CA offer effective pest management solutions. Discover affordable seasonal pest control in Los Angeles today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Seasonal Pest Control Packages Los Angeles CA",
+          "route": "/seasonal-pest-control-packages/"
+        }
+      ],
+      "image": "/assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+      "imageAlt": "People using treatment equipment outdoors",
+      "fieldCount": 114
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Services Los Angeles | Expert Solutions",
+      "description": "Explore our Pest Control Services Los Angeles CA, offering effective solutions for all your pest problems. Get your free estimate today!",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Our Pest Control Services",
+          "route": "/services/"
+        }
+      ],
+      "image": "/assets/images/gen/fumigation-services-c0d4cddb.webp",
+      "imageAlt": "Person using a fogging machine outside a building",
+      "fieldCount": 73
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | CivicBastion Routebook",
+      "description": "Find every CivicBastion Routebook service, service area and information page in one clear website directory.",
+      "indexable": true,
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "route": "/"
+        },
+        {
+          "name": "Website directory",
+          "route": "/site-map/"
+        }
+      ],
+      "fieldCount": 16
+    }
+  ],
+  "seoReady": true,
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  }
+}

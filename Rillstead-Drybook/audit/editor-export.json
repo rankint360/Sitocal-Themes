@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "rillstead-drybook",
+  "editablePages": 21,
+  "editableFields": 1947,
+  "savedPreviews": 21,
+  "exportedEditedPages": 21,
+  "exportBytes": 5913874,
+  "exportSha256": "26a4cf2710ab66253c61560e7ee86f970e48b2c341372afa74c423a2095494e9",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

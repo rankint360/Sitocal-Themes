@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "ridgestead-roofing",
+  "editablePages": 17,
+  "editableFields": 807,
+  "savedPreviews": 17,
+  "exportedEditedPages": 17,
+  "exportBytes": 3568581,
+  "exportSha256": "32a3c9252df6a065a84155e369f3c2f1c97fe02b8eb9631822a8518e38c70ce2",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

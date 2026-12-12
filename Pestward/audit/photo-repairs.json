@@ -1,0 +1,11 @@
+{
+  "review": "All 13 original raster assets visually inspected. Six insect photographs were unsuitable for the rodent-control pages and were replaced with verified rodent imagery.",
+  "newPhoto": {
+    "id": 19029037,
+    "description": "Brown rat on a pebbled outdoor surface",
+    "source": "Previously verified Pexels pool; source record retained in assets/pexels/rodent-sources.json."
+  },
+  "cleanup": "Six unused beetle/mite images and the unrelated Nike SVG removed only after zero-reference checks.",
+  "preservation": "Original review section and copy retained. Only its unrelated corporate logo was removed; demonstration feedback label inserted.",
+  "design": "Decorative hero glow divs removed; a photographic split layout and restrained slate/ochre treatment added."
+}

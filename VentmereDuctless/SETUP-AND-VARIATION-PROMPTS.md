@@ -1,11 +1,20 @@
-# Ventmere Ductless — 1.0.0
+# Ventmere Ductless 1.1.0
 
-Reference-layout mini-split theme with 28 editable static pages. Deploy the deployment ZIP contents with index.html at the root on Cloudflare Pages or Netlify. No build command, WordPress installation or runtime dependencies are required. The source ZIP contains source/, artwork and these instructions.
+Deep-navy and soft-sage ductless fieldbook: real indoor and outdoor equipment photographs, a retained system diagram and clear maintenance notes.
 
-Sitocal imports the deployment ZIP through its shared HTML library adapter. Headings, copy, metadata and image descriptions can be edited; saved edits appear in draft previews and exported ZIPs. CSS and SVG illustrations are local. Native disclosures power navigation and FAQs; motion respects reduced-motion preferences. Forms, calls, bookings, payments and analytics are disconnected. Reference tracking and live lead endpoints are removed.
+## Deployment
 
-Edit source/assets/theme.css for styling and source/*/index.html for page copy; theme.json lists the complete routes. Replace sample business claims, address, prices and contact details before publishing a real business site. The logo is a code-native V wordmark retaining the reference palette.
+Extract `ventmere-ductless-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a warm-ivory and deep-teal mini-split variation with an editorial split hero, room-by-room zoning diagram and maintenance checklist. Preserve all editable symptom/service pages, bundled assets and disconnected forms.
-2. Create a charcoal-and-amber ductless repair variation focused on fault-code diagnosis, a repair-versus-replacement comparison and numbered inspection timeline. Keep responsive native navigation and portable exports.
+
+1. Create a deep-navy and soft-sage ductless fieldbook with actual mini-split equipment photographs, a system diagram and clear diagnostic FAQs. Preserve all editable service and city pages.
+2. Create a warm-white and slate ductless maintenance theme with indoor-unit photo plates, numbered filter and drainage notes, and a practical service-area directory. Keep portable SEO exports.

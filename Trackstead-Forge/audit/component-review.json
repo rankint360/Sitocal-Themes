@@ -1,0 +1,17 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "Trackstead Forge",
+        "html": "<a class=\"track-brand\" href=\"/\" data-site-brand=\"\">\n            <div class=\"w-8 h-8 rounded-lg bg-primary flex items-center justify-center group-hover/logo:bg-primary transition-colors\">\n              <svg class=\"w-4 h-4 text-primary-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n                <path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\"></path>\n              </svg>\n            </div>\n            <span class=\"text-base font-semibold text-secondary-foreground group-hover/logo:text-primary-foreground transition-colors max-w-[170px] overflow-hidden text-ellipsis whitespace-nowrap\">Trackstead Forge</span>\n          </a>"
+      },
+      {
+        "text": "Trackstead Forge",
+        "html": "<a aria-label=\"go home\" class=\"block size-fit mb-6\" href=\"/\">\n          <div class=\"flex items-center gap-2 group\">\n            <svg class=\"w-6 h-6 text-foreground shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\">\n              <path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\"></path>\n            </svg>\n            <span class=\"text-lg font-bold text-foreground group-hover:opacity-80 transition-opacity\">Trackstead Forge</span>\n          </div>\n        </a>"
+      }
+    ],
+    "sections": [],
+    "forms": 1
+  }
+]

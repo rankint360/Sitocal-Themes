@@ -1,0 +1,138 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Overcrest Garage Doors",
+      "description": "Use the complete directory to find a service or information page.",
+      "label": "Page not found",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "about-us/index.html",
+      "route": "/about-us/",
+      "title": "About Overcrest Garage Doors | Garage Door Experts",
+      "description": "Get to know Overcrest Garage Doors, your local source for garage door repair, installation, opener service, and spring replacement across New York and surrounding areas.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Overcrest Garage Doors — about | Overcrest Garage Doors",
+      "description": "Explore About Overcrest Garage Doors. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "How to Fix a Garage Door Sensor: Step-by-Step Guide",
+      "description": "Garage door won't close? Learn how to fix a garage door sensor with simple troubleshooting, alignment and cleaning steps, plus when to call a professional.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "category/garage-door-repair/index.html",
+      "route": "/category/garage-door-repair/",
+      "title": "Garage Door Repair - Overcrest Garage Doors",
+      "description": "Explore Category: Garage Door Repair. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "Category: Garage Door Repair",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "contact-us/index.html",
+      "route": "/contact-us/",
+      "title": "Contact Overcrest Garage Doors | Garage Door Service",
+      "description": "Need garage door repair in New York, NYC, Long Island, or North Jersey? Contact Overcrest Garage Doors for repairs, installation, opener service, spring replacement, and emergency help.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Overcrest Garage Doors — contact | Overcrest Garage Doors",
+      "description": "Explore Contact Overcrest Garage Doors. Find service details, preparation guidance and related information from Overcrest Garage Doors.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "garage-doors-with-windows-7-things-to-know/index.html",
+      "route": "/garage-doors-with-windows-7-things-to-know/",
+      "title": "Garage Doors With Windows: 7 Things to Know Before You Buy",
+      "description": "Thinking about garage doors with windows? Compare glass types, privacy, insulation, security, and cost before you buy, replace, or upgrade your garage door.",
+      "label": "Garage Doors With Windows: 7 Things to Know Before You Buy in 2026",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "how-to-fix-garage-door-sensor/index.html",
+      "route": "/how-to-fix-garage-door-sensor/",
+      "title": "Garage Door Sensor Repair: How to Fix It Yourself",
+      "description": "Garage door sensor repair made easy: step-by-step alignment, cleaning and wiring fixes for a door that won't close, plus when to call a professional.",
+      "label": "Garage Door Sensor Repair: How to Fix, Align, and Troubleshoot It Yourself",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage Door Repair in New York | Overcrest Garage Doors",
+      "description": "Overcrest Garage Doors provides garage door repair, installation, opener service, spring replacement, and emergency service across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "residential-garage-door-fishers-island-ny/index.html",
+      "route": "/residential-garage-door-fishers-island-ny/",
+      "title": "Residential Garage Door Fishers Island NY | Overcrest Garage Doors",
+      "description": "Residential garage door Fishers Island NY guide: compare materials and styles, know when to replace, and understand cost factors before you request a quote.",
+      "label": "Residential Garage Door Fishers Island NY: A Complete Guide by Overcrest Garage Doors",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Garage Door Repair & Installation Services | Overcrest Garage Doors",
+      "description": "Explore garage door repair, installation, opener repair, spring replacement, and 24/7 emergency services for homes and businesses across New York, NYC, Long Island, Westchester, and North Jersey.",
+      "label": "A clearer plan for your garage door.",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | Overcrest Garage Doors",
+      "description": "Browse every service, service area and information page in this demonstration website.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    }
+  ],
+  "htmlCount": 13,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

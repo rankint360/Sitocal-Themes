@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "What are the best pest control services in Los Angeles?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How much do pest control services cost in Los Angeles?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Where can I find bug control near me in Los Angeles?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "When should you call a pest control pro?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What types of pests do you handle?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

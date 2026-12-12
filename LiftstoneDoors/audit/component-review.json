@@ -1,0 +1,33 @@
+[
+  {
+    "file": "index.html",
+    "brands": [
+      {
+        "text": "▥Liftstone DoorsGarage door specialists",
+        "html": "<a class=\"theme-logo\" href=\"/\" data-site-brand=\"\"><span class=\"door-mark\" aria-hidden=\"true\">▥</span><span>Liftstone Doors<small>Garage door specialists</small></span></a>"
+      },
+      {
+        "text": "Liftstone DoorsGarage door care",
+        "html": "<a href=\"/\">\n\t\t\t<span class=\"theme-footer-logo\">Liftstone Doors<small>Garage door care</small></span>\t\t\t\t</a>"
+      }
+    ],
+    "sections": [
+      {
+        "kind": "reviews",
+        "title": "TESTIMONIALS",
+        "text": ""
+      },
+      {
+        "kind": "reviews",
+        "title": "Sample review layout",
+        "text": ""
+      },
+      {
+        "kind": "reviews",
+        "title": "Demonstration testimonials",
+        "text": ""
+      }
+    ],
+    "forms": 1
+  }
+]

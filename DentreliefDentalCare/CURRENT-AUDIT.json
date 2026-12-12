@@ -1,0 +1,32 @@
+{
+  "id": "dentrelief-dental-care",
+  "status": "verified",
+  "version": "1.2.0",
+  "baselinePages": 4406,
+  "currentPages": 4408,
+  "responsiveChecks": 13224,
+  "editablePages": 4407,
+  "profile": {
+    "direction": "Teal-and-porcelain dental care directory: a calm clinical palette, restrained rounded photo mats, clear treatment guides and searchable nationwide city/ZIP navigation.",
+    "accent": "#0f4c5c",
+    "ink": "#163d46",
+    "muted": "#4f6770",
+    "surface": "#edf5f4",
+    "card": "#ffffff",
+    "line": "#c4d8d7",
+    "radius": "18px 18px 4px 18px",
+    "shadow": "0 12px 28px #153d4210",
+    "layout": "care-directory",
+    "heading": "inherit",
+    "breakpoint": 899,
+    "relatedHeading": "Find the information you need",
+    "relatedIntro": "Explore related treatment guides and location pages. These demonstration pages do not arrange appointments or confirm provider availability.",
+    "extraCss": ".wrap{max-width:1180px}main p{line-height:1.75}.answer{border-left:4px solid #0f4c5c;border-radius:4px 16px 16px 4px;background:#edf5f4;padding:clamp(1.1rem,3vw,2rem)}.card{border-radius:16px;border-color:#c4d8d7;transition:box-shadow .2s,border-color .2s}.card:hover{box-shadow:0 10px 24px #163d4614;border-color:#789f9e}.directory-map{border-radius:18px 4px 18px 4px}.premium-related--care-directory{border-top:3px solid #0f4c5c}.premium-related--care-directory .premium-related-grid>a{border-radius:14px;border-top:3px solid #d6a580}.premium-photo:not(.absolute){border:5px solid #fff;box-shadow:0 8px 24px #163d4615;border-radius:18px 18px 4px 18px}.premium-mobile-nav summary,.theme-mobile>summary{font-size:1rem}.premium-directory-search{max-width:40rem}.zip-form{max-width:34rem}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #b46b35;outline-offset:4px}@media(max-width:600px){.wrap{padding-inline:1.1rem}h1{overflow-wrap:break-word}.zip-form{flex-wrap:wrap}.zip-form input,.zip-form button{min-width:0;max-width:100%}}\n@media(max-width:600px){.zip-form{display:grid;grid-template-columns:1fr;border-radius:18px;gap:.4rem;padding:.6rem}.zip-form input,.zip-form button{width:100%}.zip-form input{min-height:48px}}\n.footer img[src$=\"photo-8430b93b408cd3.webp\"]{border:0!important;box-shadow:none!important;border-radius:0!important}\n.footer .premium-footer-nav{width:min(1180px,92%);margin-inline:auto}.footer img[src$=\"photo-8430b93b408cd3.webp\"]{outline:0!important}@media(max-width:600px){.footer .premium-footer-nav{padding-inline:1.1rem}}",
+    "variationPrompts": [
+      "Create a cobalt-and-porcelain emergency dental directory with a prominent city/ZIP finder, clear treatment navigation, carefully framed clinical photography and accessible mobile controls. Preserve all state, city and ZIP routes, complete page editing, configurable SEO and portable exports. Keep appointments and calls disconnected and make no unverified provider-availability claims.",
+      "Create a warm ivory-and-coral family dental care directory with a calm editorial layout, treatment explanation cards, preparation checklists and reassuring photography. Retain the complete nationwide source directory, local search, accessible FAQs, saved-edit previews and ZIP exports. Use a distinct composition and keep demonstration contact actions disconnected."
+    ]
+  },
+  "deployBytes": 43744302,
+  "sourceBytes": 55361925
+}

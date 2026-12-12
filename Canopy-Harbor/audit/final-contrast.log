@@ -1,0 +1,172 @@
+[
+  {
+    "width": 1366,
+    "checked": 129,
+    "skipped": 12,
+    "findings": [
+      {
+        "text": "Discuss your pest problem",
+        "tag": "A",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Learn More",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-all duration-200",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "About Us",
+        "tag": "A",
+        "classes": "px-8 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 hover:scale-105 transition-all duration-300 flex items-center gap-3 group/btn shadow-lg",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Call Now",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-2 w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 rounded-xl px-6 text-base font-semibold transition-all hover:scale-[1.02] shadow-lg shadow-primary/20",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "View on Google Maps",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground hover:bg-primary/90 h-10 rounded-xl px-4 text-sm font-semibold transition-all hover:scale-[1.02] shadow-lg shadow-primary/20",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Contact Us",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-3 whitespace-nowrap rounded-xl text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 bg-primary text-primary-foreground hover:bg-primary/90 h-12 px-8 py-2 shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 group hover:scale-[1.02]",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "checked": 129,
+    "skipped": 12,
+    "findings": [
+      {
+        "text": "Discuss your pest problem",
+        "tag": "A",
+        "classes": "",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Learn More",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-all duration-200",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "About Us",
+        "tag": "A",
+        "classes": "px-8 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 hover:scale-105 transition-all duration-300 flex items-center gap-3 group/btn shadow-lg",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Call Now",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-2 w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 rounded-xl px-6 text-base font-semibold transition-all hover:scale-[1.02] shadow-lg shadow-primary/20",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "View on Google Maps",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground hover:bg-primary/90 h-10 rounded-xl px-4 text-sm font-semibold transition-all hover:scale-[1.02] shadow-lg shadow-primary/20",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      },
+      {
+        "text": "Contact Us",
+        "tag": "A",
+        "classes": "inline-flex items-center justify-center gap-3 whitespace-nowrap rounded-xl text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 bg-primary text-primary-foreground hover:bg-primary/90 h-12 px-8 py-2 shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 group hover:scale-[1.02]",
+        "color": "rgb(255, 255, 255)",
+        "background": [
+          133,
+          128,
+          238
+        ],
+        "ratio": 3.32,
+        "minimum": 4.5
+      }
+    ]
+  }
+]

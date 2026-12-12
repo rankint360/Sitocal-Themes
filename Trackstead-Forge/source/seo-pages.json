@@ -1,0 +1,489 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Trackstead Forge",
+    "description": "Explore Page not found. Find service details, preparation guidance and related information from Trackstead Forge.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "About Trackstead Forge | Expert Garage Door Repair in Pueblo",
+    "description": "Learn about Trackstead Forge, your trusted local experts for garage door repair and installation services in Pueblo.",
+    "label": "Welcome to Trackstead Forge",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Welcome to Trackstead Forge",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/pexels/residential-driveway.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Contact Trackstead Forge - Pueblo, CO",
+    "description": "Get in touch with Trackstead Forge for expert garage door repair and installation services in Pueblo, CO. We are here to help!",
+    "label": "Contact Us",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Contact Us",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Garage Door Repair Pueblo - Expert Services You Can Trust",
+    "description": "Trackstead Forge offers reliable Garage Door Repair in Pueblo. Our local garage door services include installation, opener repair, and emergency support. Call us today!",
+    "label": "A garage door should move without a fight.",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "locations/bessemer/index.html",
+    "route": "/locations/bessemer/",
+    "title": "Top-Quality Garage Door Repair in Bessemer | Trackstead Forge",
+    "description": "For reliable garage door repair and installation in Bessemer, trust Trackstead Forge. Experienced technicians ready to serve your local needs.",
+    "label": "Your Trusted Garage Door Repair Experts in Bessemer",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Your Trusted Garage Door Repair Experts in Bessemer",
+        "route": "/locations/bessemer/"
+      }
+    ],
+    "image": "/assets/pexels/37341629.webp",
+    "imageAlt": "Closed garage door at an urban residence"
+  },
+  {
+    "file": "locations/boone/index.html",
+    "route": "/locations/boone/",
+    "title": "Garage Door Repair Services in Boone | Trackstead Forge",
+    "description": "Expert garage door repair and installation services in Boone, CO. Trust Trackstead Forge for all your garage door needs.",
+    "label": "Reliable Garage Door Repair in Boone",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Reliable Garage Door Repair in Boone",
+        "route": "/locations/boone/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/downtown-pueblo/index.html",
+    "route": "/locations/downtown-pueblo/",
+    "title": "Reliable Garage Door Repair in Downtown Pueblo | Trackstead Forge",
+    "description": "Trackstead Forge offers expert garage door repair and installation services in Downtown Pueblo. Call us for prompt, trustworthy service you can count on.",
+    "label": "Trusted Garage Door Repair in Downtown Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Trusted Garage Door Repair in Downtown Pueblo",
+        "route": "/locations/downtown-pueblo/"
+      }
+    ],
+    "image": "/assets/pexels/37341629.webp",
+    "imageAlt": "Closed garage door at an urban residence"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Areas We Serve — locations | Trackstead Forge",
+    "description": "Explore Areas We Serve. Find service details, preparation guidance and related information from Trackstead Forge.",
+    "label": "Areas We Serve",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/20548104.webp",
+    "imageAlt": "Brick residence with two garage doors"
+  },
+  {
+    "file": "locations/pueblo-west/index.html",
+    "route": "/locations/pueblo-west/",
+    "title": "Expert Garage Door Repair in Pueblo West | Trackstead Forge",
+    "description": "Trackstead Forge offers top-quality garage door repair and installation services in Pueblo West. Trust our experienced team for all your garage door needs.",
+    "label": "Reliable Garage Door Repair in Pueblo West",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Reliable Garage Door Repair in Pueblo West",
+        "route": "/locations/pueblo-west/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/university-park/index.html",
+    "route": "/locations/university-park/",
+    "title": "Expert Garage Door Repair in University Park | Trackstead Forge",
+    "description": "Looking for reliable garage door repair in University Park? Trackstead Forge offers professional services for all your garage door needs. Call us today!",
+    "label": "Your Trusted Garage Door Repair Experts in University Park",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Areas We Serve",
+        "route": "/locations/"
+      },
+      {
+        "name": "Your Trusted Garage Door Repair Experts in University Park",
+        "route": "/locations/university-park/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "services/cable-replacement/index.html",
+    "route": "/services/cable-replacement/",
+    "title": "Expert Cable Replacement Services in Pueblo | Trackstead Forge",
+    "description": "Reliable and professional cable replacement services for garage doors in Pueblo. Ensure your garage door operates smoothly with our expert team.",
+    "label": "Professional Cable Replacement for Your Garage Door",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Professional Cable Replacement for Your Garage Door",
+        "route": "/services/cable-replacement/"
+      }
+    ],
+    "image": "/assets/pexels/residential-suburban.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/commercial-garage-door-services/index.html",
+    "route": "/services/commercial-garage-door-services/",
+    "title": "Commercial Garage Door Services in Pueblo | Trackstead Forge",
+    "description": "Reliable commercial garage door services in Pueblo. Expert repairs, installations, and maintenance. Contact Trackstead Forge today!",
+    "label": "Expert Commercial Garage Door Services in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Expert Commercial Garage Door Services in Pueblo",
+        "route": "/services/commercial-garage-door-services/"
+      }
+    ],
+    "image": "/assets/pexels/37341629.webp",
+    "imageAlt": "Garage door set into a residential building"
+  },
+  {
+    "file": "services/garage-door-installation/index.html",
+    "route": "/services/garage-door-installation/",
+    "title": "Professional Garage Door Installation in Pueblo | Trackstead Forge",
+    "description": "Expert garage door installation services in Pueblo. Trust Trackstead Forge for quality and reliable installations. Call us today!",
+    "label": "Reliable Garage Door Installation in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Reliable Garage Door Installation in Pueblo",
+        "route": "/services/garage-door-installation/"
+      }
+    ],
+    "image": "/assets/pexels/residential-suburban.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/garage-door-insulation/index.html",
+    "route": "/services/garage-door-insulation/",
+    "title": "Expert Garage Door Insulation Services in Pueblo | Trackstead Forge",
+    "description": "Enhance your home's energy efficiency and comfort with professional garage door insulation services from Trackstead Forge in Pueblo. Call us today!",
+    "label": "Premium Garage Door Insulation Services",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Premium Garage Door Insulation Services",
+        "route": "/services/garage-door-insulation/"
+      }
+    ],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/garage-door-opener-installation/index.html",
+    "route": "/services/garage-door-opener-installation/",
+    "title": "Expert Garage Door Opener Installation in Pueblo | Trackstead Forge",
+    "description": "Reliable garage door opener installation services in Pueblo. Trust Trackstead Forge for quality installations, ensuring safety and convenience.",
+    "label": "Professional Garage Door Opener Installation in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Professional Garage Door Opener Installation in Pueblo",
+        "route": "/services/garage-door-opener-installation/"
+      }
+    ],
+    "image": "/assets/pexels/residential-hero.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/garage-door-opener-repair/index.html",
+    "route": "/services/garage-door-opener-repair/",
+    "title": "Expert Garage Door Opener Repair in Pueblo | Trackstead Forge",
+    "description": "Get reliable and professional garage door opener repair services in Pueblo. Trust Trackstead Forge to restore your garage door functionality quickly and efficiently.",
+    "label": "Reliable Garage Door Opener Repair",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Reliable Garage Door Opener Repair",
+        "route": "/services/garage-door-opener-repair/"
+      }
+    ],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/garage-door-repair/index.html",
+    "route": "/services/garage-door-repair/",
+    "title": "Professional Garage Door Repair in Pueblo | Trackstead Forge",
+    "description": "Reliable garage door repair services in Pueblo. Trust Trackstead Forge for fast, efficient, and expert solutions to all your garage door issues.",
+    "label": "Expert Garage Door Repair Services in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Expert Garage Door Repair Services in Pueblo",
+        "route": "/services/garage-door-repair/"
+      }
+    ],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Garage Door Services in Pueblo - Trackstead Forge",
+    "description": "Explore our range of garage door services, including repair, installation, and maintenance at Trackstead Forge in Pueblo.",
+    "label": "Our Garage Door Services",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/20548104.webp",
+    "imageAlt": "Brick residence with two garage doors"
+  },
+  {
+    "file": "services/panel-replacement/index.html",
+    "route": "/services/panel-replacement/",
+    "title": "Expert Panel Replacement Services in Pueblo | Trackstead Forge",
+    "description": "Reliable panel replacement services in Pueblo, ensuring your garage door is functional and secure. Trust Trackstead Forge for expert repairs.",
+    "label": "Professional Panel Replacement in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Professional Panel Replacement in Pueblo",
+        "route": "/services/panel-replacement/"
+      }
+    ],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "services/tilt-up-garage-doors/index.html",
+    "route": "/services/tilt-up-garage-doors/",
+    "title": "Tilt-Up Garage Doors in Pueblo | Trackstead Forge",
+    "description": "Professional installation and repair of tilt-up garage doors in Pueblo. Trust Trackstead Forge for reliable service and expert solutions.",
+    "label": "Expert Tilt-Up Garage Doors Services in Pueblo",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Garage Door Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Expert Tilt-Up Garage Doors Services in Pueblo",
+        "route": "/services/tilt-up-garage-doors/"
+      }
+    ],
+    "image": "/assets/pexels/residential-brick.webp",
+    "imageAlt": "Residential garage and driveway context"
+  },
+  {
+    "file": "sitemap.html",
+    "route": "/sitemap.html",
+    "title": "Page index | Trackstead Forge",
+    "description": "Explore Page index. Find service details, preparation guidance and related information from Trackstead Forge.",
+    "label": "Page index",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page index",
+        "route": "/sitemap.html"
+      }
+    ],
+    "image": "/assets/pexels/3855334.webp",
+    "imageAlt": "Hand selecting a socket from a toolbox"
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Trackstead Forge",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

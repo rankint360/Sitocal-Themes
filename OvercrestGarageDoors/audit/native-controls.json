@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "Can my garage door be repaired, or does it need replacing?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "I don't know what's wrong with the door. Should I still get in touch?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you offer emergency garage door service?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "The door seems fine, but it won't move. Could it be the opener?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How urgent is a broken spring?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you work on commercial garage doors as well as residential?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Which areas do you cover?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": {
+    "moved": true,
+    "position": 849
+  },
+  "mobileCarousel": {
+    "moved": true,
+    "position": 358
+  },
+  "keyboardMenu": true
+}

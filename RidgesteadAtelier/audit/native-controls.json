@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "What is Ridgestead Atelier?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How do you vet the contractors in your network?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Is there a cost to use your service?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What areas do you serve?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How quickly can I get connected with a contractor?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": null,
+  "mobileCarousel": null,
+  "keyboardMenu": true
+}

@@ -1,0 +1,47 @@
+{
+  "theme": "ridgestead-roofing",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "cfafd27dc8ebbd93b19a14ffe6cbe8d4a05739f73ef18ef0fa0b37876bf0e7cb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "cfafd27dc8ebbd93b19a14ffe6cbe8d4a05739f73ef18ef0fa0b37876bf0e7cb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "cfafd27dc8ebbd93b19a14ffe6cbe8d4a05739f73ef18ef0fa0b37876bf0e7cb",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

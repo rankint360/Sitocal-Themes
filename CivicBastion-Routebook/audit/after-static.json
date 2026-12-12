@@ -1,0 +1,192 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | CivicBastion Routebook",
+      "description": "Page not found.",
+      "label": "Page not found",
+      "images": 2,
+      "issues": []
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Pest Control Services Los Angeles | bug control in",
+      "description": "Explore About Pest Control Services Los Angeles, trusted since 2014. We offer affordable bug control in Los Angeles for your peace of mind.",
+      "label": "About Pest Control Services Los Angeles",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Pest Control Services Los Angeles | bug control in",
+      "description": "Contact Pest Control Services Los Angeles for reliable pest control in Los Angeles. Call us at (213) 555-0142 for quick assistance.",
+      "label": "Contact Pest Control Services Los Angeles",
+      "images": 5,
+      "issues": []
+    },
+    {
+      "file": "fumigation-services/index.html",
+      "route": "/fumigation-services/",
+      "title": "Fumigation Services Los Angeles | Pest Fumigation in Los",
+      "description": "Fumigation Services Los Angeles CA provide effective pest control solutions. Contact us for affordable fumigation Los Angeles services tailored to your needs.",
+      "label": "Fumigation Services Los Angeles CA",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "general-pest-control/index.html",
+      "route": "/general-pest-control/",
+      "title": "General Pest Control Los Angeles | Pest Management in Los",
+      "description": "General Pest Control Los Angeles CA is essential for keeping your home pest-free. Discover our pest control services in Los Angeles today!",
+      "label": "General Pest Control Los Angeles CA",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Pest Control Services Los Angeles CA | Bug Control in Los",
+      "description": "For reliable Pest Control Services Los Angeles CA, trust our experts for effective bug control in Los Angeles. Contact us for a free estimate today!",
+      "label": "Plan the visit around the property.",
+      "images": 14,
+      "issues": []
+    },
+    {
+      "file": "integrated-pest-management-solutions/index.html",
+      "route": "/integrated-pest-management-solutions/",
+      "title": "Integrated Pest Management Solutions Los Angeles | Pest",
+      "description": "Integrated Pest Management Los Angeles CA offers effective pest management solutions in Los Angeles to protect your property. Contact us for expert help today!",
+      "label": "Integrated Pest Management Los Angeles CA",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Service Areas | CivicBastion Routebook",
+      "description": "We proudly serve various neighborhoods in Los Angeles, providing reliable pest control services tailored to local needs. Our coverage includes Downtown Los Angeles and beyond.",
+      "label": "Areas We Serve in Los Angeles",
+      "images": 7,
+      "issues": []
+    },
+    {
+      "file": "pest-control-consultation-services/index.html",
+      "route": "/pest-control-consultation-services/",
+      "title": "Pest Control Consultation Services Los Angeles | Pest",
+      "description": "Pest Control Consultation Los Angeles CA provides expert pest consultation in Los Angeles to identify and manage infestations effectively. Call for a consultation!",
+      "label": "Pest Control Consultation Los Angeles CA",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "pest-control-services-downtown-los-angeles/index.html",
+      "route": "/pest-control-services-downtown-los-angeles/",
+      "title": "Pest Control Services Downtown Los Angeles | Bug Control in",
+      "description": "Pest Control Services in Downtown Los Angeles provide effective bug control services in Downtown Los Angeles. Contact us for reliable pest management solutions.",
+      "label": "Pest Control Services in Downtown Los Angeles",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "pest-control-services-hollywood/index.html",
+      "route": "/pest-control-services-hollywood/",
+      "title": "Pest Control Services Hollywood | Bug Control in Hollywood",
+      "description": "Pest Control Services in Hollywood are essential for maintaining a pest-free environment. We offer affordable pest control services Hollywood. Contact us today!",
+      "label": "Pest Control Services in Hollywood",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "pest-control-services-koreatown/index.html",
+      "route": "/pest-control-services-koreatown/",
+      "title": "Pest Control Services Koreatown | Bug Control in Koreatown",
+      "description": "Pest Control Services in Koreatown are essential for maintaining a pest-free environment. Get affordable pest control services Koreatown today!",
+      "label": "Pest Control Services in Koreatown",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "pest-control-services-silver-lake/index.html",
+      "route": "/pest-control-services-silver-lake/",
+      "title": "Pest Control Services Silver Lake | Bug Control in Silver",
+      "description": "Pest Control Services in Silver Lake are essential for maintaining a pest-free environment. We offer affordable pest control services Silver Lake. Call us today!",
+      "label": "Pest Control Services in Silver Lake",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "pest-control-services-westwood/index.html",
+      "route": "/pest-control-services-westwood/",
+      "title": "Pest Control Services Westwood | Bug Control in Westwood",
+      "description": "Pest Control Services in Westwood provide effective bug control services in Westwood for homes and businesses. Contact us today for reliable pest solutions.",
+      "label": "Pest Control Services in Westwood",
+      "images": 9,
+      "issues": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy Policy - CivicBastion Routebook",
+      "description": "Read our Privacy Policy to understand how CivicBastion Routebook collects, uses, and protects your information.",
+      "label": "Privacy Policy",
+      "images": 3,
+      "issues": []
+    },
+    {
+      "file": "seasonal-pest-control-packages/index.html",
+      "route": "/seasonal-pest-control-packages/",
+      "title": "Seasonal Pest Control Packages Los Angeles | Seasonal Pest",
+      "description": "Seasonal Pest Control Packages Los Angeles CA offer effective pest management solutions. Discover affordable seasonal pest control in Los Angeles today!",
+      "label": "Seasonal Pest Control Packages Los Angeles CA",
+      "images": 11,
+      "issues": []
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Pest Control Services Los Angeles | Expert Solutions",
+      "description": "Explore our Pest Control Services Los Angeles CA, offering effective solutions for all your pest problems. Get your free estimate today!",
+      "label": "Our Pest Control Services",
+      "images": 12,
+      "issues": []
+    },
+    {
+      "file": "site-map/index.html",
+      "route": "/site-map/",
+      "title": "Website directory | CivicBastion Routebook",
+      "description": "Find every CivicBastion Routebook service, service area and information page in one clear website directory.",
+      "label": "Find the page you need",
+      "images": 0,
+      "issues": []
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | CivicBastion Routebook",
+      "description": "Page index.",
+      "label": "Page index",
+      "images": 2,
+      "issues": []
+    }
+  ],
+  "htmlCount": 19,
+  "issueCount": 0,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": true,
+    "robots.txt": true,
+    "llms.txt": true,
+    "llms-full.txt": true,
+    "seo.json": true,
+    "seo-pages.json": true,
+    "404.html": true,
+    "SEO-GUIDE.md": true
+  }
+}

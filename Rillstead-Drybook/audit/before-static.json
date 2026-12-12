@@ -1,0 +1,1827 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Rillstead Drybook",
+      "description": "",
+      "label": "Page not found",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Rillstead Drybook",
+      "description": "A local water damage team in Springfield, IL.",
+      "label": "A calm local team for stressful days",
+      "images": 10,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "blog/first-hour-after-a-leak/index.html",
+      "route": "/blog/first-hour-after-a-leak/",
+      "title": "The first hour after a leak",
+      "description": "What to switch off, what to photograph and what to leave alone.",
+      "label": "The first hour after a leak",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        }
+      ]
+    },
+    {
+      "file": "blog/index.html",
+      "route": "/blog/",
+      "title": "Practical guides from the local team.",
+      "description": "Straightforward advice for planning service, spotting problems early and understanding the options.",
+      "label": "Practical guides from the local team.",
+      "images": 5,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Rillstead Drybook",
+      "description": "",
+      "label": "Talk to the team",
+      "images": 4,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "flood-cleanup/index.html",
+      "route": "/flood-cleanup/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Flood Cleanup",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Water Damage Restoration in Springfield, IL | Rillstead Drybook",
+      "description": "Water extraction, structural drying, leak and flood cleanup, mold remediation and repairs in Springfield, IL.",
+      "label": "Track what got wet, room by room.",
+      "images": 35,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "leak-and-burst-pipe-cleanup/index.html",
+      "route": "/leak-and-burst-pipe-cleanup/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Leak and Burst Pipe Cleanup",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "Rillstead Drybook",
+      "description": "",
+      "label": "Areas we serve",
+      "images": 5,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "mold-remediation/index.html",
+      "route": "/mold-remediation/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Mold Remediation",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "route": "/privacy-policy/",
+      "title": "Privacy policy",
+      "description": "",
+      "label": "Privacy policy",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "repairs-and-rebuild/index.html",
+      "route": "/repairs-and-rebuild/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Repairs and Rebuild",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Rillstead Drybook",
+      "description": "",
+      "label": "Help for every stage of a water problem",
+      "images": 24,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Rillstead Drybook",
+      "description": "",
+      "label": "Page index",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "structural-drying/index.html",
+      "route": "/structural-drying/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Structural Drying",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-auburn/index.html",
+      "route": "/water-damage-restoration-auburn/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Auburn",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-chatham/index.html",
+      "route": "/water-damage-restoration-chatham/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Chatham",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-riverton/index.html",
+      "route": "/water-damage-restoration-riverton/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Riverton",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-rochester/index.html",
+      "route": "/water-damage-restoration-rochester/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Rochester",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-sherman/index.html",
+      "route": "/water-damage-restoration-sherman/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Sherman",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-damage-restoration-springfield/index.html",
+      "route": "/water-damage-restoration-springfield/",
+      "title": "Water Damage Restoration in Chatham, IL",
+      "description": "",
+      "label": "Water damage restoration in Springfield",
+      "images": 23,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drying-fan-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-install-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/drywall-measure-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-house-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/flooded-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/hygrometer-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-baseboard-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    },
+    {
+      "file": "water-extraction/index.html",
+      "route": "/water-extraction/",
+      "title": "Water Extraction in Springfield, IL",
+      "description": "Standing water removed fast, wet materials assessed and the structure ready to dry.",
+      "label": "Water Extraction",
+      "images": 26,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-ceiling-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/moisture-bathroom-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/inspect-corner-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/mud-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/peeling-wall-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-leak-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/pipe-repair-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/tear-out-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/van-arrival-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/water-beads-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/wet-vac-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/antimicrobial-kitchen-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/ceiling-drips-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-floor-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/cleanup-kneel-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/consult-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crawlspace-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/crew-extraction-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-carpet-room-1600.webp"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/images/demo/dry-room-1600.webp"
+        },
+        {
+          "code": "unlabelled-input",
+          "detail": "_hp"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 22,
+  "issueCount": 403,
+  "cssIssues": [],
+  "duplicateTitles": {
+    "Water Extraction in Springfield, IL": [
+      "flood-cleanup/index.html",
+      "leak-and-burst-pipe-cleanup/index.html",
+      "mold-remediation/index.html",
+      "repairs-and-rebuild/index.html",
+      "structural-drying/index.html",
+      "water-extraction/index.html"
+    ],
+    "Rillstead Drybook": [
+      "locations/index.html",
+      "services/index.html"
+    ],
+    "Water Damage Restoration in Chatham, IL": [
+      "water-damage-restoration-auburn/index.html",
+      "water-damage-restoration-chatham/index.html",
+      "water-damage-restoration-riverton/index.html",
+      "water-damage-restoration-rochester/index.html",
+      "water-damage-restoration-sherman/index.html",
+      "water-damage-restoration-springfield/index.html"
+    ]
+  },
+  "duplicateDescriptions": {
+    "Standing water removed fast, wet materials assessed and the structure ready to dry.": [
+      "flood-cleanup/index.html",
+      "leak-and-burst-pipe-cleanup/index.html",
+      "mold-remediation/index.html",
+      "repairs-and-rebuild/index.html",
+      "structural-drying/index.html",
+      "water-extraction/index.html"
+    ]
+  },
+  "orphanPages": [
+    "sitemap.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "brand": "The Neighborhood Residential Service and Inspection Company",
+  "features": {
+    "referralDisclaimer": true,
+    "includeReviews": false,
+    "includeContactForm": false
+  },
+  "results": [
+    {
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "map-grid",
+          "right": 417.75002670288086,
+          "text": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": "map-road road-a",
+          "right": 417.7789077758789,
+          "text": ""
+        }
+      ],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "map-grid",
+          "right": 342.7205123901367,
+          "text": ""
+        },
+        {
+          "tag": "SPAN",
+          "class": "map-road road-a",
+          "right": 338.97369384765625,
+          "text": ""
+        }
+      ],
+      "brand": [
+        "The Neighborhood Residential Service and Inspection Company",
+        "The Neighborhood Residential Service and Inspection Company"
+      ],
+      "forms": 0,
+      "removed": 0,
+      "h1": 1,
+      "broken": []
+    }
+  ]
+}

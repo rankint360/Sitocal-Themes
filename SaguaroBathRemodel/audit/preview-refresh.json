@@ -1,0 +1,145 @@
+{
+  "theme": "saguaro-bath-remodel",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Cheap generalcontractor",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "One-day “bathliner” outfit",
+          "right": 582
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Saguaro Bath & Remodel",
+          "right": 721
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "⟡ Rarely",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "d67fb9f4d9111d80f33cf3ba2270ed6cfde1c12016b809f7739dc66b9196ac90",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What matters to you\nBig Valley-wideremodeler\nCheap generalco",
+          "right": 721
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Cheap generalcontractor",
+          "right": 430
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "One-day “bathliner” outfit",
+          "right": 582
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Saguaro Bath & Remodel",
+          "right": 721
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Fixed price before demo\n⟡ Sometimes\n⟡ Rarely\n⟡ Limited scope",
+          "right": 721
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "⟡ Rarely",
+          "right": 430
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

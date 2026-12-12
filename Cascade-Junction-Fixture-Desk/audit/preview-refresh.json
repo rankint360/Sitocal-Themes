@@ -1,0 +1,194 @@
+{
+  "theme": "cascade-junction-fixture-desk",
+  "pages": 1,
+  "checks": 3,
+  "menu": true,
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "108d4b448e6d69453cac6c098d93ecbed070c07d67ca7a6809952b62214f72fa",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 1435
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 1434
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--ink marquee",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 1435
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 1434
+        },
+        {
+          "tag": "UL",
+          "class": "carousel__track",
+          "text": "The tech found the leak behind our bathroom wall in minutes ",
+          "right": 2096
+        },
+        {
+          "tag": "LI",
+          "class": "review",
+          "text": "The camera showed tree roots, and they cleared the line the ",
+          "right": 1456
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "The camera showed tree roots, and they cleared the line the ",
+          "right": 1420
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "Priya S.Tukwila",
+          "right": 1420
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "108d4b448e6d69453cac6c098d93ecbed070c07d67ca7a6809952b62214f72fa",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 417
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 417
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--ink marquee",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 417
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 417
+        },
+        {
+          "tag": "UL",
+          "class": "carousel__track",
+          "text": "The tech found the leak behind our bathroom wall in minutes ",
+          "right": 1414
+        },
+        {
+          "tag": "LI",
+          "class": "review review--accent",
+          "text": "Someone answered on the second ring and talked me through sh",
+          "right": 699
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Someone answered on the second ring and talked me through sh",
+          "right": 675
+        },
+        {
+          "tag": "P",
+          "class": "review__who",
+          "text": "Daniel K.Ballard",
+          "right": 675
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 320,
+      "sourceSha256": "108d4b448e6d69453cac6c098d93ecbed070c07d67ca7a6809952b62214f72fa",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--copper marquee",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 343
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "What you are seeingWhere the water isHow to slow it downWhen",
+          "right": 342
+        },
+        {
+          "tag": "DIV",
+          "class": "specials__band specials__band--ink marquee",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 343
+        },
+        {
+          "tag": "UL",
+          "class": "marquee__group",
+          "text": "Look before cuttingPhotos of what we findSmall, patched open",
+          "right": 342
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "text": "Small, patched openings",
+          "right": 323
+        },
+        {
+          "tag": "UL",
+          "class": "carousel__track",
+          "text": "The tech found the leak behind our bathroom wall in minutes ",
+          "right": 1176
+        },
+        {
+          "tag": "LI",
+          "class": "review review--accent",
+          "text": "Someone answered on the second ring and talked me through sh",
+          "right": 580
+        },
+        {
+          "tag": "BLOCKQUOTE",
+          "class": "review__quote",
+          "text": "Someone answered on the second ring and talked me through sh",
+          "right": 556
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

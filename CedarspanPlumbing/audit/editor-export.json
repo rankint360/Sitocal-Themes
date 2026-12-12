@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "cedarspan-plumbing",
+  "editablePages": 54,
+  "editableFields": 3620,
+  "savedPreviews": 54,
+  "exportedEditedPages": 54,
+  "exportBytes": 6434158,
+  "exportSha256": "acdb93516b42ec362f76d9cd1df376bad052324fbe25b029f87f4b4ce27f91e3",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

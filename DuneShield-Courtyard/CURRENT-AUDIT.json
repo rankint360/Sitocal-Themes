@@ -1,0 +1,32 @@
+{
+  "id": "duneshield-courtyard",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 21,
+  "currentPages": 22,
+  "responsiveChecks": 66,
+  "editablePages": 20,
+  "profile": {
+    "direction": "Olive-and-linen household field guide: arched courtyard photography, quiet serif headings, numbered preparation notes and copper rules.",
+    "accent": "#9f633b",
+    "ink": "#343e2d",
+    "muted": "#515c48",
+    "surface": "#f3efe4",
+    "card": "#fffdf7",
+    "line": "#c9c8b5",
+    "radius": "80px 80px 8px 8px",
+    "shadow": "0 12px 28px #39462d12",
+    "layout": "courtyard",
+    "heading": "Georgia,serif",
+    "breakpoint": 980,
+    "relatedHeading": "Continue your property notes",
+    "relatedIntro": "Find the pest information, preparation guidance and local service details that relate to your property.",
+    "extraCss": ":root{--accent:#f2a47d;--accent-rgb:242,164,125;--accent-dark:#a54825;--accent-bright:#ffc59f;--accent-soft:#ffd1b4;--accent-tint:#fbe9dc;--teal-900:#183b33;--teal-800:#20473c;--teal-700:#285347;--teal-600:#315e51;--ink:#203d37;--ink-soft:#425b51;--muted:#536a61;--cream:#f3efe4;--cream-2:#f1ece2}.hero-copy>p{max-width:54ch;line-height:1.7}.hero-proof h3{font:400 2rem/1 Georgia,serif;margin:0;color:#ffc59f}.hero-proof p{font-size:.9rem;line-height:1.4;margin:0;color:#dce9e4}.hero-proof>div{align-items:center;gap:.7rem}.request-card{border-radius:24px 4px 24px 4px}.button{border-radius:8px}.service-card,.benefit-card{border-radius:20px 4px 20px 4px}.premium-related--property-journal{border-top:3px solid #a54825}.premium-related--property-journal .premium-related-grid>a{border-radius:18px 4px 18px 4px}.nav-dd:focus-within .nav-dd-panel{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}.emergency-banner>img{object-position:50% 55%}.premium-photo{outline-color:#c2cbbb}.brand-mark{font-family:Georgia,serif}.main-nav{gap:1rem}@media(max-width:980px){.site-header .nav-links,.site-header .nav-call,.site-header .nav-toggle,.site-header .nav-close{display:none!important}.brand{min-width:0;flex:1}.main-nav{padding-block:1rem;height:auto;min-height:80px}.brand>span:last-child{white-space:normal}.premium-mobile-nav{flex:none}.hero-layout{grid-template-columns:1fr}.hero h1{font-size:clamp(2rem,8vw,3.2rem)}.hero-copy>p{font-size:1rem}.hero-proof{gap:1.2rem}.hero-proof h3{font-size:1.6rem}}\nmain p{font-size:max(1rem,1em)!important}.hero-copy>p{font-size:1.0625rem!important}.hero-proof p{font-size:.9375rem!important}.sc-photo-kicker{font-size:.875rem!important}\nbody{background:#f3efe4;background-attachment:scroll}\n.hero-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.hero-proof>div{display:block;min-width:0}.hero-proof h3{margin-bottom:.45rem}@media(max-width:980px){.sticky-call{display:none!important}}\n.circle-link,.price-featured small,.newsletter small{color:#203d37!important}\n.newsletter-inner small{color:#203d37!important}\n:root{--teal-900:#39462d;--teal-800:#45543a;--teal-700:#526445;--teal-600:#607451;--accent:#d7bf8b;--accent-rgb:215,191,139;--accent-dark:#76532d;--accent-bright:#ead6b0;--accent-soft:#ead6b0;--accent-tint:#eee4ce;--ink:#343e2d;--ink-soft:#48543d;--muted:#515c48;--cream:#f3efe4;--cream-2:#eae5d5}.svc-hero{background:#39462d}.svc-hero h1{font-weight:400}.svc-hero .svc-tag{color:#ead6b0}.svc-board{padding:0;background:none;border:0;border-radius:180px 180px 8px 8px}.svc-board img{width:100%;height:440px;object-fit:cover;border-radius:180px 180px 8px 8px;outline:0;box-shadow:none}.svc-board figcaption{padding:1rem;font-size:.875rem;border-color:#ffffff44}.svc-guide{background:#f3efe4}.svc-guide details{background:#fffdf7;border-radius:4px;border:0;border-top:1px solid #c9c8b5}.svc-guide summary{font-size:1rem}.service-card,.benefit-card{border-radius:8px}.image-stack img{border-radius:100px 100px 8px 8px}.premium-related--courtyard .premium-related-grid>a{border-radius:4px;border-left:3px solid #9f633b}.newsletter-inner small,.price-featured small,.circle-link{color:#343e2d!important}.brand small{letter-spacing:.1em}.brand>span:last-child{max-width:220px}.brand{max-width:300px}.timeline .tl-num{color:#343e2d}.timeline .tl-step:nth-child(even) .tl-num{color:#fff}@media(max-width:980px){.brand>span:last-child{font-size:1rem}.svc-board img{height:330px}.svc-hero .svc-inner{grid-template-columns:1fr}.svc-hero h1{max-width:18ch}.main-nav{gap:.6rem}}",
+    "variationPrompts": [
+      "Create a limestone-and-olive courtyard pest theme focused on screens, door gaps and moisture observations, with architectural property photographs, a preparation checklist and restrained panel transitions. Keep complete editing, SEO settings and portable exports.",
+      "Create a terracotta-and-ink household pest journal with large pest-detail photographs, seasonal observation cards and an inspection-first service directory. Preserve all editable pages, accessible navigation and disconnected demo forms."
+    ]
+  },
+  "deployBytes": 2355144,
+  "sourceBytes": 6370968
+}

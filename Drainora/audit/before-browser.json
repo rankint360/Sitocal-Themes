@@ -1,0 +1,1428 @@
+{
+  "theme": "drainora",
+  "pages": 20,
+  "checks": 40,
+  "menu": "none",
+  "results": [
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/belle-glade/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/boca-raton/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/boynton-beach/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/briny-breezes/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/cloud-lake/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "locations/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/commercial-drain-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/drain-repair-and-replacement/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/drain-snaking/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/grease-trap-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/hydro-jetting/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/kitchen-sink-drain-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/sewer-line-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/toilet-drain-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/tub-and-shower-drain-cleaning/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "width": 1366,
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    },
+    {
+      "file": "services/video-camera-drain-inspection/index.html",
+      "width": 390,
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "ASIDE",
+          "class": "fixed top-0 right-0 h-full w-[280px] max-w-[85vw] bg-background border-l border-border z-70 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "DIV",
+          "class": "flex items-center justify-between p-4 border-b border-border shrink-0",
+          "text": "",
+          "right": 670
+        },
+        {
+          "tag": "BUTTON",
+          "class": "w-8 h-8 rounded-lg bg-card border border-border flex items-center justify-center text-foreground hover:bg-card/80 transition-colors",
+          "text": "",
+          "right": 654
+        },
+        {
+          "tag": "DIV",
+          "class": "flex-1 overflow-y-auto py-4",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "NAV",
+          "class": "space-y-1 px-3",
+          "text": "Home\n        About\n        Contact\n        \n        \n       ",
+          "right": 670
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-foreground hover:bg-card transition-colors text-sm font-medium",
+          "text": "Home",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "About",
+          "right": 658
+        },
+        {
+          "tag": "A",
+          "class": "block px-3 py-2 rounded-lg text-muted-foreground hover:bg-card hover:text-foreground transition-colors text-sm font-medium",
+          "text": "Contact",
+          "right": 658
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0
+    }
+  ]
+}

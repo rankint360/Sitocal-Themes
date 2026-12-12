@@ -1,0 +1,194 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": false
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "blog/find-a-hidden-leak/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/when-a-drain-needs-a-camera/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "drain-clearing/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "fixture-installation/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "leak-detection/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "plumbing-ballard/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "plumbing-capitol-hill/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "plumbing-fremont/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "plumbing-queen-anne/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "plumbing-seatac/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "plumbing-tukwila/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": [
+        "Removed obsolete drag instructions from the static location photographs"
+      ]
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "repiping/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 1,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sewer-line-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "water-heater-repair/index.html",
+      "brandNames": 1,
+      "forms": 2,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 1,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

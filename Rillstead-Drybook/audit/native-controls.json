@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "normalMotion": true,
+  "details": [
+    {
+      "label": "01 · Affected rooms",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "02 · Photo record",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "03 · Drying checks",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "What should I do before the crew arrives?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "How long does drying take?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Will my insurance cover this?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Do you have to remove drywall or flooring?",
+      "opened": true,
+      "visible": true
+    },
+    {
+      "label": "Can I stay at home during drying?",
+      "opened": true,
+      "visible": true
+    }
+  ],
+  "invisibleCopy": 0,
+  "formFeedback": {
+    "visible": true,
+    "text": "Preview complete. No request was sent and no appointment was booked."
+  },
+  "checklist": null,
+  "carousel": {
+    "moved": true,
+    "position": 552
+  },
+  "mobileCarousel": {
+    "moved": true,
+    "position": 348
+  },
+  "keyboardMenu": true
+}

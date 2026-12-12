@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "canopy-harbor",
+  "editablePages": 20,
+  "editableFields": 2322,
+  "savedPreviews": 20,
+  "exportedEditedPages": 20,
+  "exportBytes": 3523081,
+  "exportSha256": "345a0642cd344c875ff6837d1074e178b12fd8b67763c42b5100b933078b38a0",
+  "legacyVersion": "1.4.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "rillstead-drybook",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 22,
+  "currentPages": 23,
+  "responsiveChecks": 69,
+  "editablePages": 21,
+  "profile": {
+    "direction": "Indigo-and-linen drying fieldbook: room notes, quiet ruled diagrams and practical restoration photographs.",
+    "accent": "#66573f",
+    "ink": "#303d59",
+    "muted": "#58627a",
+    "surface": "#edf0f4",
+    "card": "#faf9f3",
+    "line": "#cbd1db",
+    "radius": "18px 4px 18px 4px",
+    "shadow": "0 12px 28px #4b303912",
+    "layout": "drying-fieldbook",
+    "heading": "Georgia,serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Keep the recovery information connected",
+    "relatedIntro": "Review extraction and drying options, find local service information and keep the preparation notes handy.",
+    "extraCss": "body{background:#faf9f3}:root{--c-paper:#faf9f3;--c-snow:#f7f1ed;--c-peach:#edf0f4;--c-apricot:#ead3c5;--c-lilac:#eee7e8;--c-lilac-deep:#dfd2d5;--c-ink:#303d59;--c-ink-raise:#624550;--fg:#303d59;--fg-soft:#58627a;--fg-mute:#725c64;--fg-accent:#66573f;--fg-accent-deep:#744332;--fg-violet:#775066;--fg-on-ink:#faf9f3;--fg-on-ink-soft:#e5d9dc;--line:#cbd1db;--line-strong:#b6a1a3;--heat-violet:#775066;--heat-magenta:#66573f;--heat-rose:#aa6957;--heat-orange:#b77e5c;--heat-yellow:#dac4a0;--heat-gradient:linear-gradient(0deg,#b77e5c,#b77e5c);--heat-deep:linear-gradient(0deg,#744332,#744332);--focus:#303d59}.brand__mark{width:38px;height:38px}.brand__name{font-size:1rem;max-width:190px;white-space:normal;line-height:1.2}.site-header__bar{gap:1rem}.incident-nav-drop{position:relative}.incident-nav-drop>summary{cursor:pointer;list-style:none;padding:.75rem .2rem;font-size:1rem}.incident-nav-drop>summary:after{content:' +'}.incident-nav-drop[open]>.nav__panel{display:block!important;visibility:visible!important;opacity:1!important;transform:none!important;pointer-events:auto!important}.svc-hero{background:#303d59;padding-top:9rem}.svc-hero h1{font-weight:400;font-size:clamp(2.7rem,4.6vw,4.3rem);max-width:17ch}.svc-tag{font-size:.875rem!important;color:#e5c7b4!important}.svc-board{border-radius:4px 28px 4px 4px}.svc-board figcaption{font-size:.875rem;color:#e5d9dc}.svc-guide{background:#edf0f4;color:#303d59}.svc-guide details{border-color:#cbd1db}.svc-guide summary{font-size:1.05rem}.incident-topic-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.incident-topic{background:#faf9f3;border:1px solid #cbd1db;border-radius:4px 26px 4px 4px;overflow:hidden}.incident-topic>img{width:100%;height:240px;object-fit:cover;border-radius:0!important;outline:0;box-shadow:none}.incident-topic h3,.incident-topic>div{padding:1.25rem}.incident-topic>div{padding-top:0}.incident-topic h3{font-size:1.4rem;margin:0}.incident-topic p{font-size:1rem;line-height:1.75}.premium-native-accordion{padding:1.1rem 0;border-top:1px solid #cbd1db}.premium-native-accordion>summary{cursor:pointer;font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;gap:1rem;list-style:none}.premium-native-accordion[open]>.accordion__panel{display:block!important;grid-template-rows:1fr!important;visibility:visible!important}.premium-native-accordion .accordion__panel-inner{padding-top:1rem}.premium-mobile-nav{padding:0;border:0}.premium-mobile-nav summary{background:#faf9f3;color:#303d59}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}.premium-photo-notes--incident-fieldbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--incident-fieldbook img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--incident-fieldbook figcaption{padding:1rem 0;color:#58627a;font-size:.875rem;border-bottom:2px solid #66573f}.premium-related--incident-fieldbook .premium-related-grid>a{border-radius:4px;border-left:3px solid #66573f}.call-fab{display:none!important}@media(max-width:1100px){.site-header .nav,.site-header .nav-toggle,.site-header__cta{display:none!important}.site-header__bar{gap:.5rem}.brand__name{font-size:.95rem;max-width:180px}.svc-hero{padding-top:8rem}.svc-inner{grid-template-columns:1fr}.incident-topic-grid{grid-template-columns:1fr}.incident-topic>img{height:280px}}.brand__mark{display:grid;place-items:center;background:#303d59;color:#fff;border-radius:8px;width:38px;height:38px}.brand__mark b{position:static!important;font-family:Georgia,serif;font-size:25px;color:#fff}.brand__mark>svg{display:none}.reviews__track{display:flex;gap:1.5rem;overflow-x:auto;max-width:100%;scroll-snap-type:x proximity;padding-bottom:1rem}.reviews__slide{flex:0 0 min(82vw,400px);min-width:0;scroll-snap-align:start}.review{margin:0}.review__quote{font-size:1.1rem}.site-header__actions .menu-toggle,#site-menu{display:none!important}.premium-native-accordion>.accordion__panel{padding:1rem 0}.premium-native-accordion>summary .accordion__icon{display:none}",
+    "photoNotes": {
+      "label": "Water damage and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/10631759.webp",
+          "alt": "Standing water in an empty damaged room",
+          "caption": "Record the affected spaces from a safe position"
+        },
+        {
+          "src": "/assets/pexels/18302377.webp",
+          "alt": "Water reflecting a window in an empty room",
+          "caption": "Describe where water has reached"
+        },
+        {
+          "src": "/assets/pexels/6474348.webp",
+          "alt": "A worker finishing an interior wall surface",
+          "caption": "Repairs follow assessment and drying"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create an indigo-and-linen drying fieldbook with room-by-room notes, factual restoration photographs and numbered preparation details. Preserve all editable pages and SEO exports.",
+      "Create an olive-and-stone restoration journal with moisture assessment plates, native FAQs and a simple service-area directory."
+    ]
+  },
+  "deployBytes": 5912907,
+  "sourceBytes": 8590969
+}

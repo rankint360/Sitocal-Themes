@@ -1,0 +1,34 @@
+{
+  "theme": "liftstone-doors",
+  "pages": 1,
+  "checks": 2,
+  "menu": "none",
+  "results": [
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "e7621dc350414a318f28918c64abc8ba2f1df08dc54157b1ac9c348550f17f38",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "e7621dc350414a318f28918c64abc8ba2f1df08dc54157b1ac9c348550f17f38",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

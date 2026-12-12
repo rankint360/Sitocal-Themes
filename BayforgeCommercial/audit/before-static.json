@@ -1,0 +1,118 @@
+{
+  "pages": [
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Prepare a site enquiry | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "images": 0,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Commercial overhead-door systems | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "loading-bays/index.html",
+      "route": "/loading-bays/",
+      "title": "Loading bays & overhead doors | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "maintenance/index.html",
+      "route": "/maintenance/",
+      "title": "Planned maintenance | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "operators/index.html",
+      "route": "/operators/",
+      "title": "Operators & controls | Bayforge Commercial",
+      "description": "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.",
+      "images": 1,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 5,
+  "issueCount": 15,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {
+    "Commercial overhead-door theme for loading bays, powered operators and planned maintenance.": [
+      "contact/index.html",
+      "index.html",
+      "loading-bays/index.html",
+      "maintenance/index.html",
+      "operators/index.html"
+    ]
+  },
+  "orphanPages": [],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": false,
+    "SEO-GUIDE.md": false
+  }
+}

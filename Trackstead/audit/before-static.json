@@ -1,0 +1,645 @@
+{
+  "engine": "Native Chrome DOMParser",
+  "pages": [
+    {
+      "file": "404.html",
+      "route": "/404.html",
+      "title": "Page not found | Trackstead",
+      "description": "",
+      "label": "Page not found",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "about/index.html",
+      "route": "/about/",
+      "title": "About Trackstead | Expert Garage Door Repair in Pueblo",
+      "description": "Learn about Trackstead, your trusted local experts for garage door repair and installation services in Pueblo.",
+      "label": "Welcome to Trackstead",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/313f525bda.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "contact/index.html",
+      "route": "/contact/",
+      "title": "Contact Trackstead - Pueblo, CO",
+      "description": "Get in touch with Trackstead for expert garage door repair and installation services in Pueblo, CO. We are here to help!",
+      "label": "Contact Us",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "route": "/",
+      "title": "Garage Door Repair Pueblo - Expert Services You Can Trust",
+      "description": "Trackstead offers reliable Garage Door Repair in Pueblo. Our local garage door services include installation, opener repair, and emergency support. Call us today!",
+      "label": "Professional Garage Door Repair in Pueblo",
+      "images": 13,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/bessemer/index.html",
+      "route": "/locations/bessemer/",
+      "title": "Top-Quality Garage Door Repair in Bessemer | Trackstead",
+      "description": "For reliable garage door repair and installation in Bessemer, trust Trackstead. Experienced technicians ready to serve your local needs.",
+      "label": "Your Trusted Garage Door Repair Experts in Bessemer",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/boone/index.html",
+      "route": "/locations/boone/",
+      "title": "Garage Door Repair Services in Boone | Trackstead",
+      "description": "Expert garage door repair and installation services in Boone, CO. Trust Trackstead for all your garage door needs.",
+      "label": "Reliable Garage Door Repair in Boone",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/313f525bda.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/downtown-pueblo/index.html",
+      "route": "/locations/downtown-pueblo/",
+      "title": "Reliable Garage Door Repair in Downtown Pueblo | Trackstead",
+      "description": "Trackstead offers expert garage door repair and installation services in Downtown Pueblo. Call us for prompt, trustworthy service you can count on.",
+      "label": "Trusted Garage Door Repair in Downtown Pueblo",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/index.html",
+      "route": "/locations/",
+      "title": "",
+      "description": "",
+      "label": "Areas We Serve",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-title"
+        },
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "locations/pueblo-west/index.html",
+      "route": "/locations/pueblo-west/",
+      "title": "Expert Garage Door Repair in Pueblo West | Trackstead",
+      "description": "Trackstead offers top-quality garage door repair and installation services in Pueblo West. Trust our experienced team for all your garage door needs.",
+      "label": "Reliable Garage Door Repair in Pueblo West",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "locations/university-park/index.html",
+      "route": "/locations/university-park/",
+      "title": "Expert Garage Door Repair in University Park | Trackstead",
+      "description": "Looking for reliable garage door repair in University Park? Trackstead offers professional services for all your garage door needs. Call us today!",
+      "label": "Your Trusted Garage Door Repair Experts in University Park",
+      "images": 8,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/cable-replacement/index.html",
+      "route": "/services/cable-replacement/",
+      "title": "Expert Cable Replacement Services in Pueblo | Trackstead",
+      "description": "Reliable and professional cable replacement services for garage doors in Pueblo. Ensure your garage door operates smoothly with our expert team.",
+      "label": "Professional Cable Replacement for Your Garage Door",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/commercial-garage-door-services/index.html",
+      "route": "/services/commercial-garage-door-services/",
+      "title": "Commercial Garage Door Services in Pueblo | Trackstead",
+      "description": "Reliable commercial garage door services in Pueblo. Expert repairs, installations, and maintenance. Contact Trackstead today!",
+      "label": "Expert Commercial Garage Door Services in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/garage-door-installation/index.html",
+      "route": "/services/garage-door-installation/",
+      "title": "Professional Garage Door Installation in Pueblo | Trackstead",
+      "description": "Expert garage door installation services in Pueblo. Trust Trackstead for quality and reliable installations. Call us today!",
+      "label": "Reliable Garage Door Installation in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/313f525bda.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/garage-door-insulation/index.html",
+      "route": "/services/garage-door-insulation/",
+      "title": "Expert Garage Door Insulation Services in Pueblo | Trackstead",
+      "description": "Enhance your home's energy efficiency and comfort with professional garage door insulation services from Trackstead in Pueblo. Call us today!",
+      "label": "Premium Garage Door Insulation Services",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/313f525bda.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/garage-door-opener-installation/index.html",
+      "route": "/services/garage-door-opener-installation/",
+      "title": "Expert Garage Door Opener Installation in Pueblo | Trackstead",
+      "description": "Reliable garage door opener installation services in Pueblo. Trust Trackstead for quality installations, ensuring safety and convenience.",
+      "label": "Professional Garage Door Opener Installation in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/9e780b2a27.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/garage-door-opener-repair/index.html",
+      "route": "/services/garage-door-opener-repair/",
+      "title": "Expert Garage Door Opener Repair in Pueblo | Trackstead",
+      "description": "Get reliable and professional garage door opener repair services in Pueblo. Trust Trackstead to restore your garage door functionality quickly and efficiently.",
+      "label": "Reliable Garage Door Opener Repair",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/garage-door-repair/index.html",
+      "route": "/services/garage-door-repair/",
+      "title": "Professional Garage Door Repair in Pueblo | Trackstead",
+      "description": "Reliable garage door repair services in Pueblo. Trust Trackstead for fast, efficient, and expert solutions to all your garage door issues.",
+      "label": "Expert Garage Door Repair Services in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/313f525bda.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/index.html",
+      "route": "/services/",
+      "title": "Garage Door Services in Pueblo - Trackstead",
+      "description": "Explore our range of garage door services, including repair, installation, and maintenance at Trackstead in Pueblo.",
+      "label": "Our Garage Door Services",
+      "images": 3,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    },
+    {
+      "file": "services/panel-replacement/index.html",
+      "route": "/services/panel-replacement/",
+      "title": "Expert Panel Replacement Services in Pueblo | Trackstead",
+      "description": "Reliable panel replacement services in Pueblo, ensuring your garage door is functional and secure. Trust Trackstead for expert repairs.",
+      "label": "Professional Panel Replacement in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/294564102f.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/b9a07c0ee6.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "services/tilt-up-garage-doors/index.html",
+      "route": "/services/tilt-up-garage-doors/",
+      "title": "Tilt-Up Garage Doors in Pueblo | Trackstead",
+      "description": "Professional installation and repair of tilt-up garage doors in Pueblo. Trust Trackstead for reliable service and expert solutions.",
+      "label": "Expert Tilt-Up Garage Doors Services in Pueblo",
+      "images": 6,
+      "issues": [
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/a58ebe1e45.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/cf40b15c55.jpeg"
+        },
+        {
+          "code": "unreserved-image-size",
+          "detail": "/assets/vendor/8675fda412.jpeg"
+        }
+      ]
+    },
+    {
+      "file": "sitemap.html",
+      "route": "/sitemap.html",
+      "title": "Page index | Trackstead",
+      "description": "",
+      "label": "Page index",
+      "images": 2,
+      "issues": [
+        {
+          "code": "missing-description"
+        },
+        {
+          "code": "missing-canonical"
+        },
+        {
+          "code": "missing-social-metadata"
+        },
+        {
+          "code": "missing-structured-data"
+        }
+      ]
+    }
+  ],
+  "htmlCount": 21,
+  "issueCount": 119,
+  "cssIssues": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "orphanPages": [
+    "sitemap.html"
+  ],
+  "requiredFiles": {
+    "sitemap.xml": false,
+    "robots.txt": true,
+    "llms.txt": false,
+    "llms-full.txt": false,
+    "seo.json": false,
+    "seo-pages.json": false,
+    "404.html": true,
+    "SEO-GUIDE.md": false
+  }
+}

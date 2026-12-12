@@ -1,0 +1,194 @@
+{
+  "capabilities": {
+    "brand": true,
+    "contactForm": true,
+    "reviews": true,
+    "pricing": true
+  },
+  "pages": [
+    {
+      "file": "404.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "about/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "apartment-moving/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "blog/calm-moving-day-checklist/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "blog/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "contact/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "index.html",
+      "brandNames": 2,
+      "forms": 2,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "local-moving/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "locations/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "long-distance-moving/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "moving-austin/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "moving-buda/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "moving-cedar-park/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "moving-georgetown/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "moving-pflugerville/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "moving-round-rock/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "office-moving/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "packing-and-unpacking/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "services/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "sitemap.html",
+      "brandNames": 0,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    },
+    {
+      "file": "specialty-items/index.html",
+      "brandNames": 2,
+      "forms": 1,
+      "sections": [
+        "pricing",
+        "reviews"
+      ],
+      "repairs": []
+    },
+    {
+      "file": "site-map/index.html",
+      "brandNames": 2,
+      "forms": 0,
+      "sections": [],
+      "repairs": []
+    }
+  ]
+}

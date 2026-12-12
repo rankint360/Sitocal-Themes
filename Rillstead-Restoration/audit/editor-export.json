@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "rillstead-restoration",
+  "editablePages": 21,
+  "editableFields": 1938,
+  "savedPreviews": 21,
+  "exportedEditedPages": 21,
+  "exportBytes": 5929202,
+  "exportSha256": "bb8d4bb2b9ec7e7270dcb8ccc0fc3ea3d1ee7ea9dbd108147bc2850ff60d5adf",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

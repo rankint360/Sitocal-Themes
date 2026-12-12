@@ -1,0 +1,32 @@
+{
+  "id": "bayforge-commercial",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 5,
+  "currentPages": 7,
+  "responsiveChecks": 21,
+  "editablePages": 6,
+  "profile": {
+    "direction": "Steel-and-amber facility manual: condensed industrial headlines, wide loading-bay photography, maintenance matrices and clear operator planning notes.",
+    "accent": "#9b6507",
+    "ink": "#263a45",
+    "muted": "#526773",
+    "surface": "#eaf0f3",
+    "card": "#ffffff",
+    "line": "#c3d1d9",
+    "radius": "6px 6px 22px 6px",
+    "shadow": "0 12px 24px #14273118",
+    "layout": "facility",
+    "heading": "'Saira Condensed',sans-serif",
+    "breakpoint": 1050,
+    "relatedHeading": "Plan the opening as a complete system",
+    "relatedIntro": "Review loading-bay access, operator controls and maintenance scope before arranging a site assessment.",
+    "extraCss": ".matrix-foot p,.system-map figcaption,.site-grid figcaption{font-size:.875rem}.premium-related--facility{border-left:5px solid #edaf37}.premium-related--facility .premium-related-grid>a{border-radius:4px;border-top:3px solid #edaf37}.premium-related--facility h2{font-size:clamp(2.1rem,4vw,3.4rem)}.site-grid img{border-radius:6px 6px 28px 6px}.hero-panorama .premium-photo{border-radius:0;outline:0;box-shadow:none}.inner-grid img{border-bottom:5px solid #edaf37}@media(max-width:1050px){header #theme-nav,.menu-toggle{display:none!important}.header-wrap{flex-wrap:nowrap}.premium-mobile-nav summary{color:#fff;background:#213946;border-color:#7892a1}.premium-mobile-nav nav{color:#263a45}.premium-mobile-nav{padding:0;border:0!important}}@media(max-width:650px){.hero-top h1{font-size:clamp(3.8rem,15vw,5.15rem)}.brand small{letter-spacing:.08em}.header-wrap{width:calc(100% - 28px);gap:10px}.premium-mobile-nav summary{padding:.5rem}.brand{font-size:25px}}\n:root{--muted:#52636e}[data-site-brand]{min-width:0;flex-shrink:1}[data-site-brand-name]{white-space:normal!important;overflow-wrap:anywhere;max-width:240px;min-width:0;line-height:1.2}\n",
+    "variationPrompts": [
+      "Create a steel-and-amber commercial overhead-door theme with loading-bay photography, operator details and a maintenance schedule. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a graphite-and-white loading-door fieldbook with installation photo plates, inspection notes and clear workplace service categories. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 1276208,
+  "sourceBytes": 3714742
+}

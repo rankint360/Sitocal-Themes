@@ -12,6 +12,20 @@ from zipfile import ZipFile
 RELEASE = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*)-netlify-deploy-v(\d+(?:\.\d+)+)\.zip")
 ATTRIBUTE_PATH = re.compile(r"""(\b(?:href|src|action|poster|data-src|content)\s*=\s*['"])/(?!/)""", re.I)
 CSS_PATH = re.compile(r"""(url\(\s*['"]?)/(?!/)""", re.I)
+CSS_URL = re.compile(r"url\(\s*([^)]*?)\s*\)", re.I)
+
+def prefix_css(content, slug, is_html=False):
+    def rewrite(match):
+        value = match[1].strip()
+        quote = re.match(r'''^(?:["']|&quot;|&apos;|&#0*(?:34|39);|&#x0*(?:22|27);)''', value, re.I)
+        wrapper = quote[0] if quote and value.lower().endswith(quote[0].lower()) else ""
+        raw = value[len(wrapper):-len(wrapper)] if wrapper else value
+        if is_html and re.match(r"^(?:\./)?assets/", raw):
+            raw = "/" + raw.removeprefix("./")
+        if raw.startswith("/") and not raw.startswith(("//", f"/{slug}/")):
+            raw = f"/{slug}" + raw
+        return "url(" + wrapper + raw + wrapper + ")"
+    return CSS_URL.sub(rewrite, content)
 STATIC_LINK = re.compile(r"""\b(?:href|src|poster)\s*=\s*['"](/(?!/)[^'"]*)""", re.I)
 
 
@@ -41,7 +55,7 @@ def unpack_theme(archive, slug, output):
             path = PurePosixPath(entry.filename)
             if path.is_absolute() or ".." in path.parts or "\\" in entry.filename or ":" in entry.filename:
                 raise ValueError(f"Unsafe path in {archive}: {entry.filename}")
-            if entry.is_dir() or path.name in {"_headers", "_redirects", "robots.txt", "theme.json", "sitocal-theme.json"} or "sitocal" in path.parts:
+            if entry.is_dir() or path.name in {"_headers", "_redirects", "theme.json", "sitocal-theme.json"} or "sitocal" in path.parts:
                 continue
             target = destination.joinpath(*path.parts)
             if target in seen:
@@ -52,8 +66,9 @@ def unpack_theme(archive, slug, output):
             target.parent.mkdir(parents=True, exist_ok=True)
             data = package.read(entry)
             if path.suffix.lower() in {".html", ".css"}:
-                content = CSS_PATH.sub(rf"\g<1>/{slug}/", data.decode("utf-8-sig"))
+                content = prefix_css(data.decode("utf-8-sig"), slug, path.suffix.lower() == ".html")
                 if path.suffix.lower() == ".html":
+                    content = re.sub(r'''(\b(?:href|src|poster)\s*=\s*['"])(?:\./)?(assets/)''', rf"\g<1>/{slug}/\g<2>", content)
                     content = ATTRIBUTE_PATH.sub(rf"\g<1>/{slug}/", content)
                 data = content.encode("utf-8")
             target.write_bytes(data)
@@ -63,8 +78,34 @@ def unpack_theme(archive, slug, output):
 
 def validate_assets(output):
     missing = set()
+    class InlineStyles(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.styles = []
+            self.in_style = False
+        def handle_starttag(self, tag, attrs):
+            self.in_style = tag == 'style' or self.in_style
+            if dict(attrs).get('style'):
+                self.styles.append(dict(attrs)['style'])
+        def handle_endtag(self, tag):
+            if tag == 'style':
+                self.in_style = False
+        def handle_data(self, data):
+            if self.in_style:
+                self.styles.append(data)
     for file in output.rglob("*.html"):
-        for value in STATIC_LINK.findall(file.read_text(encoding="utf-8")):
+        content = file.read_text(encoding="utf-8")
+        parser = InlineStyles()
+        parser.feed(content)
+        for style in parser.styles:
+            for match in CSS_URL.finditer(style):
+                value = match[1].strip().strip('"\'')
+                if value.startswith(('data:', '#', 'http:', 'https:', '//')):
+                    continue
+                path = unquote(urlsplit(urljoin('/' + file.relative_to(output).as_posix(), value)).path).lstrip('/')
+                if not (output / path).is_file():
+                    missing.add(value + ' in ' + file.relative_to(output).as_posix())
+        for value in STATIC_LINK.findall(content):
             path = unquote(urlsplit(html.unescape(value)).path).lstrip("/")
             target = output / path
             if not any(item.is_file() for item in (target, target / "index.html", output / (path + ".html"))):
@@ -142,8 +183,8 @@ def build(repo, output, minimum):
     for name in ("sitelocal-gallery.css", "sitelocal-logo.svg", "sitelocal-icon.svg"):
         (output / name).write_bytes(template.with_name(name).read_bytes())
     (output / "_headers").write_text(
-        "/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
-    (output / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+        "/*\n  X-Robots-Tag: noindex, follow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
+    (output / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     print(f"Validated {len(releases)} themes and {validate_assets(output)} files")
 
 

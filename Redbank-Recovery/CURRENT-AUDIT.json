@@ -1,0 +1,52 @@
+{
+  "id": "redbank-recovery",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 20,
+  "currentPages": 21,
+  "responsiveChecks": 63,
+  "editablePages": 19,
+  "profile": {
+    "direction": "Pine-and-limestone restoration journal: photographic assessment hero, generous editorial typography and practical recovery notes.",
+    "accent": "#356456",
+    "ink": "#173f36",
+    "muted": "#4a6158",
+    "surface": "#edf1e9",
+    "card": "#fcfaf4",
+    "line": "#ccd7cd",
+    "radius": "24px 24px 6px 24px",
+    "shadow": "0 12px 28px #4b303912",
+    "layout": "restoration-journal",
+    "heading": "Georgia,serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Keep the recovery information connected",
+    "relatedIntro": "Review extraction and drying options, find local service information and keep the preparation notes handy.",
+    "extraCss": "body{background:#fcfaf4}:root{--c-paper:#fcfaf4;--c-snow:#f7f1ed;--c-peach:#edf1e9;--c-apricot:#ead3c5;--c-lilac:#eee7e8;--c-lilac-deep:#dfd2d5;--c-ink:#173f36;--c-ink-raise:#624550;--fg:#173f36;--fg-soft:#4a6158;--fg-mute:#725c64;--fg-accent:#356456;--fg-accent-deep:#744332;--fg-violet:#775066;--fg-on-ink:#fcfaf4;--fg-on-ink-soft:#e5d9dc;--line:#ccd7cd;--line-strong:#b6a1a3;--heat-violet:#775066;--heat-magenta:#356456;--heat-rose:#aa6957;--heat-orange:#b77e5c;--heat-yellow:#dac4a0;--heat-gradient:linear-gradient(0deg,#b77e5c,#b77e5c);--heat-deep:linear-gradient(0deg,#744332,#744332);--focus:#173f36}.brand__mark{width:38px;height:38px}.brand__name{font-size:1rem;max-width:190px;white-space:normal;line-height:1.2}.site-header__bar{gap:1rem}.incident-nav-drop{position:relative}.incident-nav-drop>summary{cursor:pointer;list-style:none;padding:.75rem .2rem;font-size:1rem}.incident-nav-drop>summary:after{content:' +'}.incident-nav-drop[open]>.nav__panel{display:block!important;visibility:visible!important;opacity:1!important;transform:none!important;pointer-events:auto!important}.svc-hero{background:#173f36;padding-top:9rem}.svc-hero h1{font-weight:400;font-size:clamp(2.7rem,4.6vw,4.3rem);max-width:17ch}.svc-tag{font-size:.875rem!important;color:#e5c7b4!important}.svc-board{border-radius:4px 28px 4px 4px}.svc-board figcaption{font-size:.875rem;color:#e5d9dc}.svc-guide{background:#edf1e9;color:#173f36}.svc-guide details{border-color:#ccd7cd}.svc-guide summary{font-size:1.05rem}.incident-topic-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.incident-topic{background:#fcfaf4;border:1px solid #ccd7cd;border-radius:4px 26px 4px 4px;overflow:hidden}.incident-topic>img{width:100%;height:240px;object-fit:cover;border-radius:0!important;outline:0;box-shadow:none}.incident-topic h3,.incident-topic>div{padding:1.25rem}.incident-topic>div{padding-top:0}.incident-topic h3{font-size:1.4rem;margin:0}.incident-topic p{font-size:1rem;line-height:1.75}.premium-native-accordion{padding:1.1rem 0;border-top:1px solid #ccd7cd}.premium-native-accordion>summary{cursor:pointer;font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;gap:1rem;list-style:none}.premium-native-accordion[open]>.accordion__panel{display:block!important;grid-template-rows:1fr!important;visibility:visible!important}.premium-native-accordion .accordion__panel-inner{padding-top:1rem}.premium-mobile-nav{padding:0;border:0}.premium-mobile-nav summary{background:#fcfaf4;color:#173f36}.premium-mobile-nav nav{display:flex;flex-direction:column;align-items:stretch}.premium-photo-notes--incident-fieldbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--incident-fieldbook img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--incident-fieldbook figcaption{padding:1rem 0;color:#4a6158;font-size:.875rem;border-bottom:2px solid #356456}.premium-related--incident-fieldbook .premium-related-grid>a{border-radius:4px;border-left:3px solid #356456}.call-fab{display:none!important}@media(max-width:1100px){.site-header .nav,.site-header .nav-toggle,.site-header__cta{display:none!important}.site-header__bar{gap:.5rem}.brand__name{font-size:.95rem;max-width:180px}.svc-hero{padding-top:8rem}.svc-inner{grid-template-columns:1fr}.incident-topic-grid{grid-template-columns:1fr}.incident-topic>img{height:280px}}.hero{background:#edf1e9;padding-top:9rem}.hero__title{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.7rem,5.3vw,5.5rem);max-width:18ch}.hero__grid{gap:3rem}.hero__stage{border-radius:120px 24px 24px 24px;overflow:hidden}.scan__base{border-radius:0!important}.hero .pin{background:#fcfaf4;color:#173f36;border:1px solid #ccd7cd}.s-rev__track{overflow-x:auto;max-width:100%;scroll-snap-type:x proximity}.s-rev__card{flex:0 0 min(85vw,380px);scroll-snap-align:start}.s-rev__card footer{color:inherit}.cta__phone{font-size:clamp(2rem,6vw,6rem)}@media(max-width:700px){.hero{padding-top:8rem}.hero__grid{grid-template-columns:1fr}.hero__stage{border-radius:60px 16px 16px 16px}.hero__copy{min-width:0}.cta__inner,.cta__content{min-width:0;max-width:100%}.cta__lead{max-width:100%}.cta__actions{flex-wrap:wrap}.pin{font-size:.75rem!important}}",
+    "photoNotes": {
+      "label": "Assessment and repair context",
+      "items": [
+        {
+          "src": "/assets/pexels/10631759.webp",
+          "alt": "Standing water in an empty damaged room",
+          "caption": "Record the affected spaces from a safe position"
+        },
+        {
+          "src": "/assets/pexels/18302377.webp",
+          "alt": "Water reflecting a window in an empty room",
+          "caption": "Describe where water has reached"
+        },
+        {
+          "src": "/assets/pexels/6474348.webp",
+          "alt": "A worker finishing an interior wall surface",
+          "caption": "Repairs follow assessment and drying"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a pine-and-limestone restoration journal with a photographic assessment hero, readable drying stages and a practical preparation checklist. Preserve editable pages and SEO exports.",
+      "Create a charcoal-and-sand water recovery theme with documentary photo plates, numbered response stages and native keyboard-accessible FAQs."
+    ]
+  },
+  "deployBytes": 2813669,
+  "sourceBytes": 7583757
+}

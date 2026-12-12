@@ -1,11 +1,20 @@
-# Emberwell Water Heating — 1.0.0
+# Emberwell Water Heating 1.1.0
 
-Static editable theme adapted from the user-supplied Boise water-heater template. Deploy the contents of the deployment ZIP with index.html at the root on Cloudflare Pages or Netlify. No build command or server is required. The editable-source ZIP includes source/, artwork and this guide.
+Ink-and-copper heating service manual: real equipment close-ups, calm paper reading panels, crisp service rows and native inspection notes.
 
-Sitocal uses the catalog entry and deployment ZIP through its HTML library adapter. All 15 pages use local CSS, fonts and images. Headings, copy, metadata and image descriptions are editable; saved content is reflected in draft preview and export. Native disclosures power navigation and FAQs; CSS hover effects respect reduced motion. Forms, calls, bookings and payments are disconnected.
+## Deployment
 
-Edit source/assets/global.css for styling; edit source/*/index.html for page content. theme.json lists the complete page inventory. Business claims, pricing, reviews and contact details are sample content. Replace and verify them before deploying a real business site. The sample phone uses a fictional number.
+Extract `emberwell-water-heating-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create an ivory-and-deep-teal water-heater theme focused on repair-versus-replacement decisions, a side-by-side comparison table, quiet technician photography and a maintenance calendar. Preserve editable pages and native interactions.
-2. Create a charcoal-and-warm-sand tankless-installation theme with an architectural split hero, household sizing checklist and numbered installation timeline. Bundle local assets, retain responsive layouts and leave forms disconnected.
+
+1. Create a copper-and-cream water-heating inspection theme with equipment close-ups, numbered diagnostic notes and an uncluttered repair-versus-replacement comparison. Preserve complete editable pages and portable SEO exports.
+2. Create a slate-and-ochre tankless water-heater theme with a compact service catalogue, maintenance journal and large technician photography. Retain native accessible navigation, editable SEO and disconnected demo enquiries.

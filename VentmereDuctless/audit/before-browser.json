@@ -1,0 +1,1471 @@
+{
+  "theme": "ventmere-ductless",
+  "pages": 28,
+  "checks": 56,
+  "menu": true,
+  "results": [
+    {
+      "file": "about/index.html",
+      "width": 1366,
+      "sourceSha256": "795b75b6a8685e235737a4b7708b8bfa15173fd59703103740ab7fb73a4cab50",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "about/index.html",
+      "width": 390,
+      "sourceSha256": "795b75b6a8685e235737a4b7708b8bfa15173fd59703103740ab7fb73a4cab50",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/how-long-do-mini-splits-last/index.html",
+      "width": 1366,
+      "sourceSha256": "563e3bdbf2cdfe43c02f433e3bbd3c8928fad82f2f0e68f9eba4e854b0955a93",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/how-long-do-mini-splits-last/index.html",
+      "width": 390,
+      "sourceSha256": "563e3bdbf2cdfe43c02f433e3bbd3c8928fad82f2f0e68f9eba4e854b0955a93",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 1366,
+      "sourceSha256": "f918da6321967c2c9acf0024ebdcfb901ae3bc14c619c837f49fb669edaa1a10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/index.html",
+      "width": 390,
+      "sourceSha256": "f918da6321967c2c9acf0024ebdcfb901ae3bc14c619c837f49fb669edaa1a10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/kyle-humidity-mini-split-drain-lines/index.html",
+      "width": 1366,
+      "sourceSha256": "8c400c44726f342e3d8540b0d0ce38994fe951089ffd77aba5e4e8662021f380",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/kyle-humidity-mini-split-drain-lines/index.html",
+      "width": 390,
+      "sourceSha256": "8c400c44726f342e3d8540b0d0ce38994fe951089ffd77aba5e4e8662021f380",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "WhenWhat to do\n\nMarch–AprilProfessional maintenance: coil, b",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "WhenWhat to do",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "WhenWhat to do",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What to do",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "March–AprilProfessional maintenance: coil, blower wheel, pan",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "March–AprilProfessional maintenance: coil, blower wheel, pan",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Professional maintenance: coil, blower wheel, pan and drain ",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "May–OctoberRinse indoor filters every 2–4 weeks; glance at t",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/mini-split-repair-cost/index.html",
+      "width": 1366,
+      "sourceSha256": "c771889b7f8dc9993b98c1ea3be1e0fce12f05d541c498b4a469ea058369b095",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/mini-split-repair-cost/index.html",
+      "width": 390,
+      "sourceSha256": "c771889b7f8dc9993b98c1ea3be1e0fce12f05d541c498b4a469ea058369b095",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "RepairRelative costWhat moves the price\n\nDrain line clearing",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "RepairRelative costWhat moves the price",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "RepairRelative costWhat moves the price",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What moves the price",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Drain line clearing and treatmentLowHow far the clog is; whe",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Drain line clearing and treatmentLowHow far the clog is; whe",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "How far the clog is; whether a pump is involved",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Coil and blower-wheel deep cleanLow–moderateLevel of buildup",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/mini-split-vs-central-ac/index.html",
+      "width": 1366,
+      "sourceSha256": "f53eea1b8fa8b481ded214657b47ad5975dd52f082e0e9d92d77c28c03b53623",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/mini-split-vs-central-ac/index.html",
+      "width": 390,
+      "sourceSha256": "f53eea1b8fa8b481ded214657b47ad5975dd52f082e0e9d92d77c28c03b53623",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Ductless mini-splitCentral AC (ducted)\n\nBest forIndividual r",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Ductless mini-splitCentral AC (ducted)",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Ductless mini-splitCentral AC (ducted)",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Central AC (ducted)",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Best forIndividual rooms, additions, garages, homes without ",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Best forIndividual rooms, additions, garages, homes without ",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Whole-home cooling where ducts already exist",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Temperature controlEach room or zone set independentlyUsuall",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/repair-or-replace-mini-split/index.html",
+      "width": 1366,
+      "sourceSha256": "05cad64196d16391692079c520e867798cf55c8a90e2d2a8a873f1fa2771ec9a",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "blog/repair-or-replace-mini-split/index.html",
+      "width": 390,
+      "sourceSha256": "05cad64196d16391692079c520e867798cf55c8a90e2d2a8a873f1fa2771ec9a",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "SituationUsually…\n\nAny age: clogged drain, dirty blower whee",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "SituationUsually…",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "SituationUsually…",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Usually…",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Any age: clogged drain, dirty blower wheel, failed sensorRep",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Any age: clogged drain, dirty blower wheel, failed sensorRep",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Repair",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Any age: flare-connection leakRepair (fix the flare, evacuat",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 1366,
+      "sourceSha256": "baec3c4efb8de57a71efd888d3988fe26bf581f0a73f18cca90d10ac94e6cbdc",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "contact/index.html",
+      "width": 390,
+      "sourceSha256": "baec3c4efb8de57a71efd888d3988fe26bf581f0a73f18cca90d10ac94e6cbdc",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 1366,
+      "sourceSha256": "d998820681ffe6722efad7c762aecd0dd86d4e46be99f2befe4ca8fc2ddbff10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "faq/index.html",
+      "width": 390,
+      "sourceSha256": "d998820681ffe6722efad7c762aecd0dd86d4e46be99f2befe4ca8fc2ddbff10",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 1366,
+      "sourceSha256": "7819ed708b0fae048630f3c24032428391266aefca9eac12c8ff944bbdfd9989",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "sourceSha256": "7819ed708b0fae048630f3c24032428391266aefca9eac12c8ff944bbdfd9989",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 1,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-compressor-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "03c2acf29a34fef43dbc63d781ca0182e5bb6396b89a5a779febc24a66ba56bc",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-compressor-repair/index.html",
+      "width": 390,
+      "sourceSha256": "03c2acf29a34fef43dbc63d781ca0182e5bb6396b89a5a779febc24a66ba56bc",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "CauseWhy it stops the compressor\n\nInverter board / power mod",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "CauseWhy it stops the compressor",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "CauseWhy it stops the compressor",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it stops the compressor",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Inverter board / power module failureThe board can’t drive t",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Inverter board / power module failureThe board can’t drive t",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "The board can’t drive the compressor. Common after surges, a",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Protection tripsHigh pressure or discharge temperature from ",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-error-codes/index.html",
+      "width": 1366,
+      "sourceSha256": "6f2a8de8af10d61466f4c5c45f25a0be40728c08064c2fbe64757e02e4a37ba4",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-error-codes/index.html",
+      "width": 390,
+      "sourceSha256": "6f2a8de8af10d61466f4c5c45f25a0be40728c08064c2fbe64757e02e4a37ba4",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "CategoryWhat the system detectedCommon real-world causes\n\nCo",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "CategoryWhat the system detectedCommon real-world causes",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "CategoryWhat the system detectedCommon real-world causes",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Common real-world causes",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "CommunicationIndoor and outdoor units can’t talk to each oth",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "CommunicationIndoor and outdoor units can’t talk to each oth",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Loose or damaged interconnect wiring, a power issue at the o",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Sensor (thermistor)A temperature sensor reads open, shorted ",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-fan-motor-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "a850db8f49a8f0c7ea0cdb8a9204dd72953d51634ffbaa241fdaff50bcf9ebc9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-fan-motor-repair/index.html",
+      "width": 390,
+      "sourceSha256": "a850db8f49a8f0c7ea0cdb8a9204dd72953d51634ffbaa241fdaff50bcf9ebc9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-freezing-up/index.html",
+      "width": 1366,
+      "sourceSha256": "f4d2f508cfce9a3fa931b43ffd65f9a7095b2b1b1fffc64fa5f7fb0d4561dfb8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-freezing-up/index.html",
+      "width": 390,
+      "sourceSha256": "f4d2f508cfce9a3fa931b43ffd65f9a7095b2b1b1fffc64fa5f7fb0d4561dfb8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-installation/index.html",
+      "width": 1366,
+      "sourceSha256": "9149df9ce184cb836e59b8413c128ea1b56925cfe764a7ef4a4efbe9e2a0f472",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-installation/index.html",
+      "width": 390,
+      "sourceSha256": "9149df9ce184cb836e59b8413c128ea1b56925cfe764a7ef4a4efbe9e2a0f472",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Single-zoneMulti-zone\n\nSetupOne outdoor unit, one indoor uni",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Single-zoneMulti-zone",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Single-zoneMulti-zone",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Multi-zone",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "SetupOne outdoor unit, one indoor unitOne outdoor unit, two ",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "SetupOne outdoor unit, one indoor unitOne outdoor unit, two ",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "One outdoor unit, two or more indoor units",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Best forOne room or one open spaceSeveral rooms with separat",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-leaking-water/index.html",
+      "width": 1366,
+      "sourceSha256": "694a59e6cefd9a3ad6e36db37173593834a902e8e011202c7477cf9b87cdf080",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-leaking-water/index.html",
+      "width": 390,
+      "sourceSha256": "694a59e6cefd9a3ad6e36db37173593834a902e8e011202c7477cf9b87cdf080",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "SymptomMost likely cause\n\nDripping from the bottom or front ",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "SymptomMost likely cause",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "SymptomMost likely cause",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Most likely cause",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Dripping from the bottom or front of the headDrain pan overf",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Dripping from the bottom or front of the headDrain pan overf",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Drain pan overflowing: clogged drain line or outlet",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Water “spitting” out of the louver with the airDirty blower ",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-maintenance/index.html",
+      "width": 1366,
+      "sourceSha256": "e8b897b1f77ee0d06d150dc0fa7aac249ec12f841a501266da965f36fe6b1121",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-maintenance/index.html",
+      "width": 390,
+      "sourceSha256": "e8b897b1f77ee0d06d150dc0fa7aac249ec12f841a501266da965f36fe6b1121",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Typical maintenance checklist\nAreaTasks\n\nIndoor unitFilter c",
+          "right": 537
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Typical maintenance checklist",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "AreaTasks",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "AreaTasks",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Tasks",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Indoor unitFilter cleaning; evaporator coil cleaning; blower",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Indoor unitFilter cleaning; evaporator coil cleaning; blower",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Filter cleaning; evaporator coil cleaning; blower-wheel clea",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-making-noise/index.html",
+      "width": 1366,
+      "sourceSha256": "13430a80c65b94575a7126e51cfc32cdec413533dbc2f1faebf77813aad741fc",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-making-noise/index.html",
+      "width": 390,
+      "sourceSha256": "13430a80c65b94575a7126e51cfc32cdec413533dbc2f1faebf77813aad741fc",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "SoundLikely sourceWhat to do\n\nLight clicking or cracking at ",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "SoundLikely sourceWhat to do",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "SoundLikely sourceWhat to do",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "What to do",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Light clicking or cracking at start/stopPlastic housing expa",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Light clicking or cracking at start/stopPlastic housing expa",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Normal",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Gurgling or tricklingRefrigerant flowing, or condensate movi",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-not-cooling/index.html",
+      "width": 1366,
+      "sourceSha256": "37e541de84632108a62e1c9b4db67d746a376ade5e861c067452ee725458faa6",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-not-cooling/index.html",
+      "width": 390,
+      "sourceSha256": "37e541de84632108a62e1c9b4db67d746a376ade5e861c067452ee725458faa6",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "CauseTypical fixRelative cost\n\nSettings / filtersAdjustment,",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "CauseTypical fixRelative cost",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "CauseTypical fixRelative cost",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Relative cost",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Settings / filtersAdjustment, filter cleaningLowest\nDirty co",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Settings / filtersAdjustment, filter cleaningLowest",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Lowest",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Dirty coil or blower wheelDeep cleaningLow–moderate",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-not-heating/index.html",
+      "width": 1366,
+      "sourceSha256": "d3443e50eecf7bf412863231c36e0035ce1a73d3c4f0b2a2498bcdeec343fe26",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-not-heating/index.html",
+      "width": 390,
+      "sourceSha256": "d3443e50eecf7bf412863231c36e0035ce1a73d3c4f0b2a2498bcdeec343fe26",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "What you noticeWhy it happensNormal?\n\nIndoor fan waits a few",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "What you noticeWhy it happensNormal?",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "What you noticeWhy it happensNormal?",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it happens",
+          "right": 415
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Normal?",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Indoor fan waits a few minutes after switching to heat“Warm ",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Indoor fan waits a few minutes after switching to heat“Warm ",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "“Warm start” or “cold draft prevention”: the fan waits until",
+          "right": 415
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-refrigerant-leak-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "a5bcb95f50f4d48a2fac5cc705e34dfe3d594559ea7dbbd3ffb160929b5c3fb0",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-refrigerant-leak-repair/index.html",
+      "width": 390,
+      "sourceSha256": "a5bcb95f50f4d48a2fac5cc705e34dfe3d594559ea7dbbd3ffb160929b5c3fb0",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Leak pointWhy it happens\n\nFlare connections (indoor and outd",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "Leak pointWhy it happens",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Leak pointWhy it happens",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it happens",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Flare connections (indoor and outdoor)Flares that were under",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Flare connections (indoor and outdoor)Flares that were under",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Flares that were under- or over-tightened, made without a pr",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Service valvesWorn valve stems or missing or loose caps",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-repair/index.html",
+      "width": 1366,
+      "sourceSha256": "c82d8b3b8213f5b70022734abda809462622f8157de088164dd5297f1584d83d",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-repair/index.html",
+      "width": 390,
+      "sourceSha256": "c82d8b3b8213f5b70022734abda809462622f8157de088164dd5297f1584d83d",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Typical repairs and what they involve\nRepairWhat it fixesRel",
+          "right": 537
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Typical repairs and what they involve",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "RepairWhat it fixesRelative scope",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "RepairWhat it fixesRelative scope",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Relative scope",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Drain clearing & treatmentWater leaking from the head or dow",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Drain clearing & treatmentWater leaking from the head or dow",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Small",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-replacement/index.html",
+      "width": 1366,
+      "sourceSha256": "2175f5cb5a6c385caf62b19aa2a556b6bc83d48c6badaead3e0305fda35107a1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-replacement/index.html",
+      "width": 390,
+      "sourceSha256": "2175f5cb5a6c385caf62b19aa2a556b6bc83d48c6badaead3e0305fda35107a1",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-wont-turn-on/index.html",
+      "width": 1366,
+      "sourceSha256": "c7e9acdfc34a0c7b43babfc22585264f1ea5984b8fb5c7acf264cb52f1cf0cf9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "mini-split-wont-turn-on/index.html",
+      "width": 390,
+      "sourceSha256": "c7e9acdfc34a0c7b43babfc22585264f1ea5984b8fb5c7acf264cb52f1cf0cf9",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 1366,
+      "sourceSha256": "f60f20172daead980a815127a89964422b15052dcf8c34221c89fcc6213146f8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "privacy-policy/index.html",
+      "width": 390,
+      "sourceSha256": "f60f20172daead980a815127a89964422b15052dcf8c34221c89fcc6213146f8",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "service-areas/index.html",
+      "width": 1366,
+      "sourceSha256": "ab9931d016d5614f7cba7c412754c2f7ac971b4d43902c01d3ba583529c9da96",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "service-areas/index.html",
+      "width": 390,
+      "sourceSha256": "ab9931d016d5614f7cba7c412754c2f7ac971b4d43902c01d3ba583529c9da96",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "service-areas/kyle-tx/index.html",
+      "width": 1366,
+      "sourceSha256": "d22f64fcd081b1e99274aa4451c06149e112bd036b36542ad868578bd4a0dd76",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "service-areas/kyle-tx/index.html",
+      "width": 390,
+      "sourceSha256": "d22f64fcd081b1e99274aa4451c06149e112bd036b36542ad868578bd4a0dd76",
+      "overflow": false,
+      "offenders": [
+        {
+          "tag": "TABLE",
+          "class": "msr-table",
+          "text": "Kyle-area climate averages\nMeasureTypical valueWhy it matter",
+          "right": 537
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Kyle-area climate averages",
+          "right": 537
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "MeasureTypical valueWhy it matters for a mini-split",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "MeasureTypical valueWhy it matters for a mini-split",
+          "right": 537
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Why it matters for a mini-split",
+          "right": 537
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "Hot seasonAbout June 3 – Sept 20 (daily highs above 88°F)Lon",
+          "right": 537
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "Hot seasonAbout June 3 – Sept 20 (daily highs above 88°F)Lon",
+          "right": 537
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": "Long stretches of near-continuous cooling",
+          "right": 537
+        }
+      ],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 1366,
+      "sourceSha256": "e605f31170873cc4a68f32e0875b63a89a0bb857c9f8325195464f664aa8deab",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    },
+    {
+      "file": "terms/index.html",
+      "width": 390,
+      "sourceSha256": "e605f31170873cc4a68f32e0875b63a89a0bb857c9f8325195464f664aa8deab",
+      "overflow": false,
+      "offenders": [],
+      "brokenImages": [],
+      "h1": 1,
+      "main": true,
+      "invisible": 0,
+      "smallCopy": 0,
+      "brokenBackgrounds": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "citruswatch-pest-care",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 32,
+  "currentPages": 34,
+  "responsiveChecks": 102,
+  "editablePages": 33,
+  "profile": {
+    "direction": "Navy-and-amber property inspection atlas: real property photography, restrained pest close-ups, numbered observation lists and boundary-style photo frames on cool paper.",
+    "accent": "#996216",
+    "ink": "#0a1b30",
+    "muted": "#4a5160",
+    "surface": "#e9ede7",
+    "card": "#ffffff",
+    "line": "#c8d1c9",
+    "radius": "4px 24px 4px 4px",
+    "shadow": "0 10px 22px #0a1b3010",
+    "layout": "atlas",
+    "heading": "'Space Grotesk',sans-serif",
+    "breakpoint": 900,
+    "relatedHeading": "Find guidance for the signs you have noticed",
+    "relatedIntro": "Compare pest-specific services, prevention articles and neighborhood information before requesting an inspection.",
+    "extraCss": ".cw-property-photo,.cw-observation-pair{width:min(1120px,calc(100% - 3rem));margin:3rem auto;padding:0!important;background:transparent}.cw-property-photo{position:relative;z-index:2;margin-top:-1.5rem}.cw-property-photo figure,.cw-observation-pair figure{margin:0;min-width:0}.cw-property-photo img{width:100%;height:340px;object-fit:cover;border:6px solid #fff;border-radius:6px 28px 6px 6px}.cw-property-photo figcaption,.cw-observation-pair figcaption{font-size:.875rem;line-height:1.6;padding:.8rem 0;color:#4a5160}.cw-observation-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;border-block:1px dashed #c0a476;padding:1.5rem 0!important}.cw-observation-pair img{width:100%;height:270px;object-fit:cover;border-radius:6px 20px 6px 6px}.hero-panel ul{counter-reset:observation}.hero-panel li{counter-increment:observation;display:flex;gap:.8rem}.hero-panel li:before{content:counter(observation,decimal-leading-zero);font-family:monospace;font-size:.875rem;color:#996216;padding-top:.2rem}.hero h1{max-width:19ch}.campaign-disclaimer-text{font-size:.875rem;line-height:1.7;max-width:90ch;margin:1rem auto}.premium-related--atlas{border-top:3px solid #e8a33d;border-radius:6px}.premium-related--atlas .premium-related-grid>a{border-radius:6px;border-left:3px solid #e8a33d}.cw-mobile summary{min-height:48px}.cw-mobile nav a{min-height:44px;display:inline-flex;align-items:center}.card{transition:box-shadow .2s,border-color .2s}.card:hover{border-color:#c98826;box-shadow:0 10px 24px #0a1b300d}@media(max-width:650px){.cw-property-photo,.cw-observation-pair{width:calc(100% - 2rem)}.cw-property-photo img{height:260px}.cw-observation-pair{grid-template-columns:1fr;gap:1rem}.cw-observation-pair img{height:240px}.campaign-disclaimer-text{padding-inline:1rem}}\n.section-alt .btn.btn-outline{color:#123e32!important;border-color:#123e32!important}\n",
+    "variationPrompts": [
+      "Create a citrus-and-deep-green pest prevention theme with property photographs, seasonal inspection notes and clear treatment categories. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a sand-and-charcoal pest-care fieldbook with perimeter diagrams, factual pest photographs and a household preparation checklist. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 2797539,
+  "sourceBytes": 5291395
+}

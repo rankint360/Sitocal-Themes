@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "slabtrace",
+  "editablePages": 18,
+  "editableFields": 1919,
+  "savedPreviews": 18,
+  "exportedEditedPages": 18,
+  "exportBytes": 2505270,
+  "exportSha256": "d19226d8e0f300105368c07049b8bd4322acf035e9ae83ad266eac6d22390c2d",
+  "legacyVersion": "1.3.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

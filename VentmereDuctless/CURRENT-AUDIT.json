@@ -1,0 +1,52 @@
+{
+  "id": "ventmere-ductless",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 28,
+  "currentPages": 30,
+  "responsiveChecks": 90,
+  "editablePages": 29,
+  "profile": {
+    "direction": "Deep-navy and soft-sage ductless fieldbook: real indoor and outdoor equipment photographs, a retained system diagram and clear maintenance notes.",
+    "accent": "#376d72",
+    "ink": "#183d4a",
+    "muted": "#4c646c",
+    "surface": "#eef3ef",
+    "card": "#fbfcf8",
+    "line": "#cad9d2",
+    "radius": "30px 6px 30px 6px",
+    "shadow": "0 12px 28px #183d4a10",
+    "layout": "airflow-fieldbook",
+    "heading": "Arial,sans-serif",
+    "breakpoint": 1050,
+    "relatedHeading": "Understand your ductless system",
+    "relatedIntro": "Compare cooling, heating and drainage issues, review maintenance guidance and check local service information.",
+    "extraCss": "body{background:#fbfcf8}:root{--msr-ink:#183d4a;--msr-navy:#183d4a;--msr-navy-2:#28515d;--msr-blue:#376d72;--msr-blue-dark:#28595d;--msr-cyan:#a5c7bb;--msr-cyan-ink:#315d5e;--msr-cyan-50:#eef3ef;--msr-call:#bfd4bc;--msr-call-hover:#a9c6aa;--msr-text:#183d4a;--msr-muted:#4c646c;--msr-line:#cad9d2;--msr-surface:#eef3ef;--msr-bg:#fbfcf8;--msr-fs-xs:.875rem}.msr-hero{background:#eef3ef}.msr-hero h1{font-weight:650;letter-spacing:-.035em;line-height:1.08}.msr-hero__visual{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}.ventmere-hero-photo{margin:0}.ventmere-hero-photo img{height:400px;width:100%;object-fit:cover;border-radius:30px 6px 30px 6px!important;outline:0;box-shadow:none}.ventmere-hero-photo figcaption{padding:1rem 0;color:#4c646c;font-size:.875rem;border-bottom:1px solid #376d72}.ventmere-system-note{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3rem;width:min(1180px,calc(100% - 3rem));margin:4rem auto;padding:2rem;border:1px solid #cad9d2;border-radius:6px 30px 6px 6px;background:#fbfcf8;color:#183d4a}.ventmere-system-note img{width:100%;height:auto;outline:0;box-shadow:none}.ventmere-system-note p{line-height:1.8}.msr-form{display:block!important}.vm-demo,.msr-form__intro,.msr-form__fine{font-size:14px!important;line-height:1.6}.msr-btn{border-radius:8px;box-shadow:none}.msr-faq__item{border-radius:12px}.msr-faq__item summary{font-size:1.05rem;cursor:pointer}.premium-photo-notes--airflow-fieldbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--airflow-fieldbook img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--airflow-fieldbook figcaption{padding:1rem 0;color:#4c646c;border-bottom:1px solid #376d72}@media(max-width:700px){.ventmere-system-note{grid-template-columns:1fr;gap:1.5rem;padding:1.5rem}.ventmere-hero-photo img{height:280px}.msr-logo__sub{font-size:.75rem}.msr-hero__inner{gap:2rem}}",
+    "photoNotes": {
+      "label": "Indoor units, outdoor units and diagnostics",
+      "items": [
+        {
+          "src": "/assets/pexels/5463580.jpg",
+          "alt": "Technician checking an air-conditioning coil with a handheld instrument",
+          "caption": "Assess the system before choosing the repair"
+        },
+        {
+          "src": "/assets/pexels/41253532.jpg",
+          "alt": "Outdoor ductless air-conditioning unit mounted on residential siding",
+          "caption": "Outdoor-unit placement and access matter"
+        },
+        {
+          "src": "/assets/pexels/38788452.jpg",
+          "alt": "White wall-mounted indoor mini-split unit",
+          "caption": "Airflow starts at the indoor unit"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a deep-navy and soft-sage ductless fieldbook with actual mini-split equipment photographs, a system diagram and clear diagnostic FAQs. Preserve all editable service and city pages.",
+      "Create a warm-white and slate ductless maintenance theme with indoor-unit photo plates, numbered filter and drainage notes, and a practical service-area directory. Keep portable SEO exports."
+    ]
+  },
+  "deployBytes": 958275,
+  "sourceBytes": 2508539
+}

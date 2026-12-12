@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "theme": "terraline-sewer",
+  "editablePages": 195,
+  "editableFields": 12046,
+  "savedPreviews": 195,
+  "exportedEditedPages": 195,
+  "exportBytes": 3722628,
+  "exportSha256": "1083fddde8ee270f8855a3162d8b6d0d83eb8df4d6b7321613af806b74c8bcd2",
+  "legacyVersion": "1.0.0",
+  "legacyMappingPreserved": true,
+  "checks": [
+    "All page edits appear in saved previews and complete compressed ZIP",
+    "Saved titles synchronize canonical, social and structured metadata",
+    "Preview noindex differs from explicitly enabled production indexing",
+    "XML sitemap and llms page directory cover all content pages",
+    "Current previous-version draft field mappings remain unchanged"
+  ]
+}

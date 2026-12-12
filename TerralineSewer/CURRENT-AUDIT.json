@@ -1,0 +1,52 @@
+{
+  "id": "terraline-sewer",
+  "status": "verified",
+  "version": "1.1.0",
+  "baselinePages": 194,
+  "currentPages": 196,
+  "responsiveChecks": 588,
+  "editablePages": 195,
+  "profile": {
+    "direction": "Deep-blue and amber sewer service atlas: pipe-route illustration, crisp inspection notes and documentary photo plates.",
+    "accent": "#936327",
+    "ink": "#173c4a",
+    "muted": "#4b6470",
+    "surface": "#edf2f3",
+    "card": "#fbfcf9",
+    "line": "#cbd7db",
+    "radius": "18px 18px 4px 18px",
+    "shadow": "0 14px 28px #24382510",
+    "layout": "sewer-service-atlas",
+    "heading": "Arial,sans-serif",
+    "breakpoint": 1100,
+    "relatedHeading": "Plan the sewer investigation",
+    "relatedIntro": "Review camera inspections and repair options, explore service areas and keep the preparation guidance handy.",
+    "extraCss": "body{background:#fbfcf9}.brand__text{font-size:1.05rem;white-space:normal;line-height:1.2;max-width:220px}.brand__text small{font-size:.75rem}.nav-native{position:relative}.nav-native>summary{cursor:pointer;list-style:none;font-weight:600;padding:.75rem .5rem}.nav-native>summary:after{content:' +'}.nav-native[open]>.dropdown{opacity:1!important;visibility:visible!important;transform:translate(-50%,0)!important;pointer-events:auto}.field-portrait figcaption{font-size:1rem}.field-gallery img{border-radius:24px 6px 24px 6px}.symptom-native{padding:0;border:1px solid #cbd7db;border-radius:12px;margin:.75rem 0;background:#fbfcf9;box-shadow:none}.symptom-native summary{padding:1.2rem;font-size:1.05rem;cursor:pointer;font-weight:600}.symptom-native .symptom-copy{padding:0 1.2rem 1.2rem}.symptom-native p{font-size:1rem;line-height:1.75}.symptom-native dl{margin-bottom:0}.symptom-native dt{font-weight:700}.symptom-native dd{margin-left:0;margin-bottom:.75rem}.symptom-grid{grid-template-columns:1fr!important}.site-header .menu-toggle,#mobile-menu{display:none!important}.premium-mobile-nav{border:0;padding:0}.premium-mobile-nav summary{color:#173c4a;background:#edf2f3}.premium-mobile-nav nav{background:#fbfcf9}.premium-photo-notes--sewer-field-journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--sewer-field-journal img{height:280px;width:100%;object-fit:cover}.premium-photo-notes--sewer-field-journal figcaption{padding:1rem 0;border-bottom:1px solid #936327;color:#4b6470}@media(max-width:1100px){.site-header .nav{display:none!important}.site-header>.container{gap:.75rem;justify-content:space-between}.brand__text{max-width:210px}}@media(max-width:390px){.brand__mark{width:32px;height:32px}.brand__text{font-size:1rem;max-width:190px}}main table{display:block;max-width:100%;overflow-x:auto}@media(max-width:1000px){.call-card{display:block!important;position:static!important;width:100%;margin:1.5rem 0}.article-layout{grid-template-columns:1fr!important}}.card.bento__big{background:#173c4a!important;padding:2rem!important}.card.bento__big h3{color:#fff}.card.bento__big p,.card.bento__big li{color:#d3dbc9}.card.bento__big .card__link{color:#f1d29c}.area-item__tag,.hero__note{font-size:14px!important;line-height:1.6}.hero{background:#e9f0f1}.hero h1{font-family:Arial,sans-serif;font-weight:650;letter-spacing:-.04em}.hero__scene{border-radius:18px 18px 4px 18px}.section--dark{background:#173c4a}.premium-photo-notes--sewer-service-atlas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--sewer-service-atlas img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--sewer-service-atlas figcaption{padding:1rem 0;border-bottom:2px solid #936327;color:#4b6470}.btn--primary{background:#d5ad69!important;color:#173c4a!important;box-shadow:none!important;border-radius:6px!important}.btn--outline{border-radius:6px;box-shadow:none}",
+    "photoNotes": {
+      "label": "Sewer and property context",
+      "items": [
+        {
+          "src": "/assets/pexels/12880833.webp",
+          "alt": "Workers around exposed pipework beside a building",
+          "caption": "Plan safe access to buried and exposed connections"
+        },
+        {
+          "src": "/assets/pexels/16509869.webp",
+          "alt": "Worker using a spanner on pipework",
+          "caption": "Inspect accessible fittings and explain the findings"
+        },
+        {
+          "src": "/assets/pexels/32803122.webp",
+          "alt": "Home exterior framed by a leafy garden",
+          "caption": "Discuss how repairs may affect the surrounding property"
+        }
+      ]
+    },
+    "variationPrompts": [
+      "Create a deep-blue and amber sewer service atlas with pipe-route illustrations, practical symptom expanders and documentary pipework photos. Preserve all neighborhood routes and editable exports.",
+      "Create a graphite-and-sand sewer inspection theme with a camera-first planning layout, numbered repair options and a searchable service directory. Keep complete SEO files."
+    ]
+  },
+  "deployBytes": 3701425,
+  "sourceBytes": 8879549
+}

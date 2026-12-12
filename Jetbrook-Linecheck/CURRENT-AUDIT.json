@@ -1,0 +1,52 @@
+{
+  "id": "jetbrook-linecheck",
+  "status": "verified",
+  "version": "1.5.0",
+  "baselinePages": 20,
+  "currentPages": 21,
+  "responsiveChecks": 63,
+  "editablePages": 19,
+  "profile": {
+    "direction": "Slate-and-ochre drain inspection field sheet: a clear pipe-route diagram, squared photographic plates, compact native preparation notes and technical service navigation.",
+    "accent": "#84602c",
+    "ink": "#17394b",
+    "muted": "#4a6271",
+    "surface": "#eaf0f2",
+    "card": "#fcfdfb",
+    "line": "#bfced5",
+    "radius": "3px 3px 22px 3px",
+    "shadow": "6px 6px 0 #bfcdd329",
+    "layout": "inspection-grid",
+    "heading": "Georgia,serif",
+    "breakpoint": 980,
+    "relatedHeading": "Follow the inspection notes",
+    "relatedIntro": "Compare the methods used to inspect and clear different drainage problems, and check the relevant service areas.",
+    "extraCss": ":root{--accent:#f2a47d;--accent-rgb:242,164,125;--accent-dark:#a54825;--accent-bright:#ffc59f;--accent-soft:#ffd1b4;--accent-tint:#fbe9dc;--teal-900:#183b33;--teal-800:#20473c;--teal-700:#285347;--teal-600:#315e51;--ink:#203d37;--ink-soft:#425b51;--muted:#536a61;--cream:#fbf7ef;--cream-2:#f1ece2}.hero-copy>p{max-width:54ch;line-height:1.7}.hero-proof h3{font:400 2rem/1 Georgia,serif;margin:0;color:#ffc59f}.hero-proof p{font-size:.9rem;line-height:1.4;margin:0;color:#dce9e4}.hero-proof>div{align-items:center;gap:.7rem}.request-card{border-radius:24px 4px 24px 4px}.button{border-radius:8px}.service-card,.benefit-card{border-radius:20px 4px 20px 4px}.premium-related--property-journal{border-top:3px solid #a54825}.premium-related--property-journal .premium-related-grid>a{border-radius:18px 4px 18px 4px}.nav-dd:focus-within .nav-dd-panel{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}.emergency-banner>img{object-position:50% 55%}.premium-photo{outline-color:#c2cbbb}.brand-mark{font-family:Georgia,serif}.main-nav{gap:1rem}@media(max-width:980px){.site-header .nav-links,.site-header .nav-call,.site-header .nav-toggle,.site-header .nav-close{display:none!important}.brand{min-width:0;flex:1}.main-nav{padding-block:1rem;height:auto;min-height:80px}.brand>span:last-child{white-space:normal}.premium-mobile-nav{flex:none}.hero-layout{grid-template-columns:1fr}.hero h1{font-size:clamp(2rem,8vw,3.2rem)}.hero-copy>p{font-size:1rem}.hero-proof{gap:1.2rem}.hero-proof h3{font-size:1.6rem}}\nmain p{font-size:max(1rem,1em)!important}.hero-copy>p{font-size:1.0625rem!important}.hero-proof p{font-size:.9375rem!important}.sc-photo-kicker{font-size:.875rem!important}\nbody{background:#fbf7ef;background-attachment:scroll}\n.hero-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.hero-proof>div{display:block;min-width:0}.hero-proof h3{margin-bottom:.45rem}@media(max-width:980px){.sticky-call{display:none!important}}\n.circle-link,.price-featured small,.newsletter small{color:#203d37!important}\n.newsletter-inner small{color:#203d37!important}\n:root{--teal-900:#203e50;--teal-800:#294c60;--teal-700:#355c70;--teal-600:#426b7e;--accent:#d8b278;--accent-rgb:216,178,120;--accent-dark:#7c5224;--accent-bright:#efd0a1;--accent-soft:#efd0a1;--accent-tint:#f4e8d4;--ink:#203e50;--ink-soft:#405b6b;--muted:#4d6270;--cream:#f5f3ec;--cream-2:#ebece5}body{background:#f5f3ec}.hero-proof h3{color:#efd0a1}.hero-proof p{color:#e2e9ee}.request-card{border-radius:8px 8px 32px 8px}.service-card,.benefit-card{border-radius:8px}.image-stack img{border-radius:8px 8px 50px 8px}.premium-related--inspection-grid .premium-related-grid>a{border-radius:4px;border-top:3px solid #966327}.circle-link,.price-featured small,.newsletter-inner small{color:#203e50!important}.emergency-card .eyebrow{color:#efd0a1}.hero-media{background-position:center}.hero-copy h1{max-width:16ch}.hero-copy>p{max-width:48ch}.image-caption{font-size:.875rem}.brand small{letter-spacing:.12em}\n.process-list>details{border-top:1px solid #c4d0d4;padding:1.15rem 0}.process-list summary{display:flex;gap:1rem;cursor:pointer;align-items:center;list-style:none}.process-list summary>span{font-size:.875rem;color:#7c5224}.process-list summary:after{content:\"+\";margin-left:auto}.process-list details[open] summary:after{content:\"\u00e2\u02c6\u2019\"}.process-list details p{display:block!important;padding-top:1rem;line-height:1.75}.process-list details[open]{border-left:3px solid #966327;padding-left:1rem}\n.premium-photo-notes--inspection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem;width:min(1180px,calc(100% - 2rem));margin:3rem auto}.premium-photo-notes--inspection-grid img{width:100%;height:280px;object-fit:cover}.premium-photo-notes--inspection-grid figcaption{padding:1rem 0;border-bottom:2px solid #966327;color:#405b6b;font-size:.875rem}\n:root{--orange:#91551f;--orange-rgb:145,85,31;--orange-dark:#77451c;--orange-bright:#e8c593;--orange-tint:#f5e5cf;--primary:#91551f;--primary-foreground:#fff;--background:#f5f3ec;--foreground:#203e50;--card-foreground:#203e50;--secondary:#203e50;--muted-foreground:#4d6270;--accent-foreground:#203e50;--paper:#fbfcfa;--ivory:#edf1f2;--line:#c4d0d4}.newsletter-inner small{color:#d8e2e8!important}.price-featured small{color:#fff!important}.nav-call small{font-size:.75rem}\n:root{--ink:#17394b;--ink-soft:#3d5969;--muted:#4a6271;--orange:#815c29;--orange-rgb:129,92,41;--orange-dark:#6c4b20;--orange-bright:#e8c593;--paper:#fcfdfb;--ivory:#eaf0f2}.svc-hero{background:#17394b}.svc-hero h1{font-weight:400;max-width:15ch}.svc-hero .svc-tag{color:#efd0a1}.svc-board{border-radius:4px;padding:1.75rem;border-color:#bacbd166;box-shadow:9px 9px 0 #00000014}.svc-board svg{color:#e8c593}.svc-board figcaption{font-size:.9rem;color:#e5edf0}.svc-guide{background:#eaf0f2}.svc-guide details{border:1px solid #bfced5;padding:1rem;margin-bottom:.75rem;background:#fcfdfb}.svc-guide details p{font-size:1rem;line-height:1.7}.svc-guide summary{font-size:1rem}.service-card,.benefit-card,.request-card{border-radius:4px}.image-stack img{border-radius:4px 4px 28px 4px}.brand>span:last-child{max-width:230px}.premium-related--inspection-grid .premium-related-grid>a{border-radius:4px;border-left:3px solid #84602c}.premium-related--inspection-grid h2{font-family:Georgia,serif}@media(max-width:980px){.brand>span:last-child{font-size:1rem}.svc-hero .svc-inner{grid-template-columns:1fr}.svc-board{margin:0}.svc-hero{padding-top:3rem}.svc-hero h1{font-size:clamp(2.5rem,8vw,4rem)}}",
+    "variationPrompts": [
+      "Create an ivory-and-slate drain-inspection variation with diagram-led service comparisons, equipment photographs and a camera-report journal. Preserve all editable service and location pages, SEO settings and portable exports.",
+      "Create a charcoal-and-brass drain-maintenance theme for property managers, with scheduled-care cards, shared-line diagrams and restrained equipment photography. Keep native accessible navigation and offline demonstration forms."
+    ],
+    "photoNotes": {
+      "label": "Drain and plumbing details",
+      "items": [
+        {
+          "src": "/assets/pexels/16509869.webp",
+          "alt": "Gloved hands using a wrench on plumbing pipework",
+          "caption": "Connections and pipework \u00c2\u00b7 Illustrative service photography"
+        },
+        {
+          "src": "/assets/pexels/32588548.webp",
+          "alt": "A plumbing worker holding a pipe fitting",
+          "caption": "A closer look at the fittings"
+        },
+        {
+          "src": "/assets/pexels/34295403.webp",
+          "alt": "A stainless steel sink and curved faucet",
+          "caption": "Everyday fixtures and drainage"
+        }
+      ]
+    }
+  },
+  "deployBytes": 2570049,
+  "sourceBytes": 4360659
+}

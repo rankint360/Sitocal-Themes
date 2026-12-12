@@ -1,11 +1,20 @@
-# Alderwick Kitchens — 1.0.0
+# Alderwick Kitchens 1.1.0
 
-Faithful reference-layout theme with 62 static HTML pages. Extract the deployment ZIP so index.html is at the root for Cloudflare Pages or Netlify. No build command, WordPress server or runtime dependencies required.
+Forest-and-brass kitchen design studio: generous project photographs, quiet warm-white reading surfaces, rounded joinery-inspired frames and practical renovation planning links.
 
-Sitocal's shared HTML library adapter imports the deployment ZIP. Headings, body copy, metadata and image descriptions are editable. Saved edits appear in draft preview and exported ZIP. Local fonts, photographs, illustrations and CSS preserve each original page layout. Native disclosures/scrolling replace source runtime controls. Forms, calls, bookings, directory lookup and payments are disconnected demonstrations.
+## Deployment
 
-Edit source/assets/theme.css for portable enhancements; hashed styles retain original page layouts. Edit source HTML for content; theme.json lists every included route. The public workflow deploys the versioned ZIP automatically. Replace all sample business details, pricing, reviews, qualifications and contact details before business publication. Refer to SOURCE-LINK-REPAIRS.json for source links that were unavailable or required local repair.
+Extract `alderwick-kitchens-netlify-deploy-v1.1.0.zip`. Deploy the extracted directory containing index.html to Cloudflare Pages, Netlify or another static host. Keep all assets and nested paths. The SiteLocal shared Pages workflow detects this versioned ZIP automatically when pushed to main.
+
+The editable ZIP contains the complete reviewed static source in source/, screenshots in previews/ and page-by-page audit evidence in audit/. Historical versioned releases in GitHub remain unchanged. No build dependencies are required for this portable source. Serve it over HTTP for local testing.
+
+## SEO and editing
+
+Every content page has title/description/canonical/social/schema metadata. sitemap.xml, robots.txt, llms.txt, llms-full.txt and the /site-map/ visitor directory cover the content pages. Error/design-preview pages remain noindex and are excluded from the XML sitemap. seo-pages.json is the route and metadata inventory.
+
+For production, configure a real domain and indexing preference in the SiteLocal editor, or run `node configure-seo.mjs --site-url https://your-business.com --indexable true` in source/. Demo previews remain noindex. SEO-GUIDE.md explains setup. Review all sample business claims, contact details, prices, reviews and legal copy before publication. Forms, bookings, calls and payments remain disconnected demonstrations.
 
 ## Variation prompts
-1. Create a walnut-and-ivory kitchen remodeling variation with a full-width project gallery, cabinet material boards and a design-to-installation timeline. Preserve complete editable page layouts, local assets and portable exports.
-2. Create a navy-and-brass kitchen design variation with a split photographic hero, before/after project comparisons and a cost-planning guide. Keep responsive navigation, native disclosures and disconnected enquiries.
+
+1. Create a walnut-and-cream kitchen remodeling studio with full-width project photography, material samples and a consultation-first layout. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.
+2. Create a warm-grey and brass kitchen design journal with before-and-after project plates, cabinet details and an accessible planning FAQ. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.

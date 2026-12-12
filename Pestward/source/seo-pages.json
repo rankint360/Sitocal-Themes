@@ -1,0 +1,493 @@
+[
+  {
+    "file": "404.html",
+    "route": "/404.html",
+    "title": "Page not found | Pestward",
+    "description": "Explore Page not found. Find service details, preparation guidance and related information from Pestward.",
+    "label": "Page not found",
+    "indexable": false,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Page not found",
+        "route": "/404.html"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  },
+  {
+    "file": "about/index.html",
+    "route": "/about/",
+    "title": "About Pestward - Your Trusted NYC Rodent Control Experts",
+    "description": "Pestward is dedicated to providing top-notch rodent control services in NYC. With years of experience, we ensure your home and business are rodent-free.",
+    "label": "Welcome to Pestward",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Welcome to Pestward",
+        "route": "/about/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "contact/index.html",
+    "route": "/contact/",
+    "title": "Contact Pestward for Expert Rodent Control",
+    "description": "Get in touch with Pestward for reliable rodent control services in NYC. Contact us today!",
+    "label": "We're Here to Help!",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "We're Here to Help!",
+        "route": "/contact/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "Small rodent among plants"
+  },
+  {
+    "file": "index.html",
+    "route": "/",
+    "title": "Expert Rodent Control NYC - Pestward",
+    "description": "Pestward offers top-notch rodent control services in NYC, including rodent extermination, mice control, and emergency rodent solutions. Your trusted local experts.",
+    "label": "Reliable Rodent Control NYC",
+    "indexable": true,
+    "breadcrumbs": [],
+    "image": "/assets/pexels/19029037.webp",
+    "imageAlt": "A brown rat on a pebbled surface outdoors"
+  },
+  {
+    "file": "locations/brooklyn/index.html",
+    "route": "/locations/brooklyn/",
+    "title": "Expert Rodent Control Services in Brooklyn | Pestward",
+    "description": "Pestward offers reliable rodent control services in Brooklyn, including rodent inspection, extermination, and emergency solutions. Trust us to keep your home and business pest-free.",
+    "label": "Brooklyn's Trusted Rodent Control Experts",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      },
+      {
+        "name": "Brooklyn's Trusted Rodent Control Experts",
+        "route": "/locations/brooklyn/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "locations/index.html",
+    "route": "/locations/",
+    "title": "Proudly Serving NYC — locations | Pestward",
+    "description": "Explore Proudly Serving NYC. Find service details, preparation guidance and related information from Pestward.",
+    "label": "Proudly Serving NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/manhattan/index.html",
+    "route": "/locations/manhattan/",
+    "title": "Expert Rodent Control Services in Manhattan - Pestward",
+    "description": "Pestward offers comprehensive rodent control services in Manhattan, including inspection, extermination, and damage repair. Contact us for reliable pest management.",
+    "label": "Top-Rated Rodent Control in Manhattan",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      },
+      {
+        "name": "Top-Rated Rodent Control in Manhattan",
+        "route": "/locations/manhattan/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/queens/index.html",
+    "route": "/locations/queens/",
+    "title": "Expert Rodent Control Services in Queens | Pestward",
+    "description": "Pestward offers comprehensive rodent control solutions in Queens, including inspection, extermination, and emergency services. Trust our local experts for effective pest management.",
+    "label": "Reliable Rodent Control in Queens",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      },
+      {
+        "name": "Reliable Rodent Control in Queens",
+        "route": "/locations/queens/"
+      }
+    ],
+    "image": "/assets/pexels/32803122.webp",
+    "imageAlt": "Home exterior framed by a leafy garden"
+  },
+  {
+    "file": "locations/staten-island/index.html",
+    "route": "/locations/staten-island/",
+    "title": "Expert Rodent Control Services in Staten Island | Pestward",
+    "description": "Pestward offers top-notch rodent control services in Staten Island, including inspection, extermination, and prevention solutions tailored to local needs.",
+    "label": "Reliable Rodent Control in Staten Island",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      },
+      {
+        "name": "Reliable Rodent Control in Staten Island",
+        "route": "/locations/staten-island/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "locations/the-bronx/index.html",
+    "route": "/locations/the-bronx/",
+    "title": "Expert Rodent Control Services in The Bronx | Pestward",
+    "description": "Pestward offers reliable rodent control services in The Bronx. From inspection to extermination, our local experts are here to help keep your home and business rodent-free.",
+    "label": "Top-Rated Rodent Control in The Bronx",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Proudly Serving NYC",
+        "route": "/locations/"
+      },
+      {
+        "name": "Top-Rated Rodent Control in The Bronx",
+        "route": "/locations/the-bronx/"
+      }
+    ],
+    "image": "/assets/pexels/8031873.webp",
+    "imageAlt": "House exterior with a landscaped entrance"
+  },
+  {
+    "file": "services/commercial-rodent-control/index.html",
+    "route": "/services/commercial-rodent-control/",
+    "title": "Commercial Rodent Control Services in NYC | Pestward",
+    "description": "Expert commercial rodent control services in NYC. Protect your business from rodents with Pestward' trusted solutions.",
+    "label": "Expert Commercial Rodent Control in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Expert Commercial Rodent Control in NYC",
+        "route": "/services/commercial-rodent-control/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/emergency-rodent-control/index.html",
+    "route": "/services/emergency-rodent-control/",
+    "title": "Emergency Rodent Control in NYC - Pestward",
+    "description": "Get immediate help with emergency rodent control in NYC. Our experienced team provides fast, effective solutions to keep your home or business rodent-free.",
+    "label": "Emergency Rodent Control Services in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Emergency Rodent Control Services in NYC",
+        "route": "/services/emergency-rodent-control/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/index.html",
+    "route": "/services/",
+    "title": "Comprehensive Rodent Control Services in NYC",
+    "description": "Explore Pestward' range of rodent control services designed to meet the unique needs of New York City residents and businesses.",
+    "label": "Our Rodent Control Services",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      }
+    ],
+    "image": "/assets/pexels/39743618.webp",
+    "imageAlt": "House entrance with a garden gate"
+  },
+  {
+    "file": "services/mice-control/index.html",
+    "route": "/services/mice-control/",
+    "title": "Mice Control Services in NYC | Pestward",
+    "description": "Expert Mice Control services in NYC. Trust Pestward for effective rodent management, ensuring a safe and healthy environment.",
+    "label": "Effective Mice Control in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Effective Mice Control in NYC",
+        "route": "/services/mice-control/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/odor-control-and-removal/index.html",
+    "route": "/services/odor-control-and-removal/",
+    "title": "Expert Odor Control and Removal Services in NYC | Pestward",
+    "description": "Pestward offers specialized odor control and removal services in NYC. Eliminate unpleasant odors caused by rodent infestations and ensure a fresh, clean environment.",
+    "label": "Comprehensive Odor Control and Removal in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Comprehensive Odor Control and Removal in NYC",
+        "route": "/services/odor-control-and-removal/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/rat-control/index.html",
+    "route": "/services/rat-control/",
+    "title": "Expert Rat Control Services in NYC | Pestward",
+    "description": "Ensure a rat-free environment with Pestward' professional rat control services in NYC. Trust our experienced team for effective solutions.",
+    "label": "Effective Rat Control in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Effective Rat Control in NYC",
+        "route": "/services/rat-control/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/residential-rodent-control/index.html",
+    "route": "/services/residential-rodent-control/",
+    "title": "Expert Residential Rodent Control in NYC | Pestward",
+    "description": "Reliable and professional residential rodent control services in NYC. Protect your home from mice and rats with Pestward.",
+    "label": "Professional Residential Rodent Control",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Professional Residential Rodent Control",
+        "route": "/services/residential-rodent-control/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/rodent-baiting-and-trapping/index.html",
+    "route": "/services/rodent-baiting-and-trapping/",
+    "title": "Expert Rodent Baiting and Trapping Services in NYC | Pestward",
+    "description": "Pestward offers professional rodent baiting and trapping services in NYC. Ensure your home or business is rodent-free with our expert solutions.",
+    "label": "Rodent Baiting and Trapping Services",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Rodent Baiting and Trapping Services",
+        "route": "/services/rodent-baiting-and-trapping/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/rodent-damage-repair/index.html",
+    "route": "/services/rodent-damage-repair/",
+    "title": "Rodent Damage Repair in NYC | Pestward",
+    "description": "Expert rodent damage repair services in NYC. Restore your home or business with Pestward, your trusted local rodent control experts.",
+    "label": "Professional Rodent Damage Repair",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Professional Rodent Damage Repair",
+        "route": "/services/rodent-damage-repair/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/rodent-extermination/index.html",
+    "route": "/services/rodent-extermination/",
+    "title": "Expert Rodent Extermination Services in NYC | Pestward",
+    "description": "Pestward offers reliable rodent extermination services in NYC. Our experienced team ensures safe and effective rodent control for homes and businesses.",
+    "label": "Effective Rodent Extermination in NYC",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Effective Rodent Extermination in NYC",
+        "route": "/services/rodent-extermination/"
+      }
+    ],
+    "image": "/assets/pexels/37116606.webp",
+    "imageAlt": "A small brown rodent among outdoor plants"
+  },
+  {
+    "file": "services/rodent-inspection/index.html",
+    "route": "/services/rodent-inspection/",
+    "title": "Professional Rodent Inspection Services in NYC | Pestward",
+    "description": "Ensure a rodent-free environment with our expert rodent inspection services in NYC. Trust Pestward for thorough inspections and effective solutions.",
+    "label": "Comprehensive Rodent Inspection Services",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Our Rodent Control Services",
+        "route": "/services/"
+      },
+      {
+        "name": "Comprehensive Rodent Inspection Services",
+        "route": "/services/rodent-inspection/"
+      }
+    ],
+    "image": "/assets/vendor/pexels-photo-35303785.jpeg",
+    "imageAlt": "A worker in a full protective suit fumigates an area outdoors, spraying pesticide."
+  },
+  {
+    "file": "site-map/index.html",
+    "route": "/site-map/",
+    "title": "Website directory | Pestward",
+    "description": "Browse every service, service area and information page in this demonstration website.",
+    "label": "Website directory",
+    "indexable": true,
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "Website directory",
+        "route": "/site-map/"
+      }
+    ],
+    "image": "",
+    "imageAlt": ""
+  }
+]

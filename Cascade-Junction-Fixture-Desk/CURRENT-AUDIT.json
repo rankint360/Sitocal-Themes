@@ -1,0 +1,32 @@
+{
+  "id": "cascade-junction-fixture-desk",
+  "status": "verified",
+  "version": "1.4.0",
+  "baselinePages": 23,
+  "currentPages": 24,
+  "responsiveChecks": 72,
+  "editablePages": 22,
+  "profile": {
+    "direction": "Slate-blue and parchment fixture desk: serif inspection guidance, an illustrated plumbing circuit, matte project-photo frames and an accessible symptom reference.",
+    "accent": "#485e8b",
+    "ink": "#293348",
+    "muted": "#53617a",
+    "surface": "#e6e8e4",
+    "card": "#fffdf9",
+    "line": "#b5bfcb",
+    "radius": "16px 4px 16px 4px",
+    "shadow": "6px 6px 0 #485e8b16",
+    "layout": "fixturedesk",
+    "heading": "Georgia,serif",
+    "breakpoint": 1199,
+    "relatedHeading": "Trace the issue before choosing the repair",
+    "relatedIntro": "Compare fixture guidance, inspection services and area information to prepare a useful description of the problem.",
+    "extraCss": ".svc-hero{padding-top:8rem}.svc-hero .svc-tag,.sc-photo-kicker{font-size:.875rem!important}.svc-board{border-radius:8px!important}.site-header__initial{font-size:1.1rem}.site-header__name{font-size:1rem;max-width:21ch;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.2}.site-header__bar{border-radius:14px;gap:.75rem}.fixture-dropdown summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:1rem}.fixture-dropdown:not([open])>.nav-drop__panel{display:none}.fixture-dropdown[open]>.nav-drop__panel{display:block;opacity:1;visibility:visible}.fixture-symptoms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.fixture-symptom{padding:1rem 1.25rem;border:1px solid #9aadc1;border-radius:8px;background:#303f60;color:#fff}.fixture-symptom summary{min-height:44px;cursor:pointer;font-size:1.05rem}.fixture-symptom-body{padding-top:1rem}.fixture-symptom h3{font:400 1.5rem/1.3 Georgia,serif;margin-bottom:1rem}.fixture-symptom dt{font-size:.875rem;color:#e7c182;margin-top:1rem;font-weight:700}.fixture-symptom dd{margin:0}.fixture-symptom p{color:#e4e9f2;font-size:1rem}.fixture-faq{border-bottom:1px solid var(--line);padding:1rem 0}.fixture-faq summary{min-height:48px;cursor:pointer;font-weight:600}.fixture-faq-body{padding-top:1rem;color:var(--fg-muted)}.premium-related--fixturedesk{border-radius:8px;border-top:3px solid #485e8b}.premium-related--fixturedesk .premium-related-grid>a{border-radius:4px}.flow [data-flow],.flow [data-ripple]>* ,.flow [data-flap]>*{opacity:1!important;visibility:visible!important;transform:none!important}.quotes__stage .quote{position:static!important;opacity:1!important;visibility:visible!important}.marquee__track{animation:none!important;width:100%;flex-wrap:wrap}.marquee__group{flex-wrap:wrap;max-width:100%}.site-header__call{display:none!important}#site-menu{display:none!important}@media(min-width:1200px){.site-header__nav{display:block}}@media(max-width:1199px){.site-header__nav,.site-header__tools{display:none!important}.site-header__brand{max-width:calc(100% - 80px);flex:1;min-width:0}.site-header__name{font-size:.875rem;max-width:20ch}.site-header__bar{padding:.5rem}.premium-mobile-nav summary{white-space:nowrap;background:#e7c182;color:#293348;padding:.55rem .7rem}.fixture-symptoms{grid-template-columns:1fr}.site-header{padding:.6rem .75rem 0}.svc-hero{padding-top:8rem}}",
+    "variationPrompts": [
+      "Create a blue-grey and brass plumbing fixture desk with diagnostic diagrams, faucet photo plates and clear preparation notes. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports.",
+      "Create a limestone-and-ink plumbing planner with fixture comparisons, numbered inspection stages and native service FAQs. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
+    ]
+  },
+  "deployBytes": 3771023,
+  "sourceBytes": 5917216
+}
