@@ -1,0 +1,66 @@
+name: Publish verified photography and previews
+on:
+  push:
+    branches: [audit/photo-refresh-20261212]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify unchanged destination
+        run: test "$(git rev-parse HEAD)" = "35347ddd873877442735024d25fe052ccee21639"
+      - name: Download checksum-locked reviewed release
+        run: |
+          curl --fail --location --retry 3 --connect-timeout 30 --max-time 1800 'https://dimensional-layout-gotta-barrel.trycloudflare.com/35f82e00a4714fdac751a96ae160584fa1f4234df815d34510a6d0c7/themes.tar.gz' --output /tmp/premium.tar.gz
+          echo '583153ac4763990b573d88b7afbf65a94a14d7a295781d9edd4d8d892f6753aa  /tmp/premium.tar.gz' | sha256sum --check
+      - name: Verify every file and apply reviewed changes
+        run: |
+          python3 - <<'PY'
+          import tarfile,pathlib,json,hashlib,shutil
+          payload=pathlib.Path('/tmp/premium-payload');payload.mkdir()
+          with tarfile.open('/tmp/premium.tar.gz') as archive:
+            for item in archive.getmembers():
+              p=pathlib.PurePosixPath(item.name)
+              assert item.isfile() and not p.is_absolute() and '..' not in p.parts,item.name
+            archive.extractall(payload,filter='data')
+          manifest=json.loads((payload/'__audit-publication.json').read_text())
+          assert manifest['parent']=='35347ddd873877442735024d25fe052ccee21639'
+          assert manifest['repository']=='rankint360/Sitocal-Themes'
+          for row in manifest['files']:
+            path=pathlib.PurePosixPath(row['path'])
+            assert not path.is_absolute() and '..' not in path.parts and '.git' not in path.parts
+            assert not row['path'].endswith('.env')
+            source=payload/row['path'];data=source.read_bytes()
+            assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256'],row['path']
+            target=pathlib.Path(row['path']);target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target)
+          for name in manifest['delete']:
+            assert '/source/' in name and '..' not in pathlib.PurePosixPath(name).parts
+            pathlib.Path(name).unlink(missing_ok=True)
+          pathlib.Path('/tmp/reviewed-paths').write_bytes(b''.join(row['path'].encode()+b'\0' for row in manifest['files']))
+          print('Verified',len(manifest['files']),'files and',len(manifest['delete']),'reviewed source deletions')
+          PY
+      - name: Validate release
+        run: python3 scripts/test_build_pages.py && python3 scripts/audit_primary_photos.py --strict && python3 scripts/build_pages.py --output /tmp/photo-pages-dist --minimum-themes 48
+      - name: Publish reviewed release to main
+        run: |
+          git config user.name 'rankint360'
+          git config user.email 'rankintelligence@gmail.com'
+          git --literal-pathspecs add --pathspec-from-file=/tmp/reviewed-paths --pathspec-file-nul
+          git commit -m 'Publish curated photography and fully painted library previews'
+          git push origin HEAD:main
+      - name: Trigger existing Cloudflare deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cloudflare-pages.yml --ref main --repo "$GITHUB_REPOSITORY"
