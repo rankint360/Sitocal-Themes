@@ -59,5 +59,13 @@ Built-in designs: orchard (verified), clay (verified), slate (verified), forge (
 
 Checks required per theme: static routes/assets/fragments and metadata; every HTML page at desktop and mobile widths; visible imagery/copy and usable navigation; editable saved previews and ZIP exports; native/portable compatibility; complete sitemap, robots, llms, canonical/social/schema pack; refreshed source/deployment ZIPs, screenshots, provenance, checksums and setup/variation guide. Demo previews stay noindex. Production SEO requires a configured business domain and explicit indexing choice.
 
-Current work: all individual library-theme audits, final editor/component compatibility checks, earlier runtime refreshes and 12 built-in design audits passed. Platform syntax checks and all 258 tests passed. Final repository publication and live rollout checks are pending.
+Current work: all individual library-theme audits, final editor/component compatibility checks, earlier runtime refreshes and 12 built-in design audits passed. Platform syntax checks and all 258 tests passed. Source publication and the final Cloudflare rollout succeeded. All 48 public homepages, 5,822 sitemap routes, SEO files and representative image assets passed the live verification.
+
+Published source: [themes commit](https://github.com/rankint360/Sitocal-Themes/commit/23ecffb5b2d5ebe671b018d25b152febb77901a4) and [platform commit](https://github.com/rankint360/SITOCAL/commit/dbb98626dc6ceace218ca4c976f3a2a87a20b847). [Final Cloudflare run](https://github.com/rankint360/Sitocal-Themes/actions/runs/48934286082) succeeded. The temporary public transfer server and tunnel were stopped after both runners verified their downloads. Historical releases and checksums were retained.
+
+Final ClearFlow correction: long customer wordmarks stay within the desktop/mobile header; source and bundled portable manifests have identical reviewed bytes. Repeated 81 responsive checks, the long-name browser regression, four native integration tests and two SEO/export tests passed.
+
+Both Builder selection paths passed local real-browser checks. The deployed public app.js matches the reviewed file. An authenticated production UI check remains unverified because the available browser session opens the sign-in screen; no live account or customer draft was modified.
+
+Dentrelief coverage means the complete supplied website directory: 47 states, 1,099 cities and 3,217 ZIP landing pages. It is not represented as every USPS ZIP or every US city. Demo forms, bookings and payments remain disconnected.
 

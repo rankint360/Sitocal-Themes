@@ -1,0 +1,968 @@
+{
+  "base": "https://themes.sitelocal.cc",
+  "passed": true,
+  "galleryCards": 48,
+  "themes": [
+    {
+      "id": "alderwick-kitchens",
+      "passed": true,
+      "homepageSha256": "a4c81fb5e1cf9b701de0886e041695bc698f33f513d09c0918a53bac1485d1d0",
+      "sitemapPages": 63,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/alderwick-kitchens/assets/brand.svg",
+        "https://themes.sitelocal.cc/alderwick-kitchens/assets/photo-abdf4fe7610867.webp",
+        "https://themes.sitelocal.cc/alderwick-kitchens/assets/photo-6f8127c6ef1d1d.webp"
+      ]
+    },
+    {
+      "id": "bayforge-commercial",
+      "passed": true,
+      "homepageSha256": "42c38d5ef9abdd90634b01a5f2ee0d6dc374c909658e561195272fd707f1c17b",
+      "sitemapPages": 6,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/bayforge-commercial/assets/commercial-hero.webp",
+        "https://themes.sitelocal.cc/bayforge-commercial/assets/commercial-sunrise.webp"
+      ]
+    },
+    {
+      "id": "canopy-harbor",
+      "passed": true,
+      "homepageSha256": "66de2fb00deede75e571c989d2413694d5358a7bd4a2764cb1cb3147e73eea05",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/canopy-harbor/assets/pexels/39743618.webp",
+        "https://themes.sitelocal.cc/canopy-harbor/assets/pexels/36583708.webp",
+        "https://themes.sitelocal.cc/canopy-harbor/assets/pexels/11144654.webp"
+      ]
+    },
+    {
+      "id": "canopy-harbor-habitat",
+      "passed": true,
+      "homepageSha256": "a4f4e8a85116ecb9cd1e8754486da9b466a2bec4b8c4274ca45e0751ba90c65e",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/canopy-harbor-habitat/assets/pexels/8031873.webp",
+        "https://themes.sitelocal.cc/canopy-harbor-habitat/assets/pexels/32803122.webp",
+        "https://themes.sitelocal.cc/canopy-harbor-habitat/assets/pexels/8146198.webp"
+      ]
+    },
+    {
+      "id": "carrygrove-moving",
+      "passed": true,
+      "homepageSha256": "18e80bf06736e6feb8eb2c3f905a9302354fb531cb147f353f1654ae264c2b1b",
+      "sitemapPages": 22,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/carrygrove-moving/assets/vendor/a794a90e7e.jpeg",
+        "https://themes.sitelocal.cc/carrygrove-moving/assets/vendor/5c58cd0de7.jpeg",
+        "https://themes.sitelocal.cc/carrygrove-moving/assets/pexels/4247824.webp"
+      ]
+    },
+    {
+      "id": "carrygrove-roomplan",
+      "passed": true,
+      "homepageSha256": "37d9d00f2beff11e332241b26506775d156931f5c75515b2a86f6ada24c5f1b9",
+      "sitemapPages": 22,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/carrygrove-roomplan/assets/vendor/5c58cd0de7.jpeg",
+        "https://themes.sitelocal.cc/carrygrove-roomplan/assets/pexels/7464367.webp",
+        "https://themes.sitelocal.cc/carrygrove-roomplan/assets/pexels/32803122.webp"
+      ]
+    },
+    {
+      "id": "cascade-junction-fixture-desk",
+      "passed": true,
+      "homepageSha256": "c37a8ae45216d9bbfb06d095093f75c0c444147fea2b8afe63e2255a859670e9",
+      "sitemapPages": 23,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/cascade-junction-fixture-desk/assets/images/pool/copper-tee-dark-1200.webp",
+        "https://themes.sitelocal.cc/cascade-junction-fixture-desk/assets/pexels/12880833.webp",
+        "https://themes.sitelocal.cc/cascade-junction-fixture-desk/assets/pexels/8146198.webp"
+      ]
+    },
+    {
+      "id": "cascade-junction-plumbing",
+      "passed": true,
+      "homepageSha256": "359de335ea9e0264c510272be871c6d9783be9f095f34805350867acdf1df4b2",
+      "sitemapPages": 23,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/cascade-junction-plumbing/assets/images/pool/copper-couplings-1200.webp",
+        "https://themes.sitelocal.cc/cascade-junction-plumbing/assets/images/pool/copper-tee-dark-1200.webp",
+        "https://themes.sitelocal.cc/cascade-junction-plumbing/assets/pexels/34295403.webp"
+      ]
+    },
+    {
+      "id": "cedarspan-plumbing",
+      "passed": true,
+      "homepageSha256": "261a493ec7b64a6dec6fc116413107dc66c72334e9ab0c6481be62731faa8410",
+      "sitemapPages": 54,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/cedarspan-plumbing/assets/cedarspan-team-v1.webp",
+        "https://themes.sitelocal.cc/cedarspan-plumbing/assets/photo-327abb904bb792.webp",
+        "https://themes.sitelocal.cc/cedarspan-plumbing/assets/photo-943838f9d3bf73.webp"
+      ]
+    },
+    {
+      "id": "citruswatch-pest-care",
+      "passed": true,
+      "homepageSha256": "34621c3d51ecf1f29a9ff39d6c48a0bced8c2c5f3b1f33948beadde1b88d6847",
+      "sitemapPages": 33,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/citruswatch-pest-care/assets/pexels/8031873.webp",
+        "https://themes.sitelocal.cc/citruswatch-pest-care/assets/pexels/36583708.webp",
+        "https://themes.sitelocal.cc/citruswatch-pest-care/assets/pexels/11144654.webp"
+      ]
+    },
+    {
+      "id": "civicbastion",
+      "passed": true,
+      "homepageSha256": "15fb6c09c82e64a99a2bd0ac8b6353b60cd10be34adc90b7630532341beada4a",
+      "sitemapPages": 18,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/civicbastion/assets/images/gen/civicbastion-technician-at-work-505ab2bf.webp",
+        "https://themes.sitelocal.cc/civicbastion/assets/images/gen/civicbastion-technician-on-site-d90af8e7.webp",
+        "https://themes.sitelocal.cc/civicbastion/assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp"
+      ]
+    },
+    {
+      "id": "civicbastion-routebook",
+      "passed": true,
+      "homepageSha256": "52c9fea790e04a1eda20da7da36c32325e4fdd8946bb86f43d992c686bfc5c35",
+      "sitemapPages": 18,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/civicbastion-routebook/assets/images/gen/civicbastion-routebook-technician-on-site-d90af8e7.webp",
+        "https://themes.sitelocal.cc/civicbastion-routebook/assets/images/gen/technician-using-tools-during-a-service-visit-bc075929.webp",
+        "https://themes.sitelocal.cc/civicbastion-routebook/assets/pexels/39743618.webp"
+      ]
+    },
+    {
+      "id": "clearflow",
+      "passed": true,
+      "homepageSha256": "bebaf9642531c01b7af928e483f41230eb2303d9048da32ad74e8f1e883c0979",
+      "sitemapPages": 23,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/clearflow/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/clearflow/assets/pexels/32588548.webp",
+        "https://themes.sitelocal.cc/clearflow/assets/pexels/12329328.webp"
+      ]
+    },
+    {
+      "id": "copperline",
+      "passed": true,
+      "homepageSha256": "c61eb2604100dc235e90567b99574c7b80435f6a95f911c497c1d083993d6023",
+      "sitemapPages": 23,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/copperline/assets/technician.jpg",
+        "https://themes.sitelocal.cc/copperline/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/copperline/assets/pexels/32803122.webp"
+      ]
+    },
+    {
+      "id": "dentrelief-dental-care",
+      "passed": true,
+      "homepageSha256": "7e57ca123121db407e48b34c839cae501222060412711abd37c083fa8233f649",
+      "sitemapPages": 4407,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/dentrelief-dental-care/assets/brand.svg",
+        "https://themes.sitelocal.cc/dentrelief-dental-care/assets/asset-9d10526ecd1f53.png",
+        "https://themes.sitelocal.cc/dentrelief-dental-care/assets/photo-0c60ec1c3aa62d.webp"
+      ]
+    },
+    {
+      "id": "drainora",
+      "passed": true,
+      "homepageSha256": "107a39c01adf8169adfc36c33b9999a983710493f32dfebeb0f4d7ca8dcee7fa",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/drainora/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/drainora/assets/pexels/34295403.webp",
+        "https://themes.sitelocal.cc/drainora/assets/pexels/32588548.webp"
+      ]
+    },
+    {
+      "id": "dryhaven-water-removal",
+      "passed": true,
+      "homepageSha256": "7d353e27f780b2d67c8816ceeaddd180bc21f5c6b9910a777cea16874fdc88bb",
+      "sitemapPages": 14,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/dryhaven-water-removal/assets/water-damage-6ba9696f9c7d.jpg",
+        "https://themes.sitelocal.cc/dryhaven-water-removal/assets/water-damage-db114c53958c.jpg",
+        "https://themes.sitelocal.cc/dryhaven-water-removal/assets/water-damage-b5c5d27b6656.jpg"
+      ]
+    },
+    {
+      "id": "duneshield",
+      "passed": true,
+      "homepageSha256": "166d65133f7de3fb94082c16a9c2fff454572ad371dc60f435368eae589f3962",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/duneshield/assets/images/gen/duneshield-technicians-c0d4cddb.webp",
+        "https://themes.sitelocal.cc/duneshield/assets/pexels/36302077.webp",
+        "https://themes.sitelocal.cc/duneshield/assets/pexels/8146198.webp"
+      ]
+    },
+    {
+      "id": "duneshield-courtyard",
+      "passed": true,
+      "homepageSha256": "26de534ff91e79a1137fc14e273d48b9e21fa70198a2283b706da8271d30d6ef",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/duneshield-courtyard/assets/pexels/8031873.webp",
+        "https://themes.sitelocal.cc/duneshield-courtyard/assets/images/gen/duneshield-courtyard-technicians-c0d4cddb.webp",
+        "https://themes.sitelocal.cc/duneshield-courtyard/assets/pexels/32803122.webp"
+      ]
+    },
+    {
+      "id": "emberwell-water-heating",
+      "passed": true,
+      "homepageSha256": "d287b4d2d84d83cf0b662bbf56f5918640de7a4aade5451d33e802ddc132556d",
+      "sitemapPages": 16,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/emberwell-water-heating/assets/images/heater-6b654594b1.webp",
+        "https://themes.sitelocal.cc/emberwell-water-heating/assets/images/heater-cf742cab42.webp",
+        "https://themes.sitelocal.cc/emberwell-water-heating/assets/images/heater-8dcf8c08fb.webp"
+      ]
+    },
+    {
+      "id": "havenlift-residential",
+      "passed": true,
+      "homepageSha256": "975c72a27262cc2efb6e7bfd8386c97d93224f861809b8c96149e4a2df579db7",
+      "sitemapPages": 8,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/havenlift-residential/assets/residential-hero.webp",
+        "https://themes.sitelocal.cc/havenlift-residential/assets/residential-brick.webp",
+        "https://themes.sitelocal.cc/havenlift-residential/assets/residential-driveway.webp"
+      ]
+    },
+    {
+      "id": "jetbrook",
+      "passed": true,
+      "homepageSha256": "d03a4bda67d104eb39b97d854bcf71394a199b3b7130587dba6f2f4ce85fc124",
+      "sitemapPages": 20,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/jetbrook/assets/pexels/32588548.webp",
+        "https://themes.sitelocal.cc/jetbrook/assets/pexels/5237888.webp",
+        "https://themes.sitelocal.cc/jetbrook/assets/pexels/34295403.webp"
+      ]
+    },
+    {
+      "id": "jetbrook-linecheck",
+      "passed": true,
+      "homepageSha256": "5efbdf6a32874fd88fa33753f93c3760d1c09b00b39d747dff1094a01b8d29eb",
+      "sitemapPages": 20,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/jetbrook-linecheck/assets/pexels/32588548.webp",
+        "https://themes.sitelocal.cc/jetbrook-linecheck/assets/pexels/10099103.webp",
+        "https://themes.sitelocal.cc/jetbrook-linecheck/assets/pexels/5237888.webp"
+      ]
+    },
+    {
+      "id": "liftstone-doors",
+      "passed": true,
+      "homepageSha256": "9a66b8ad4e84d2ad7669b1c30c2201016c08da1f6662539db1c5540e5c714efd",
+      "sitemapPages": 2,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/liftstone-doors/assets/b92abd54bf8047.webp",
+        "https://themes.sitelocal.cc/liftstone-doors/assets/9e4ea45b679c16.webp",
+        "https://themes.sitelocal.cc/liftstone-doors/assets/pexels/residential-brick.webp"
+      ]
+    },
+    {
+      "id": "liftstone-workshop",
+      "passed": true,
+      "homepageSha256": "b60902fbf8cf2317f8341b0315dfbe2198d770991749dedf50b4cbdd9542543c",
+      "sitemapPages": 2,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/liftstone-workshop/assets/pexels/residential-hero.webp",
+        "https://themes.sitelocal.cc/liftstone-workshop/assets/pexels/residential-brick.webp",
+        "https://themes.sitelocal.cc/liftstone-workshop/assets/pexels/residential-suburban.webp"
+      ]
+    },
+    {
+      "id": "loftmark-insulation",
+      "passed": true,
+      "homepageSha256": "4aef10315b8847472ae3067d14ec5d8381d18d6f4ff702a87387c008c981e5b4",
+      "sitemapPages": 37,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/loftmark-insulation/assets/pexels/6124239.jpg",
+        "https://themes.sitelocal.cc/loftmark-insulation/assets/spray-foam.jpg",
+        "https://themes.sitelocal.cc/loftmark-insulation/assets/pexels/38749884.jpg"
+      ]
+    },
+    {
+      "id": "loftmark-studio",
+      "passed": true,
+      "homepageSha256": "b2eae3ccd394f4f04bf09128d71670b7c215d3bbcc25f4b3c22673de4a3a58ff",
+      "sitemapPages": 37,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/loftmark-studio/assets/insulation-technician.png",
+        "https://themes.sitelocal.cc/loftmark-studio/assets/spray-foam.jpg",
+        "https://themes.sitelocal.cc/loftmark-studio/assets/pexels/6124239.jpg"
+      ]
+    },
+    {
+      "id": "overcrest-garage-doors",
+      "passed": true,
+      "homepageSha256": "1162ea0a6c813a06adb0f59c6c7f93997c367dc2c649142c651f966f6549c7c8",
+      "sitemapPages": 12,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/overcrest-garage-doors/assets/pexels/residential-hero.webp",
+        "https://themes.sitelocal.cc/overcrest-garage-doors/assets/pexels/residential-brick.webp",
+        "https://themes.sitelocal.cc/overcrest-garage-doors/assets/pexels/residential-suburban.webp"
+      ]
+    },
+    {
+      "id": "palmetto-ledger",
+      "passed": true,
+      "homepageSha256": "91f88c82a314b477fa66d1fa35ba6f49171a7136b82544d148186f8affba8272",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/palmetto-ledger/assets/images/gen/index-6e86d7cc.webp",
+        "https://themes.sitelocal.cc/palmetto-ledger/assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+        "https://themes.sitelocal.cc/palmetto-ledger/assets/pexels/36583708.webp"
+      ]
+    },
+    {
+      "id": "palmetto-ledger-steward",
+      "passed": true,
+      "homepageSha256": "ac239b0b1cae86f97f2ef4aed403f150c0a0c7f8b7e6a3b7eceebfbbff3aa9be",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/palmetto-ledger-steward/assets/images/gen/service-professional-preparing-equipment-236493ca.webp",
+        "https://themes.sitelocal.cc/palmetto-ledger-steward/assets/pexels/8031873.webp",
+        "https://themes.sitelocal.cc/palmetto-ledger-steward/assets/pexels/36302077.webp"
+      ]
+    },
+    {
+      "id": "pestward",
+      "passed": true,
+      "homepageSha256": "a4e8f50f73fecbe6a552a48b5449a8d061ef774ad95967effd71935427361959",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/pestward/assets/pexels/19029037.webp",
+        "https://themes.sitelocal.cc/pestward/assets/pexels/37116606.webp",
+        "https://themes.sitelocal.cc/pestward/assets/pexels/39743618.webp"
+      ]
+    },
+    {
+      "id": "pestward-fieldworks",
+      "passed": true,
+      "homepageSha256": "31c4b75bcb54550dbbf3bf03be71cc00c333f8c6232a21999d668c7232af382d",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/pestward-fieldworks/assets/pexels/37116606.webp",
+        "https://themes.sitelocal.cc/pestward-fieldworks/assets/pexels/8031873.webp",
+        "https://themes.sitelocal.cc/pestward-fieldworks/assets/pexels/39743618.webp"
+      ]
+    },
+    {
+      "id": "redbank-incident-desk",
+      "passed": true,
+      "homepageSha256": "06f5afc9b73577456291a9bbeebe927adc73d1e0251d5cc90511c44c5126ecc6",
+      "sitemapPages": 20,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/redbank-incident-desk/assets/images/gen/redbank-incident-desk-team-at-work-ba55e640.webp",
+        "https://themes.sitelocal.cc/redbank-incident-desk/assets/images/gen/careful-professional-work-6f70de03.webp",
+        "https://themes.sitelocal.cc/redbank-incident-desk/assets/pexels/8031873.webp"
+      ]
+    },
+    {
+      "id": "redbank-recovery",
+      "passed": true,
+      "homepageSha256": "5777aad10854ee1fd85bb27152bbc57830f60a545c5db0b1d9ebc31752f87506",
+      "sitemapPages": 20,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/redbank-recovery/assets/images/gen/water-damage-restoration-in-austin-7db5640d.webp",
+        "https://themes.sitelocal.cc/redbank-recovery/assets/images/gen/redbank-recovery-team-at-work-ba55e640.webp",
+        "https://themes.sitelocal.cc/redbank-recovery/assets/images/gen/careful-professional-work-6f70de03.webp"
+      ]
+    },
+    {
+      "id": "ridgestead-atelier",
+      "passed": true,
+      "homepageSha256": "83ff9eafb31f0a0dccbe72496c59db646f49b694d4150101b22cea8257e2ba55",
+      "sitemapPages": 17,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/ridgestead-atelier/assets/roof-c0268a7a428a.webp",
+        "https://themes.sitelocal.cc/ridgestead-atelier/assets/roof-4a72e8a36578.webp",
+        "https://themes.sitelocal.cc/ridgestead-atelier/assets/roof-09777703dc01.webp"
+      ]
+    },
+    {
+      "id": "ridgestead-roofing",
+      "passed": true,
+      "homepageSha256": "88245b94c244b2158e57deaf2917d634336d6e42a65a1ecbd55541412a78395b",
+      "sitemapPages": 17,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/ridgestead-roofing/assets/roof-4a72e8a36578.webp",
+        "https://themes.sitelocal.cc/ridgestead-roofing/assets/roof-c0268a7a428a.webp",
+        "https://themes.sitelocal.cc/ridgestead-roofing/assets/roof-09777703dc01.webp"
+      ]
+    },
+    {
+      "id": "rillstead-drybook",
+      "passed": true,
+      "homepageSha256": "84ec7d8cb65b958969ed481596a73351eaff7027a36ba57ba31bbbc1bc98e31a",
+      "sitemapPages": 22,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/rillstead-drybook/assets/images/demo/crew-extraction-1600.webp",
+        "https://themes.sitelocal.cc/rillstead-drybook/assets/images/demo/dry-carpet-room-1600.webp",
+        "https://themes.sitelocal.cc/rillstead-drybook/assets/pexels/8146198.webp"
+      ]
+    },
+    {
+      "id": "rillstead-restoration",
+      "passed": true,
+      "homepageSha256": "9dbe2ec14f66cec2b7c0f7b95457fdc56374c2960c3429a3c6b45fd4edcd74a5",
+      "sitemapPages": 22,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/rillstead-restoration/assets/images/demo/crawlspace-1600.webp",
+        "https://themes.sitelocal.cc/rillstead-restoration/assets/images/demo/crew-extraction-1600.webp",
+        "https://themes.sitelocal.cc/rillstead-restoration/assets/images/demo/dry-carpet-room-1600.webp"
+      ]
+    },
+    {
+      "id": "saguaro-bath-remodel",
+      "passed": true,
+      "homepageSha256": "a30c47ed15126c6ff030255f7d103b17df1bfa58c22c09dbcddf2385fe8c913e",
+      "sitemapPages": 49,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/saguaro-bath-remodel/assets/photo-e8c8ed24dc5703.webp",
+        "https://themes.sitelocal.cc/saguaro-bath-remodel/assets/photo-5fccd553e98f92.webp",
+        "https://themes.sitelocal.cc/saguaro-bath-remodel/assets/photo-716e1e5ffece92.webp"
+      ]
+    },
+    {
+      "id": "slabtrace",
+      "passed": true,
+      "homepageSha256": "cdd6a77ed3cd1f68c547984db6a0e7d18906b5a799c7fc9fe3b49dd8da56617a",
+      "sitemapPages": 19,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/slabtrace/assets/vendor/ec3f0a13c2.jpeg",
+        "https://themes.sitelocal.cc/slabtrace/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/slabtrace/assets/pexels/12880833.webp"
+      ]
+    },
+    {
+      "id": "slabtrace-survey",
+      "passed": true,
+      "homepageSha256": "76be03f2ef4ce1d11ebf5e2faacc16330eeda3e786ff60da3668dca3b06a5321",
+      "sitemapPages": 19,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/slabtrace-survey/assets/vendor/ec3f0a13c2.jpeg",
+        "https://themes.sitelocal.cc/slabtrace-survey/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/slabtrace-survey/assets/pexels/39743618.webp"
+      ]
+    },
+    {
+      "id": "terraline-fieldworks",
+      "passed": true,
+      "homepageSha256": "72bc511da489f5f4fb240c71846ab19c81b285de12ae8ca4ad2031d3c7ea8171",
+      "sitemapPages": 195,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/terraline-fieldworks/assets/pexels/12880833.webp",
+        "https://themes.sitelocal.cc/terraline-fieldworks/assets/pexels/10099103.webp",
+        "https://themes.sitelocal.cc/terraline-fieldworks/assets/pexels/16509869.webp"
+      ]
+    },
+    {
+      "id": "terraline-sewer",
+      "passed": true,
+      "homepageSha256": "472975f87a3a85190b318742ed43e3fe748953cf465cdc1372722007be12acad",
+      "sitemapPages": 195,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/terraline-sewer/assets/pexels/12880833.webp",
+        "https://themes.sitelocal.cc/terraline-sewer/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/terraline-sewer/assets/pexels/32803122.webp"
+      ]
+    },
+    {
+      "id": "tidewell-plumbing",
+      "passed": true,
+      "homepageSha256": "187852e67b8a375916d35e76bdce866b5377425f3b9b51ce824711a70ff6d93b",
+      "sitemapPages": 32,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/tidewell-plumbing/assets/images/gen/engineer-with-safety-gear-inspecting-red-industr-4d7130c7.webp",
+        "https://themes.sitelocal.cc/tidewell-plumbing/assets/pexels/32588548.webp",
+        "https://themes.sitelocal.cc/tidewell-plumbing/assets/pexels/8031873.webp"
+      ]
+    },
+    {
+      "id": "tidewell-service-desk",
+      "passed": true,
+      "homepageSha256": "be4d0bc827fac457c445f8fc409cf849d79fc8b99466a4b39c2a59ff23d4a995",
+      "sitemapPages": 32,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/tidewell-service-desk/assets/pexels/16509869.webp",
+        "https://themes.sitelocal.cc/tidewell-service-desk/assets/pexels/12880833.webp",
+        "https://themes.sitelocal.cc/tidewell-service-desk/assets/pexels/32588548.webp"
+      ]
+    },
+    {
+      "id": "trackstead",
+      "passed": true,
+      "homepageSha256": "d6c2153e701d3c4256d5811b4cafae1457b8ec09d2bb1b2976b761c8b31d6394",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/trackstead/assets/pexels/residential-hero.webp",
+        "https://themes.sitelocal.cc/trackstead/assets/pexels/residential-brick.webp",
+        "https://themes.sitelocal.cc/trackstead/assets/pexels/20548104.webp"
+      ]
+    },
+    {
+      "id": "trackstead-forge",
+      "passed": true,
+      "homepageSha256": "ef82b0438c659d47a6a5ac5bb93aeb9c16019e92a533eb834bd11ddbc83b3b36",
+      "sitemapPages": 21,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/trackstead-forge/assets/pexels/residential-brick.webp",
+        "https://themes.sitelocal.cc/trackstead-forge/assets/pexels/37341629.webp",
+        "https://themes.sitelocal.cc/trackstead-forge/assets/pexels/8031873.webp"
+      ]
+    },
+    {
+      "id": "ventmere-ductless",
+      "passed": true,
+      "homepageSha256": "30e33d8912713bfd578b52573fe7e1d5201462ebbece6a6ee14405567616f712",
+      "sitemapPages": 29,
+      "seoFiles": [
+        "sitemap.xml",
+        "robots.txt",
+        "llms.txt",
+        "llms-full.txt",
+        "seo-pages.json",
+        "SEO-GUIDE.md",
+        "configure-seo.mjs"
+      ],
+      "images": [
+        "https://themes.sitelocal.cc/ventmere-ductless/assets/pexels/38788452.jpg",
+        "https://themes.sitelocal.cc/ventmere-ductless/assets/ductless-system.svg",
+        "https://themes.sitelocal.cc/ventmere-ductless/assets/pexels/5463580.jpg"
+      ]
+    }
+  ],
+  "authenticatedBuilder": "Local real-browser tests passed for both paths; live account check requires a signed-in session",
+  "platformPublicAssetMatches": true
+}

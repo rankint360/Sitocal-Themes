@@ -31,8 +31,8 @@
           "Create a slate-and-sand drain-cleaning theme with a diagnostic lead section, pipework photo plates and native preparation FAQs. Preserve every editable service and location route, accessible navigation, disconnected demonstration forms and complete SEO exports."
         ]
       },
-      "deployBytes": 2358773,
-      "sourceBytes": 3138747,
+      "deployBytes": 2358958,
+      "sourceBytes": 3124660,
       "finalCompatibilityVerified": true
     },
     {
@@ -5663,5 +5663,16 @@
         }
       ]
     }
-  ]
+  ],
+  "delivery": {
+    "themesCommitUrl": "https://github.com/rankint360/Sitocal-Themes/commit/23ecffb5b2d5ebe671b018d25b152febb77901a4",
+    "platformCommitUrl": "https://github.com/rankint360/SITOCAL/commit/dbb98626dc6ceace218ca4c976f3a2a87a20b847",
+    "cloudflareRunUrl": "https://github.com/rankint360/Sitocal-Themes/actions/runs/48934286082",
+    "cloudflare": "success",
+    "libraryThemes": 48,
+    "builtinDesigns": 12,
+    "platformTests": 258,
+    "liveSitemapRoutes": 5822,
+    "authenticatedProductionUi": "Requires signed-in session; both paths verified locally"
+  }
 }
