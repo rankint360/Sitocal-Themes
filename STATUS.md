@@ -1,3 +1,10 @@
+# Live Gallery Design Audit — 2026-12-15
+
+Checked the live gallery shell on desktop/mobile and opened a real full-screen theme preview. Corrected modal width from 96vw to scrollbar-aware percentage sizing: 14px horizontal gutters at 390px and 320px, with no internal overflow. Production template packages, card inventory and iframe designs are unchanged.
+
+Validation: Python build/asset fixtures 6/6 passed. CUA local dialog measured x14/width347 at 390 and x14/width277 at 320; 44px Close button retained. Local QA cards/preview are excluded from publication. Pending: main publication and deployed CSS/geometry confirmation.
+
+---
 # Reference-Style Gallery Chrome — 2026-12-14
 
 Updated gallery chrome to match the approved SiteLocal homepage and platform rollout: cobalt/cyan/navy palette, Inter 750 typography, pale blue canvas, 22px cards, rounded actions and blur-backed preview dialogs. Added self-contained local Inter CSS and its SIL OFL license to the static build copy list. Theme ZIPs, websites, thumbnails, preview behavior and selection handoff are unchanged.

@@ -52,3 +52,7 @@ h2{font-family:Inter,Arial,sans-serif;font-weight:750}
 .preview-dialog::backdrop{background:#080f3880;backdrop-filter:blur(6px)}
 .dialog-bar{flex-wrap:wrap}.dialog-bar strong{overflow-wrap:anywhere}
 @media(max-width:620px){header .wrap{justify-content:center}.platform{margin-inline:auto}.intro{padding-top:38px}.intro .eyebrow{font-size:10px;letter-spacing:.08em}.details{padding:17px}.preview-dialog{padding:12px}.preview-dialog iframe{height:72dvh}}
+
+/* Keep full-screen previews inside the scrollbar-aware visual viewport. */
+.preview-dialog{width:min(1440px,calc(100% - 28px));max-width:calc(100% - 28px);margin:auto}
+.preview-dialog iframe{max-width:100%}
