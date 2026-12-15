@@ -192,7 +192,7 @@ def gallery_document(template, cards):
     document = template.read_text(encoding="utf-8-sig").replace("<!-- THEME_CARDS -->", cards)
     for name in ("sitelocal-gallery.css", "font-inter.css", "theme-preview.js"):
         version = hashlib.sha256(template.with_name(name).read_bytes()).hexdigest()[:16]
-        document = document.replace(f'"/{name}"', f'"/{name}?v={version}')
+        document = document.replace(f'"/{name}"', f'"/{name}?v={version}"')
     return document
 
 

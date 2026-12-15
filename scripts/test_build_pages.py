@@ -1,4 +1,5 @@
 import importlib.util,tempfile,unittest,json
+from html.parser import HTMLParser
 from zipfile import ZipFile
 from pathlib import Path
 spec=importlib.util.spec_from_file_location('build_pages',Path(__file__).with_name('build_pages.py'))
@@ -52,11 +53,11 @@ class AssetValidation(unittest.TestCase):
    (root/'assets/style.css').write_text('a{background:url(photo.jpg)}b{filter:url(#shadow)}c{background:url("data:image/svg+xml,%3Csvg%3Eurl(%23n)%3C/svg%3E")}')
    self.assertEqual(builder.validate_assets(root),2)
 
+
 class GalleryAssetVersions(unittest.TestCase):
  def test_css_change_invalidates_browser_cache_without_rewriting_theme_links(self):
   with tempfile.TemporaryDirectory() as directory:
-   root=Path(directory)
-   template=root/'index.html'
+   root=Path(directory);template=root/'index.html'
    template.write_text('<link href="/sitelocal-gallery.css"><link href="/font-inter.css"><script src="/theme-preview.js"></script><!-- THEME_CARDS -->')
    for name in ('sitelocal-gallery.css','font-inter.css','theme-preview.js'):
     (root/name).write_text('first fixture')
@@ -64,11 +65,22 @@ class GalleryAssetVersions(unittest.TestCase):
    before=builder.gallery_document(template,cards)
    (root/'sitelocal-gallery.css').write_text('updated fixture')
    after=builder.gallery_document(template,cards)
+   class ChromeLinks(HTMLParser):
+    def __init__(self):
+     super().__init__();self.urls=[]
+    def handle_starttag(self,tag,attrs):
+     for key,value in attrs:
+      if key in ('href','src'):self.urls.append(value)
+   parsed=ChromeLinks();parsed.feed(after)
+   assets=[url for url in parsed.urls if not url.startswith('/fixture-theme/')]
+   self.assertEqual(len(assets),3)
+   self.assertEqual({url.split('?v=')[0] for url in assets},{'/sitelocal-gallery.css','/font-inter.css','/theme-preview.js'})
+   for url in assets:
+    digest=url.split('?v=')[1]
+    self.assertEqual(len(digest),16)
+    self.assertTrue(all(c in '0123456789abcdef' for c in digest))
    self.assertNotEqual(before,after)
    self.assertIn(cards,after)
-   self.assertNotIn('href="/sitelocal-gallery.css"',after)
-   self.assertIn('src="/theme-preview.js?v=',after)
    self.assertEqual(before.split('href="/font-inter.css?v=')[1].split('"')[0],after.split('href="/font-inter.css?v=')[1].split('"')[0])
 
 if __name__=='__main__':unittest.main()
-
