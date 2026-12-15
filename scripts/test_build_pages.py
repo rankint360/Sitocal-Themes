@@ -51,4 +51,24 @@ class AssetValidation(unittest.TestCase):
    root=Path(directory);(root/'assets').mkdir();(root/'assets/photo.jpg').write_bytes(b'fixture')
    (root/'assets/style.css').write_text('a{background:url(photo.jpg)}b{filter:url(#shadow)}c{background:url("data:image/svg+xml,%3Csvg%3Eurl(%23n)%3C/svg%3E")}')
    self.assertEqual(builder.validate_assets(root),2)
+
+class GalleryAssetVersions(unittest.TestCase):
+ def test_css_change_invalidates_browser_cache_without_rewriting_theme_links(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory)
+   template=root/'index.html'
+   template.write_text('<link href="/sitelocal-gallery.css"><link href="/font-inter.css"><script src="/theme-preview.js"></script><!-- THEME_CARDS -->')
+   for name in ('sitelocal-gallery.css','font-inter.css','theme-preview.js'):
+    (root/name).write_text('first fixture')
+   cards='<a href="/fixture-theme/">Theme</a>'
+   before=builder.gallery_document(template,cards)
+   (root/'sitelocal-gallery.css').write_text('updated fixture')
+   after=builder.gallery_document(template,cards)
+   self.assertNotEqual(before,after)
+   self.assertIn(cards,after)
+   self.assertNotIn('href="/sitelocal-gallery.css"',after)
+   self.assertIn('src="/theme-preview.js?v=',after)
+   self.assertEqual(before.split('href="/font-inter.css?v=')[1].split('"')[0],after.split('href="/font-inter.css?v=')[1].split('"')[0])
+
 if __name__=='__main__':unittest.main()
+

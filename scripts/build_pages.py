@@ -186,6 +186,16 @@ def theme_card(slug, archive, output):
             '</div></li>')
 
 
+
+def gallery_document(template, cards):
+    """Version only gallery-owned chrome assets; theme documents stay untouched."""
+    document = template.read_text(encoding="utf-8-sig").replace("<!-- THEME_CARDS -->", cards)
+    for name in ("sitelocal-gallery.css", "font-inter.css", "theme-preview.js"):
+        version = hashlib.sha256(template.with_name(name).read_bytes()).hexdigest()[:16]
+        document = document.replace(f'"/{name}"', f'"/{name}?v={version}')
+    return document
+
+
 def build(repo, output, minimum):
     releases = latest_releases(repo)
     if len(releases) < minimum:
@@ -203,7 +213,7 @@ def build(repo, output, minimum):
         unpack_theme(archive, slug, output)
     cards = "\n".join(theme_card(slug, archive, output)
                       for slug, (_, archive) in sorted(releases.items()))
-    index = template.read_text(encoding="utf-8-sig").replace("<!-- THEME_CARDS -->", cards)
+    index = gallery_document(template, cards)
     (output / "index.html").write_text(index, encoding="utf-8")
     (output / "theme-preview.js").write_bytes(template.with_name("theme-preview.js").read_bytes())
     for name in ("font-inter.css", "FONT-LICENSE-INTER.txt", "sitelocal-gallery.css", "sitelocal-logo.svg", "sitelocal-icon.svg"):
